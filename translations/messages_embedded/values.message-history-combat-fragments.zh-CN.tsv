@@ -1,0 +1,75 @@
+message.history.combat.fragment	Your clumsy {0} is barely an attack	你笨拙地使出{0}，勉强算得上攻击
+message.history.combat.fragment	It makes a slow and clumsy attempt {0} {1}	它缓慢而笨拙地试图{0}{1}
+message.history.combat.fragment	{0} pathetic {1} is barely an attack	{0}{1}糟糕透顶，勉强算得上攻击
+message.history.combat.fragment	You fail to do more than a sloppy {0}	你只能勉强使出一记草率的{0}
+message.history.combat.fragment	It fails {0} {1} efficiently	它没能有效地{0}{1}
+message.history.combat.fragment	{0} fails to do more than a sloppy {1}	{0}只能勉强使出一记草率的{1}
+message.history.combat.fragment	You execute a skilled {0}	你熟练地使出一记{0}
+message.history.combat.fragment	It rushes {0} {1}	它猛冲过来{0}{1}
+message.history.combat.fragment	{0} executes a skilled {1}	{0}熟练地使出一记{1}
+message.history.combat.fragment	You carry out a perfect {0}	你完美地使出一记{0}
+message.history.combat.fragment	Its attempt {0} {1} is fast and furious	它迅猛地{0}{1}
+message.history.combat.fragment	{0} carries out a perfect {1}	{0}完美地使出一记{1}
+message.history.combat.fragment	You totally blow your {0} sending the {1} wild	你的{0}完全失手，{1}飞得毫无准头
+message.history.combat.fragment	{0} totally blows {1} {2} sending the {3} wild	{0}完全失手，{1}{2}让{3}飞得毫无准头
+message.history.combat.fragment	You fail to deliver a steady {0}	你的{0}没能保持稳定
+message.history.combat.fragment	{0} fails to deliver a steady {1}	{0}没能稳定地完成{1}
+message.history.combat.fragment	You execute a steady {0}	你稳稳地完成了{0}
+message.history.combat.fragment	{0} executes a steady {1}	{0}稳稳地完成了{1}
+message.history.combat.fragment	You carry out a perfectly true {0}	你的{0}精准无比
+message.history.combat.fragment	{0} carries out a perfectly true {1}	{0}使出了精准无比的{1}
+message.history.combat.fragment	the {0} travels badly off course barely reaching {1}	{0}严重偏离方向，勉强飞到{1}附近
+message.history.combat.fragment	the {0} flies slightly off {1}	{0}稍稍偏离了{1}
+message.history.combat.fragment	the {0} flies true at {1}	{0}准确地飞向{1}
+message.history.combat.fragment	the {0} flies straight at {1}	{0}径直飞向{1}
+message.history.combat.fragment	the {0} isn't accurate enough to hit a target that size.	这次{0}不够准确，无法击中这么小的目标。
+message.history.combat.fragment	the {0} isn't accurate enough to hit that challenging a mark.	这次{0}不够准确，无法击中如此难瞄准的目标。
+message.history.combat.fragment	the shield protects you.	盾牌护住了你。
+message.history.combat.fragment	the shield protects {0}.	盾牌护住了{0}。
+message.history.combat.fragment	you fumble with your {0} failing your counterstrike attempt.	你没拿稳{0}，反击失败了。
+message.history.combat.fragment	{0} fumbles with {1} {2} failing {1} counterstrike attempt.	{0}没拿稳{1}{2}，{1}反击失败了。
+message.history.combat.fragment	you counterstrike but fail to make a decent {0} with your {1}.	你试着反击，却没能用{1}使出像样的{0}。
+message.history.combat.fragment	{0} counterstrikes but fails to make a decent {1} with {2} {3}.	{0}试着反击，却没能用{2}{3}使出像样的{1}。
+message.history.combat.fragment	you skilfully counterstrike with your {0} {1}.	你熟练地用{0}使出{1}，予以反击。
+message.history.combat.fragment	{0} skilfully counterstrikes with {1} {2} {3}.	{0}熟练地用{1}{2}使出{3}，予以反击。
+message.history.combat.fragment	you perform an excellent counterstrike with a deft {0} of your {1}.	你巧妙地用{1}使出{0}，完成了一次出色的反击。
+message.history.combat.fragment	{0} performs an excellent counterstrike with a deft {1} of {2} {3}.	{0}巧妙地用{2}{3}使出{1}，完成了一次出色的反击。
+message.history.combat.fragment	{0} makes a slow and clumsy counterattack trying {1} {2}.	{0}缓慢而笨拙地反击，试图{1}{2}。
+message.history.combat.fragment	{0} counterattacks but fails {1} {2} efficiently.	{0}发起反击，却没能有效地{1}{2}。
+message.history.combat.fragment	{0} rushes to counterattack aiming {1} {2}.	{0}冲上前反击，试图{1}{2}。
+message.history.combat.fragment	{0} makes a furious counterattack {1} {2}.	{0}猛烈反击，{1}{2}。
+message.history.combat.fragment	you fumble with your {0} making a shaky block.	你笨拙地摆弄着{0}，勉强招架。
+message.history.combat.fragment	{0} fumbles with {1} {2} making a shaky block.	{0}笨拙地摆弄着{1}{2}，勉强招架。
+message.history.combat.fragment	you make an awkward attempt to block with your {0}.	你笨拙地试着用{0}格挡。
+message.history.combat.fragment	{0} makes an awkward attempt to block with {1} {2}.	{0}笨拙地试着用{1}{2}格挡。
+message.history.combat.fragment	you quickly raise your {0} to block it.	你迅速举起{0}格挡。
+message.history.combat.fragment	{0} quickly raises {1} {2} to block it.	{0}迅速举起{1}{2}格挡。
+message.history.combat.fragment	you duck behind the cover of your {0} making an excellent block.	你缩身藏在{0}后，完成了出色的格挡。
+message.history.combat.fragment	{0} ducks behind the cover of {1} {2} making an excellent block.	{0}缩身藏在{1}{2}后，完成了出色的格挡。
+message.history.combat.fragment	your attempt to dodge turns into a stumble.	你试图闪避，却踉跄了一下。
+message.history.combat.fragment	it doesn't do much to avoid the attack.	它几乎没能躲开攻击。
+message.history.combat.fragment	{0} attempt to dodge turns into a stumble.	{0}闪避变成了踉跄。
+message.history.combat.fragment	your attempt to dodge is clumsy and late.	你的闪避又笨拙又迟缓。
+message.history.combat.fragment	it makes a late attempt to leap away.	它试图跳开，却晚了一步。
+message.history.combat.fragment	{0} attempt to dodge is clumsy and late.	{0}闪避又笨拙又迟缓。
+message.history.combat.fragment	you quickly dodge aside.	你迅速闪到一旁。
+message.history.combat.fragment	it quickly rushes aside.	它迅速冲到一旁。
+message.history.combat.fragment	{0} quickly dodges aside.	{0}迅速闪到一旁。
+message.history.combat.fragment	you dodge like a swan.	你像天鹅般轻巧地躲开了。
+message.history.combat.fragment	it gracefully leaps away from the attack.	它轻巧地跳开，避过攻击。
+message.history.combat.fragment	{0} dodges like a swan.	{0}像天鹅般轻巧地躲开了。
+message.history.combat.fragment	you don't stay put, making a lucky dodge.	你没有停在原地，幸运地躲过了攻击。
+message.history.combat.fragment	{0} doesn't stay put, making a lucky dodge.	{0}没有停在原地，幸运地躲过了攻击。
+message.history.combat.fragment	your movements don't significantly hamper {0} {1}.	你的移动没能明显妨碍{0}{1}。
+message.history.combat.fragment	{0} movements don't significantly hamper {1} {2}.	{0}移动没能明显妨碍{1}{2}。
+message.history.combat.fragment	you move fast enough to get out of the way.	你移动得足够快，及时躲开了。
+message.history.combat.fragment	{0} moves fast enough to get out of the way.	{0}移动得足够快，及时躲开了。
+message.history.combat.fragment	you don't make it out of the way.	你没能及时躲开。
+message.history.combat.fragment	{0} doesn't make it out of the way.	{0}没能及时躲开。
+message.history.combat.fragment	The {0} travels badly off course barely reaching {1}	{0}严重偏离方向，勉强飞到{1}附近
+message.history.combat.fragment	The {0} flies slightly off {1}	{0}稍稍偏离了{1}
+message.history.combat.fragment	The {0} flies true at {1}	{0}准确地飞向{1}
+message.history.combat.fragment	The {0} flies straight at {1}	{0}径直飞向{1}
+message.history.combat.fragment	but	但是
+message.history.combat.fragment	and	同时
+message.history.combat.fragment	even though	尽管

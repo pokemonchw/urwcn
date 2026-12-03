@@ -10,15 +10,23 @@ enum Hook:u32 {literal_copy=0xec00,literal_without_marker,
     resource_without_marker_first,resource_without_marker_second,resource_without_marker_third,
     row_copy=0xec20,bedding_default,bedding_plentiful,bedding_some,bedding_additional,
     projectile_first,projectile_second,projectile_third,projectile_fourth,
+    fell_big_tree,fell_small_tree,fell_small_branch,
     plant_first=0xec30,plant_second,plant_last,plant_space,projectile_record,projectile_period,
-    healing_name,healing_eases,healing_complete,projectile_period_visible,projectile_period_deflected};
+    healing_name,healing_eases,healing_complete,projectile_period_visible,projectile_period_deflected,
+    fish_default,fish_hear_copy,bodypart_copy,work_item_copy_one,work_item_copy_many,
+    movedodge_moving,movedodge_still,
+    tanning_start,tanning_done,rinse_start,rinse_done,soften_start,hidework_done_copy};
 struct SelectedCopy {u32 id,site,offset;};
 const SelectedCopy selected_copies[]={
     {row_copy,0x1bf14,0x40c},
     {bedding_default,0xd9ef0,0x40c},{bedding_plentiful,0xda07d,0x40c},
     {bedding_some,0xda0a7,0x40c},{bedding_additional,0xda116,0x40c},
     {projectile_first,0x12b727,0x4dc},{projectile_second,0x12b78b,0x4dc},
-    {projectile_third,0x12b847,0x4dc},{projectile_fourth,0x12b91b,0x4dc}
+    {projectile_third,0x12b847,0x4dc},{projectile_fourth,0x12b91b,0x4dc},
+    // 5197A0 copies the selected tree-felling resource to EBP-80Ch;
+    // 519F1A passes that same buffer to the native visibility dispatcher.
+    {fell_big_tree,0x119989,0x80c},{fell_small_tree,0x119afa,0x80c},
+    {fell_small_branch,0x119bc5,0x80c}
 };
 void append_hooks(std::vector<HookSpec>& hooks) {
     using native_name_input::instruction;
@@ -68,6 +76,36 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     auto healed=instruction(healing_complete,0xd7daa,{0xa1,0,0,0,0});
     const auto healed_source=address(at<char>(0x1a54fc));
     std::memcpy(healed.expected+1,&healed_source,4);hooks.push_back(healed);
+    // 432834 starts the two-instruction native "fish" local initialization;
+    // 43288E begins copying the selected audible splash resource.
+    auto fish=instruction(fish_default,0x32834,{0x89,0x45,0x90,0xa0,0,0,0,0});
+    const auto fish_last=address(at<char>(0x1931c0));
+    std::memcpy(fish.expected+4,&fish_last,4);hooks.push_back(fish);
+    hooks.push_back(instruction(fish_hear_copy,0x3288e,{0x8d,0x95,0x90,0xfb,0xff,0xff}));
+    // 4D4774 copies the selected BODYPART resource to 635B330, the actual
+    // 4D4600 return buffer used by cold, frostbite and injury formatters.
+    auto bodypart=instruction(bodypart_copy,0xd4774,{0xba,0,0,0,0});
+    const auto bodypart_destination=address(at<char>(0x235b330));
+    std::memcpy(bodypart.expected+1,&bodypart_destination,4);hooks.push_back(bodypart);
+    // 5070F0 returns a ring buffer after copying either 452640 result.
+    hooks.push_back(instruction(work_item_copy_one,0x1072a7,{0x8b,0xb5,0xf0,0xf7,0xff,0xff}));
+    hooks.push_back(instruction(work_item_copy_many,0x1072e0,{0x8b,0xb5,0xf0,0xf7,0xff,0xff}));
+    for(const auto pair:{std::pair<u32,u32>{movedodge_moving,0x12aaa2},
+                         {movedodge_still,0x12abd0}}) {
+        auto suffix=instruction(pair.first,pair.second,{0xa1,0,0,0,0});
+        const auto source=address(at<char>(pair.first==movedodge_moving ? 0x1b07a0 : 0x1b078c));
+        std::memcpy(suffix.expected+1,&source,4);hooks.push_back(suffix);
+    }
+    // 51EB90 selects a resource for the immediate start message and, for
+    // tanning/rinsing, another for the native completion record.
+    for(const auto pair:{std::pair<u32,u32>{tanning_start,0x11ef98},
+                         {tanning_done,0x11efb8},{rinse_start,0x11eff6},
+                         {rinse_done,0x11f017},{soften_start,0x11f049}}) {
+        auto hook=instruction(pair.first,pair.second,{0x8d,0x94,0x24,0,0,0,0});
+        const u32 offset=(pair.first==tanning_done || pair.first==rinse_done) ? 0xd48 : 0xc18;
+        std::memcpy(hook.expected+3,&offset,4);hooks.push_back(hook);
+    }
+    hooks.push_back(instruction(hidework_done_copy,0x11f6e0,{0x8a,0x84,0x0c,0x48,0x0d,0,0}));
 }
 void append(char* destination,const char* input,MessageText tail) {
     const auto previous=message_source_bound(destination);
@@ -76,10 +114,48 @@ void append(char* destination,const char* input,MessageText tail) {
 }
 Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     handled=(event.id>=literal_copy && event.id<=resource_without_marker_third) ||
-        (event.id>=row_copy && event.id<=projectile_fourth) ||
-        (event.id>=plant_first && event.id<=projectile_period_deflected);
+        (event.id>=row_copy && event.id<=fell_small_branch) ||
+        (event.id>=plant_first && event.id<=hidework_done_copy);
     if(!handled || event.phase!=NativePhase::inline_before)return Status::ok;
-    if(event.id>=row_copy && event.id<=projectile_fourth) {
+    if(event.id==fish_default) {
+        message_bind_copy(ptr<char>(event.frame->ebp-0x70),"fish",
+            message_source_lookup("material.word","fish"));
+        return Status::ok;
+    }
+    if(event.id==fish_hear_copy) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(ptr<char>(event.frame->ebp-0x470),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==bodypart_copy) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(at<char>(0x235b330),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==work_item_copy_one || event.id==work_item_copy_many) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(ptr<char>(*ptr<u32>(event.frame->ebp-0x810)),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==movedodge_moving || event.id==movedodge_still) {
+        const auto* input=at<char>(event.id==movedodge_moving ? 0x1b07a0 : 0x1b078c);
+        append(ptr<char>(event.frame->ebp-0x40c),input,message_source_lookup("debug.movement",input));
+        return Status::ok;
+    }
+    if(event.id>=tanning_start && event.id<=soften_start) {
+        const auto* input=ptr<char>(event.frame->eax);
+        const u32 offset=(event.id==tanning_done || event.id==rinse_done) ? 0xd48 : 0xc18;
+        message_bind_copy(ptr<char>(event.frame->esp+offset),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==hidework_done_copy) {
+        if(event.frame->ecx==0) {
+            const auto* input=ptr<char>(event.frame->esp+0xd48);
+            message_bind_copy(ptr<char>(event.frame->esp+0x35c),input,message_source_bound(input));
+        }
+        return Status::ok;
+    }
+    if(event.id>=row_copy && event.id<=fell_small_branch) {
         const auto& copy=selected_copies[event.id-row_copy];
         const auto* input=ptr<char>(event.frame->eax);
         message_bind_copy(ptr<char>(event.frame->ebp-copy.offset),input,message_source_bound(input));
@@ -125,6 +201,12 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     }
     auto source=message_source_bound(input);
     if(stripped)source=native_message_source::without_initial_marker(std::move(source));
+    if(event.id>=stack_copy_first && event.id<=stack_without_marker_fourth) {
+        // 455060 copies the formatted ITEM_* explanation to 6F2C30; the
+        // trade caller can consume this actual source at 5384A2.
+        source=native_message_source::concat({std::move(source)});
+        source.key="trade-inventory-error.native";
+    }
     message_bind_copy(at<char>(0x2f2c30),input+(stripped ? 1 : 0),std::move(source));
     return Status::ok;
 }

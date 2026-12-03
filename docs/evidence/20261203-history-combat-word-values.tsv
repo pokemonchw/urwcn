@@ -1,0 +1,66 @@
+resource	selectors	source	target	kind
+ATTACK_NOUN	POINT	thrust	刺击	3
+ATTACK_NOUN	EDGE	strike	劈砍	3
+ATTACK_NOUN	BLUNT	blow	敲击	3
+ATTACK_NOUN	SHOOT	shot	射击	3
+ATTACK_NOUN	THROW	throw	投掷	3
+ATTACK_NOUN	PUNCH	punch	拳击	3
+ATTACK_NOUN	KICK,HOOF	kick	踢击	3
+ATTACK_NOUN	BITE	snap	咬击	3
+ATTACK_NOUN	CLAW,PAW	claw	爪击	3
+ATTACK_NOUN	CRUSH	hug	搂压	3
+ATTACK_NOUN	HORN,ANTLER	butt	顶撞	3
+ATTACK_NOUN	TUSK,BIG_BITE	bite	咬击	3
+ATTACK_NOUN	BEAK	beak	啄击	3
+ATTACK_NOUN	*	attack	攻击	3
+ATTACK_VERB	POINT	to stab	刺向	5
+ATTACK_VERB	EDGE	to slash	劈砍	5
+ATTACK_VERB	BLUNT	to swing	挥击	5
+ATTACK_VERB	SHOOT	to shoot	射击	5
+ATTACK_VERB	THROW	to throw	投向	5
+ATTACK_VERB	PUNCH	to punch	拳击	5
+ATTACK_VERB	KICK,HOOF_KICK,HOOF	to kick	踢击	5
+ATTACK_VERB	NIP	to nip	轻咬	5
+ATTACK_VERB	SNAP	to snap at	猛咬	5
+ATTACK_VERB	BITE,BIG_BITE,PAW	to bite	撕咬	5
+ATTACK_VERB	RIP,CLAW	to claw	爪击	5
+ATTACK_VERB	SMACK	to smack	拍击	5
+ATTACK_VERB	CRUSH,SQUEEZE	to crush	压碎	5
+ATTACK_VERB	RAM	to ram	顶撞	5
+ATTACK_VERB	CHARGE,HORN,TUSK	to charge	冲撞	5
+ATTACK_VERB	ANTLER*,ANTLER	to gore	角挑	5
+ATTACK_VERB	SAVAGE	to savage	猛咬	5
+ATTACK_VERB	SNAKEBITE	to strike	突袭咬向	5
+ATTACK_VERB	PECK,BEAK	to peck	啄击	5
+ATTACK_VERB	SCRATCH	to scratch	抓挠	5
+ATTACK_HITS	SHOOT	shot hits	射击命中	4
+ATTACK_HITS	THROW	throw lands	投掷命中	4
+ATTACK_HITS	NIP	teeth snap	牙齿咬住	4
+ATTACK_HITS	SNAP	jaws bite	双颚咬住	4
+ATTACK_HITS	BITE	fangs tear	獠牙撕扯着	4
+ATTACK_HITS	RIP	claws rip	利爪撕开	4
+ATTACK_HITS	SMACK,PAW	paw slams	爪掌拍中	4
+ATTACK_HITS	CRUSH,SQUEEZE	paws grab	双爪抓住	4
+ATTACK_HITS	BIG_BITE	maw lunges	大口咬向	4
+ATTACK_HITS	HOOF_KICK,HOOF	hoof stabs	蹄子踢中	4
+ATTACK_HITS	RAM,HORN	horns charge	犄角撞上	4
+ATTACK_HITS	CHARGE	charge hits	冲撞击中	4
+ATTACK_HITS	ANTLER*,ANTLER	antlers rake	鹿角划过	4
+ATTACK_HITS	CLAW	claws slash	利爪划开	4
+ATTACK_HITS	SAVAGE	jaws snap	双颚猛咬	4
+ATTACK_HITS	SNAKEBITE	fangs lunge	毒牙刺向	4
+ATTACK_HITS	PECK,BEAK	beak thrusts	鸟喙刺中	4
+ATTACK_HITS	SCRATCH	claws swipe	利爪扫过	4
+ATTACK_HITS	TUSK	body lunges	身体扑向	4
+PP_SUBJ	PC	you	你	2
+PP_SUBJ	MASC	he	他	2
+PP_SUBJ	FEM	she	她	2
+PP_SUBJ	*	it	它	2
+PP_OBJ	PC	you	你	1
+PP_OBJ	MASC	him	他	1
+PP_OBJ	FEM	her	她	1
+PP_OBJ	*	it	它	1
+PP_GEN	PC	your	你的	0
+PP_GEN	MASC	his	他的	0
+PP_GEN	FEM	her	她的	0
+PP_GEN	*	its	它的	0

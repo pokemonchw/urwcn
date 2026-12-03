@@ -26,11 +26,43 @@ bool material(const std::string& source,MessageText& output) {
     for(const auto& atom:atoms) if(source==atom.source) {
         output=lookup(atom.domain,source);return true;
     }
+    // 451B51 prefixes the native tree name to a timber item's base name;
+    // 467A30's first-word mode can retain that tree as the crafting material.
+    for(const auto* tree:trees) if(source==tree) {
+        output=lookup("tree",source);return true;
+    }
     // Exact wood replacements performed at 451C5B/451D3E. A translated word
     // is never sliced to reproduce the original English replacement offsets.
     for(const auto& wood:woods) if(source==wood.source) {
         output=native_message_source::format(lookup("crafted-wood-format",wood.pattern),
             {lookup("tree",wood.tree)},{"%s"});output.original=source;return true;
+    }
+    // 451770:4521EB/45254C combines the selected native flora adjective
+    // with the noun chosen by its item-id and count branches. 467A30 uses
+    // count=1, flags=4; 451650 calls the same producer with flags=0x12.
+    struct FloraNoun { const char* word;const char* grammar; };
+    for(const auto& noun:{
+        FloraNoun{"flour","flour/flour"},FloraNoun{"straw","straw/straws"},
+        FloraNoun{"grass","grass/grasses"},FloraNoun{"berry shrub","berry shrub/berry shrubs"},
+        FloraNoun{"berries","berry/berries"},FloraNoun{"berry","berry/berries"},
+        FloraNoun{"beans","bean/beans"},FloraNoun{"root","root/roots"},
+        FloraNoun{"seeds","seed/seeds"},FloraNoun{"grains","grain/grains"},
+        FloraNoun{"leaves","leaf/leaves"},FloraNoun{"flowers","flower/flowers"},
+        FloraNoun{"cereal","cereal/cereals"},FloraNoun{"plant","plant/plants"},
+        FloraNoun{"fruit","fruit/fruits"},FloraNoun{"mushroom","mushroom/mushrooms"}}) {
+        // 467A30 mode 0x63 can select the last word of this native name.
+        if(source==noun.word) {
+            output=native_message_source::concat({lookup("grammar",noun.grammar)});
+            output.original=source;return true;
+        }
+        for(const auto* adjective:flora_names) {
+            if(source!=std::string(adjective)+" "+noun.word) continue;
+            auto selected=native_message_source::concat({lookup("grammar",noun.grammar)});
+            selected.original=noun.word;
+            output=native_message_source::format(lookup("item","%s %s"),
+                {lookup("nameatom",adjective),std::move(selected)},{"%s","%s"});
+            output.original=source;return true;
+        }
     }
     // 520CD5 / 521B97 persist these complete plant-name grammars in +9.
     // 451770 may subsequently sentence-case or lowercase that same name.
@@ -73,7 +105,13 @@ bool material(const std::string& source,MessageText& output) {
     // actual species atom in descriptor +0x31. Its native 25-byte spelling
     // has a dedicated inventory; it is never a creature's proper-name field.
     for(const auto* pattern:{"%s-skin","clean %s-skin","De-haired %s-skin",
-                            "de-haired %s-skin","%s fur","%s leather","%s cut",
+                            "de-haired %s-skin","Cured %s-skin","cured %s-skin",
+                            "Cured de-haired %s-skin","cured de-haired %s-skin",
+                            "Soaked %s-skin","soaked %s-skin",
+                            "Tanning %s-skin","tanning %s-skin",
+                            "Rinsed %s-skin","rinsed %s-skin",
+                            "%s fur","%s leather","%s cut","%s fat",
+                            "%s bone","%s skull","%s tendon",
                             "dried %s tendon","Dried %s tendon"}) {
         std::string argument;
         if(capture(source,pattern,argument)) {
@@ -103,7 +141,9 @@ Status message_material_source(const char* original,MessageText& output) {
 }
 Status message_crafted_item_source(const unsigned char* descriptor,const char* original,MessageText& output) {
     u32 id;std::memcpy(&id,descriptor+4,sizeof(id));
-    if(id==0x19a || id==0x19c || id==0x19d || id==0x19f || id==0x1f4) {
+    if(id==0x19a || id==0x19b || id==0x19c || id==0x19d || id==0x19f ||
+       id==0x1a0 || id==0x1a3 || id==0x1ce || id==0x1cf ||
+       id==0x1d6 || id==0x1d7 || id==0x1f4) {
         return message_material_source(original,output);
     }
     // +0x93 is the native naming selector: zero uses the base inventory;

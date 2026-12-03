@@ -1526,6 +1526,9 @@ const MessageText* conversation_trade_source(const NativeEvent& event) {
     const char* key;
     switch(caller) {
     case 0x134088:key="trade-debt.native";break;
+    case 0x13839A:key="trade-suggestion.native";break;
+    case 0x1385CB:key="trade-refusal.native";break;
+    case 0x1384A7:key="trade-inventory-error.native";break;
     case 0x138AEB:key="trade-return.native";break;
     default:return nullptr;
     }
@@ -1540,6 +1543,7 @@ const MessageText* conversation_trade_source(const NativeEvent& event) {
 #include "native_text_edit_language.inc"
 #include "windows_keyboard_help.inc"
 #include "windows_target_help.inc"
+namespace windows_conversation_sources { std::string native_lowercase_actor(const char*); }
 #include "windows_message_values.inc"
 #include "windows_message_crafted_items.inc"
 #include "windows_message_items.inc"
@@ -1547,6 +1551,7 @@ const MessageText* conversation_trade_source(const NativeEvent& event) {
 #include "windows_message_geography.inc"
 #include "windows_message_calendar.inc"
 #include "windows_message_prayers.inc"
+#include "windows_npc_speech.inc"
 #include "windows_message_resources.inc"
 #include "windows_message_display.inc"
 #include "windows_message_formats.inc"
@@ -1606,7 +1611,7 @@ Status dispatch_windows_messages(const NativeEvent& event,DispatchResult& result
         return status;
     }
     for(auto dispatch:{windows_messages::dispatch,windows_message_values::dispatch,
-            windows_message_items::dispatch,windows_message_materials::dispatch,windows_message_geography::dispatch,windows_message_calendar::dispatch,windows_message_prayers::dispatch,windows_message_resources::dispatch,
+            windows_message_items::dispatch,windows_message_materials::dispatch,windows_message_geography::dispatch,windows_message_calendar::dispatch,windows_message_prayers::dispatch,windows_npc_speech::dispatch,windows_message_resources::dispatch,
             windows_message_display::dispatch,windows_message_formats::dispatch,
             windows_message_helpers::dispatch,windows_message_quests::dispatch,
             windows_message_format_builders::dispatch,windows_message_menu_echo::dispatch,
@@ -1626,6 +1631,7 @@ Status dispatch_windows_messages(const NativeEvent& event,DispatchResult& result
 void append_windows_message_hooks(std::vector<HookSpec>& hooks) {
     windows_messages::append_hooks(hooks);
     windows_message_values::append_hooks(hooks);
+    windows_npc_speech::append_hooks(hooks);
     windows_message_items::append_hooks(hooks);
     windows_message_materials::append_hooks(hooks);
     windows_message_geography::append_hooks(hooks);

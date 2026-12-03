@@ -182,8 +182,15 @@ Status finish(const NativeEvent& event) {
         observe_value(frame.callsite,producer,ptr<char>(owner),frame.body);
         windows_message_values::observe_value(frame.callsite,producer,ptr<char>(owner),frame.body);
     } else {
-        if(frame.status==Status::unavailable && frame.kind==Kind::quantity &&
-           (frame.callsite==0x133f95 || frame.callsite==0x13893b))
+        // These trade builders copy this exact native name. An unavailable
+        // translation retains it rather than the reused buffer's old value.
+        if(frame.status==Status::unavailable &&
+           ((frame.kind==Kind::quantity && (frame.callsite==0x138121 || frame.callsite==0x13893b ||
+                frame.callsite==0x133f95 || frame.callsite==0x133eb7 || frame.callsite==0x1349ef ||
+                frame.callsite==0x13df04 || frame.callsite==0x13ea32 ||
+                frame.callsite==0x13ea54 || frame.callsite==0x13fc50)) ||
+            (frame.kind==Kind::name && (frame.callsite==0x1373d2 ||
+                frame.callsite==0x13740a || frame.callsite==0x137c51))))
             message_bind_source(ptr<char>(owner),message_source_identity(ptr<char>(owner)));
         observe_status(frame.callsite,producer,frame.status);
     }

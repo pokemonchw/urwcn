@@ -1,0 +1,6 @@
+message.history.form	It will be fully ripe after {0}. 	它将在{0}后完全成熟。
+message.history.form	It will be flowering after {0}. 	它将在{0}后开花。
+message.history.form	It's withering and will die in {0}.	它正在枯萎，将在{0}内死去。
+message.history.form	It will be fully ripe after {0}. :It's withering and will die in {1}.	它将在{0}后完全成熟。它正在枯萎，将在{1}内死去。
+message.history.form	It will be flowering after {0}. :It's withering and will die in {1}.	它将在{0}后开花。它正在枯萎，将在{1}内死去。
+message.history.form	It's too early for planting {0}. Try again after {1}.	现在种{0}还太早。过{1}再试。

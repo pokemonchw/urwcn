@@ -1,0 +1,24 @@
+key	selector	file	line	source	zh_cn
+TRADE_BANNED		urw_chat.txt	37	Leave our goods alone! We do not trade.	别动我们的东西！我们不做买卖。
+DROP_OUR_GOODS	:( 	urw_chat.txt	64	Drop our goods right now, you <reptitle_stealing>!	马上放下我们的东西，你这个<reptitle_stealing>！
+DROP_OUR_GOODS	:| 	urw_chat.txt	65	Drop our goods right now!	马上放下我们的东西！
+DROP_OUR_GOODS	:) 	urw_chat.txt	66	I have to ask you to drop our goods now!	请你现在就放下我们的东西！
+GREET_MORNING	:( 	urw_chat.txt	73	Hmpf.	哼。
+GREET_MORNING	:| 	urw_chat.txt	74	Good morning, <plr_identity>.	早上好，<plr_identity>。
+GREET_MORNING	:) 	urw_chat.txt	75	Good morning and an even better day to you, <plr_identity>!	早上好，祝你今天过得更好，<plr_identity>！
+GREET_NIGHT	:( 	urw_chat.txt	78	Why are you bothering me at this hour, <plr_bad_name>?	这么晚了，来烦我干什么，<plr_bad_name>？
+GREET_NIGHT	:| 	urw_chat.txt	79	You are bothering us at unusual hour, <plr_identity>.	这个时候来打扰我们，可不太合适，<plr_identity>。
+GREET_NIGHT	:) 	urw_chat.txt	80	Don't you ever sleep, <plr_identity>?	你都不睡觉的吗，<plr_identity>？
+GREET	:( 	urw_chat.txt	83	I am listening, <plr_bad_name>.	我听着呢，<plr_bad_name>。
+GREET	:| 	urw_chat.txt	84	Greetings, <plr_identity>.	你好，<plr_identity>。
+GREET	:) 	urw_chat.txt	85	Good day, <plr_identity>.	日安，<plr_identity>。
+GREET_LONG_TIME	:( 	urw_chat.txt	88	So you <plr_bad_name> have returned.	你这个<plr_bad_name>又回来了。
+GREET_LONG_TIME	:| 	urw_chat.txt	89	I haven't seen you much around here lately!	最近很少见你在这附近啊！
+GREET_LONG_TIME	:) 	urw_chat.txt	90	It's good to see you again!	很高兴又见到你！
+GREET_LONGER_TIME	:( 	urw_chat.txt	93	I hoped you <plr_bad_name> wouldn't ever return.	我还指望你这个<plr_bad_name>再也别回来。
+GREET_LONGER_TIME	:| 	urw_chat.txt	94	Where have you been hiding yourself?	你都躲到哪儿去了？
+GREET_LONGER_TIME	:) 	urw_chat.txt	95	Good to see you after such a long time!	好久不见，真高兴见到你！
+NPC_SAYS	*	urw_msg.txt	349	"=<npc_desc> says: ""%s"""	=<npc_desc>说：“%s”
+NPC_SAYS	HEAR	urw_msg.txt	350	"!You hear someone uttering: ""%s"""	!你听到有人说：“%s”
+NPC_SHOUTS	*	urw_msg.txt	356	"!<npc_desc> shouts: ""%s"""	!<npc_desc>大喊：“%s”
+NPC_SHOUTS	HEAR	urw_msg.txt	357	"!You hear someone shouting: ""%s"""	!你听到有人大喊：“%s”

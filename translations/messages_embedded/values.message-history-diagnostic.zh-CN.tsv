@@ -1,0 +1,167 @@
+# 405D48, 432F06, 4347C6, 434DCD, 434DF6, 436646, 436FC6.
+message.history.diagnostic	Ansan asetuksen laatu: {0}	陷阱布设质量：{0}
+message.history.diagnostic	Yrttivaikutus #{0} - {1}	草药效果 #{0}：{1}
+message.history.diagnostic	Itemruoan_Tarve: Ruoka = {0} kcal/lbs -> massun vetoisuus {1} Tarve: {2}	食物需求：食物每磅{0}千卡；胃容量：{1}；需求量：{2}
+message.history.diagnostic	Energiavaranto: {0}	能量储备：{0}
+message.history.diagnostic	Vatsa: {0}	胃中食物：{0}
+message.history.diagnostic	Sailio max_wt: {0}	容器最大承重：{0}
+message.history.diagnostic	Yhteisravintoesine perlbs price: {0}	混合食物每磅价格：{0}
+message.history.diagnostic	 Yrttihoitotarve: {0}	 所需草药治疗：{0}
+message.history.diagnostic	 Yrttihoito: {0}	 草药治疗：{0}
+message.history.diagnostic	 ItemInProcess ({0}) {1},{2} D:{3} C:{4}	 制作中的物品{0}；{1},{2}；D:{3}；C:{4}
+message.history.diagnostic	 A-SKILL:{0}({1}) D-SKILL:{2}({3})	 攻击技能：{0}（{1}）；防御技能：{2}（{3}）
+message.history.diagnostic	 Lisaa yhteisravinto: {0} maara: {1} Paino: {2}	 加入混合食物：{0}；数量：{1}；重量：{2}
+message.history.diagnostic	 Lisaa yhteisravinto: {0} maara: {1} paino: {2}	 加入混合食物：{0}；数量：{1}；重量：{2}
+message.history.diagnostic	 Yhteisravintoesinelisäys: {0} ravintoesineWT: {1} -> {2}	 混合食物新增：{0}；食物重量：{1} → {2}
+message.history.diagnostic	 Sailioi; kohde ({0}) jo valmiiksi sailiossa #{1}	 装入容器：目标{0}已在容器#{1}中
+message.history.diagnostic	 Sailioi: Säiliöidään esineeseen {0} (ESINE:{1})	 装入容器：放入{0}（物品：{1}）
+message.history.diagnostic	 {0} ({1},{2}) [mc: {3}] syvyys:{4} Korkeus: {5} (PINTA: {6}) terrain_altitude: {7}	 {0}（{1},{2}）［地图对象：{3}］水深：{4}；高度：{5}；表面：{6}；地形海拔：{7}
+message.history.diagnostic	 {0} ({1},{2}) [mc: {3}] syvyys:{4} korkeus: {5} (PINTA: {6}) terrain_altitude: {7}	 {0}（{1},{2}）［地图对象：{3}］水深：{4}；高度：{5}；表面：{6}；地形海拔：{7}
+message.history.diagnostic	 NPCdefend: {0} Dge:{1} Blk:{2} chose:{3}	 非玩家防御：{0}；闪避：{1}；格挡：{2}；选择：{3}
+combat.debug.flags	D	D
+combat.debug.flags	DB	DB
+combat.debug.flags	DBC	DBC
+combat.debug.flags	DBB	DBB
+combat.debug.flags	DBCB	DBCB
+message.history.diagnostic	 NPCdefend: {0} Dge:{1} Blk:{2} Chose:{3}	 非玩家防御：{0}；闪避：{1}；格挡：{2}；选择：{3}
+message.history.diagnostic	 Metsästys kohti {0},{1} ({2})	 狩猎目标：{0},{1}（{2}）
+message.history.diagnostic	 {0} kätevyys: {1}% = {2} laatu: {3}	 {0}的顺手程度：{1}% = {2}；品质：{3}
+message.history.diagnostic	 Haavatulos: {0}	 伤口结果：{0}
+message.history.diagnostic	 Saalistus kohti {0},{1} ({2})	 向{0},{1}狩猎（{2}）
+message.history.diagnostic	Poista lahdesailio {0} [slot {1}]	移除来源容器{0}［槽位{1}］
+message.history.diagnostic	Kaada_Astiaan() materiaali: {0} paino {1}	倒入容器；材料：{0}；重量：{1}
+message.history.diagnostic	 PALELTUMAKOHTAOLETUS {0}	 默认冻伤部位：{0}
+message.history.diagnostic	 ARVOTTU PALELTUMAKOHTA: {0} - {1}	 随机选出的冻伤部位：{0}；{1}
+message.history.diagnostic	 Rejected: {0} data #{1} (chosen already)	 已排除：{0}；数据#{1}（已经选中）
+message.history.diagnostic	 Check: {0} data #{1}	 检查：{0}；数据#{1}
+message.history.diagnostic	 Sopiva: {0} data: {1},{2}	 适用：{0}；数据：{1},{2}
+message.history.diagnostic	 Invsopiva: {0} inv: {1}	 物品栏中的适用物品：{0}；位置：{1}
+message.history.diagnostic	 Kelpoisuus:{0}	 适用性：{0}
+message.history.diagnostic	 Vaateitem skill: {0}	 衣物技能：{0}
+message.history.diagnostic	Valmistuva vaate {0}. Skill: {1} palat: {2}	制成的衣物：{0}；技能：{1}；块数：{2}
+message.history.diagnostic	 Paras invstash: {0}	 物品栏中的最佳储备：{0}
+message.history.diagnostic	 Paras datastash: {0}	 地图中的最佳储备：{0}
+message.history.diagnostic	 Materiaali: {0} - {1} - {2}	 材料：{0}；{1}；{2}
+message.history.diagnostic	 Skill: {0} Itemmatskill: {1}	 技能：{0}；物品材料技能：{1}
+message.history.diagnostic	There's a blacksmith in a village {0}	{0}的一个村庄里有铁匠
+message.history.diagnostic	There's a sage in a village {0}	{0}的一个村庄里有智者
+message.history.diagnostic	It's {0}.	就在{0}。
+message.history.diagnostic	There's a treasure {0} {1}	{1}{0}有一处宝藏
+message.history.diagnostic	The treasure is {0}, {1}. It's said to be {2}.	宝藏{0}，{1}。据说里面是{2}。
+message.history.diagnostic	on a small {0} island	在一座{0}小岛上
+message.history.diagnostic	within a deep chasm in the {0}	在{0}的一处深邃裂谷内
+message.history.diagnostic	casual wealth of {0} origin	{0}的普通财物
+message.history.diagnostic	Growing {0}	生长中的{0}
+message.history.diagnostic	Wintering {0}	越冬的{0}
+message.history.diagnostic	Harvested {0}	已收获的{0}
+message.history.diagnostic	Trade: {0} {1}	交易：{0} {1}
+message.history.diagnostic	Steal: {0} {1}	偷窃：{0} {1}
+message.history.diagnostic	Mischief: {0} {1}	捣乱：{0} {1}
+message.history.diagnostic	Help: {0} {1}	助人：{0} {1}
+message.history.diagnostic	WordLocation: {0}	世界位置：{0}
+message.history.diagnostic	{0} AgeInMonths: {1}	{0}的月龄：{1}
+message.history.diagnostic	Rcpos[{0}] = {1}({2})	角色位置[{0}] = {1}（{2}）
+message.history.diagnostic	{0} at {1},{2}	{0}位于{1},{2}
+message.history.diagnostic	--- {0} {1} {2},{3}	--- {0} {1} {2},{3}
+message.history.diagnostic	Ocdescr: {0}	物品描述字段：{0}
+message.history.diagnostic	Ekuvaus: {0}	物品描述：{0}
+message.history.diagnostic	Sailio: {0} (#{1}) (ESINE {2})	容器：{0}（#{1}）（物品 {2}）
+message.history.diagnostic	TYPE: {0} SYMBOL: {1} ({2}) ESINE: {3} B,E,P,FF: {4},{5},{6},{7} Neste: {8}	类型：{0}；符号：{1}（{2}）；物品：{3}；B,E,P,FF：{4},{5},{6},{7}；液体：{8}
+message.history.diagnostic	TILEGFX:{0}	图块图形：{0}
+message.history.diagnostic	{0} * {1} - tee uniikki.	{0} × {1}——创建独一无二的物品。
+message.history.diagnostic	{0},{1} (Nyt {2},{3}) {4}	{0},{1}（现在 {2},{3}）{4}
+message.history.diagnostic	{0},{1} (nyt {2},{3}) {4}	{0},{1}（现在 {2},{3}）{4}
+message.history.diagnostic	Normal: {0} - mock: {1}	正常称呼：{0}；嘲弄称呼：{1}
+message.history.diagnostic	Normal: {0} - Mock: {1}	正常称呼：{0}；嘲弄称呼：{1}
+message.history.diagnostic	I promise you {0} from my flock to be found in the {1}.	我向你许诺，在{1}你会找到我兽群中的{0}。
+message.history	North	北方
+message.history	North-east	东北方
+message.history	East	东方
+message.history	South-east	东南方
+message.history	South	南方
+message.history	South-west	西南方
+message.history	West	西方
+message.history	North-west	西北方
+message.history.diagnostic	{0} {1}	{0} {1}
+message.history.diagnostic	{0} / {1}	{0} / {1}
+message.history.diagnostic	ALL_SEE: {0} Taeka: {1} Now: {2}	全视：{0}；符法：{1}；当前：{2}
+message.history.diagnostic	ALL_SEE: {0} Taeka: Now: {1}	全视：{0}；符法：；当前：{1}
+message.history.diagnostic	 Kult: {0} Ani: {1}	 文化：{0}；动物：{1}
+message.history.diagnostic	 Saalista({0}) -> {1} (#{2}) löysi saaliin {3} (#{4})	 狩猎（{0}）：{1}（#{2}）发现猎物{3}（#{4}）
+message.history.diagnostic	 Riistaelain check {0} 	 猎物检查：{0} 
+message.history.diagnostic	 Haaskasta({0}) -> {1} - scary food {2} - reject	 从尸体获取食物（{0}）：{1}；可怕的食物{2}，拒绝
+message.history.diagnostic	 Haaskasta({0}) -> {1} löysi saaliin {2}	 从尸体获取食物（{0}）：{1}发现猎物{2}
+message.history.diagnostic	 Ravinnonhankinta({0} #{1})	 获取食物（{0} #{1}）
+message.history.diagnostic	 {0} energia {1}/{2} - ei ravintotarvetta	 {0}的能量：{1}/{2}，无需进食
+message.history.diagnostic	 {0} -> eat plant: {1},{2} ({3})	 {0}前往吃植物：{1},{2}（{3}）
+message.history.diagnostic	 Perintä: {0}	 追债：{0}
+message.history	 Tehdään eläimen lempipaikka. Rutiini vaiheessa.	 正在生成动物的偏好地点。例程进行中。
+message.history	 Saalistus ohi - ei löydetty koordinaatteja	 觅食结束——未找到坐标
+message.history	 Riista accepted	 猎物已接受
+message.history	 Riista not accepted	 猎物未接受
+message.history	 Ei ruokavaliota	 没有饮食信息
+item	unknown	未知
+skill	SHOOT	射击
+skill	THROW	投掷
+skill	THROWING	投掷
+skill	COMMON	通用
+message.history.diagnostic	 Kutupaikkaa ({0}) loytyy: {1},{2}	 发现{0}的产卵地点：{1},{2}
+message.history.diagnostic	 {0} isantakasvi: {1}	 {0}的寄主植物：{1}
+message.history.diagnostic	 Move data#{0} {1} -> {2},{3}	 移动数据#{0}；{1} → {2},{3}
+message.history.diagnostic	 Wp {0} strikes with ca {1} vlc: {2}	 武器{0}打击；ca：{1}；速度：{2}
+message.history.diagnostic	 Käyttöesine: {0}	 使用物品：{0}
+message.history.diagnostic	 Paras_tarvike {0}-hyvyys: {1}	 最佳材料{0}的适用程度：{1}
+message.history.diagnostic	 #{0} (Act:{1}) Jaadyta: {2}	 #{0}（活动：{1}）冻结：{2}
+message.history.diagnostic	 Kayta no-list taitoa: {0} ({1}%)	 使用列表外技能：{0}（{1}%）
+message.history.diagnostic	 Kayta taitoa: {0} ({1}%) [-{2}] [+{3}] Kehitys: {4}	 使用技能：{0}（{1}%）［-{2}］［+{3}］；成长：{4}
+message.history.diagnostic	 GetMissileVelocity {0} - WT: {1} Vminus: {2} - VELOCITY: {3}	 计算投射物速度：{0}；重量：{1}；减速：{2}；速度：{3}
+message.history.diagnostic	 GetMissileVelocity {0} - WT: {1} vminus: {2} - VELOCITY: {3}	 计算投射物速度：{0}；重量：{1}；减速：{2}；速度：{3}
+message.history.diagnostic	 Lentava ase: {0}	 飞行中的武器：{0}
+message.history.diagnostic	 Ampuva jousi: {0}	 发射用弓：{0}
+message.history.diagnostic	 Missiletaito: {0} ML: {1}	 投射技能：{0}；技能等级：{1}
+message.history.diagnostic	  SocQuestCreator -- DoQuestForNPC: {0} ({1})	  聚落任务生成器，为非玩家角色生成任务：{0}（{1}）
+message.history.diagnostic	 Debti: {0}	 债务物品：{0}
+message.history.diagnostic	 Vilpool #{0}: {1} add {2}	 村庄物品池#{0}；{1}增加{2}
+message.history.diagnostic	 Flush {0} * {1}	 移出{0} × {1}
+message.history.diagnostic	 Socrole {0} for {1}	 聚落角色{0}，人物{1}
+message.history.diagnostic	 {0} ({1}),	 {0}（{1}），
+message.history.diagnostic	 {0} (#{1} stat {2} - bfown {3}),	 {0}（#{1}；状态{2}；所有权标志{3}），
+quest.debug.role	[man]	[男人]
+quest.debug.role	[any old man]	[任意老年男人]
+quest.debug.role	[old man]	[老年男人]
+quest.debug.role	[young man] [maiden]	[年轻男子] [少女]
+quest.debug.role	[maiden]	[少女]
+quest.debug.role	[woodsman]	[林中人]
+quest.debug.role	[any woodsman]	[任意林中人]
+message.history.diagnostic	 SocQuestCreator ({0},{1}) soc: {2} Tags: {3}	 聚落任务生成器（{0},{1}）；聚落：{2}；标签：{3}
+message.history.diagnostic	 SocQuestCreator ({0},{1}) soc: {2} tags: {3}	 聚落任务生成器（{0},{1}）；聚落：{2}；标签：{3}
+message.history.diagnostic	 SocQuestCreat: Picked npc #{0} ({1}) of soc #{2} for quest #{3}	 聚落任务生成：选择非玩家角色#{0}（{1}），来自聚落#{2}，用于任务#{3}
+debug.movement	- liike paikoillaan	——原地移动
+debug.movement	- liikkuminen	——移动中
+message.history.diagnostic	 MOVEDODGE ML: {0}- liike paikoillaan	 移动闪避等级：{0}——原地移动
+message.history.diagnostic	 MOVEDODGE ML: {0}- liikkuminen	 移动闪避等级：{0}——移动中
+message.history.diagnostic	 Menekotiin {0}	 {0}返回家园
+message.history.diagnostic	 Kuteva kala: {0}	 正在产卵的鱼：{0}
+message.history.diagnostic	 Remove debt item: {0} ({1}) * {2}	 移除债务物品：{0}（{1}）× {2}
+message.history.diagnostic	 Creates new item: {0} ({1})	 创建新物品：{0}（{1}）
+message.history.diagnostic	 Soc member {0} sees pickup	 聚落成员{0}看到了拾取行为
+message.history.diagnostic	 !{0} can damage!	 {0}能造成损坏！
+message.history.diagnostic	 Vilpool #{0}: {1} count incr. To {2}	 村庄物品池#{0}；{1}的数量增加至{2}
+message.history.diagnostic	 Owned: {0}	 拥有：{0}
+message.history.diagnostic	 {0}:N ({1}) ryhmään kuuluu: {2} ({3})	 {0}（{1}）的队伍包括：{2}（{3}）
+message.history.diagnostic	 NPC #{0} ({1}) crust_status {2}	 非玩家角色#{0}（{1}）的雪壳状态：{2}
+combat.debug.result	.	.
+combat.debug.result	A*	A*
+combat.debug.result	AF	AF
+combat.debug.result	BF	BF
+combat.debug.result	Blk	Blk
+combat.debug.result	DF	DF
+combat.debug.result	BS	BS
+combat.debug.result	DS	DS
+combat.debug.result	DTA	DTA
+combat.debug.result	B*	B*
+combat.debug.result	D*	D*
+combat.debug.result	Wld	Wld
+combat.debug.result	M*	M*
+combat.debug.result	Shi	Shi
+message.history.diagnostic	 ATTACK_RESULT: {0}{1}	 攻击结果：{0}{1}

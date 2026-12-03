@@ -1,0 +1,78 @@
+key	selector	resource_reference_sites	source	target	slots
+MOVEMENT_NPC_AHEAD		0049f505	There's {0} in your way!	{0}挡住了你的去路！	c
+WAKE_UP	*	004daa51	{0} wakes up.	{0}醒来了。	c
+HAFTING_CANT		004449e6	Huh? It's not possible to haft {0}!	咦？{0}没法装柄！	i
+DO_OPEN_GATE	*	004a321e	{0} opens a gate.	{0}打开了一扇栅门。	c
+DO_CLOSE_GATE	*	004a3448	{0} closes a gate.	{0}关上了一扇栅门。	c
+DO_DROP_DOWN	*	0041d387,00533121	{0} drops down on the ground.	{0}掉落在地。	c
+DO_FALL_PRONE	*	0041d34a,0041d3c4,00433374,004a3d45,004d573e,004d6a2a,004d8620,005330e5,00533172,0057d625	{0} falls prone.	{0}扑倒在地。	c
+CANT_PICK_CRAFTING	1	0041befb,0044cb2c	The {0} here is not finished yet. You may not pick it up.	这里的{0}还没做完，不能拿走。	i
+CANT_PICK_CRAFTING	*	0041befb,0044cb2c	The {0} here aren't finished yet. You may not pick them up.	这里的{0}还没做完，不能拿走。	i
+CARRY_NOTHING	*	00455228,004ab5c2	{0} is not carrying anything!	{0}身上什么也没带！	c
+CARRY_TOO_HEAVY	*	0044c556,00459169	Burden of {0} is too much for {1} to carry!	{0}太重，{1}扛不动！	ic
+BURIED_IN_BOG		0041b52a	{0} is buried in the bog.	{0}陷进沼泽了。	i
+ICE_BREAKS	*	00492390,004a27a1	{0} falls through the ice.	{0}掉进了冰窟窿。	c
+ICE_CLIMB_SUCCESS	*	0049f168	{0} manages to get back on the ice.	{0}成功爬回了冰面。	c
+NPC_DEATH	*	0042b6ec	{0} dies.	{0}死了。	c
+NPC_DEATH_PEACEFUL	*	0042b6f8	{0} sighs once, then stays laying dead still.	{0}叹了口气，随后躺着一动不动，死去了。	c
+NPC_DEATH_DROWN	*	0056b4be	{0} seems to have drowned.	{0}似乎溺死了。	c
+NPC_WITHDRAWS		0049f47b	{0} withdraws from your way.	{0}让开了你的去路。	c
+NPC_AVOIDS		004ad1a7	{0} gets some distance.	{0}拉开了一些距离。	c
+NPC_GETS_ALERT		004acc76	{0} seems alert. 	{0}显得很警觉。	c
+NPC_DOESNT_RESPOND		00546cb1,00546e19	{0} doesn't respond.	{0}没有回应。	c
+NPC_TALK_STARTLED		00546dbf	{0} is startled by your attempt to make a conversation.	你想搭话，却惊动了{0}。	c
+NPC_TALKS		00420aa1,0042197d,00425db1,0042699e,00426a71,00426b53	{0} starts talking to you...	{0}开始与你交谈……	c
+PET_LEASHED		005670ed	{0} is now put on the leash.	{0}已拴上牵绳。	c
+PET_UNLEASHED		00566a38,0056723f	You unleash {0}.	你解开了{0}的牵绳。	c
+PET_UNTIED		00566e5a	You untie {0}.	你解开了{0}的绳子。	c
+CANT_THROW_THAT_FAR		0044e7a1,00530150	The {0} doesn't fly quite that far.	{0}飞不了那么远。	i
+CANT_THROW_PAST_CONTOUR		0052f3c5,00531061	The {0} hits the slope in between.	{0}撞上了中间的斜坡。	i
+PREPARE_TO_THROW		0044e3c2	You swing your arm back preparing to throw {0}.	你将手臂向后摆，准备投掷{0}。	i
+PREPARE_TO_SHOOT		0044e35b	You draw your {0} and prepare to shoot.	你拉开{0}，准备射击。	i
+PREPARE_TO_FIRE		0044e26d	You prepare to fire your {0}.	你准备发射{0}。	i
+PACK_ANIMAL_SELECTED		00458fab	You start packing items on {0}.	你开始把物品装到{0}身上。	c
+PACK_DONE		0045919a	You packed {0} on {1}.	你把{0}装到了{1}身上。	ic
+UNPACK_SELECTED	ANIMAL	004ab56a,004ab618	You start unpacking items from {0}.	你开始从{0}身上卸下物品。	c
+UNPACK_SELECTED	*	004ab56a,004ab618	You start picking items from {0}.	你开始从{0}那里拿取物品。	c
+WATERCRAFT_LAUNCH		004a047d	You push {0} into water and jump aboard.	你将{0}推入水中，跳了上去。	i
+WATERCRAFT_OVERLOADED		004a0ea5	Your {0} is overloaded and won't move until you ease the load.	你的{0}超载了，减轻负载后才能移动。	i
+LIPPOFISHING_START		00431d2d	You lower {0} into the water and start dragging it to find a fish to scoop in.	你把{0}放入水中，开始拖动，寻找可以捞起的鱼。	i
+SPEARFISHING_START		0043195e	You prepare to strike your {0} at the fish that may approach here.	你举好{0}，准备刺向游到这里的鱼。	i
+SPEARFISHING_TOO_DEEP		0043193c	This is shallow waters fishing method. It's too deep to fish with {0} here.	这种捕鱼方式只适合浅水。这里太深，无法使用{0}捕鱼。	i
+NET_DESTROYED		004315f4	That {0} is damaged and worn out beyond usable condition.	{0}已经损坏磨破，无法再用了。	i
+EAT_UNEDIBLE		00435031	It's not possible to consume plain {0}!	不能直接食用{0}！	i
+HARVEST_NOT_YET		0040266a	{0} here isn't ripe for harvesting yet.	这里的{0}还没成熟，不能收获。	i
+HARVEST_YOUNG_LEAVES		00402628	{0} here isn't ripe yet, but there are young leaves already.	这里的{0}还没成熟，不过已经长出了嫩叶。	i
+HARVEST_YOUNG_STALK		004025a1	{0} here isn't ripe yet, but can be harvested for fibre already.	这里的{0}还没成熟，不过已经可以收割取纤维。	i
+HARVEST_NEED_WADE		004026d7	You need to be wading to reach the lake bottom for harvesting {0}!	你得涉水才能够到湖底，采收{0}！	i
+HARVEST_NOPICKING		00402502,00402c80	{0} needs to be gathered by harvesting! 	{0}必须通过收割采集！	i
+HARVEST_NONEED		0040272b	{0} doesn't require harvesting, but is gathered by picking up.	{0}不必收割，直接采摘即可。	i
+HARVEST_SEEDINFO		00402d5c	To gather the seeds as well you need to harvest {0} by using your AGRICULTURE-skill.	要同时收集种子，必须使用农业技能收割{0}。	i
+HARVEST_SEEDS_COMING		0040277d,00402d01	To gather the seeds, harvest {0} after its flowering period.	要收集种子，请等{0}花期过后再收割。	i
+HARVEST_UNPROVIDED		00402cc7,00404c32	This {0} no longer provides any yield nor carries any usable parts.	这株{0}已经没有产物，也没有可用的部分了。	i
+HARVEST_YOUNG_UNPROVIDED		00404c58	This early-harvested {0} doesn't provide any yield.	这株提前收割的{0}没有产物。	i
+HARVEST_FOR_YIELD		00402cc0	This {0} doesn't carry usable parts to pick, try to harvest and thresh it.	这株{0}没有可采摘的部分，试着收割后脱粒。	i
+HARVESTED_ALREADY		0044cab2	The {0} here has been picked already!	这里的{0}已经采摘过了！	i
+HARVEST_DONE		00402e56	Ok. You harvested down {0}.	好了，你收割了{0}。	i
+PLANT_TOO_LATE		00404fe6	It's too late to plant {0} this year.	今年种{0}已经太晚了。	i
+PLANT_DONE		004051e2	Ok. You planted a patch of {0} here. Time will tell how many will sprout.	好了，你在这里种下了一片{0}。过些时候就知道能发芽多少了。	i
+FILL_CANT		0044d491	There's nothing to fill your {0} with.	没有东西可用来装满你的{0}。	i
+FILL_WATER		0044d54a	You fill {0} with water.	你给{0}装满了水。	i
+FILL_INFO		0044d1a2	To fill that {0} you need water or an animal to milk.	要装满{0}，需要水或能够挤奶的动物。	i
+MILK_REFUSE		0044d263	{0} makes it clear that you are not allowed to milk her.	{0}明确表示不让你挤奶。	c
+MILK_CANT		0044d22d	Milk {0}? Nay, think again.	给{0}挤奶？不行，再想想吧。	c
+MILK_GOT		0044d44d	Alright. Thank you for the milk, {0}.	好啦，谢谢你的奶，{0}。	c
+NO_MORE_MILK_TODAY		0044d39f	It seems {0} can't yield any more milk today.	{0}今天似乎已经挤不出更多奶了。	c
+MILK_DRY_PERIOD		0044d363	{0} is having a dry period. No milk until the next spring.	{0}正处于干奶期，要到明年春天才能产奶。	c
+CONTAINER_EMPTIED		0044f486	You empty {0} to have it filled again.	你倒空了{0}，好重新装东西。	i
+CRAFTQUALITY_LOWERED		004414d5	You fail to maintain the quality of {0} during this step.	这一步做得不好，{0}的品质下降了。	i
+EXTRACT_BY_HAND		005210fa	You proceed to extract fibres from {0} simply by hand.	你开始徒手从{0}中抽取纤维。	i
+EXTRACT_TOO_FEW		0052100e,005215d4	That is too few! You need at least {0} to extract practical amount of fibre.	太少了！至少需要{0}，才能提取出够用的纤维。	i
+WEAR_DOUBLE		0044c254	You cannot wear double {0}.	你不能同时穿戴两件{0}。	i
+RESPONSE_CONFUSED	ANIMAL	00424704	{0} tilts its head in confusion.	{0}困惑地歪着头。	c
+RESPONSE_CONFUSED	*	00424704	{0} gives a questioning expression.	{0}露出疑惑的神情。	c
+RESPONSE_HAPPY	ANIMAL	004246f2	{0} gives you a happy look.	{0}高兴地望着你。	c
+RESPONSE_HAPPY	*	004246f2	{0} smiles happily.	{0}高兴地笑了。	c
+LIGHT_ITEM		0056741c	You light {0}.	你点燃了{0}。	i
+PUT_OUT_ITEM		00567464	You put out {0}.	你熄灭了{0}。	i
+SACRIFICE_ITEM		004e8e58	You gently set {0} on the ground as a sacrifice.	你轻轻地把{0}放在地上，作为祭品。	i

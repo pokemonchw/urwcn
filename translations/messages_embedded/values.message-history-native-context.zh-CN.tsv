@@ -1,0 +1,381 @@
+# Complete native F6510 bodies using the terrain, NPC and action producers.
+message.history.form	That's not possible because the ground is {0}!	无法这样做，因为地面{0}！
+message.history.form	Placing {0} there is either too far or incorrectly aligned from the framework center!	把{0}放在那里会离框架中心太远，或者与框架方向不一致！
+message.history.form	It is not possible to peel bark from a {0} at this time of the year.	每年这个时候无法从{0}上剥取树皮。
+message.history.form	That's only a {0} and doesn't provide proper bark.	那只是一株{0}，无法提供合用的树皮。
+message.history.form	That's only a {0} and doesn't provide proper branches.	那只是一株{0}，无法提供合用的树枝。
+message.history.form	You kick the {0} behind you with your heel.	你用脚后跟踢了身后的{0}。
+message.history.form	You kick the {0}. Ouch!	你踢了{0}。哎哟！
+message.history.form	You reckon the {0} is somewhere up ahead, just out of sight. Move forward carefully to catch up with it.	你估计{0}就在前方不远的视野之外。小心向前移动，赶上它。
+message.history.form	{0} seems to notice your hideout!	{0}似乎注意到了你的藏身之处！
+message.history.form	You start to cut the {0} carcass...	你开始分割{0}的尸体……
+message.history.form	You can't reach to hit the {0}! It's high above your head.	你够不着{0}！它远在你的头顶上方。
+message.history.form	It will be slow and difficult to {0} now.	现在要{0}会缓慢而艰难。
+message.history.form	Tanning process now requires you to {0}.	鞣制过程现在需要你{0}。
+# 451770/452640, native descriptor +9, and paired 563190 actions.
+message.history.form	Ok. Some {0} has been ground into the {1}.	好了。已经把一些{0}磨碎，放进了{1}。
+message.history.form	You obtained {0} and {1}.	你得到了{0}和{1}。
+message.history.form	Do {0} first! Only then it is possible to {1}.	先{0}！之后才能{1}。
+message.history.form	There's really no need to repair this {0} yet.	这件{0}还没有修理的必要。
+message.history.form	Unfortunately this {0} has been worn out beyond repair.	很遗憾，这件{0}已经磨损到无法修复。
+message.history.form	You finish repairing your {0}.	你修好了{0}。
+message.history.form	The {0} is empty now.	{0}现在空了。
+message.history.form	The {0} is empty!	{0}是空的！
+# 44B800 lengths, units and native tying equipment or spinning operands.
+message.history.form	How much of this {0} {1} you want to cut?	这件{0}长的{1}，你想截下多少？
+message.history.form	{0} {1} is too short to be shortened anymore.	{0}长的{1}已经太短，无法继续截短。
+message.history.form	You cut {0} piece from the {1}.	你截下了{0}长的一段，取自{1}。
+message.history.form	You are about to join {0} {1} to another piece of tying equipment.	你准备将{0}长的{1}接到另一段绑缚材料上。
+message.history.form	After tying the two {0} together you now got {1} {2}.	把两段{0}接在一起后，你得到了{1}长的{2}。
+message.history.form	You can spin {0} of yarn on one go.	你一次可以纺出{0}纱线。
+message.history.form	From that stack of fibre you can spin about {0} of yarn.	这堆纤维大约能纺出{0}纱线。
+message.history.form	From that stack of sinew fibre you can make about {0} of sinew yarn.	这堆筋纤维大约能制成{0}筋线。
+# 4AD4F0 creature description and native edible-cut count.
+message.history.form	You fill {0} with {1}.	你用{1}装满了{0}。
+message.history.form	You continue working on the {0} {1}.	你继续制作{0}的{1}。
+message.history.form	You continue working on the {0}.	你继续建造{0}。
+message.history.form	You caught {0}!	你捕到了{0}！
+message.history.form	You are about to treat {0}...	你准备处理{0}……
+message.history.form	You try to {0} to the best of your ability.	你尽力{0}。
+message.history.form	After treating the {0} you consider it {1}.	处理过{0}后，你判断它{1}。
+message.history.form	To {0}, first you need to get on your feet.	要{0}，得先站起来。
+message.history.form	With {0}, you are in no condition to {1}!	由于{0}，你的身体状况无法{1}！
+message.history.form	You cannot {0} {1}!	你不能{0}{1}！
+message.history.form	You cannot {0} {1} while it is being worn.	{1}正穿戴着，不能{0}它。
+message.history.form	You cannot {0} {1} while it is in use.	{1}正在使用，不能{0}它。
+message.history.form	Ok, you finished preparing {0}.	好了，你处理完了{0}。
+message.history.form	Ok, you leave {0} to cook and prepare.	好了，你让{0}继续烹煮。
+message.history.form	Ok, you made {0} here.	好了，你在这里做出了{0}。
+message.history.form	Ok, you obtained {0}.	好了，你得到了{0}。
+message.history.form	Ok, you set and leave {0} here to prepare.	好了，你把{0}留在这里加工。
+message.history.form	The {0} will be ready {1}. You may not pick it up yet.	{0}将在{1}准备好，现在还不能拿走。
+message.history.form	{0} nearby will be used.	将使用附近的{0}。
+message.history.form	{0} in your inventory will be used.	将使用你物品栏中的{0}。
+message.history.form	There's {0} blocking your way!	{0}挡住了你的路！
+message.history.form	The {0} slips from your grasp.	{0}从你手中滑落。
+message.history.form	The {0} slips from {1}'s grasp.	{0}从{1}手中滑落。
+message.history.form	You hear something dropping down in the {0}.	你听到{0}有什么东西掉落了。
+message.history.form	You leave the {0} to soak in the water, after which they are properly retted.	你把{0}留在水中浸泡，等它们充分沤制。
+message.history.form	The {0} are now set in loose bundles to dry out fully, after which you can proceed to extract the fibre.	你把{0}松松地捆好，待其彻底晾干后就可以提取纤维。
+message.history.form	The {0} are now left to dry, after which you can proceed to separate the sinew fibre.	你把{0}留下晾干，之后就可以分离筋纤维。
+message.history.form	Meanwhile, {0} turns hostile on you...	这时，{0}对你产生了敌意……
+message.history.form	Meanwhile, an aggressive {0} approaches...	这时，充满敌意的{0}正靠近……
+message.history.form	Meanwhile, an aggressive {0} enters your view...	这时，充满敌意的{0}进入了你的视野……
+message.history.form	Meanwhile, {0} enters your view...	这时，{0}进入了你的视野……
+message.history.form	You drop the {0}.	你放下了{0}。
+message.history.form	{0} drops {1}.	{0}放下了{1}。
+message.history.form	{0} picks up {1}.	{0}捡起了{1}。
+message.history.form	You finish eating {0}.	你吃完了{0}。
+message.history.form	You finish eating some of that {0}.	你吃完了那份{0}的一部分。
+message.history.form	Ok, {0} will be poured in there.	好了，将把{0}倒进去。
+message.history.form	It's impossible for you to repair {0}.	你无法修复{0}。
+message.history.form	{0} doesn't work as {1}!	{0}不能用作{1}！
+message.history.form	You walk into {0}!	你踩进了{0}！
+message.history.form	{0} enters {1}.	{0}进入了{1}。
+message.history.form	You hear a trap being triggered in the {0}.	你听到{0}有陷阱被触发。
+message.history.form	You manage to free yourself from {0}.	你成功从{0}中挣脱。
+message.history.form	{0} manages to get free from {1}.	{0}成功从{1}中挣脱。
+message.history.form	the {0}	{0}
+message.history.form	{0} is now tied to the {1}.	{0}现在拴在{1}上。
+message.history.form	{0} hits {1}.	{0}击中了{1}。
+message.history.form	{0} hits {1} and breaks!	{0}击中{1}后断裂了！
+message.history.form	You cannot wear {0} over {1} already being worn.	你已经穿戴着{1}，不能再在外面穿戴{0}。
+message.history.form	{0} here is past its flowering period and will not yield flowers.	这里的{0}已经过了花期，采不到花。
+message.history.form	This {0} is not fresh enough to be utilized.	这具{0}不够新鲜，无法利用。
+message.history.form	Hide of this {0} is mutilated beyond usage.	这具{0}的皮已残破得无法使用。
+message.history.form	You do know that's {0}.	你知道那是{0}。
+message.history.form	You recognize that being {0}.	你认出了那是{0}。
+message.history.form	You reckon it must be {0}.	你判断那应该是{0}。
+message.history.form	You have learned something new about {0}.	你对{0}有了新的认识。
+message.history.form	You do not recognize what {0} might be.	你认不出{0}是什么。
+message.history.form	It smells like {0} is ready.	闻起来{0}已经做好了。
+message.history.form	It smells like {0} is burning soon.	闻起来{0}快要烧焦了。
+message.history.form	It's not possible to grind {0} for flour.	{0}无法磨成粉。
+message.history.form	The applicable weapon skill for {0} is "{1}".	{0}适用的武器技能是“{1}”。
+message.history.form	Weapon classification of {0} gives it {1} bonus to attack, and {2} bonus to defense.	{0}的武器类型提供{1}攻击加成和{2}防御加成。
+message.history.form	{0} is two-handed weapon. Using it with one hand is {1}.	{0}是双手武器，单手使用会{1}。
+weapon.class	zero	零
+weapon.class	a very little	极少的
+weapon.class	a little	少量的
+weapon.class	a decent	尚可的
+weapon.class	a good	良好的
+weapon.class	a remarkable	显著的
+weapon.class	a superior	卓越的
+weapon.handmode	a little clumsy	稍显笨拙
+weapon.handmode	quite clumsy	相当笨拙
+weapon.handmode	clumsy	笨拙
+weapon.handmode	not easy	不太容易
+weapon.handmode	difficult	困难
+weapon.handmode	very difficult	十分困难
+message.history.form	{0} fell a tree.	{0}砍倒了一棵树。
+message.history.form	{0} opens a door.	{0}打开了一扇门。
+message.history.form	{0} closes a door.	{0}关上了一扇门。
+message.history.form	You start to load {0}.	你开始给{0}装填。
+message.history.form	{0} starts to load {1}.	{0}开始给{1}装填。
+message.history.form	You can not strike with {0}.	你不能用{0}进行近战攻击。
+message.history.form	{0} stumbles and falls.	{0}绊倒在地。
+message.history.form	You hear some stumbling in the {0}.	你听到{0}传来踉跄的脚步声。
+message.history.form	{0} seems to have fallen unconscious.	{0}似乎昏过去了。
+message.history.form	You and {0} engage in an awkward standoff which results in mere fumbling.	你与{0}陷入笨拙的僵持，双方都手忙脚乱。
+message.history.form	{0} and {1} engage in an awkward standoff which results in mere fumbling.	{0}与{1}陷入笨拙的僵持，双方都手忙脚乱。
+message.history.form	You and {0} collide against each other struggling not to trip over.	你与{0}撞在一起，都竭力站稳脚跟。
+message.history.form	{0} and {1} collide against each other struggling not to trip over.	{0}与{1}撞在一起，都竭力站稳脚跟。
+message.history.form	You land a solid hit to {0} {1}.	你结结实实地击中了{0}{1}。
+message.history.form	{0} lands a solid hit to {1} {2}.	{0}结结实实地击中了{1}{2}。
+message.history.form	Your {0} strikes hard to {1} {2}!	你的{0}重重击中了{1}{2}！
+message.history.form	{0} {1} strikes hard to {2} {3}!	{0}{1}重重击中了{2}{3}！
+message.history.form	{0} {1} glances off of {2} {3} still hurting {4}.	{0}{1}擦过{2}{3}，仍然伤到了{4}。
+message.history.form	It barely catches {0} but manages {1} {2} in {3} {4}.	它勉强碰到{0}，但还是成功{1}{2}，击中了{3}{4}。
+message.history.form	Its {0} {1} {2}.	它的{0}{1}{2}。
+message.history.form	Its {0} {1} {2} fiercely!	它的{0}{1}{2}，力道凶猛！
+message.history.form	The {0} scratches {1} {2}.	{0}擦伤了{1}{2}。
+message.history.form	The {0} hits {1} {2}.	{0}击中了{1}{2}。
+message.history.form	The {0} pierces {1} {2}!	{0}刺穿了{1}{2}！
+message.history.form	You block {0} {1}.	你挡住了{0}{1}。
+message.history.form	{0} blocks {1} {2}.	{0}挡住了{1}{2}。
+message.history.form	You deftly parry {0} {1}.	你巧妙地拨开了{0}{1}。
+message.history.form	{0} deftly parries {1} {2}.	{0}巧妙地拨开了{1}{2}。
+message.history.form	You completely miss {0}.	你完全没有打中{0}。
+message.history.form	Its {0} the thin air.	它的{0}空处。
+message.history.form	{0} completely misses {1}.	{0}完全没有打中{1}。
+message.history.form	You narrowly miss {0}.	你差一点就打中了{0}。
+message.history.form	{0} narrowly misses {1}.	{0}差一点就打中了{1}。
+message.history.form	Your {0} flies past {1}.	你的{0}从{1}身边飞过。
+message.history.form	{0} {1} flies past {2}.	{0}{1}从{2}身边飞过。
+message.history.form	{0} {1} hits {2} shield.	{0}{1}击中了{2}盾牌。
+message.history.form	You hear the sound of a tree falling down in the {0}.	你听到{0}传来树木倒下的声音。
+message.history.form	You hear the sound of a big tree falling down in the {0}.	你听到{0}传来大树倒下的声音。
+message.history.form	You hear a thud from the {0}.	你听到{0}传来一声闷响。
+message.history.form	You hear a rattle of death from the {0}.	你听到{0}传来临死的喘息。
+message.history	The tree falls down.	树倒下了。
+message.history	Burp! Your stomach is full.	嗝！你已经吃饱了。
+message.history	You managed to make a fire.	你成功生起了火。
+message.history	You open the door.	你打开了门。
+message.history	You close the door.	你关上了门。
+message.history	You hear a door opening.	你听到开门声。
+message.history	You hear a door closing.	你听到关门声。
+physical-condition	badly injured arms	双臂重伤
+physical-condition	badly injured hands	双手重伤
+physical-condition	hurt body	身体受伤
+wound.outcome	healing quickly and easily	能够迅速顺利地愈合
+wound.outcome	healing just fine	愈合情况良好
+wound.outcome	a wound with good chances to heal normally	很有希望正常愈合
+wound.outcome	a serious wound that may not heal easily	伤势较重，可能难以愈合
+wound.outcome	a grievous wound with a risk of turning fatal	伤势严重，可能危及生命
+wound.outcome	a deadly wound	足以致命
+message.history.form	Here you notice {0} {1} {2} leading {3}.	你在这里发现{0}的{1}{2}，通向{3}。
+message.history.form	Here you notice {0} {1} {2} mixed with some other unclear tracks.	你在这里发现{0}的{1}{2}，其中混有其他模糊的足迹。
+message.history.form	Here you notice {0} {1} {2} which are numerous and mixed.	你在这里发现{0}的{1}{2}，足迹众多而且混杂。
+message.history.form	small {0}	小型{0}
+message.history.form	big {0}	大型{0}
+track.subject	unknown	不明生物
+track.age	very fresh	极新鲜
+track.age	fresh	新鲜
+track.age	quite fresh	相当新鲜
+track.age	an hour old	约一小时前
+track.age	some hours old	数小时前
+track.age	half a day old	半天前
+track.age	day old	一天前
+track.age	few days old	几天前
+track.age	old	很久以前
+track.motion	tracks	足迹
+track.motion	running tracks	奔跑足迹
+track.motion	limping tracks	跛行足迹
+message.history.form	There is {0} at this location.	这个地点有{0}。
+message.history	There are several objects here:	这里有几个物体：
+message.history	There are several objects there:	那里有几个物体：
+message.history	Things that are here:	这里的东西：
+message.history	Things that are there:	那里的东西：
+message.history.form	a {0}	{0}
+message.history.form	an {0}	{0}
+message.history.form	marked location - "{0}"	标记地点——“{0}”
+message.history.form	{0} shaped figure in the distance	远处{0}形状的身影
+message.history.form	{0} set to catch fish	布设用来捕鱼的{0}
+message.history.form	{0} (being prepared)	{0}（正在准备）
+message.history.form	{0} {1} (work in progress)	{0}的{1}（制作中）
+message.history.form	{0} {1} {2} (work in progress)	{0}件{1}的{2}（制作中）
+message.history.form	fresh {0}	新鲜的{0}
+message.history.form	set {0}	已设置的{0}
+message.history.form	triggered {0}	已触发的{0}
+message.history.form	You got {0} edible cuts of {1} meat.	你从{1}身上获得了{0}块可食用的肉。
+message.history.form	You see {0} is bleeding.	你看到{0}正在流血。
+# 55E4D0 native water-temperature branches, inserted by 49FE5A and 50867B.
+message.history	The water is very warm.	水很暖。
+message.history	The water is freezing cold.	水冷得刺骨。
+message.history	The water is really cold.	水很冷。
+message.history	The water is cold.	水冷。
+message.history	The water is chilly.	水有些冷。
+message.history	The water is cool.	水凉爽。
+message.history	The water is rather warm.	水较暖。
+message.history	The water is warm.	水温暖。
+# 419610/4199B0 time phrases, 563840 action, and 4D71B0 injury expressions.
+message.history.form	This fire will burn {0}.	这堆火还会燃烧{0}。
+message.history.form	This process should be complete {0}.	这个过程预计{0}完成。
+message.history.form	I need some equipment to {0}.	我需要一些工具才能{0}。
+message.history.form	There is no external treatment for {0}!	{0}没有外用治疗方法！
+message.history.form	The {0} still continues to bleed.	{0}仍在继续流血。
+message.history.form	Bleeding of the {0} is now stopped.	{0}的出血已经止住。
+message.history.form	The treatment causes the {0} to start bleeding.	治疗导致{0}开始流血。
+message.history.form	{0} in {1}	{1}的{0}
+message.history.form	{0} (bleeding)	{0}（流血）
+message.history.form	left {0}	左侧{0}
+message.history.form	right {0}	右侧{0}
+# 523410 selected mobility penalties and their native joins.
+message.history.form	You are not able move ahead {0}!	{0}，你无法继续前进！
+message.history.form	You can't run any longer {0}!	{0}，你再也跑不动了！
+message.history.form	due to {0}	由于{0}
+message.history.form	mostly due to {0}	主要由于{0}
+message.history.form	due to {0} and {1}	由于{0}和{1}
+message.history.form	due to {0} and {1} - plus other penalties	由于{0}和{1}，以及其他不利因素
+# 4D535C original fatigue prefix and normalized state.
+message.history.form	You are {0}.	你现在{0}。
+message.history.form	You feel {0}.	你感到{0}。
+message.history.form	You are getting {0}.	你开始感到{0}。
+message.history.form	You are sleepy and {0}.	你困倦而且{0}。
+message.history.form	You are very sleepy and {0}.	你非常困倦而且{0}。
+# 42C380 encounter and 42DA60 culture/settlement descriptions.
+message.history.form	You encounter an animal. You think it's {0}...	你遇到了一只动物。你觉得它是{0}……
+message.history.form	You encounter {0}...	你遇到了{0}……
+message.history.form	You shake the needles from your shoulders and come forward among the people. You are entering a {0} village...	你抖落肩上的松针，走到人群当中。你正在进入一个{0}村庄……
+message.history.form	You shake the needles from your shoulders and come forward among the people. You are entering an {0} village...	你抖落肩上的松针，走到人群当中。你正在进入一个{0}村庄……
+message.history.form	You shake the needles from your shoulders and come forward among the people. You are entering a {0} settlement...	你抖落肩上的松针，走到人群当中。你正在进入一处{0}聚落……
+message.history.form	You shake the needles from your shoulders and come forward among the people. You are entering an {0} settlement...	你抖落肩上的松针，走到人群当中。你正在进入一处{0}聚落……
+# 405340 trap description and 4E7EF0 spell subject.
+message.history.form	The {0} is now set and readied. Don't forget to check it after a day or two.	{0}已经布设妥当。别忘了一两天后回来查看。
+message.history.form	You trigger and release the {0}.	你触发并解除了{0}。
+message.history.form	Ok, you have disassembled the {0} now.	好了，你已经拆除了{0}。
+message.history.form	This spell about {0} is performed by following the given instructions by using the common game mechanics and actions.	关于{0}的咒法，需要按照给出的指示，通过游戏中的常规操作和动作来施行。
+# 4D4EF0 disease and the four native change suffixes or recovery suffix.
+message.history.form	Your {0} is getting dramatically worse.	你的{0}正在急剧恶化。
+message.history.form	Your {0} is getting worse.	你的{0}正在恶化。
+message.history.form	Your {0} eases a bit.	你的{0}稍有缓解。
+message.history.form	Your {0} is getting much better.	你的{0}明显好转。
+message.history.form	You don't suffer from {0} anymore.	你已不再患有{0}。
+# 4311A7 spawning fish list and 501790 construction description.
+message.history.form	This might be a good location considering the ongoing {0} spawning period.	考虑到{0}正在产卵，这里也许是个好地点。
+message.history.form	The {0} are spawning at this time of the year, but not quite at this location.	每年这个时候{0}正在产卵，但地点不在这里。
+message.history.form	The {0} is spawning at this time of the year, but not quite at this location.	每年这个时候{0}正在产卵，但地点不在这里。
+message.history.form	{0}, {1}	{0}、{1}
+message.history.form	{0} and {1}	{0}和{1}
+message.history.form	Not possible! There's {0}.	无法这样做！这里有{0}。
+message.history.form	{0} {1} (under construction)	{0}的{1}（建造中）
+# 4AAF20 helper list; 562ED0 retains counts, separators and its own limit text.
+message.history.form	{0} helps you with this task.	{0}帮你完成这项工作。
+message.history.form	{0} help you with this task.	{0}帮你完成这项工作。
+message.history.form	You get some help with this task from {0}.	{0}为这项工作提供了一些帮助。
+message.history.form	{0} and and more	{0}等人
+message.history.form	{0}, and more	{0}等人
+message.history.form	{0} {1}	{0}名{1}
+# 51C036 signed native fall distance.
+message.history.form	You lose your grip at {0} meters!	你在{0}米处失手了！
+# 562D90/562DE0 and fixed hauling/sneaking restrictions.
+message.history.form	You can't {0} while {1}!	{1}无法{0}！
+message.history.form	You can't haul items while {0}!	{0}无法拖运物品！
+message.history.form	You can't sneak while {0}!	{0}无法潜行！
+message.history.form	You can't {0}!	你无法{0}！
+# 5233A4 native selected skill title.
+message.history.form	Using: {0}	使用技能：{0}
+# 51CD7F builds "%s fat" before 51CE1A displays the acquired item.
+message.history.form	You got {0} fat.	你获得了{0}的脂肪。
+# 558BC1 persisted native quest-title variants.
+message.history.form	{0} quest has expired and is removed from the quest journal.	任务“{0}”已经过期，并已从任务日志中移除。
+message.history.form	Adventurer's {0}	冒险者的{0}
+message.history.form	{0} in the forest cover	被森林隐去的{0}
+message.history.form	From {0} to {1}	从{0}到{1}
+message.history.form	Disoriented {0}	迷失方向的{0}
+message.history.form	Need for {0}	需要{0}
+# 51E9AF/51F83B pass hideworking completion formats to 441060.
+message.history.form	You obtained {0} which can be now processed further, or cured for preservation.	你得到了{0}，现在可以继续加工，也可以晾干保存。
+message.history.form	You finish the tanning process and obtained {0}.	你完成了鞣制，得到了{0}。
+# 42CDF0 companion list and 5638FC fixed fishing action.
+message.history.form	{0} can not reach you and will be left behind.	{0}无法跟上你，将被留在后面。
+message.history	Fishing is not allowed on the wilderness map.	无法在荒野地图上钓鱼。
+# Native combat wound, accidental target, protection and weapon bonuses.
+message.history.form	You start to bleed from the {0}.	你的{0}开始流血。
+message.history.form	{0} starts to bleed from the {1}.	{0}的{1}开始流血。
+message.history.form	The blood pours out of {0} {1}.	鲜血从{0}{1}不断流出。
+message.history.form	The blood gushes out of {0} {1}!	鲜血从{0}{1}喷涌而出！
+message.history.form	Your {0} misses its mark and flies at {1} on its course!	你的{0}没有击中目标，转而飞向了途中的{1}！
+message.history.form	{0} {1} misses its mark and flies at {2} on its course!	{0}{1}没有击中目标，转而飞向了途中的{2}！
+message.history.form	Your {0} narrowly misses its mark but flies at {1} behind!	你的{0}擦过目标，飞向了后面的{1}！
+message.history.form	{0} {1} narrowly misses its mark but flies at {2} behind!	{0}{1}擦过目标，飞向了后面的{2}！
+message.history.form	{0} rises back on {1} feet.	{0}重新用{1}双脚站了起来。
+message.history.form	The impact doesn't penetrate {0} armour.	这一击没能穿透{0}护甲。
+message.history.form	The impact doesn't hurt {0}.	这一击没能伤到{0}。
+message.history.form	{0} drops dead in an instant!	{0}当场倒地身亡！
+message.history.form	It's {0} to use your {1} with one hand.	单手使用{1}会{0}。
+message.history.form	The attack properties of the {0} add a {1} bonus to the success of {2} attack.	{0}的攻击性能为{2}攻击成功率提供了{1}加成。
+message.history.form	The short reach of {0} {1} gives {2} a {3} advantage to dodge.	{0}{1}攻击距离短，让{2}获得{3}闪避优势。
+message.history.form	{0} {1} performs better on attack than {2} {3} on defense giving {4} {5} advantage.	{0}{1}的攻击性能胜过{2}{3}的防御性能，使{4}获得{5}优势。
+message.history.form	Using a {0} to defend against {1} {2} gains {3} a {4} advantage.	使用{0}抵挡{1}{2}，让{3}获得{4}优势。
+message.history	You get back on your feet.	你重新站了起来。
+message.history	The impact doesn't penetrate its skin.	这一击没能穿透它的皮肤。
+message.history	The wound proves immediately fatal for you!	这处伤口使你当场毙命！
+combat.class.bonus	little	少量的
+combat.class.bonus	slight	轻微的
+combat.class.bonus	decent	尚可的
+combat.class.bonus	good	良好的
+combat.class.bonus	remarkable	显著的
+# urw_sounds.txt selected threat, hunger, disagreement and agreement branches.
+message.history.form	{0} {1} at {2}.	{0}朝{2}{1}。
+message.history.form	You hear a {0} from the {1}.	你听到{1}传来{0}。
+message.history.form	{0} {1} in hunger.	{0}饥饿地{1}。
+message.history.form	{0} {1} in disagreement.	{0}不情愿地{1}。
+message.history.form	{0} {1} in agreement.	{0}{1}，表示顺从。
+message.history.form	You hear a creature {0} in hunger in the {1}.	你听到{1}有动物饥饿地{0}。
+message.history.form	You hear a creature {0} in disagreement in the {1}.	你听到{1}有动物不情愿地{0}。
+message.history.form	You hear a creature {0} in agreement in the {1}.	你听到{1}有动物顺从地{0}。
+message.history.form	{0} {1} in alarm.	{0}惊恐地{1}。
+message.history.form	You hear a creature {0} in alarm in the {1}.	你听到{1}有动物惊恐地{0}。
+message.history.form	{0} {1} in pain.	{0}痛苦地{1}。
+message.history.form	You hear a {0} of pain from the {1}.	你听到{1}传来痛苦的{0}。
+message.history.form	{0} only {1} miserably and refuses to obey.	{0}只是可怜地{1}，不肯听从。
+message.history.form	You hear a creature {0} miserably in the {1}.	你听到{1}有动物可怜地{0}。
+message.history.form	You hear {0} {1} in the {2}.	你听到{0}在{2}{1}。
+message.history.form	You hear {0} {1} nearby in the {2}.	你听到{0}在附近的{2}{1}。
+message.history.form	You take a sip of {0}.	你抿了一口{0}。
+message.history.form	You gulp that {0}.	你大口喝下{0}。
+message.history.form	You drink some {0}.	你喝了一些{0}。
+message.history.form	{0} eats {1}.	{0}吃着{1}。
+message.history.form	Your {0} gets hurt!	你的{0}受伤了！
+message.history.form	Bug! Couldn't resolve {0}-skill. Report!	程序错误：无法解析{0}技能。请报告此问题！
+message.history.form	{0} gains tactical advantage to strike back immediately!	{0}获得战术优势，可以立即反击！
+message.history.form	{0} gains tactical advantage to immediately attack again!	{0}获得战术优势，可以立即再次进攻！
+message.history.form	Your {0} breaks!	你的{0}断了！
+message.history.form	{0} {1} breaks!	{0}{1}断了！
+message.history.form	{0} has trouble holding onto {1} weapon.	{0}难以握住{1}武器。
+message.history.form	{0} staggers trying to maintain {1} balance.	{0}踉跄着试图保持{1}平衡。
+message.history.form	{0} rushes at you!	{0}向你冲来！
+message.history.form	{0} attacks {1}!	{0}攻击了{1}！
+message.history.form	{0} calms down.	{0}平静了下来。
+message.history.form	{0} {1} is nearly cut in half!	{0}{1}几乎被砍断了！
+# 5083D6 quotes the terrain returned by 407520.
+message.history.form	'{0}'	“{0}”
+# 51E24F and the three original 51F970 branch-yield descriptions.
+message.history.form	The {0} needs no de-hairing.	{0}不需要去毛。
+message.history	You finished cutting the branches. They are lying beside you on the ground.	你已经砍好了树枝，它们就放在你身旁的地上。
+message.history	You finished cutting the spruce twigs. They are lying beside you on the ground.	你已经砍好了云杉细枝，它们就放在你身旁的地上。
+message.history	You finished cutting the leafy birch twigs. They are lying beside you on the ground.	你已经砍好了带叶的桦树细枝，它们就放在你身旁的地上。
+natural.yield	branches	树枝
+natural.yield	spruce twigs	云杉细枝
+natural.yield	leafy birch twigs	带叶的桦树细枝
+# 42D30C/42D3FC debug message, after the native question-mark marker.
+message.history.form	 Transporting {0}.	正在转移{0}。
+# 51BD01 uses this fixed 5AD9B4 native action.
+action	climb with skis on	穿着滑雪板攀爬
+# Native movement, fishing sounds, shingle and worn-item branches.
+message.history.form	{0} flees.	{0}逃走了。
+message.history.form	{0} climbs up into a tree.	{0}爬上了一棵树。
+message.history.form	{0} lands down.	{0}落了下来。
+message.history.form	{0} flies up into the air.	{0}飞上天空。
+message.history.form	{0} dives under the water.	{0}潜入水中。
+message.history.form	You hear something running away in the {0}.	你听到{0}有什么跑远了。
+message.history.form	You hear branches rustling in the {0}.	你听到{0}传来树枝的沙沙声。
+message.history.form	You hear rustle of wings from the {0}.	你听到{0}传来翅膀扑动的声音。
+message.history.form	You hear a splash from the {0}.	你听到{0}传来溅水声。
+message.history.form	You notice a {0} splashing in the water.	你发现一条{0}在水中扑腾。
+message.history.form	{0} sets a shingle burning.	{0}点燃了一块木片。
+message.history.form	Worn haft of your {0} breaks!	你的{0}磨损的柄断了！
+message.history.form	Haft of the {0}'s {1} breaks!	{0}的{1}柄断了！
+message.history.form	Worn out {0} of {1} breaks apart!	{1}破旧的{0}碎裂了！
+message.history.form	Your worn out {0} breaks apart!	你破旧的{0}碎裂了！

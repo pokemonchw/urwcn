@@ -1,0 +1,7 @@
+message.history.combat.join	{0}.	{0}。
+message.history.combat.join	{0} {1} {2}.	{0}，{1}{2}。
+message.history.combat.join	{0} {1}.	{0}，{1}。
+message.history.combat.join	{0} {1} {2}	{0}，{1}{2}
+message.history.combat.join	{0} {1}	{0}，{1}
+message.history.combat.join	{0}. {1} {2} {3}	{0}。{1}，{2}{3}
+message.history.combat.join	{0}. {1} {2}	{0}。{1}，{2}

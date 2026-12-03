@@ -1,0 +1,537 @@
+resource	key	selector	callers	source
+urw_combat.txt	WIELD_WEAPON	PC	450cae,526ac4,529d30	+<the_fullitem> wielded as a [HANDMODE:<weapon_slot>] weapon.
+urw_combat.txt	WIELD_WEAPON	*	450cae,526ac4,529d30	<npc_desc> wields <fullitem>.
+urw_combat.txt	UNWIELD_WEAPON	PC	4513ae,451407,5265b5,526605,5298aa,529c44,529ccb	+You unwield your <fullitem>.
+urw_combat.txt	UNWIELD_WEAPON	*	4513ae,451407,5265b5,526605,5298aa,529c44,529ccb	<npc_desc> unwields <fullitem>.
+urw_combat.txt	LOAD_CROSSBOW	PC	450dab	+You start to load <the_fullitem>.
+urw_combat.txt	LOAD_CROSSBOW	*	450dab	<npc_desc> starts to load <fullitem>.
+urw_combat.txt	ATTACK_NOUN	POINT	52cae5,52cdcc,52ce0e	thrust
+urw_combat.txt	ATTACK_NOUN	EDGE	52cae5,52cdcc,52ce0e	strike
+urw_combat.txt	ATTACK_NOUN	BLUNT	52cae5,52cdcc,52ce0e	blow
+urw_combat.txt	ATTACK_NOUN	SHOOT	52cae5,52cdcc,52ce0e	shot
+urw_combat.txt	ATTACK_NOUN	THROW	52cae5,52cdcc,52ce0e	throw
+urw_combat.txt	ATTACK_NOUN	PUNCH	52cae5,52cdcc,52ce0e	punch
+urw_combat.txt	ATTACK_NOUN	KICK	52cae5,52cdcc,52ce0e	kick
+urw_combat.txt	ATTACK_NOUN	BITE	52cae5,52cdcc,52ce0e	snap
+urw_combat.txt	ATTACK_NOUN	CLAW	52cae5,52cdcc,52ce0e	claw
+urw_combat.txt	ATTACK_NOUN	PAW	52cae5,52cdcc,52ce0e	claw
+urw_combat.txt	ATTACK_NOUN	CRUSH	52cae5,52cdcc,52ce0e	hug
+urw_combat.txt	ATTACK_NOUN	HOOF	52cae5,52cdcc,52ce0e	kick
+urw_combat.txt	ATTACK_NOUN	HORN	52cae5,52cdcc,52ce0e	butt
+urw_combat.txt	ATTACK_NOUN	ANTLER	52cae5,52cdcc,52ce0e	butt
+urw_combat.txt	ATTACK_NOUN	TUSK	52cae5,52cdcc,52ce0e	bite
+urw_combat.txt	ATTACK_NOUN	BEAK	52cae5,52cdcc,52ce0e	beak
+urw_combat.txt	ATTACK_NOUN	BIG_BITE	52cae5,52cdcc,52ce0e	bite
+urw_combat.txt	ATTACK_NOUN	*	52cae5,52cdcc,52ce0e	attack
+urw_combat.txt	WEAPON_ATTACK_DECLARATION	PC	52ff41	You try [ATTACK_VERB:<attack_aspect>] <defender_defdesc> with your <attack_weapon>.
+urw_combat.txt	WEAPON_ATTACK_DECLARATION	*	52ff41	<attacker_defdesc> tries [ATTACK_VERB:<attack_aspect>] <defender_defdesc> with [PP_GEN:<attacker>] <attack_weapon>.
+urw_combat.txt	WEAPON_ATTACK_DECLARATION	HEAR	52ff41	You hear sounds of fighting in the [IN_DIR:<npc_direction>].
+urw_combat.txt	UNARMED_ATTACK_DECLARATION	PC	52ff63	You try [ATTACK_VERB:<attack_aspect>] <defender_defdesc>.
+urw_combat.txt	UNARMED_ATTACK_DECLARATION	ANIMAL	52ff63	<attacker_defdesc> tries [ATTACK_VERB:<attack_aspect>] <defender_defdesc>.
+urw_combat.txt	UNARMED_ATTACK_DECLARATION	*	52ff63	<attacker_defdesc> tries [ATTACK_VERB:<attack_aspect>] <defender_defdesc>.
+urw_combat.txt	BOW_ATTACK_DECLARATION	PC	52fef7	You aim your <attack_bow> at <defender_defdesc> and shoot.
+urw_combat.txt	BOW_ATTACK_DECLARATION	*	52fef7	<attacker_desc> aims [PP_GEN:<attacker>] <attack_bow> at <defender_defdesc> and shoots.
+urw_combat.txt	THROW_ATTACK_DECLARATION	PC	52ff1f	You try to throw your <attack_weapon> at <defender_defdesc>.
+urw_combat.txt	THROW_ATTACK_DECLARATION	*	52ff1f	<attacker_desc> tries to throw [PP_GEN:<attacker>] <attack_weapon> at <defender_defdesc>.
+urw_combat.txt	BAD_MELEE_WEAPON		53239a	!You can not strike with <item_ind>.
+urw_combat.txt	MELEE_INFERIOR	PC	527031	Your clumsy [ATTACK_NOUN:<attack_aspect>] is barely an attack
+urw_combat.txt	MELEE_INFERIOR	ANIMAL	527031	It makes a slow and clumsy attempt [ATTACK_VERB:<attack_aspect>] [PP_OBJ:<defender>]
+urw_combat.txt	MELEE_INFERIOR	*	527031	[PP_GEN:<attacker>] pathetic [ATTACK_NOUN:<attack_aspect>] is barely an attack
+urw_combat.txt	MELEE_MARGINAL	PC	527010	You fail to do more than a sloppy [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MELEE_MARGINAL	ANIMAL	527010	It fails [ATTACK_VERB:<attack_aspect>] [PP_OBJ:<defender>] efficiently
+urw_combat.txt	MELEE_MARGINAL	*	527010	[PP_SUBJ:<attacker>] fails to do more than a sloppy [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MELEE_GOOD	PC	526fef	You execute a skilled [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MELEE_GOOD	ANIMAL	526fef	It rushes [ATTACK_VERB:<attack_aspect>] [PP_OBJ:<defender>]
+urw_combat.txt	MELEE_GOOD	*	526fef	[PP_SUBJ:<attacker>] executes a skilled [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MELEE_SUPERIOR	PC	526fc6	You carry out a perfect [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MELEE_SUPERIOR	ANIMAL	526fc6	Its attempt [ATTACK_VERB:<attack_aspect>] [PP_OBJ:<defender>] is fast and furious
+urw_combat.txt	MELEE_SUPERIOR	*	526fc6	[PP_SUBJ:<attacker>] carries out a perfect [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MISSILE_INFERIOR	PC	52b71a	You totally blow your [ATTACK_NOUN:<attack_aspect>] sending the <attack_weapon> wild
+urw_combat.txt	MISSILE_INFERIOR	*	52b71a	[PP_SUBJ:<attacker>] totally blows [PP_GEN:<attacker>] [ATTACK_NOUN:<attack_aspect>] sending the <attack_weapon> wild
+urw_combat.txt	MISSILE_MARGINAL	PC	52b77e	You fail to deliver a steady [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MISSILE_MARGINAL	*	52b77e	[PP_SUBJ:<attacker>] fails to deliver a steady [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MISSILE_GOOD	PC	52b83a	You execute a steady [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MISSILE_GOOD	*	52b83a	[PP_SUBJ:<attacker>] executes a steady [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MISSILE_SUPERIOR	PC	52b911	You carry out a perfectly true [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	MISSILE_SUPERIOR	*	52b911	[PP_SUBJ:<attacker>] carries out a perfectly true [ATTACK_NOUN:<attack_aspect>]
+urw_combat.txt	TRAJECTORY_INFERIOR		527292	the <attack_weapon> travels badly off course barely reaching <defender_defdesc>
+urw_combat.txt	TRAJECTORY_MARGINAL		52726a	the <attack_weapon> flies slightly off <defender_defdesc>
+urw_combat.txt	TRAJECTORY_GOOD		52723b	the <attack_weapon> flies true at <defender_defdesc>
+urw_combat.txt	TRAJECTORY_SUPERIOR		527213	the <attack_weapon> flies straight at <defender_defdesc>
+urw_combat.txt	TARGET_SIZE_MISS		52768b	the [ATTACK_NOUN:<attack_aspect>] isn't accurate enough to hit a target that size.
+urw_combat.txt	TARGET_LOCATION_MISS		52764c	the [ATTACK_NOUN:<attack_aspect>] isn't accurate enough to hit that challenging a mark.
+urw_combat.txt	SHIELD_PROTECTS	PC	5276d0	the shield protects you.
+urw_combat.txt	SHIELD_PROTECTS	*	5276d0	the shield protects [PP_OBJ:<defender>].
+urw_combat.txt	COUNTERSTRIKE_INFERIOR	PC	527a08	you fumble with your <defend_weapon> failing your counterstrike attempt.
+urw_combat.txt	COUNTERSTRIKE_INFERIOR	*	527a08	[PP_SUBJ:<defender>] fumbles with [PP_GEN:<defender>] <defend_weapon> failing [PP_GEN:<defender>] counterstrike attempt.
+urw_combat.txt	COUNTERSTRIKE_MARGINAL	PC	5279cb	you counterstrike but fail to make a decent [ATTACK_NOUN:<defend_aspect>] with your <defend_weapon>.
+urw_combat.txt	COUNTERSTRIKE_MARGINAL	*	5279cb	[PP_SUBJ:<defender>] counterstrikes but fails to make a decent [ATTACK_NOUN:<defend_aspect>] with [PP_GEN:<defender>] <defend_weapon>.
+urw_combat.txt	COUNTERSTRIKE_GOOD	PC	52798b	you skilfully counterstrike with your <defend_weapon> [ATTACK_NOUN:<defend_aspect>].
+urw_combat.txt	COUNTERSTRIKE_GOOD	*	52798b	[PP_SUBJ:<defender>] skilfully counterstrikes with [PP_GEN:<defender>] <defend_weapon> [ATTACK_NOUN:<defend_aspect>].
+urw_combat.txt	COUNTERSTRIKE_SUPERIOR	PC	52794b	you perform an excellent counterstrike with a deft [ATTACK_NOUN:<defend_aspect>] of your <defend_weapon>.
+urw_combat.txt	COUNTERSTRIKE_SUPERIOR	*	52794b	[PP_SUBJ:<defender>] performs an excellent counterstrike with a deft [ATTACK_NOUN:<defend_aspect>] of [PP_GEN:<defender>] <defend_weapon>.
+urw_combat.txt	COUNTERATTACK_INFERIOR	*	5278fb	[PP_SUBJ:<defender>] makes a slow and clumsy counterattack trying [ATTACK_VERB:<defend_aspect>] [PP_OBJ:<attacker>].
+urw_combat.txt	COUNTERATTACK_MARGINAL	*	5278bb	[PP_SUBJ:<defender>] counterattacks but fails [ATTACK_VERB:<defend_aspect>] [PP_OBJ:<attacker>] efficiently.
+urw_combat.txt	COUNTERATTACK_GOOD	*	52787b	[PP_SUBJ:<defender>] rushes to counterattack aiming [ATTACK_VERB:<defend_aspect>] [PP_OBJ:<attacker>].
+urw_combat.txt	COUNTERATTACK_SUPERIOR	*	527841	[PP_SUBJ:<defender>] makes a furious counterattack [ATTACK_VERB:<defend_aspect>] [PP_OBJ:<attacker>].
+urw_combat.txt	BLOCK_INFERIOR	PC	5277db	you fumble with your <defend_weapon> making a shaky block.
+urw_combat.txt	BLOCK_INFERIOR	*	5277db	[PP_SUBJ:<defender>] fumbles with [PP_GEN:<defender>] <defend_weapon> making a shaky block.
+urw_combat.txt	BLOCK_MARGINAL	PC	52779c	you make an awkward attempt to block with your <defend_weapon>.
+urw_combat.txt	BLOCK_MARGINAL	*	52779c	[PP_SUBJ:<defender>] makes an awkward attempt to block with [PP_GEN:<defender>] <defend_weapon>.
+urw_combat.txt	BLOCK_GOOD	PC	527763	you quickly raise your <defend_weapon> to block it.
+urw_combat.txt	BLOCK_GOOD	*	527763	[PP_SUBJ:<defender>] quickly raises [PP_GEN:<defender>] <defend_weapon> to block it.
+urw_combat.txt	BLOCK_SUPERIOR	PC	52772a	you duck behind the cover of your <defend_weapon> making an excellent block.
+urw_combat.txt	BLOCK_SUPERIOR	*	52772a	[PP_SUBJ:<defender>] ducks behind the cover of [PP_GEN:<defender>] <defend_weapon> making an excellent block.
+urw_combat.txt	DODGE_INFERIOR	PC	52750b	your attempt to dodge turns into a stumble.
+urw_combat.txt	DODGE_INFERIOR	ANIMAL	52750b	it doesn't do much to avoid the attack.
+urw_combat.txt	DODGE_INFERIOR	*	52750b	[PP_GEN:<defender>] attempt to dodge turns into a stumble.
+urw_combat.txt	DODGE_MARGINAL	PC	5274cb	your attempt to dodge is clumsy and late.
+urw_combat.txt	DODGE_MARGINAL	ANIMAL	5274cb	it makes a late attempt to leap away.
+urw_combat.txt	DODGE_MARGINAL	*	5274cb	[PP_GEN:<defender>] attempt to dodge is clumsy and late.
+urw_combat.txt	DODGE_GOOD	PC	52748e	you quickly dodge aside.
+urw_combat.txt	DODGE_GOOD	ANIMAL	52748e	it quickly rushes aside.
+urw_combat.txt	DODGE_GOOD	*	52748e	[PP_SUBJ:<defender>] quickly dodges aside.
+urw_combat.txt	DODGE_SUPERIOR	PC	527455	you dodge like a swan.
+urw_combat.txt	DODGE_SUPERIOR	ANIMAL	527455	it gracefully leaps away from the attack.
+urw_combat.txt	DODGE_SUPERIOR	*	527455	[PP_SUBJ:<defender>] dodges like a swan.
+urw_combat.txt	MOVEMENT_DODGE_SUCCESS	PC	527566	you don't stay put, making a lucky dodge.
+urw_combat.txt	MOVEMENT_DODGE_SUCCESS	*	527566	[PP_SUBJ:<defender>] doesn't stay put, making a lucky dodge.
+urw_combat.txt	MOVEMENT_DODGE_FAILURE	PC	52758e	your movements don't significantly hamper [PP_GEN:<attacker>] [ATTACK_NOUN:<attack_aspect>].
+urw_combat.txt	MOVEMENT_DODGE_FAILURE	*	52758e	[PP_GEN:<defender>] movements don't significantly hamper [PP_GEN:<attacker>] [ATTACK_NOUN:<attack_aspect>].
+urw_combat.txt	MOVING_DODGE_SUCCESS	PC	5275d8	you move fast enough to get out of the way.
+urw_combat.txt	MOVING_DODGE_SUCCESS	*	5275d8	[PP_SUBJ:<defender>] moves fast enough to get out of the way.
+urw_combat.txt	MOVING_DODGE_FAILURE	PC	527600	you don't make it out of the way.
+urw_combat.txt	MOVING_DODGE_FAILURE	*	527600	[PP_SUBJ:<defender>] doesn't make it out of the way.
+urw_combat.txt	ATTACKER_STRIKE_LIGHT	PC	528230	[PP_GEN:<attacker>] [ATTACK_NOUN:<attack_aspect>] glances off of [PP_GEN:<defender>] <bodypart> still hurting [PP_OBJ:<defender>].
+urw_combat.txt	ATTACKER_STRIKE_LIGHT	ANIMAL	528230	It barely catches [PP_OBJ:<defender>] but manages [ATTACK_VERB:<attack_aspect>] [PP_OBJ:<defender>] in [PP_GEN:<defender>] <bodypart>.
+urw_combat.txt	ATTACKER_STRIKE_LIGHT	*	528230	[PP_GEN:<attacker>] [ATTACK_NOUN:<attack_aspect>] glances off of [PP_GEN:<defender>] <bodypart> still hurting [PP_OBJ:<defender>].
+urw_combat.txt	ATTACKER_STRIKE	PC	52820f	You land a solid hit to [PP_GEN:<defender>] <bodypart>.
+urw_combat.txt	ATTACKER_STRIKE	ANIMAL	52820f	Its [ATTACK_HITS:<attack_aspect>] [PP_GEN:<defender>] <bodypart>.
+urw_combat.txt	ATTACKER_STRIKE	*	52820f	[PP_SUBJ:<attacker>] lands a solid hit to [PP_GEN:<defender>] <bodypart>.
+urw_combat.txt	ATTACKER_STRIKE_HARD	PC	5281e9	Your <attack_weapon> strikes hard to [PP_GEN:<defender>] <bodypart>!
+urw_combat.txt	ATTACKER_STRIKE_HARD	ANIMAL	5281e9	Its [ATTACK_HITS:<attack_aspect>] [PP_GEN:<defender>] <bodypart> fiercely!
+urw_combat.txt	ATTACKER_STRIKE_HARD	*	5281e9	[PP_GEN:<attacker>] <attack_weapon> strikes hard to [PP_GEN:<defender>] <bodypart>!
+urw_combat.txt	DEFENDER_STRIKE_LIGHT	PC	5283d0	[PP_GEN:<defender>] [ATTACK_NOUN:<defend_aspect>] glances off of [PP_GEN:<attacker>] <bodypart_counterstrike> still hurting [PP_OBJ:<attacker>].
+urw_combat.txt	DEFENDER_STRIKE_LIGHT	ANIMAL	5283d0	It barely catches [PP_OBJ:<attacker>] but manages [ATTACK_VERB:<defend_aspect>] [PP_OBJ:<attacker>] in [PP_GEN:<attacker>] <bodypart_counterstrike>.
+urw_combat.txt	DEFENDER_STRIKE_LIGHT	*	5283d0	[PP_GEN:<defender>] [ATTACK_NOUN:<defend_aspect>] glances off of [PP_GEN:<attacker>] <bodypart_counterstrike> still hurting [PP_OBJ:<attacker>].
+urw_combat.txt	DEFENDER_STRIKE	PC	5283af	You land a solid hit to [PP_GEN:<attacker>] <bodypart_counterstrike>.
+urw_combat.txt	DEFENDER_STRIKE	ANIMAL	5283af	Its [ATTACK_HITS:<defend_aspect>] [PP_GEN:<attacker>] <bodypart_counterstrike>.
+urw_combat.txt	DEFENDER_STRIKE	*	5283af	[PP_SUBJ:<defender>] lands a solid hit to [PP_GEN:<attacker>] <bodypart_counterstrike>.
+urw_combat.txt	DEFENDER_STRIKE_HARD	PC	528389	Your <defend_weapon> strikes hard to [PP_GEN:<attacker>] <bodypart_counterstrike>!
+urw_combat.txt	DEFENDER_STRIKE_HARD	ANIMAL	528389	Its [ATTACK_HITS:<defend_aspect>] [PP_GEN:<attacker>] <bodypart_counterstrike> fiercely!
+urw_combat.txt	DEFENDER_STRIKE_HARD	*	528389	[PP_GEN:<defender>] <defend_weapon> strikes hard to [PP_GEN:<attacker>] <bodypart_counterstrike>!
+urw_combat.txt	CONJUNCTION_BOTH_FAIL		527362	even though
+urw_combat.txt	BOTH_STRIKE		5280ba	!Both parties manage to hurt each other.
+urw_combat.txt	MELEE_BLOCK	PC	527ed3	You block [PP_GEN:<attacker>] <attack_weapon>.
+urw_combat.txt	MELEE_BLOCK	*	527ed3	<defender_defdesc> blocks [PP_GEN:<attacker>] <attack_weapon>.
+urw_combat.txt	MELEE_PARRY	PC	527f33	You deftly parry [PP_GEN:<attacker>] <attack_weapon>.
+urw_combat.txt	MELEE_PARRY	*	527f33	<defender_defdesc> deftly parries [PP_GEN:<attacker>] <attack_weapon>.
+urw_combat.txt	MELEE_MISS	PC	527f5e	You completely miss [PP_OBJ:<defender>].
+urw_combat.txt	MELEE_MISS	ANIMAL	527f5e	Its [ATTACK_HITS:<attack_aspect>] the thin air.
+urw_combat.txt	MELEE_MISS	*	527f5e	<attacker_defdesc> completely misses [PP_OBJ:<defender>].
+urw_combat.txt	DEFENDER_ADVANTAGE	PC	526f1a	=You gain tactical advantage to strike back immediately!
+urw_combat.txt	DEFENDER_ADVANTAGE	*	526f1a	=<defender_defdesc> gains tactical advantage to strike back immediately!
+urw_combat.txt	ATTACKER_ADVANTAGE	PC	526f46	=You gain tactical advantage to immediately attack again!
+urw_combat.txt	ATTACKER_ADVANTAGE	*	526f46	=<attacker_defdesc> gains tactical advantage to immediately attack again!
+urw_combat.txt	MISSILE_STRIKE_LIGHT		5282d5	the <attack_weapon> scratches [PP_GEN:<defender>] <bodypart>.
+urw_combat.txt	MISSILE_STRIKE		528272,5282b4	the <attack_weapon> hits [PP_GEN:<defender>] <bodypart>.
+urw_combat.txt	MISSILE_STRIKE_HARD		528293	the <attack_weapon> pierces [PP_GEN:<defender>] <bodypart>!
+urw_combat.txt	MISSILE_HITS_OBSTACLE		52f43e	+<the_item> hits %s.
+urw_combat.txt	MISSILE_HITS_SHIELD	*	52808f	+[PP_GEN:<attacker>] <attack_weapon> hits [PP_GEN:<defender>] shield.
+urw_combat.txt	MISSILE_BREAKS		52f4e7	+<the_item> hits %s and breaks!
+urw_combat.txt	MISSILE_MISS	PC	527fd9	you narrowly miss <defender_defdesc>.
+urw_combat.txt	MISSILE_MISS	*	527fd9	[PP_SUBJ:<attacker>] narrowly misses <defender_defdesc>.
+urw_combat.txt	MISSILE_WILD	PC	527fe9,5300d3	your <attack_weapon> flies past <defender_defdesc>.
+urw_combat.txt	MISSILE_WILD	*	527fe9,5300d3	[PP_GEN:<attacker>] <attack_weapon> flies past <defender_defdesc>.
+urw_combat.txt	MISSILE_ATTACK_CANCELLED		44e414	!You fail to complete your ranged attack!
+urw_combat.txt	MISSILE_ACCIDENTAL_TARGET	PC	530362	!Your <attack_weapon> misses its mark and flies at <defender_defdesc> on its course!
+urw_combat.txt	MISSILE_ACCIDENTAL_TARGET	*	530362	![PP_GEN:<attacker>] <attack_weapon> misses its mark and flies at <defender_defdesc> on its course!
+urw_combat.txt	MISSILE_ACCIDENTAL_TARGET_BEHIND	PC	53034f	!Your <attack_weapon> narrowly misses its mark but flies at <defender_defdesc> behind!
+urw_combat.txt	MISSILE_ACCIDENTAL_TARGET_BEHIND	*	53034f	![PP_GEN:<attacker>] <attack_weapon> narrowly misses its mark but flies at <defender_defdesc> behind!
+urw_combat.txt	NOT_WIELDED		5320a6	!You have no weapon wielded in that hand!
+urw_combat.txt	BREAK_DO	PC	52e041,52e194	!Your <item> breaks!
+urw_combat.txt	BREAK_DO	*	52e041,52e194	![PP_GEN:<who>] <item> breaks!
+urw_combat.txt	FUMBLE_CHECK	PC	52e342	You have trouble holding onto your weapon.
+urw_combat.txt	FUMBLE_CHECK	*	52e342	<npc_defdesc> has trouble holding onto [PP_GEN:<npc>] weapon.
+urw_combat.txt	FUMBLE_DO	PC	52dc73,52dd2d,52ddec,52de60	+The %s slips from your grasp.
+urw_combat.txt	FUMBLE_DO	*	52dc73,52dd2d,52ddec,52de60	The %s slips from <npc_defdesc>'s grasp.
+urw_combat.txt	FUMBLE_DO	HEAR	52dc73,52dd2d,52ddec,52de60	You hear something dropping down in the [IN_DIR:<npc_direction>].
+urw_combat.txt	FUMBLE_TOGETHER	PC	527c92	You and <attacker_defdesc> engage in an awkward standoff which results in mere fumbling.
+urw_combat.txt	FUMBLE_TOGETHER	*	527c92	<defender_descdesc> and <attacker_desc> engage in an awkward standoff which results in mere fumbling.
+urw_combat.txt	STUMBLE_CHECK	PC	52d908	You stagger trying to maintain your balance.
+urw_combat.txt	STUMBLE_CHECK	*	52d908	<npc_defdesc> staggers trying to maintain [PP_GEN:<npc>] balance.
+urw_combat.txt	STUMBLE_DO	PC	5330d4,533163	&You stumble and fall.
+urw_combat.txt	STUMBLE_DO	*	5330d4,533163	<npc_defdesc> stumbles and falls.
+urw_combat.txt	STUMBLE_DO	HEAR	5330d4,533163	You hear some stumbling in the [IN_DIR:<npc_direction>].
+urw_combat.txt	STUMBLE_TOGETHER	PC	527dde	You and <attacker_defdesc> collide against each other struggling not to trip over.
+urw_combat.txt	STUMBLE_TOGETHER	*	527dde	<defender_defdesc> and <attacker_desc> collide against each other struggling not to trip over.
+urw_combat.txt	BLEEDING_LIGHT	PC	5294bc	!You start to bleed from the <wounded_bodypart>.
+urw_combat.txt	BLEEDING_LIGHT	*	5294bc	![PP_SUBJ:<who>] starts to bleed from the <wounded_bodypart>.
+urw_combat.txt	BLEEDING		5294d0	!The blood pours out of [PP_GEN:<who>] <wounded_bodypart>.
+urw_combat.txt	BLEEDING_HARD		5294d7	!The blood gushes out of [PP_GEN:<who>] <wounded_bodypart>!
+urw_combat.txt	NPC_ATTACKS	PC	5329f3	!<attacker_desc> rushes at you!
+urw_combat.txt	NPC_ATTACKS	*	5329f3	!<attacker_desc> attacks <defender_defdesc>!
+urw_combat.txt	NPC_CALMS_DOWN	*	531e36	<npc_desc> calms down.
+urw_combat.txt	CANT_SEE_ATTACKER		52ffad	!You've been attacked from out of sight!
+urw_combat.txt	RISE	PC	4dceaa	&You get back on your feet.
+urw_combat.txt	RISE	*	4dceaa	<npc_desc> rises back on [PP_GEN:<who>] feet.
+urw_combat.txt	LEG_INJURY	LOW	4dc507,4dc53b,4dc56b,4dc59b	walking lame
+urw_combat.txt	LEG_INJURY	MED	4dc507,4dc53b,4dc56b,4dc59b	limping
+urw_combat.txt	LEG_INJURY	HIGH	4dc507,4dc53b,4dc56b,4dc59b	crippled
+urw_combat.txt	LEG_INJURY	DISABLED	4dc507,4dc53b,4dc56b,4dc59b	unable to walk
+urw_combat.txt	OVERALL_INJURY	LOW	4ae08e,4ae0d5,4ae109	wounded
+urw_combat.txt	OVERALL_INJURY	MED	4ae08e,4ae0d5,4ae109	seriously wounded
+urw_combat.txt	OVERALL_INJURY	HIGH	4ae08e,4ae0d5,4ae109	grievously wounded
+urw_combat.txt	UNUSABLE_LEGS		4d85fc,4dce82	&Your serious leg injuries make it impossible to stay on your feet!
+urw_combat.txt	IMPACT_ABSORBED	PC	528f7d	+The impact doesn't penetrate your armour.
+urw_combat.txt	IMPACT_ABSORBED	ANIMAL	528f7d	The impact doesn't penetrate its skin.
+urw_combat.txt	IMPACT_ABSORBED	*	528f7d	+The impact doesn't penetrate [PP_GEN:<npc>] armour.
+urw_combat.txt	IMPACT_UNHURT	PC	528f76	+The impact doesn't hurt you.
+urw_combat.txt	IMPACT_UNHURT	*	528f76	+The impact doesn't hurt [PP_OBJ:<npc>].
+urw_combat.txt	ACTIVITY_PROFILE		4addbf,4ade90,4adedc,4adf09	[FALLEN:fallen]
+urw_combat.txt	ACTIVITY_PROFILE		4addbf,4ade90,4adedc,4adf09	[SLEEPING:sleeping]
+urw_combat.txt	ACTIVITY_PROFILE		4addbf,4ade90,4adedc,4adf09	[AGGRESSIVE:aggressive]
+urw_combat.txt	ACTIVITY_PROFILE		4addbf,4ade90,4adedc,4adf09	[ESCAPING:escaping]
+urw_combat.txt	ACTIVITY_PROFILE		4addbf,4ade90,4adedc,4adf09	[IN_SHOCK:prone lying]
+urw_combat.txt	ACTIVITY_PROFILE		4addbf,4ade90,4adedc,4adf09	[UNCONSCIOUS:unconscious]
+urw_combat.txt	ACTIVITY_PROFILE	FALLEN	4addbf,4ade90,4adedc,4adf09	fallen
+urw_combat.txt	ACTIVITY_PROFILE	SLEEPING	4addbf,4ade90,4adedc,4adf09	sleeping
+urw_combat.txt	ACTIVITY_PROFILE	AGGRESSIVE	4addbf,4ade90,4adedc,4adf09	aggressive
+urw_combat.txt	ACTIVITY_PROFILE	ESCAPING	4addbf,4ade90,4adedc,4adf09	escaping
+urw_combat.txt	ACTIVITY_PROFILE	IN_SHOCK	4addbf,4ade90,4adedc,4adf09	prone lying
+urw_combat.txt	ACTIVITY_PROFILE	UNCONSCIOUS	4addbf,4ade90,4adedc,4adf09	unconscious
+urw_combat.txt	ACTIVITY_PROFILE	FLYING	4addbf,4ade90,4adedc,4adf09	flying high
+urw_combat.txt	ACTIVITY_PROFILE	IN_A_TREE	4addbf,4ade90,4adedc,4adf09	in a tree
+urw_combat.txt	BODYPART	SKULL	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	skull
+urw_combat.txt	BODYPART	EYE	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	eye
+urw_combat.txt	BODYPART	FACE	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	face
+urw_combat.txt	BODYPART	NECK	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	neck
+urw_combat.txt	BODYPART	SHOULDER	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	shoulder
+urw_combat.txt	BODYPART	UPPER ARM	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	upper arm
+urw_combat.txt	BODYPART	ELBOW	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	elbow
+urw_combat.txt	BODYPART	FOREARM	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	forearm
+urw_combat.txt	BODYPART	FORELEG	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	foreleg
+urw_combat.txt	BODYPART	HAND	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	hand
+urw_combat.txt	BODYPART	PAW	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	paw
+urw_combat.txt	BODYPART	THORAX	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	thorax
+urw_combat.txt	BODYPART	ABDOMEN	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	abdomen
+urw_combat.txt	BODYPART	HIP	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	hip
+urw_combat.txt	BODYPART	GROIN	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	groin
+urw_combat.txt	BODYPART	THIGH	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	thigh
+urw_combat.txt	BODYPART	KNEE	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	knee
+urw_combat.txt	BODYPART	CALF	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	calf
+urw_combat.txt	BODYPART	SHANK	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	shank
+urw_combat.txt	BODYPART	FOOT	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	foot
+urw_combat.txt	BODYPART	HINDLEG	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	hindleg
+urw_combat.txt	BODYPART	HOOF	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	hoof
+urw_combat.txt	BODYPART	TAIL	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	tail
+urw_combat.txt	BODYPART	WING	4d475b,52d1ac,52d2b7,52d3b7,52d4b7	wing
+urw_combat.txt	WOUND_DESC_BLEEDING		4d73e1	bleeding
+urw_combat.txt	FALL_UNCONSCIOUS	PC	4d8517,5331ff	:The world turns black and you fall unconscious.
+urw_combat.txt	FALL_UNCONSCIOUS	*	4d8517,5331ff	:<npc_defdesc> seems to have fallen unconscious.
+urw_combat.txt	REGAIN_CONSCIOUSNESS		4d6bad	:You regain consciousness...
+urw_combat.txt	FATAL_WOUND	PC	52dace,5713bc	!The wound proves immediately fatal for you!
+urw_combat.txt	FATAL_WOUND	*	52dace,5713bc	![PP_SUBJ:<npc>] drops dead in an instant!
+urw_combat.txt	AMPUTATION_WOUND		52dbb6	![PP_GEN:<npc>] <wounded_bodypart> is nearly cut in half!
+urw_combat.txt	EXAMINE_ITEM_SKILL		449034	+The applicable weapon skill for <the_item> is "%s".
+urw_combat.txt	EXAMINE_ITEM_CLASS		44905e	+Weapon classification of <the_item> gives it [WEAPON_CLASS:<attack_class>] bonus to attack, and [WEAPON_CLASS:<defense_class>] bonus to defense.
+urw_combat.txt	EXAMINE_TWO-HANDED_ITEM		449093	+<the_item> is two-handed weapon. Using it with one hand is [HANDMODE_PEN:<var>].
+urw_combat.txt	WC_BONUS_ATTACKER		530793	#The attack properties of the <attack_weapon> add a [WEAPON_CLASS_BONUS:<wc_bonus>] bonus to the success of [PP_GEN:<attacker>] attack.
+urw_combat.txt	WC_BONUS_DODGE		5307a1	#The short reach of [PP_GEN:<attacker>] <attack_weapon> gives [PP_OBJ:<defender>] a [WEAPON_CLASS_BONUS:<wc_bonus>] advantage to dodge.
+urw_combat.txt	WC_BONUS_ATTACKER_WINS		5307ac	#[PP_GEN:<attacker>] <attack_weapon> performs better on attack than [PP_GEN:<defender>] <defend_weapon> on defense giving [PP_OBJ:<attacker>] [WEAPON_CLASS_BONUS:<wc_bonus>] advantage.
+urw_combat.txt	WC_BONUS_DEFENDER_WINS		530748	#Using a <defend_weapon> to defend against [PP_GEN:<attacker>] <attack_weapon> gains [PP_OBJ:<defender>] a [WEAPON_CLASS_BONUS:<wc_bonus>] advantage.
+urw_combat.txt	TWO-HANDED_PENALTY		530a9b,532291	!It's [HANDMODE_PEN:<var>] to use your <item> with one hand.
+urw_combat.txt	HITOPT_DEATHBLOW		52c02f	A deathblow is possible. You try to execute a carefully aimed strike to finish this unconscious victim.
+urw_combat.txt	HITOPT_BUTCHERING		52c00a	Butchering is possible. You try to execute a carefully aimed butchering blow to quickly stun or kill this leashed creature.
+urw_msg.txt	NPC_IS_CARRYING		4af68a	[PP_SUBJ:<npc>] is carrying
+urw_msg.txt	NPC_IS_WEARING		4af481	[PP_SUBJ:<npc>] is wearing
+urw_msg.txt	NPC_LOOKS_LIKE		4af0ab	[PP_SUBJ:<npc>] looks
+urw_msg.txt	NPC_IS_INJURED		4af2ad	[PP_SUBJ:<npc>] is suffering from
+urw_msg.txt	MOVEMENT_OBSTACLE_AHEAD		4a2460	!There's %s blocking your way!
+urw_msg.txt	MOVEMENT_NPC_AHEAD		49f505	!There's <npc_desc> in your way!
+urw_msg.txt	WOUND_STATE_VERY_GOOD		4d9be2	healing quickly and easily
+urw_msg.txt	WOUND_STATE_GOOD		4d9bb6	healing just fine
+urw_msg.txt	WOUND_STATE_AVERAGE		4d9b92	a wound with good chances to heal normally
+urw_msg.txt	WOUND_STATE_BAD		4d9b66,4d9c4d	a serious wound that may not heal easily
+urw_msg.txt	WOUND_STATE_SERIOUS		4d9b42	a grievous wound with a risk of turning fatal
+urw_msg.txt	WOUND_STATE_VERY_SERIOUS		4d9b1b	a deadly wound
+urw_msg.txt	WOUND_TREATMENT_RESULT		4d9c7d	:After treating the %s you consider it %s.
+urw_msg.txt	ABOUT_TO_TREAT		4d9322	#You are about to treat %s...
+urw_msg.txt	WOUND_TREATMENT		4d9928	:You try to %s to the best of your ability.
+urw_msg.txt	NO_FURTHER_TREATMENT		4d8e2c	!You cannot treat this wound any further now. Try again tomorrow.
+urw_msg.txt	WAKE_UP	PC	4203ee,4daa51	:You wake up.
+urw_msg.txt	WAKE_UP	*	4203ee,4daa51	<npc_defdesc> wakes up.
+urw_msg.txt	AWAKEN_BY	HUNGER	4da95b,4daa64,4daa6b	&Hunger wakes you.
+urw_msg.txt	AWAKEN_BY	THIRST	4da95b,4daa64,4daa6b	&You are awakened by thirst.
+urw_msg.txt	AWAKEN_BY	FIGHT	4da95b,4daa64,4daa6b	!You awake! You have been attacked.
+urw_msg.txt	NOT_TIRED		4da3f1	&You are not tired!
+urw_msg.txt	SLEEPNOTE	RUG	4d9ee6,4da073,4da09d,4da10c	:You lay on the fur and fall asleep.
+urw_msg.txt	SLEEPNOTE	COVER	4d9ee6,4da073,4da09d,4da10c	:You wrap yourself in furs and fall asleep.
+urw_msg.txt	SLEEPNOTE	TWIGS	4d9ee6,4da073,4da09d,4da10c	:You lay on the spruce twigs and fall asleep.
+urw_msg.txt	SLEEPNOTE	*	4d9ee6,4da073,4da09d,4da10c	:You lay down and fall asleep.
+urw_msg.txt	NOT_SUITABLE_ITEM		435b4a,447226,44788a,447ac9,44d127,4503ce,45069e,450952,450ec2,51dd59,51e1f0,51e6bc,51edb9,520438,52047c,520b29,520b51,520b84,5213c5,52150d	!This item is not suitable for that!
+urw_msg.txt	BOTH_HANDS_WIELDED		450bc2	!Your both hands are in use! Take off something to wield a new item.
+urw_msg.txt	HAFT_BREAKS_IN_USE	PC	44f029	!Worn haft of your <item> breaks!
+urw_msg.txt	HAFT_BREAKS_IN_USE	*	44f029	!Haft of the <npc_desc>'s <item> breaks!
+urw_msg.txt	ITEM_BREAKS_IN_USE	PC	44f047	!Your worn out <item> breaks apart!
+urw_msg.txt	ITEM_BREAKS_IN_USE	*	44f047	!Worn out <item> of <npc_desc> breaks apart!
+urw_msg.txt	HAFTING_CANT		4449e6	!Huh? It's not possible to haft <items_nonum>!
+urw_msg.txt	DOOR_NOT		4a3225,4a344f	!That is not a door or gate.
+urw_msg.txt	DOOR_ALR_OPEN		4a31ac	!This door is already open.
+urw_msg.txt	DOOR_ALR_CLOSED		4a33bd	!This door is already closed.
+urw_msg.txt	GATE_ALR_OPEN		4a31a5	!This gate is already open.
+urw_msg.txt	GATE_ALR_CLOSED		4a33b3	!This gate is already closed.
+urw_msg.txt	DO_OPEN_DOOR	PC	49e4d1,4a31d4	{OPEN_DOOR}You open the door.
+urw_msg.txt	DO_OPEN_DOOR	*	49e4d1,4a31d4	{OPEN_DOOR}<npc_desc> opens a door.
+urw_msg.txt	DO_OPEN_DOOR	HEAR	49e4d1,4a31d4	{OPEN_DOOR}You hear a door opening.
+urw_msg.txt	DO_CLOSE_DOOR	PC	49ebb6,4a33f7	{CLOSE_DOOR}You close the door.
+urw_msg.txt	DO_CLOSE_DOOR	*	49ebb6,4a33f7	{CLOSE_DOOR}<npc_desc> closes a door.
+urw_msg.txt	DO_CLOSE_DOOR	HEAR	49ebb6,4a33f7	{CLOSES_DOOR}You hear a door closing.
+urw_msg.txt	DO_OPEN_GATE	PC	4a321e	You open the gate.
+urw_msg.txt	DO_OPEN_GATE	*	4a321e	<npc_desc> opens a gate.
+urw_msg.txt	DO_OPEN_GATE	HEAR	4a321e	You hear a gate being opened.
+urw_msg.txt	DO_CLOSE_GATE	PC	4a3448	You close the gate.
+urw_msg.txt	DO_CLOSE_GATE	*	4a3448	<npc_desc> closes a gate.
+urw_msg.txt	DO_CLOSE_GATE	HEAR	4a3448	You hear a gate being closed.
+urw_msg.txt	DO_ESCAPE	*	532b58	<npc_desc> flees.
+urw_msg.txt	DO_ESCAPE	HEAR	532b58	You hear something running away in the [IN_DIR:<npc_direction>].
+urw_msg.txt	DO_TREECLIMB	*	41dd95	<npc_desc> climbs up into a tree.
+urw_msg.txt	DO_TREECLIMB	HEAR	41dd95	You hear branches rustling in the [IN_DIR:<npc_direction>].
+urw_msg.txt	DO_LAND	*	41cf67	<npc_desc> lands down.
+urw_msg.txt	DO_LAND	HEAR	41cf67	You hear rustle of wings from the [IN_DIR:<npc_direction>].
+urw_msg.txt	DO_FLY	*	41d19b	<npc_desc> flies up into the air.
+urw_msg.txt	DO_FLY	HEAR	41d19b	You hear rustle of wings from the [IN_DIR:<npc_direction>].
+urw_msg.txt	DO_DIVE	*	41d079	{splash}<npc_desc> dives under the water.
+urw_msg.txt	DO_DIVE	HEAR	41d079	{splash}You hear a splash from the [IN_DIR:<npc_direction>].
+urw_msg.txt	DO_DROP_DOWN	*	41d387,533121	<npc_defdesc> drops down on the ground.
+urw_msg.txt	DO_DROP_DOWN	HEAR	41d387,533121	You hear a thud from the [IN_DIR:<npc_direction>].
+urw_msg.txt	DO_FALL_PRONE	PC	41d34a,41d3c4,433374,4a3d45,4d573e,4d6a2a,4d8620,5330e5,533172,57d625	&You fall prone.
+urw_msg.txt	DO_FALL_PRONE	*	41d34a,41d3c4,433374,4a3d45,4d573e,4d6a2a,4d8620,5330e5,533172,57d625	<npc_defdesc> falls prone.
+urw_msg.txt	DO_FELL_SMALL_TREE	PC	519ae4,519bb1	{treefall_small}:The tree falls down.
+urw_msg.txt	DO_FELL_SMALL_TREE	*	519ae4,519bb1	{treefall_small}<npc_desc> fell a tree.
+urw_msg.txt	DO_FELL_SMALL_TREE	HEAR	519ae4,519bb1	{treefall_small}You hear the sound of a tree falling down in the [IN_DIR:<npc_direction>].
+urw_msg.txt	DO_FELL_BIG_TREE	PC	519979	{treefall_big}:The tree falls down.
+urw_msg.txt	DO_FELL_BIG_TREE	*	519979	{treefall_big}<npc_desc> fell a tree.
+urw_msg.txt	DO_FELL_BIG_TREE	HEAR	519979	{treefall_big}You hear the sound of a big tree falling down in the [IN_DIR:<npc_direction>].
+urw_msg.txt	PICK_UP	PC	44c8ee,4ab6a2,4b0c3a,4b0d29	:You pick up the %s.
+urw_msg.txt	PICK_UP	*	44c8ee,4ab6a2,4b0c3a,4b0d29	<npc_desc> picks up %s.
+urw_msg.txt	CANT_PICK_UP		44cdcd	!There is nothing here to pick up.
+urw_msg.txt	DROP_ITEM		45812d,4ab74f	:You drop the %s.
+urw_msg.txt	CANT_DROP_WORN		456d86	!You cannot drop something you are wearing.
+urw_msg.txt	CANT_PICK_PREPARING		41bece,44cb81	_The <item> will be ready %s. You may not pick it up yet.
+urw_msg.txt	CANT_PICK_CRAFTING	1	41befb,44cb2c	_The <item> here is not finished yet. You may not pick it up.
+urw_msg.txt	CANT_PICK_CRAFTING	*	41befb,44cb2c	_The <items_nonum> here aren't finished yet. You may not pick them up.
+urw_msg.txt	ITEM_INVALID		456b71	!You cannot %s <the_fullitem>!
+urw_msg.txt	ITEM_IN_USE		456bd3	!You cannot %s <the_fullitem> while it is in use.
+urw_msg.txt	ITEM_BEING_WORN		456ba7	!You cannot %s <the_fullitem> while it is being worn.
+urw_msg.txt	CARRY_NOTHING	PC	455228,4ab5c2	!You are not carrying anything!
+urw_msg.txt	CARRY_NOTHING	*	455228,4ab5c2	!<npc_defdesc> is not carrying anything!
+urw_msg.txt	CARRY_TOO_MANY		44c51a	!You are carrying too much! Drop excess items to continue your extensive gathering.
+urw_msg.txt	CARRY_TOO_HEAVY	PC	44c556,459169	!Nggggh! <items> is too heavy for you to lift.
+urw_msg.txt	CARRY_TOO_HEAVY	*	44c556,459169	!Burden of <items> is too much for <npc_defdesc> to carry!
+urw_msg.txt	BURIED_IN_BOG		41b52a	+<the_item> is buried in the bog.
+urw_msg.txt	ICE_BREAKS	PC	492390,49d9ef,4a27a1	!The ice breaks and you fall in the freezing water!
+urw_msg.txt	ICE_BREAKS	*	492390,49d9ef,4a27a1	<npc_defdesc> falls through the ice.
+urw_msg.txt	ICE_CLIMB_SUCCESS	PC	49e288,49f168	=You manage to pull yourself up and onto the ice.
+urw_msg.txt	ICE_CLIMB_SUCCESS	*	49e288,49f168	<npc_defdesc> manages to get back on the ice.
+urw_msg.txt	NPC_DEATH	*	42b6ec	@<npc_defdesc> dies.
+urw_msg.txt	NPC_DEATH	HEAR	42b6ec	You hear a rattle of death from the [IN_DIR:<npc_direction>].
+urw_msg.txt	NPC_DEATH_PEACEFUL	*	42b6f8	@<npc_defdesc> sighs once, then stays laying dead still.
+urw_msg.txt	NPC_WITHDRAWS		49f47b	<npc_defdesc> withdraws from your way.
+urw_msg.txt	NPC_AVOIDS		4ad1a7	<npc_defdesc> gets some distance.
+urw_msg.txt	NPC_GETS_ALERT		4acc76	<npc_defdesc> seems alert.  
+urw_msg.txt	SHOUT_INFO		5467de	?You can shout to command pets out of sight.
+urw_msg.txt	TALK_FAR_AWAY		543ff6,546b3e	_You get no response. Go closer.
+urw_msg.txt	NPC_DOESNT_RESPOND		546cb1,546e19	!<npc_desc> doesn't respond.
+urw_msg.txt	NPC_TALK_STARTLED		546dbf	!<npc_desc> is startled by your attempt to make a conversation.
+urw_msg.txt	NPC_TALKS		420aa1,42197d,425db1,42699e,426a71,426b53	<npc_desc> starts talking to you...
+urw_msg.txt	NPC_SAYS	*	4258fe	=<npc_desc> says: "%s"
+urw_msg.txt	NPC_SAYS	HEAR	4258fe	!You hear someone uttering: "%s"
+urw_msg.txt	NPC_SHOUTS	*	42576e	!<npc_desc> shouts: "%s"
+urw_msg.txt	NPC_SHOUTS	HEAR	42576e	!You hear someone shouting: "%s"
+urw_msg.txt	TRAP_ENTER	PC	40698d	!You walk into %s!
+urw_msg.txt	TRAP_ENTER	*	40698d	!<npc_desc> enters %s.
+urw_msg.txt	TRAP_ENTER	HEAR	40698d	You hear a trap being triggered in the [IN_DIR:<npc_direction>].
+urw_msg.txt	TRAP_FREE	PC	406e2e	:You manage to free yourself from %s.
+urw_msg.txt	TRAP_FREE	*	406e2e	<npc_desc> manages to get free from %s.
+urw_msg.txt	CANT_THROW_THAT_FAR		44e7a1,530150	!The <item> doesn't fly quite that far.
+urw_msg.txt	CANT_THROW_PAST_CONTOUR		52f3c5,531061	+The <item> hits the slope in between.
+urw_msg.txt	PREPARE_TO_THROW		44e3c2	+You swing your arm back preparing to throw <the_fullitem>.
+urw_msg.txt	PREPARE_TO_SHOOT		44e35b	+You draw your <fullitem> and prepare to shoot.
+urw_msg.txt	PREPARE_TO_FIRE		44e26d	+You prepare to fire your <fullitem>.
+urw_msg.txt	MOVE_NOTHING		458385,458f2e,459039	!There are no items at your feet!
+urw_msg.txt	PUSH_INFO		458ee7	?Items at your feet will be moved to an adjacent location or packed on an animal.
+urw_msg.txt	PACK_ANIMAL_SELECTED		458fab	#You start packing items on <npc_defdesc>.
+urw_msg.txt	PACK_DONE		45919a	+You packed <the_fullitem(s)> on <npc_defdesc>.
+urw_msg.txt	UNPACK_SELECTED	ANIMAL	4ab56a,4ab618	#You start unpacking items from <npc_defdesc>.
+urw_msg.txt	UNPACK_SELECTED	*	4ab56a,4ab618	#You start picking items from <npc_desc>.
+urw_msg.txt	WATERCRAFT_LAUNCH		4a047d	:You push <the_item> into water and jump aboard.
+urw_msg.txt	WATERCRAFT_OVERLOADED		4a0ea5	#Your <item> is overloaded and won't move until you ease the load.
+urw_msg.txt	ANGLE_START		431aee,431b11,431c64,431cd1,431ced	&You sit down, spit in the water and start to angle, dreaming of a huge catch.
+urw_msg.txt	LIPPOFISHING_START		431d2d	&You lower <the_item> into the water and start dragging it to find a fish to scoop in.
+urw_msg.txt	SPEARFISHING_START		43195e	&You prepare to strike your <item> at the fish that may approach here.
+urw_msg.txt	SPEARFISHING_TOO_DEEP		43193c	!This is shallow waters fishing method. It's too deep to fish with <item> here.
+urw_msg.txt	FISHING_NO_CATCH		430527,43076a,431edb	You didn't manage to catch any fish.
+urw_msg.txt	FISHING_CATCH		42faec,42fede	=@You caught %s!
+urw_msg.txt	CATCH_PICK_INFO		42fb11,42ff03	_The catch now awaits at your feet to be picked up.
+urw_msg.txt	GOOF_NO_NET		43213a	!There are no nets beside you. Nothing to retrieve.
+urw_msg.txt	NET_PULL		432407	&You start retrieving the net from the water...
+urw_msg.txt	NET_NO_CATCH		430761,4325e0	There are no fish in this net.
+urw_msg.txt	NET_DESTROYED		4315f4	+That <fullitem> is damaged and worn out beyond usable condition.
+urw_msg.txt	GOOF_NO_WATER		4316cb	!Huh? There's no water.
+urw_msg.txt	FISH_SPLASH_SEE		4328a6	{splash}You notice a %s splashing in the water.
+urw_msg.txt	FISH_SPLASH_HEAR		432884	{splash}You hear a splash from the [IN_DIR:<direction>].
+urw_msg.txt	EAT_COMPLETE		4357d6	:You finish eating <item_verbose_def>.
+urw_msg.txt	EAT_PARTIAL		4357cf	:You finish eating some of that <item_raw>.
+urw_msg.txt	EAT_FULL		434b34	{BURP}=Burp! Your stomach is full.
+urw_msg.txt	EAT_CANT		434f26	&You are full and satiated and can't eat more right now!
+urw_msg.txt	EAT_UNEDIBLE		435031	!It's not possible to consume plain <item_raw>!
+urw_msg.txt	EATMSG_TASTE	1	43531c	This tastes terrible
+urw_msg.txt	EATMSG_TASTE	2	43531c	That's bland
+urw_msg.txt	EATMSG_TASTE	3	43531c	It's plain good <item_raw>
+urw_msg.txt	EATMSG_TASTE	4	43531c	It's very tasty
+urw_msg.txt	EATMSG_TASTE	5	43531c	This tastes great
+urw_msg.txt	EATMSG_TASTE	*	43531c	This is <item_raw>
+urw_msg.txt	DO_EAT		421005,422172	<the_npc> eats <item>.
+urw_msg.txt	DRINK	SIP	435cb0,435cbe,435cc5,435ff6,436004,43600b	:You take a sip of <item_raw>.
+urw_msg.txt	DRINK	GULP	435cb0,435cbe,435cc5,435ff6,436004,43600b	:You gulp that <item_raw>.
+urw_msg.txt	DRINK	*	435cb0,435cbe,435cc5,435ff6,436004,43600b	:You drink some <item_raw>.
+urw_msg.txt	HIDING_START		49f93e	:You begin sneaking, trying to stay hidden and move as quietly as possible.
+urw_msg.txt	HIDING_STOP		49f88c,4abaad	:You quit hiding and sneaking.
+urw_msg.txt	HIDING_CANT		49f957	!You can't hide now as you are clearly seen at this location.
+urw_msg.txt	HARVEST_NOT_YET		40266a	!<item_defdesc> here isn't ripe for harvesting yet.
+urw_msg.txt	HARVEST_YOUNG_LEAVES		402628	!<item_defdesc> here isn't ripe yet, but there are young leaves already.
+urw_msg.txt	HARVEST_YOUNG_STALK		4025a1	!<item_defdesc> here isn't ripe yet, but can be harvested for fibre already.
+urw_msg.txt	HARVEST_NEED_WADE		4026d7	!You need to be wading to reach the lake bottom for harvesting <item_defdesc>!
+urw_msg.txt	HARVEST_NOTHING		4046c1,4046e9	!You find nothing to harvest there.
+urw_msg.txt	HARVEST_NOPICKING		402502,402c80	!<item_def> needs to be gathered by harvesting! 
+urw_msg.txt	HARVEST_NONEED		40272b	!<item> doesn't require harvesting, but is gathered by picking up.
+urw_msg.txt	HARVEST_SEEDINFO		402d5c	!To gather the seeds as well you need to harvest <item_def> by using your AGRICULTURE-skill.
+urw_msg.txt	HARVEST_SEEDS_COMING		40277d,402d01	!To gather the seeds, harvest <item_def> after its flowering period.
+urw_msg.txt	HARVEST_FLOWERED		402bcc,40488a	!<item_def> here is past its flowering period and will not yield flowers.
+urw_msg.txt	HARVEST_UNPROVIDED		402cc7,404c32	!This <item> no longer provides any yield nor carries any usable parts.
+urw_msg.txt	HARVEST_YOUNG_UNPROVIDED		404c58	!This early-harvested <item> doesn't provide any yield.
+urw_msg.txt	HARVEST_FOR_YIELD		402cc0	!This <item> doesn't carry usable parts to pick, try to harvest and thresh it.
+urw_msg.txt	HARVESTED_ALREADY		44cab2	!The <item> here has been picked already!
+urw_msg.txt	HARVEST_DONE		402e56	Ok. You harvested down <items_ind>.
+urw_msg.txt	HARVEST_TIME		403272	:It will be fully ripe after [TIMESPAN_DAY:<prepdays>].
+urw_msg.txt	HARVEST_FLOWERING_TIME		403223	:It will be flowering after [TIMESPAN_DAY:<prepdays>].
+urw_msg.txt	WITHER_TIME		4032e4	:It's withering and will die in [TIMESPAN_DAY:<prepdays>].
+urw_msg.txt	PLANT_NOT_YET		404fa7	_It's too early for planting <item>. Try again after [TIMESPAN_DAY:<prepdays>].
+urw_msg.txt	PLANT_TOO_LATE		404fe6	!It's too late to plant <item> this year.
+urw_msg.txt	PLANT_DONE		4051e2	=Ok. You planted a patch of <item> here. Time will tell how many will sprout.
+urw_msg.txt	HARVEST_PICKED		402ea4,402f61	:You got <items_verbose>.
+urw_msg.txt	POUR_INFO		4504f5	?Select an item stack or another container from where to pour.
+urw_msg.txt	POUR_CANT		450594	!That is something you can't pour into a container!
+urw_msg.txt	POUR_SOURCE_OK		4505f2	+Ok, <raw_item> will be poured in there.
+urw_msg.txt	POUR_OK		450b21	=You fill %s with %s.
+urw_msg.txt	FILL_CANT		44d491	!There's nothing to fill your <item> with.
+urw_msg.txt	FILL_WATER		44d54a	=You fill <the_item_container> with water.
+urw_msg.txt	FILL_INFO		44d1a2	?To fill that <item_container> you need water or an animal to milk.
+urw_msg.txt	MILK_REFUSE		44d263	!<npc_defdesc> makes it clear that you are not allowed to milk her.
+urw_msg.txt	MILK_CANT		44d22d	!Milk <npc_defdesc>? Nay, think again.
+urw_msg.txt	MILK_GOT		44d44d	+Alright. Thank you for the milk, <npc_desc>.
+urw_msg.txt	NO_MORE_MILK_TODAY		44d39f	!It seems <npc_defdesc> can't yield any more milk today.
+urw_msg.txt	MILK_DRY_PERIOD		44d363	!<npc_defdesc> is having a dry period. No milk until the next spring.
+urw_msg.txt	CONTAINER_EMPTIED		44f486	+You empty <the_item> to have it filled again.
+urw_msg.txt	DIY_CONTINUE		441b99,4438a6,444bc9,445671,501a4b,5190f2,5202ec	#You continue working on the %s %s.
+urw_msg.txt	RAWMAT_INVALID		4692c0	!<item> doesn't work as %s!
+urw_msg.txt	CRAFTQUALITY_LOWERED		4414d5	!You fail to maintain the quality of <item_def_verbose> during this step.
+urw_msg.txt	CRAFTING_DONE_GROUND		441562	=Ok, you made %s here.
+urw_msg.txt	CRAFTING_DONE		441592	=Ok, you obtained %s.
+urw_msg.txt	CRAFTING_TO_PREPARE		441552	=Ok, you set and leave %s here to prepare.
+urw_msg.txt	REQ_MORE		46a90f	_That's not enough. Select some more.
+urw_msg.txt	REQ_NEARBY		4689b1,469642	+%s nearby will be used.
+urw_msg.txt	REQ_INV		468a17,4695e5	+%s in your inventory will be used.
+urw_msg.txt	REQ_WATER_OK		46b038	There is plenty of water nearby.
+urw_msg.txt	BIY_CONTINUE		501e5b,5663c6	#You continue working on the %s.
+urw_msg.txt	CARCASS_NOT_FOUND		51db02,51dc11	!You should have the carcass nearby on the ground, one step away at the most.
+urw_msg.txt	CARCASS_ROTTEN		51c837,51d3ea	!This %s is not fresh enough to be utilized.
+urw_msg.txt	HIDEWORK_CURE_START		51df8c	#You finalize cleaning the skin and set it properly in place for curing.
+urw_msg.txt	HIDEWORK_CURE_DONE		51e096	+The skin is now left to dry completely, after which it will keep for future usage.
+urw_msg.txt	HIDEWORK_CLEAN_START		51e93e	#You start to scrape and rinse the skin clean from any remaining flesh and fat.
+urw_msg.txt	HIDEWORK_CLEAN_DONE		51e977	+You obtained %s which can be now processed further, or cured for preservation.
+urw_msg.txt	HIDEWORK_TANNING_START		51ef8a	#You start to rub the tanning material on the skin.
+urw_msg.txt	HIDEWORK_TANNING_DONE		51efae	#The skin is now left alone for the tanning material to get working.
+urw_msg.txt	HIDEWORK_RINSE_START		51efe8	#You scrape off the tanning mixture and rinse the skin clean.
+urw_msg.txt	HIDEWORK_RINSE_DONE		51f00d	#The skin is now left to hang until it's dry enough to continue tanning.
+urw_msg.txt	HIDEWORK_SOFTEN_START		51f03b	#You start softening the skin by pounding, stretching, squeezing and cursing - the final and the most laborious stage of tanning.
+urw_msg.txt	HIDEWORK_SOFTEN_DONE		51f3c4	+You finish the tanning process and obtained %s.
+urw_msg.txt	SKIN_MUTILATED		51d465	!Hide of this %s is mutilated beyond usage.
+urw_msg.txt	RETTING_TOO_COLD		520e12	!The water is too cold for retting! It is not possible now.
+urw_msg.txt	RETTING_SET		520d9a	+You leave the %s to soak in the water, after which they are properly retted.
+urw_msg.txt	DRYING_SET		521c77	+The %s are now set in loose bundles to dry out fully, after which you can proceed to extract the fibre.
+urw_msg.txt	TENDON_DRYING_SET		521c89	+The %s are now left to dry, after which you can proceed to separate the sinew fibre.
+urw_msg.txt	SEPARATE_SINEW		521601	#You proceed to start pounding the tendon to separate the sinew fibres.
+urw_msg.txt	EXTRACT_BY_HAND		5210fa	#You proceed to extract fibres from <the_item> simply by hand.
+urw_msg.txt	EXTRACT_TOO_FEW		52100e,5215d4	!That is too few! You need at least <items> to extract practical amount of fibre.
+urw_msg.txt	EXTRACT_BY_BREAKING		5211c8	#Now you need to break and clean away the stems to release and obtain the fibres.
+urw_msg.txt	SAUNA_THROW_WATER		458b56	+You throw some water on the sauna stove.
+urw_msg.txt	SAUNA_NO_STOVE		458c83	!You should be located near heated sauna stove in order to throw water on it for steam to rise.
+urw_msg.txt	SAUNA_NO_STEAM		458b73	!You get no steam out of the sauna stove as the stones are not hot enough.
+urw_msg.txt	SAUNA_MILD_STEAM		458bc7	:The stones aren't too hot but mild steam rises from the sauna stove.
+urw_msg.txt	SAUNA_STEAM		458b90	:The sauna oven hisses and hot steam rises and fills the room.
+urw_msg.txt	CAN_WADE		49ff92,4a01cf,4a2ada	:The water here is shallow enough to wade.
+urw_msg.txt	DEEP_WATER		4a0356,4a0527	!It's deep water there! You need to swim, or go by watercraft.
+urw_msg.txt	OUT_OF_THE_WATER		4a2a23,4a2a9f,51c22b	:You get out of the water.
+urw_msg.txt	COOKING_DONE		441582	+Ok, you finished preparing %s.
+urw_msg.txt	COOKING_TO_PREPARE		441572	=Ok, you leave %s to cook and prepare.
+urw_msg.txt	FOOD_READY		48bc09	:It smells like <the_item> is ready.
+urw_msg.txt	FOOD_BURNING		48be49	:It smells like <the_item> is burning soon.
+urw_msg.txt	GRIND_INFO		404090	?Select the grains to grind, or use roots and seeds for wild flour.
+urw_msg.txt	GRIND_CANT		404143	!It's not possible to grind <items_nonum> for flour.
+urw_msg.txt	HERBLORE_KNOWN		43b760	You do know that's <item_ind>.
+urw_msg.txt	HERBLORE_SUCCESS		43b88e	=You recognize that being <item_ind>.
+urw_msg.txt	HERBLORE_RECKON		43b8e0	=You reckon it must be <item_ind>.
+urw_msg.txt	HERBLORE_LEARN		43b930	=You have learned something new about <the_item>.
+urw_msg.txt	HERBLORE_FAILURE		43b836	You do not recognize what <the_item> might be.
+urw_msg.txt	REPAIR_CANT		443e3a,4456af,44578a	_It's impossible for you to repair <the_fullitem>.
+urw_msg.txt	WEAR_ALREADY		450f11,456e97	!You are already wearing that.
+urw_msg.txt	WEAR_DOUBLE		44c254	!You cannot wear double <item>.
+urw_msg.txt	WEAR_SIMILAR		44c2a2	!You cannot wear <item> over %s already being worn.
+urw_msg.txt	WEAR_OK	PC	4214bd,450fcb	+You are now wearing <item_ind>.
+urw_msg.txt	WEAR_OK	*	4214bd,450fcb	<npc_desc> wears <fullitem>.
+urw_msg.txt	PHYSREQ_CANT		4dccde	&With %s, you are in no condition to %s!
+urw_msg.txt	PHYSREQ_STANCE		4dc9e5	&To %s, first you need to get on your feet.
+urw_msg.txt	CANT_WIELD_INJURED	1	44dff1,44e024,45863f,458654,45873a,458782,532248,532254,56c897,56c8b0	&You can't wield anything with your badly injured right hand!
+urw_msg.txt	CANT_WIELD_INJURED	2	44dff1,44e024,45863f,458654,45873a,458782,532248,532254,56c897,56c8b0	&You can't wield anything with your badly injured left hand!
+urw_msg.txt	TAKEOFF_CANT		451449,456c96	!Nay, not that one! You are supposed to take off things you are wearing or items you are wielding.
+urw_msg.txt	TAKEOFF_OK		451358	+You take off your <fullitem>.
+urw_msg.txt	WARNING_MAP_ITEM_LIMIT		418fa4	#Whoa, items all over the place! Hoard wisely and spread your stuff over a larger area.
+urw_msg.txt	GOOF_NO_CREATURE		543f5d,545fa2,546aab,566fda	!Huh? There's no creature there.
+urw_msg.txt	TASK_PROMPT_CREATURE		489c5d	:Meanwhile, <npc_ind> enters your view...
+urw_msg.txt	TASK_PROMPT_AGG_CREATURE		489beb,489c51	!Meanwhile, an aggressive <npc_desc> enters your view...
+urw_msg.txt	TASK_PROMPT_AGG_APPROACH		489bf8	!Meanwhile, an aggressive <npc_desc> approaches...
+urw_msg.txt	TASK_PROMPT_AGGRESSION		489b6c	!Meanwhile, <npc_desc> turns hostile on you...
+urw_msg.txt	RESPONSE_CONFUSED	ANIMAL	424704	<npc_desc> tilts its head in confusion.
+urw_msg.txt	RESPONSE_CONFUSED	*	424704	<npc_desc> gives a questioning expression.
+urw_msg.txt	RESPONSE_HAPPY	ANIMAL	4246f2	<npc_desc> gives you a happy look.
+urw_msg.txt	RESPONSE_HAPPY	*	4246f2	<npc_desc> smiles happily.
+urw_msg.txt	FIRE_MADE		520085	{FIRE}You managed to make a fire.
+urw_msg.txt	FIRE_FAILED		52013e	You did not succeed in making a fire.
+urw_msg.txt	FIRE_NEEDS_FIREWOOD		520145	!More firewood is required there.
+urw_msg.txt	FIRE_NEEDS_KINDLING		520153	!Some smaller kindling such as branches is required there.
+urw_msg.txt	FIRE_NEEDS_MORE_KINDLING		52014c	!More kindling such as branches is required there.
+urw_msg.txt	SHINGLE_RENEW	PC	43f276	_You set a new shingle burning.
+urw_msg.txt	SHINGLE_RENEW	*	43f276	<npc_desc> sets a shingle burning.
+urw_msg.txt	SACRIFICE_ITEM		4e8e58	+You gently set <the_item> on the ground as a sacrifice.
+urw_sounds.txt	SOUND_PAIN	*	52da4c	{<npc_aggsound>}!<npc_defdesc> [SND_PRES:<npc_aggsound>] in pain.
+urw_sounds.txt	SOUND_PAIN	HEAR	52da4c	{<npc_aggsound>}You hear a [SND_NOUN:<npc_aggsound>] of pain from the [IN_DIR:<npc_direction>].
+urw_sounds.txt	SOUND_THREATEN	*	4ad005,4ad094,532f0b	{<npc_aggsound>}<npc_defdesc> [SND_PRES:<npc_aggsound>] at <defender_desc>.
+urw_sounds.txt	SOUND_THREATEN	HEAR	4ad005,4ad094,532f0b	{<npc_aggsound>}You hear a [SND_NOUN:<npc_aggsound>] from the [IN_DIR:<npc_direction>].
+urw_sounds.txt	SOUND_NORMAL	*	42277d,429144,4abe27,543284,546ea6	{<npc_sound>}<npc_defdesc> [SND_PRES:<npc_sound>].
+urw_sounds.txt	SOUND_NORMAL	HEAR	42277d,429144,4abe27,543284,546ea6	{<npc_sound>}You hear a [SND_NOUN:<npc_sound>] from the [IN_DIR:<npc_direction>].
+urw_sounds.txt	BIRDSOUND_NORMAL	*	4291a6	{<npc_sound>}<npc_defdesc> [SND_PRES:<npc_sound>].
+urw_sounds.txt	BIRDSOUND_NORMAL	HEAR	4291a6	{<npc_sound>}You hear <npc_ind> [SND_CONT:<npc_sound>] in the [IN_DIR:<npc_direction>].
+urw_sounds.txt	SOUND_HUNGRY	*	42409e	{<npc_sound>}<npc_defdesc> [SND_PRES:<npc_sound>] in hunger.
+urw_sounds.txt	SOUND_HUNGRY	HEAR	42409e	{<npc_sound>}You hear a creature [SND_CONT:<npc_sound>] in hunger in the [IN_DIR:<npc_direction>].
+urw_sounds.txt	SOUND_ALARM	*	4ac31f,52a005	{<npc_sound>}<npc_defdesc> [SND_PRES:<npc_sound>] in alarm.
+urw_sounds.txt	SOUND_ALARM	HEAR	4ac31f,52a005	{<npc_sound>}You hear a creature [SND_CONT:<npc_sound>] in alarm in the [IN_DIR:<npc_direction>].
+urw_sounds.txt	SOUND_DISAGREEMENT	*	42461c,5337b6,543df8,56706c,5670b6	{<npc_sound>}!<npc_defdesc> [SND_PRES:<npc_sound>] in disagreement.
+urw_sounds.txt	SOUND_DISAGREEMENT	HEAR	42461c,5337b6,543df8,56706c,5670b6	{<npc_sound>}You hear a creature [SND_CONT:<npc_sound>] in disagreement in the [IN_DIR:<npc_direction>].
+urw_sounds.txt	SOUND_AGREEMENT	*	543e5b	{<npc_sound>}<npc_defdesc> [SND_PRES:<npc_sound>] in agreement.
+urw_sounds.txt	SOUND_AGREEMENT	HEAR	543e5b	{<npc_sound>}You hear a creature [SND_CONT:<npc_sound>] in agreement in the [IN_DIR:<npc_direction>].
+urw_sounds.txt	SOUND_WOUNDED_DISAGREEMENT	*	533751	{<npc_sound>}!<npc_defdesc> only [SND_PRES:<npc_sound>] miserably and refuses to obey.
+urw_sounds.txt	SOUND_WOUNDED_DISAGREEMENT	HEAR	533751	{<npc_sound>}You hear a creature [SND_CONT:<npc_sound>] miserably in the [IN_DIR:<npc_direction>].
+urw_sounds.txt	SOUND_IN_DISTANCE	*	46d81b	{<npc_sound>}You hear <npc_desc> [SND_CONT:<npc_sound>] nearby in the [IN_DIR:<direction>].
+urw_sounds.txt	SOUND_IN_DISTANCE	HEAR	46d81b	{<npc_sound>}You hear <npc_desc> [SND_CONT:<npc_sound>] nearby in the [IN_DIR:<direction>].

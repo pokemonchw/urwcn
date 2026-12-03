@@ -1,0 +1,116 @@
+# 406D5B/4D6C95/56C1CE and 4DCCB9: original display inputs and 4D4600 resource values.
+message.history.form	You fall {0} meters and get your {1} knocked on the way down!	你跌落了{0}米，落下时撞伤了{1}！
+message.history.form	{0} needed, but only your {1} is in usable condition.	需要{0}，但你只有{1}还能正常使用。
+message.history.bodypart	skull	头颅
+message.history.bodypart	eye	眼睛
+message.history.bodypart	face	面部
+message.history.bodypart	neck	颈部
+message.history.bodypart	shoulder	肩部
+message.history.bodypart	upper arm	上臂
+message.history.bodypart	elbow	肘部
+message.history.bodypart	forearm	前臂
+message.history.bodypart	foreleg	前腿
+message.history.bodypart	hand	手
+message.history.bodypart	paw	爪掌
+message.history.bodypart	thorax	胸部
+message.history.bodypart	abdomen	腹部
+message.history.bodypart	hip	髋部
+message.history.bodypart	groin	腹股沟
+message.history.bodypart	thigh	大腿
+message.history.bodypart	knee	膝部
+message.history.bodypart	calf	小腿
+message.history.bodypart	shank	胫部
+message.history.bodypart	foot	脚
+message.history.bodypart	hindleg	后腿
+message.history.bodypart	hoof	蹄子
+message.history.bodypart	tail	尾巴
+message.history.bodypart	wing	翅膀
+message.history.bodypart	right arm	右臂
+message.history.bodypart	left arm	左臂
+message.history.bodypart	other arm	另一条手臂
+message.history.bodypart	right hand	右手
+message.history.bodypart	left hand	左手
+message.history.bodypart	other hand	另一只手
+bodypart	right arm	右臂
+bodypart	left arm	左臂
+bodypart	other arm	另一条手臂
+bodypart	right hand	右手
+bodypart	left hand	左手
+bodypart	other hand	另一只手
+message.history.requirement	better condition	更好的身体状况
+message.history.requirement	both arms	双臂
+message.history.requirement	one usable arm	一条可用的手臂
+message.history.requirement	both hands	双手
+message.history.requirement	one usable hand	一只可用的手
+message.history	Your skull gets hurt!	你的头颅受伤了！
+message.history	The fire burns your skull!	火烧伤了你的头颅！
+message.history	Your eye gets hurt!	你的眼睛受伤了！
+message.history	The fire burns your eye!	火烧伤了你的眼睛！
+message.history	Your face gets hurt!	你的面部受伤了！
+message.history	The fire burns your face!	火烧伤了你的面部！
+message.history	Your neck gets hurt!	你的颈部受伤了！
+message.history	The fire burns your neck!	火烧伤了你的颈部！
+message.history	Your shoulder gets hurt!	你的肩部受伤了！
+message.history	The fire burns your shoulder!	火烧伤了你的肩部！
+message.history	Your upper arm gets hurt!	你的上臂受伤了！
+message.history	The fire burns your upper arm!	火烧伤了你的上臂！
+message.history	Your elbow gets hurt!	你的肘部受伤了！
+message.history	The fire burns your elbow!	火烧伤了你的肘部！
+message.history	Your forearm gets hurt!	你的前臂受伤了！
+message.history	The fire burns your forearm!	火烧伤了你的前臂！
+message.history	Your foreleg gets hurt!	你的前腿受伤了！
+message.history	The fire burns your foreleg!	火烧伤了你的前腿！
+message.history	Your hand gets hurt!	你的手受伤了！
+message.history	The fire burns your hand!	火烧伤了你的手！
+message.history	Your paw gets hurt!	你的爪掌受伤了！
+message.history	The fire burns your paw!	火烧伤了你的爪掌！
+message.history	Your thorax gets hurt!	你的胸部受伤了！
+message.history	The fire burns your thorax!	火烧伤了你的胸部！
+message.history	Your abdomen gets hurt!	你的腹部受伤了！
+message.history	The fire burns your abdomen!	火烧伤了你的腹部！
+message.history	Your hip gets hurt!	你的髋部受伤了！
+message.history	The fire burns your hip!	火烧伤了你的髋部！
+message.history	Your groin gets hurt!	你的腹股沟受伤了！
+message.history	The fire burns your groin!	火烧伤了你的腹股沟！
+message.history	Your thigh gets hurt!	你的大腿受伤了！
+message.history	The fire burns your thigh!	火烧伤了你的大腿！
+message.history	Your knee gets hurt!	你的膝部受伤了！
+message.history	The fire burns your knee!	火烧伤了你的膝部！
+message.history	Your calf gets hurt!	你的小腿受伤了！
+message.history	The fire burns your calf!	火烧伤了你的小腿！
+message.history	Your shank gets hurt!	你的胫部受伤了！
+message.history	The fire burns your shank!	火烧伤了你的胫部！
+message.history	Your foot gets hurt!	你的脚受伤了！
+message.history	The fire burns your foot!	火烧伤了你的脚！
+message.history	Your hindleg gets hurt!	你的后腿受伤了！
+message.history	The fire burns your hindleg!	火烧伤了你的后腿！
+message.history	Your hoof gets hurt!	你的蹄子受伤了！
+message.history	The fire burns your hoof!	火烧伤了你的蹄子！
+message.history	Your tail gets hurt!	你的尾巴受伤了！
+message.history	The fire burns your tail!	火烧伤了你的尾巴！
+message.history	Your wing gets hurt!	你的翅膀受伤了！
+message.history	The fire burns your wing!	火烧伤了你的翅膀！
+# Native 4BFF55 and 50801C formatted counters after F6510 case handling.
+message.history.form	{0} objects kept.	保留了{0}件物品。
+message.history.form	...and {0} more.	……另外还有{0}个。
+message.history.form	...And {0} more.	……另外还有{0}个。
+# 520F58..520F7C chooses 200 or 1000 and passes the same number twice.
+message.history	Here you can process only 200 plants on one go! Selecting 200 pieces.	这里一次只能处理200株植物！已选取200株。
+message.history	Here you can process only 1000 plants on one go! Selecting 1000 pieces.	这里一次只能处理1000株植物！已选取1000株。
+message.history.form	{0} needed.	需要{0}。
+# 55FD00 selects these statuses; 4D55E8 appends . up to hunger 200, ! above 200.
+message.history	You are a bit hungry.	你有点饿。
+message.history	You are getting hungry.	你开始饿了。
+message.history	You are hungry.	你饿了。
+message.history	You are very hungry!	你很饿！
+message.history	You are hungry as a bear!	你饥肠辘辘！
+message.history	You are famished!	你饿得发慌！
+message.history	You are desperately hungry!	你饥饿难耐！
+message.history	You are starving!	你快饿死了！
+# 55FE60 supplies the native punctuation as part of each thirst status.
+message.history	You are a bit thirsty.	你有点渴。
+message.history	You are thirsty.	你口渴了。
+message.history	You are very thirsty.	你很渴。
+message.history	You are craving for water!	你急切地想喝水！
+message.history	You are in serious need of water!	你严重缺水！
+message.history	You are dying of thirst!	你快渴死了！

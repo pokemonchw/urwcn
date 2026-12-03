@@ -1,0 +1,852 @@
+# Native material field names used by 4652A0.
+material	AXE	斧
+material	Aquatic bird	水鸟
+material	Arctic fox	北极狐
+material	Arctic fox cub	北极狐幼崽
+material	BOW	弓
+material	Badger	獾
+material	Badger cub	獾幼崽
+material	Barley	大麦
+material	Bear	熊
+material	Bear cub	熊幼崽
+material	Bear pipe	熊管草
+material	Bearpaw mushroom	熊掌菇
+material	Beautiful maid	美丽的少女
+material	Beaver	河狸
+material	Beaver cub	河狸幼崽
+material	Black currant	黑加仑
+material	Black currant bush	黑加仑灌木
+material	Black ear mushroom	黑耳菇
+material	Black grouse	黑琴鸡
+material	Black grouse cub	黑琴鸡幼崽
+material	Blueberry	蓝莓
+material	Blueberry shrub	蓝莓灌木
+material	Boar	公猪
+material	Bog flower	沼泽花
+material	Bogbean	睡菜
+material	Broad bean	蚕豆植株
+material	Browncoat mushroom	褐衣菇
+material	Bull	公牛
+material	Bull cub	公牛幼崽
+material	Bull elk	雄性驼鹿
+material	Burdock	牛蒡
+material	CLUB	棍棒
+material	CROSSBOW	弩
+material	Calf	幼崽
+material	Capercaillie	松鸡
+material	Capercaillie cub	松鸡幼崽
+material	Clayweed	黏土草
+material	Cloudberry	云莓
+material	Cloudberry bramble	云莓丛
+material	Cow	母牛
+material	Cow cub	母牛幼崽
+material	Cranberry	蔓越莓
+material	Cranberry shrub	蔓越莓灌木
+material	Crowberry	岩高兰果
+material	Crowberry shrub	岩高兰灌木
+material	Cub	幼崽
+material	Dog	狗
+material	Dog pipe	犬管草
+material	Dog puppy	狗幼犬
+material	Driikiläis Housewife	德里基主妇
+material	Driikiläis Maiden	德里基少女
+material	Driikiläis Woman	德里基女子
+material	Driikiläis adventurer	德里基冒险者
+material	Driikiläis blacksmith	德里基铁匠
+material	Driikiläis boy	德里基男孩
+material	Driikiläis craftsman	德里基工匠
+material	Driikiläis girl	德里基女孩
+material	Driikiläis hunter	德里基猎人
+material	Driikiläis peasant	德里基农民
+material	Driikiläis robber	德里基强盗
+material	Driikiläis sage	德里基智者
+material	Driikiläis shaman	德里基萨满
+material	Driikiläis tribesman	德里基部落男子
+material	Driikiläis woodsman	德里基林人
+material	Eagle owl	雕鸮
+material	Eagle owl cub	雕鸮幼崽
+material	Elder tribesman	部落长者
+material	Elk	驼鹿
+material	Elk calf	驼鹿幼崽
+material	Ermine	白鼬
+material	Ermine cub	白鼬幼崽
+material	Female bear	雌性熊
+material	Female dog	母狗
+material	Flax	亚麻
+material	Foreign Housewife	异乡主妇
+material	Foreign Maiden	异乡少女
+material	Foreign Woman	异乡女子
+material	Foreign adventurer	异乡冒险者
+material	Foreign blacksmith	异乡铁匠
+material	Foreign boy	异乡男孩
+material	Foreign craftsman	异乡工匠
+material	Foreign girl	异乡女孩
+material	Foreign hunter	异乡猎人
+material	Foreign peasant	异乡农民
+material	Foreign robber	异乡强盗
+material	Foreign sage	异乡智者
+material	Foreign shaman	异乡萨满
+material	Foreign trader	外来商人
+material	Foreign tribesman	异乡部落男子
+material	Foreign woodsman	异乡林人
+material	Forest reindeer	森林驯鹿
+material	Forest reindeer calf	森林驯鹿幼崽
+material	Forest reindeer doe	森林驯鹿（雌性）
+material	Forest reindeer stag	森林驯鹿（雄性）
+material	Forester Housewife	林地居民主妇
+material	Forester Maiden	林地居民少女
+material	Forester Woman	林地居民女子
+material	Forester adventurer	林地居民冒险者
+material	Forester blacksmith	林地居民铁匠
+material	Forester boy	林地居民男孩
+material	Forester craftsman	林地居民工匠
+material	Forester girl	林地居民女孩
+material	Forester hunter	林地居民猎人
+material	Forester peasant	林地居民农民
+material	Forester robber	林地居民强盗
+material	Forester sage	林地居民智者
+material	Forester shaman	林地居民萨满
+material	Forester tribesman	林地居民部落男子
+material	Forester woodsman	林地居民林人
+material	Fox	狐狸
+material	Fox cub	狐狸幼崽
+material	Glutton	狼獾
+material	Glutton cub	狼獾幼崽
+material	Golden rod	一枝黄花
+material	Goldeneye	鹊鸭
+material	Goldeneye cub	鹊鸭幼崽
+material	Goshawk	苍鹰
+material	Goshawk cub	苍鹰幼崽
+material	Grey seal	灰海豹
+material	Grey seal cub	灰海豹幼崽
+material	Hairy mushroom	毛菇
+material	Hare	野兔
+material	Hare cub	野兔幼崽
+material	Hazel grouse	花尾榛鸡
+material	Hazel grouse cub	花尾榛鸡幼崽
+material	Heather	石南
+material	Horse	马
+material	Horse cub	马幼崽
+material	Human	人
+material	Islander Housewife	岛民主妇
+material	Islander Maiden	岛民少女
+material	Islander Woman	岛民女子
+material	Islander adventurer	岛民冒险者
+material	Islander blacksmith	岛民铁匠
+material	Islander boy	岛民男孩
+material	Islander craftsman	岛民工匠
+material	Islander girl	岛民女孩
+material	Islander hunter	岛民猎人
+material	Islander peasant	岛民农民
+material	Islander robber	岛民强盗
+material	Islander sage	岛民智者
+material	Islander shaman	岛民萨满
+material	Islander tribesman	岛民部落男子
+material	Islander woodsman	岛民林人
+material	KNIFE	刀
+material	Kaumolais Housewife	考莫主妇
+material	Kaumolais Maiden	考莫少女
+material	Kaumolais Woman	考莫女子
+material	Kaumolais adventurer	考莫冒险者
+material	Kaumolais blacksmith	考莫铁匠
+material	Kaumolais boy	考莫男孩
+material	Kaumolais craftsman	考莫工匠
+material	Kaumolais girl	考莫女孩
+material	Kaumolais hunter	考莫猎人
+material	Kaumolais peasant	考莫农民
+material	Kaumolais robber	考莫强盗
+material	Kaumolais sage	考莫智者
+material	Kaumolais shaman	考莫萨满
+material	Kaumolais tribesman	考莫部落男子
+material	Kaumolais woodsman	考莫林人
+material	Kiesseläis Housewife	基耶塞主妇
+material	Kiesseläis Maiden	基耶塞少女
+material	Kiesseläis Woman	基耶塞女子
+material	Kiesseläis adventurer	基耶塞冒险者
+material	Kiesseläis blacksmith	基耶塞铁匠
+material	Kiesseläis boy	基耶塞男孩
+material	Kiesseläis craftsman	基耶塞工匠
+material	Kiesseläis girl	基耶塞女孩
+material	Kiesseläis hunter	基耶塞猎人
+material	Kiesseläis peasant	基耶塞农民
+material	Kiesseläis robber	基耶塞强盗
+material	Kiesseläis sage	基耶塞智者
+material	Kiesseläis shaman	基耶塞萨满
+material	Kiesseläis tribesman	基耶塞部落男子
+material	Kiesseläis woodsman	基耶塞林人
+material	Koivulais Housewife	科伊武主妇
+material	Koivulais Maiden	科伊武少女
+material	Koivulais Woman	科伊武女子
+material	Koivulais adventurer	科伊武冒险者
+material	Koivulais blacksmith	科伊武铁匠
+material	Koivulais boy	科伊武男孩
+material	Koivulais craftsman	科伊武工匠
+material	Koivulais girl	科伊武女孩
+material	Koivulais hunter	科伊武猎人
+material	Koivulais peasant	科伊武农民
+material	Koivulais robber	科伊武强盗
+material	Koivulais sage	科伊武智者
+material	Koivulais shaman	科伊武萨满
+material	Koivulais tribesman	科伊武部落男子
+material	Koivulais woodsman	科伊武林人
+material	Kuikka	潜鸟
+material	Kuikka cub	潜鸟幼崽
+material	Kuikka-tribe Housewife	潜鸟部落主妇
+material	Kuikka-tribe Maiden	潜鸟部落少女
+material	Kuikka-tribe Woman	潜鸟部落女子
+material	Kuikka-tribe adventurer	潜鸟部落冒险者
+material	Kuikka-tribe blacksmith	潜鸟部落铁匠
+material	Kuikka-tribe boy	潜鸟部落男孩
+material	Kuikka-tribe craftsman	潜鸟部落工匠
+material	Kuikka-tribe girl	潜鸟部落女孩
+material	Kuikka-tribe hunter	潜鸟部落猎人
+material	Kuikka-tribe peasant	潜鸟部落农民
+material	Kuikka-tribe robber	潜鸟部落强盗
+material	Kuikka-tribe sage	潜鸟部落智者
+material	Kuikka-tribe shaman	潜鸟部落萨满
+material	Kuikka-tribe tribesman	潜鸟部落部落男子
+material	Kuikka-tribe woodsman	潜鸟部落林人
+material	Lake reed	湖苇
+material	Lamb	羊羔
+material	Lingonberry	越橘
+material	Lingonberry shrub	越橘灌木
+material	Long grey bearded old man	留着灰色长胡子的老人
+material	Long-bearded old man	留着长胡子的老人
+material	Lynx	猞猁
+material	Lynx cub	猞猁幼崽
+material	Mallard	绿头鸭
+material	Mallard cub	绿头鸭幼崽
+material	Man	男子
+material	Man with long black hair	留着黑色长发的男子
+material	Marsh calla	水芋
+material	Meadsweet	蜜香草
+material	Milkweed	乳草
+material	Mother pipe	母管草
+material	NET	渔网
+material	Njerpez Housewife	涅尔佩兹主妇
+material	Njerpez Maiden	涅尔佩兹少女
+material	Njerpez Woman	涅尔佩兹女子
+material	Njerpez adventurer	涅尔佩兹冒险者
+material	Njerpez blacksmith	涅尔佩兹铁匠
+material	Njerpez boy	涅尔佩兹男孩
+material	Njerpez craftsman	涅尔佩兹工匠
+material	Njerpez girl	涅尔佩兹女孩
+material	Njerpez hunter	涅尔佩兹猎人
+material	Njerpez peasant	涅尔佩兹农民
+material	Njerpez robber	涅尔佩兹强盗
+material	Njerpez sage	涅尔佩兹智者
+material	Njerpez shaman	涅尔佩兹萨满
+material	Njerpez tribesman	涅尔佩兹部落男子
+material	Njerpez warrior	涅尔佩兹战士
+material	Njerpez woodsman	涅尔佩兹林人
+material	Noaidi's mushroom	诺艾迪菇
+material	Northern bilberry	北方越橘
+material	Northern bilberry shrub	北地蓝莓灌木
+material	Old driikiläis man	德里基老人
+material	Old foreign man	异乡老人
+material	Old forester man	林地居民老人
+material	Old islander man	岛民老人
+material	Old kaumolais man	考莫老人
+material	Old kiesseläis man	基耶塞老人
+material	Old koivulais man	科伊武老人
+material	Old kuikka-tribe man	潜鸟部落老人
+material	Old man with long grey be	留着灰色长胡子的老人
+material	Old man with long grey beard	留着灰色长胡子的老人
+material	Old njerpez man	涅尔佩兹老人
+material	Old owl-tribe man	猫头鹰部落老人
+material	Old reemiläis man	雷埃米老人
+material	Old sartolais man	萨尔托老人
+material	Old seal-tribe man	海豹部落老人
+material	Old vagabond man	流浪者老人
+material	Old wandering man	流浪的老人
+material	Owl-tribe Housewife	猫头鹰部落主妇
+material	Owl-tribe Maiden	猫头鹰部落少女
+material	Owl-tribe Woman	猫头鹰部落女子
+material	Owl-tribe adventurer	猫头鹰部落冒险者
+material	Owl-tribe blacksmith	猫头鹰部落铁匠
+material	Owl-tribe boy	猫头鹰部落男孩
+material	Owl-tribe craftsman	猫头鹰部落工匠
+material	Owl-tribe girl	猫头鹰部落女孩
+material	Owl-tribe hunter	猫头鹰部落猎人
+material	Owl-tribe peasant	猫头鹰部落农民
+material	Owl-tribe robber	猫头鹰部落强盗
+material	Owl-tribe sage	猫头鹰部落智者
+material	Owl-tribe shaman	猫头鹰部落萨满
+material	Owl-tribe tribesman	猫头鹰部落部落男子
+material	Owl-tribe woodsman	猫头鹰部落林人
+material	Pea	豌豆植株
+material	Pig	猪
+material	Piglet	小猪
+material	Pine-marten	松貂
+material	Pine-marten cub	松貂幼崽
+material	Polecat	艾鼬
+material	Polecat cub	艾鼬幼崽
+material	Puppy	小狗
+material	Ram	公羊
+material	Raspberry	覆盆子
+material	Raspberry bush	覆盆子灌木
+material	Raven	渡鸦
+material	Raven cub	渡鸦幼崽
+material	Redlegger mushroom	红脚菇
+material	Reemiläis Housewife	雷埃米主妇
+material	Reemiläis Maiden	雷埃米少女
+material	Reemiläis Woman	雷埃米女子
+material	Reemiläis adventurer	雷埃米冒险者
+material	Reemiläis blacksmith	雷埃米铁匠
+material	Reemiläis boy	雷埃米男孩
+material	Reemiläis craftsman	雷埃米工匠
+material	Reemiläis girl	雷埃米女孩
+material	Reemiläis hunter	雷埃米猎人
+material	Reemiläis peasant	雷埃米农民
+material	Reemiläis robber	雷埃米强盗
+material	Reemiläis sage	雷埃米智者
+material	Reemiläis shaman	雷埃米萨满
+material	Reemiläis tribesman	雷埃米部落男子
+material	Reemiläis woodsman	雷埃米林人
+material	Reindeer	驯鹿
+material	Reindeer calf	驯鹿幼崽
+material	Reindeer doe	驯鹿（雌性）
+material	Reindeer stag	驯鹿（雄性）
+material	Ringed mushroom	环纹菇
+material	Ringed seal	环斑海豹
+material	Ringed seal cub	环斑海豹幼崽
+material	Riverpig	河猪草
+material	Roseroot	红景天
+material	Rye	黑麦
+material	SHIELD	盾
+material	SPEAR	长矛
+material	SWORD	剑
+material	Sand mushroom	沙菇
+material	Sartolais Housewife	萨尔托主妇
+material	Sartolais Maiden	萨尔托少女
+material	Sartolais Woman	萨尔托女子
+material	Sartolais adventurer	萨尔托冒险者
+material	Sartolais blacksmith	萨尔托铁匠
+material	Sartolais boy	萨尔托男孩
+material	Sartolais craftsman	萨尔托工匠
+material	Sartolais girl	萨尔托女孩
+material	Sartolais hunter	萨尔托猎人
+material	Sartolais peasant	萨尔托农民
+material	Sartolais robber	萨尔托强盗
+material	Sartolais sage	萨尔托智者
+material	Sartolais shaman	萨尔托萨满
+material	Sartolais tribesman	萨尔托部落男子
+material	Sartolais woodsman	萨尔托林人
+material	Seal-tribe Housewife	海豹部落主妇
+material	Seal-tribe Maiden	海豹部落少女
+material	Seal-tribe Woman	海豹部落女子
+material	Seal-tribe adventurer	海豹部落冒险者
+material	Seal-tribe blacksmith	海豹部落铁匠
+material	Seal-tribe boy	海豹部落男孩
+material	Seal-tribe craftsman	海豹部落工匠
+material	Seal-tribe girl	海豹部落女孩
+material	Seal-tribe hunter	海豹部落猎人
+material	Seal-tribe peasant	海豹部落农民
+material	Seal-tribe robber	海豹部落强盗
+material	Seal-tribe sage	海豹部落智者
+material	Seal-tribe shaman	海豹部落萨满
+material	Seal-tribe tribesman	海豹部落部落男子
+material	Seal-tribe woodsman	海豹部落林人
+material	Sheep	绵羊
+material	Snake	蛇
+material	Snake cub	蛇幼崽
+material	Soft mushroom	软菇
+material	Sorrel	酸模
+material	Sow	母猪
+material	Squirrel	松鼠
+material	Squirrel cub	松鼠幼崽
+material	Stonecrop	景天
+material	Strawberry	草莓
+material	Strawberry shrub	草莓丛
+material	Swan	天鹅
+material	Swan cub	天鹅幼崽
+material	Tellervo's gift mushroom	泰勒沃赠礼菇
+material	Tufted duck	凤头潜鸭
+material	Tufted duck cub	凤头潜鸭幼崽
+material	Turnip	芜菁
+material	Ukko's mushroom	乌科菇
+material	Vagabond Housewife	流浪者主妇
+material	Vagabond Maiden	流浪者少女
+material	Vagabond Woman	流浪者女子
+material	Vagabond adventurer	流浪者冒险者
+material	Vagabond blacksmith	流浪者铁匠
+material	Vagabond boy	流浪者男孩
+material	Vagabond craftsman	流浪者工匠
+material	Vagabond girl	流浪者女孩
+material	Vagabond hunter	流浪者猎人
+material	Vagabond peasant	流浪者农民
+material	Vagabond robber	流浪者强盗
+material	Vagabond sage	流浪者智者
+material	Vagabond shaman	流浪者萨满
+material	Vagabond tribesman	流浪者部落男子
+material	Vagabond woodsman	流浪者林人
+material	Wandering Housewife	流浪的主妇
+material	Wandering Maiden	流浪的少女
+material	Wandering Woman	流浪的女子
+material	Wandering adventurer	流浪的冒险者
+material	Wandering blacksmith	流浪的铁匠
+material	Wandering boy	流浪的男孩
+material	Wandering craftsman	流浪的工匠
+material	Wandering girl	流浪的女孩
+material	Wandering hunter	流浪的猎人
+material	Wandering peasant	流浪的农民
+material	Wandering robber	流浪的强盗
+material	Wandering sage	流浪的智者
+material	Wandering shaman	流浪的萨满
+material	Wandering tribesman	流浪的部落男子
+material	Wandering woodsman	流浪的林人
+material	Water lily	睡莲
+material	Weasel	伶鼬
+material	Weasel cub	伶鼬幼崽
+material	Wild boar	野公猪
+material	Wild sow	野母猪
+material	Willow grouse	柳雷鸟
+material	Willow grouse cub	柳雷鸟幼崽
+material	Wolf	狼
+material	Wolf cub	狼幼崽
+material	Wolf pipe	狼管草
+material	Woman	女子
+material	Yarrow	蓍草
+material	Yellow fingers mushroom	黄指菇
+material	Yellowcoat mushroom	黄衣菇
+material	aquatic bird	水鸟
+material	arctic fox	北极狐
+material	arctic fox cub	北极狐幼崽
+material	badger	獾
+material	badger cub	獾幼崽
+material	barley	大麦
+material	bear	熊
+material	bear cub	熊幼崽
+material	bear pipe	熊管草
+material	bearpaw mushroom	熊掌菇
+material	beautiful maid	美丽的少女
+material	beaver	河狸
+material	beaver cub	河狸幼崽
+material	black currant	黑加仑
+material	black ear mushroom	黑耳菇
+material	black grouse	黑琴鸡
+material	black grouse cub	黑琴鸡幼崽
+material	blueberry	蓝莓
+material	boar	公猪
+material	bog flower	沼泽花
+material	bogbean	睡菜
+material	broad bean	蚕豆植株
+material	browncoat mushroom	褐衣菇
+material	bull	公牛
+material	bull cub	公牛幼崽
+material	bull elk	雄性驼鹿
+material	burdock	牛蒡
+material	calf	幼崽
+material	capercaillie	松鸡
+material	capercaillie cub	松鸡幼崽
+material	clayweed	黏土草
+material	cloudberry	云莓
+material	cow	母牛
+material	cow cub	母牛幼崽
+material	cranberry	蔓越莓
+material	creature	生物
+material	crowberry	岩高兰果
+material	cub	幼崽
+material	doe	雌鹿
+material	dog	狗
+material	dog pipe	犬管草
+material	dog puppy	狗幼犬
+material	driikiläis Housewife	德里基主妇
+material	driikiläis Maiden	德里基少女
+material	driikiläis Woman	德里基女子
+material	driikiläis adventurer	德里基冒险者
+material	driikiläis blacksmith	德里基铁匠
+material	driikiläis boy	德里基男孩
+material	driikiläis craftsman	德里基工匠
+material	driikiläis girl	德里基女孩
+material	driikiläis housewife	德里基主妇
+material	driikiläis hunter	德里基猎人
+material	driikiläis maiden	德里基少女
+material	driikiläis peasant	德里基农民
+material	driikiläis robber	德里基强盗
+material	driikiläis sage	德里基智者
+material	driikiläis shaman	德里基萨满
+material	driikiläis tribesman	德里基部落男子
+material	driikiläis woman	德里基女子
+material	driikiläis woodsman	德里基林人
+material	eagle owl	雕鸮
+material	eagle owl cub	雕鸮幼崽
+material	elder tribesman	部落长者
+material	elk	驼鹿
+material	elk calf	驼鹿幼崽
+material	ermine	白鼬
+material	ermine cub	白鼬幼崽
+material	female bear	雌性熊
+material	female dog	母狗
+material	flax	亚麻
+material	foreign Housewife	异乡主妇
+material	foreign Maiden	异乡少女
+material	foreign Woman	异乡女子
+material	foreign adventurer	异乡冒险者
+material	foreign blacksmith	异乡铁匠
+material	foreign boy	异乡男孩
+material	foreign craftsman	异乡工匠
+material	foreign girl	异乡女孩
+material	foreign housewife	异乡主妇
+material	foreign hunter	异乡猎人
+material	foreign maiden	异乡少女
+material	foreign peasant	异乡农民
+material	foreign robber	异乡强盗
+material	foreign sage	异乡智者
+material	foreign shaman	异乡萨满
+material	foreign trader	外来商人
+material	foreign tribesman	异乡部落男子
+material	foreign woman	异乡女子
+material	foreign woodsman	异乡林人
+material	forest reindeer	森林驯鹿
+material	forest reindeer calf	森林驯鹿幼崽
+material	forest reindeer doe	森林驯鹿（雌性）
+material	forest reindeer stag	森林驯鹿（雄性）
+material	forester Housewife	林地居民主妇
+material	forester Maiden	林地居民少女
+material	forester Woman	林地居民女子
+material	forester adventurer	林地居民冒险者
+material	forester blacksmith	林地居民铁匠
+material	forester boy	林地居民男孩
+material	forester craftsman	林地居民工匠
+material	forester girl	林地居民女孩
+material	forester housewife	林地居民主妇
+material	forester hunter	林地居民猎人
+material	forester maiden	林地居民少女
+material	forester peasant	林地居民农民
+material	forester robber	林地居民强盗
+material	forester sage	林地居民智者
+material	forester shaman	林地居民萨满
+material	forester tribesman	林地居民部落男子
+material	forester woman	林地居民女子
+material	forester woodsman	林地居民林人
+material	fox	狐狸
+material	fox cub	狐狸幼崽
+material	glutton	狼獾
+material	glutton cub	狼獾幼崽
+material	golden rod	一枝黄花
+material	goldeneye	鹊鸭
+material	goldeneye cub	鹊鸭幼崽
+material	goshawk	苍鹰
+material	goshawk cub	苍鹰幼崽
+material	grey seal	灰海豹
+material	grey seal cub	灰海豹幼崽
+material	hairy mushroom	毛菇
+material	hare	野兔
+material	hare cub	野兔幼崽
+material	hazel grouse	花尾榛鸡
+material	hazel grouse cub	花尾榛鸡幼崽
+material	heather	石南
+material	horse	马
+material	horse cub	马幼崽
+material	human	人
+material	islander Housewife	岛民主妇
+material	islander Maiden	岛民少女
+material	islander Woman	岛民女子
+material	islander adventurer	岛民冒险者
+material	islander blacksmith	岛民铁匠
+material	islander boy	岛民男孩
+material	islander craftsman	岛民工匠
+material	islander girl	岛民女孩
+material	islander housewife	岛民主妇
+material	islander hunter	岛民猎人
+material	islander maiden	岛民少女
+material	islander peasant	岛民农民
+material	islander robber	岛民强盗
+material	islander sage	岛民智者
+material	islander shaman	岛民萨满
+material	islander tribesman	岛民部落男子
+material	islander woman	岛民女子
+material	islander woodsman	岛民林人
+material	kaumolais Housewife	考莫主妇
+material	kaumolais Maiden	考莫少女
+material	kaumolais Woman	考莫女子
+material	kaumolais adventurer	考莫冒险者
+material	kaumolais blacksmith	考莫铁匠
+material	kaumolais boy	考莫男孩
+material	kaumolais craftsman	考莫工匠
+material	kaumolais girl	考莫女孩
+material	kaumolais housewife	考莫主妇
+material	kaumolais hunter	考莫猎人
+material	kaumolais maiden	考莫少女
+material	kaumolais peasant	考莫农民
+material	kaumolais robber	考莫强盗
+material	kaumolais sage	考莫智者
+material	kaumolais shaman	考莫萨满
+material	kaumolais tribesman	考莫部落男子
+material	kaumolais woman	考莫女子
+material	kaumolais woodsman	考莫林人
+material	kiesseläis Housewife	基耶塞主妇
+material	kiesseläis Maiden	基耶塞少女
+material	kiesseläis Woman	基耶塞女子
+material	kiesseläis adventurer	基耶塞冒险者
+material	kiesseläis blacksmith	基耶塞铁匠
+material	kiesseläis boy	基耶塞男孩
+material	kiesseläis craftsman	基耶塞工匠
+material	kiesseläis girl	基耶塞女孩
+material	kiesseläis housewife	基耶塞主妇
+material	kiesseläis hunter	基耶塞猎人
+material	kiesseläis maiden	基耶塞少女
+material	kiesseläis peasant	基耶塞农民
+material	kiesseläis robber	基耶塞强盗
+material	kiesseläis sage	基耶塞智者
+material	kiesseläis shaman	基耶塞萨满
+material	kiesseläis tribesman	基耶塞部落男子
+material	kiesseläis woman	基耶塞女子
+material	kiesseläis woodsman	基耶塞林人
+material	koivulais Housewife	科伊武主妇
+material	koivulais Maiden	科伊武少女
+material	koivulais Woman	科伊武女子
+material	koivulais adventurer	科伊武冒险者
+material	koivulais blacksmith	科伊武铁匠
+material	koivulais boy	科伊武男孩
+material	koivulais craftsman	科伊武工匠
+material	koivulais girl	科伊武女孩
+material	koivulais housewife	科伊武主妇
+material	koivulais hunter	科伊武猎人
+material	koivulais maiden	科伊武少女
+material	koivulais peasant	科伊武农民
+material	koivulais robber	科伊武强盗
+material	koivulais sage	科伊武智者
+material	koivulais shaman	科伊武萨满
+material	koivulais tribesman	科伊武部落男子
+material	koivulais woman	科伊武女子
+material	koivulais woodsman	科伊武林人
+material	kuikka	潜鸟
+material	kuikka cub	潜鸟幼崽
+material	kuikka-tribe Housewife	潜鸟部落主妇
+material	kuikka-tribe Maiden	潜鸟部落少女
+material	kuikka-tribe Woman	潜鸟部落女子
+material	kuikka-tribe adventurer	潜鸟部落冒险者
+material	kuikka-tribe blacksmith	潜鸟部落铁匠
+material	kuikka-tribe boy	潜鸟部落男孩
+material	kuikka-tribe craftsman	潜鸟部落工匠
+material	kuikka-tribe girl	潜鸟部落女孩
+material	kuikka-tribe housewife	潜鸟部落主妇
+material	kuikka-tribe hunter	潜鸟部落猎人
+material	kuikka-tribe maiden	潜鸟部落少女
+material	kuikka-tribe peasant	潜鸟部落农民
+material	kuikka-tribe robber	潜鸟部落强盗
+material	kuikka-tribe sage	潜鸟部落智者
+material	kuikka-tribe shaman	潜鸟部落萨满
+material	kuikka-tribe tribesman	潜鸟部落部落男子
+material	kuikka-tribe woman	潜鸟部落女子
+material	kuikka-tribe woodsman	潜鸟部落林人
+material	lake reed	湖苇
+material	lamb	羊羔
+material	lingonberry	越橘
+material	long grey bearded old man	留着灰色长胡子的老人
+material	long-bearded old man	留着长胡子的老人
+material	lynx	猞猁
+material	lynx cub	猞猁幼崽
+material	mallard	绿头鸭
+material	mallard cub	绿头鸭幼崽
+material	man	男子
+material	man with long black hair	留着黑色长发的男子
+material	marsh calla	水芋
+material	meadsweet	蜜香草
+material	milkweed	乳草
+material	mother pipe	母管草
+material	njerpez Housewife	涅尔佩兹主妇
+material	njerpez Maiden	涅尔佩兹少女
+material	njerpez Woman	涅尔佩兹女子
+material	njerpez adventurer	涅尔佩兹冒险者
+material	njerpez blacksmith	涅尔佩兹铁匠
+material	njerpez boy	涅尔佩兹男孩
+material	njerpez craftsman	涅尔佩兹工匠
+material	njerpez girl	涅尔佩兹女孩
+material	njerpez housewife	涅尔佩兹主妇
+material	njerpez hunter	涅尔佩兹猎人
+material	njerpez maiden	涅尔佩兹少女
+material	njerpez peasant	涅尔佩兹农民
+material	njerpez robber	涅尔佩兹强盗
+material	njerpez sage	涅尔佩兹智者
+material	njerpez shaman	涅尔佩兹萨满
+material	njerpez tribesman	涅尔佩兹部落男子
+material	njerpez warrior	涅尔佩兹战士
+material	njerpez woman	涅尔佩兹女子
+material	njerpez woodsman	涅尔佩兹林人
+material	noaidi's mushroom	诺艾迪菇
+material	northern bilberry	北方越橘
+material	old driikiläis man	德里基老人
+material	old foreign man	异乡老人
+material	old forester man	林地居民老人
+material	old islander man	岛民老人
+material	old kaumolais man	考莫老人
+material	old kiesseläis man	基耶塞老人
+material	old koivulais man	科伊武老人
+material	old kuikka-tribe man	潜鸟部落老人
+material	old man with long grey be	留着灰色长胡子的老人
+material	old man with long grey beard	留着灰色长胡子的老人
+material	old njerpez man	涅尔佩兹老人
+material	old owl-tribe man	猫头鹰部落老人
+material	old reemiläis man	雷埃米老人
+material	old sartolais man	萨尔托老人
+material	old seal-tribe man	海豹部落老人
+material	old vagabond man	流浪者老人
+material	old wandering man	流浪的老人
+material	owl-tribe Housewife	猫头鹰部落主妇
+material	owl-tribe Maiden	猫头鹰部落少女
+material	owl-tribe Woman	猫头鹰部落女子
+material	owl-tribe adventurer	猫头鹰部落冒险者
+material	owl-tribe blacksmith	猫头鹰部落铁匠
+material	owl-tribe boy	猫头鹰部落男孩
+material	owl-tribe craftsman	猫头鹰部落工匠
+material	owl-tribe girl	猫头鹰部落女孩
+material	owl-tribe housewife	猫头鹰部落主妇
+material	owl-tribe hunter	猫头鹰部落猎人
+material	owl-tribe maiden	猫头鹰部落少女
+material	owl-tribe peasant	猫头鹰部落农民
+material	owl-tribe robber	猫头鹰部落强盗
+material	owl-tribe sage	猫头鹰部落智者
+material	owl-tribe shaman	猫头鹰部落萨满
+material	owl-tribe tribesman	猫头鹰部落部落男子
+material	owl-tribe woman	猫头鹰部落女子
+material	owl-tribe woodsman	猫头鹰部落林人
+material	pea	豌豆植株
+material	pig	猪
+material	piglet	小猪
+material	pine-marten	松貂
+material	pine-marten cub	松貂幼崽
+material	polecat	艾鼬
+material	polecat cub	艾鼬幼崽
+material	puppy	小狗
+material	ram	公羊
+material	raspberry	覆盆子
+material	raven	渡鸦
+material	raven cub	渡鸦幼崽
+material	redlegger mushroom	红脚菇
+material	reemiläis Housewife	雷埃米主妇
+material	reemiläis Maiden	雷埃米少女
+material	reemiläis Woman	雷埃米女子
+material	reemiläis adventurer	雷埃米冒险者
+material	reemiläis blacksmith	雷埃米铁匠
+material	reemiläis boy	雷埃米男孩
+material	reemiläis craftsman	雷埃米工匠
+material	reemiläis girl	雷埃米女孩
+material	reemiläis housewife	雷埃米主妇
+material	reemiläis hunter	雷埃米猎人
+material	reemiläis maiden	雷埃米少女
+material	reemiläis peasant	雷埃米农民
+material	reemiläis robber	雷埃米强盗
+material	reemiläis sage	雷埃米智者
+material	reemiläis shaman	雷埃米萨满
+material	reemiläis tribesman	雷埃米部落男子
+material	reemiläis woman	雷埃米女子
+material	reemiläis woodsman	雷埃米林人
+material	reindeer	驯鹿
+material	reindeer calf	驯鹿幼崽
+material	reindeer doe	驯鹿（雌性）
+material	reindeer stag	驯鹿（雄性）
+material	ringed mushroom	环纹菇
+material	ringed seal	环斑海豹
+material	ringed seal cub	环斑海豹幼崽
+material	riverpig	河猪草
+material	roseroot	红景天
+material	rye	黑麦
+material	sand mushroom	沙菇
+material	sartolais Housewife	萨尔托主妇
+material	sartolais Maiden	萨尔托少女
+material	sartolais Woman	萨尔托女子
+material	sartolais adventurer	萨尔托冒险者
+material	sartolais blacksmith	萨尔托铁匠
+material	sartolais boy	萨尔托男孩
+material	sartolais craftsman	萨尔托工匠
+material	sartolais girl	萨尔托女孩
+material	sartolais housewife	萨尔托主妇
+material	sartolais hunter	萨尔托猎人
+material	sartolais maiden	萨尔托少女
+material	sartolais peasant	萨尔托农民
+material	sartolais robber	萨尔托强盗
+material	sartolais sage	萨尔托智者
+material	sartolais shaman	萨尔托萨满
+material	sartolais tribesman	萨尔托部落男子
+material	sartolais woman	萨尔托女子
+material	sartolais woodsman	萨尔托林人
+material	seal-tribe Housewife	海豹部落主妇
+material	seal-tribe Maiden	海豹部落少女
+material	seal-tribe Woman	海豹部落女子
+material	seal-tribe adventurer	海豹部落冒险者
+material	seal-tribe blacksmith	海豹部落铁匠
+material	seal-tribe boy	海豹部落男孩
+material	seal-tribe craftsman	海豹部落工匠
+material	seal-tribe girl	海豹部落女孩
+material	seal-tribe housewife	海豹部落主妇
+material	seal-tribe hunter	海豹部落猎人
+material	seal-tribe maiden	海豹部落少女
+material	seal-tribe peasant	海豹部落农民
+material	seal-tribe robber	海豹部落强盗
+material	seal-tribe sage	海豹部落智者
+material	seal-tribe shaman	海豹部落萨满
+material	seal-tribe tribesman	海豹部落部落男子
+material	seal-tribe woman	海豹部落女子
+material	seal-tribe woodsman	海豹部落林人
+material	sheep	绵羊
+material	snake	蛇
+material	snake cub	蛇幼崽
+material	soft mushroom	软菇
+material	sorrel	酸模
+material	sow	母猪
+material	squirrel	松鼠
+material	squirrel cub	松鼠幼崽
+material	stag	雄鹿
+material	stonecrop	景天
+material	strawberry	草莓
+material	swan	天鹅
+material	swan cub	天鹅幼崽
+material	tellervo's gift mushroom	泰勒沃赠礼菇
+material	tufted duck	凤头潜鸭
+material	tufted duck cub	凤头潜鸭幼崽
+material	turnip	芜菁
+material	ukko's mushroom	乌科菇
+material	unknown	未知材料
+material	vagabond Housewife	流浪者主妇
+material	vagabond Maiden	流浪者少女
+material	vagabond Woman	流浪者女子
+material	vagabond adventurer	流浪者冒险者
+material	vagabond blacksmith	流浪者铁匠
+material	vagabond boy	流浪者男孩
+material	vagabond craftsman	流浪者工匠
+material	vagabond girl	流浪者女孩
+material	vagabond housewife	流浪者主妇
+material	vagabond hunter	流浪者猎人
+material	vagabond maiden	流浪者少女
+material	vagabond peasant	流浪者农民
+material	vagabond robber	流浪者强盗
+material	vagabond sage	流浪者智者
+material	vagabond shaman	流浪者萨满
+material	vagabond tribesman	流浪者部落男子
+material	vagabond woman	流浪者女子
+material	vagabond woodsman	流浪者林人
+material	wandering Housewife	流浪的主妇
+material	wandering Maiden	流浪的少女
+material	wandering Woman	流浪的女子
+material	wandering adventurer	流浪的冒险者
+material	wandering blacksmith	流浪的铁匠
+material	wandering boy	流浪的男孩
+material	wandering craftsman	流浪的工匠
+material	wandering girl	流浪的女孩
+material	wandering housewife	流浪的主妇
+material	wandering hunter	流浪的猎人
+material	wandering maiden	流浪的少女
+material	wandering peasant	流浪的农民
+material	wandering robber	流浪的强盗
+material	wandering sage	流浪的智者
+material	wandering shaman	流浪的萨满
+material	wandering tribesman	流浪的部落男子
+material	wandering woman	流浪的女子
+material	wandering woodsman	流浪的林人
+material	water lily	睡莲
+material	weasel	伶鼬
+material	weasel cub	伶鼬幼崽
+material	wild boar	野公猪
+material	wild sow	野母猪
+material	willow grouse	柳雷鸟
+material	willow grouse cub	柳雷鸟幼崽
+material	wolf	狼
+material	wolf cub	狼幼崽
+material	wolf pipe	狼管草
+material	woman	女子
+material	yarrow	蓍草
+material	yellow fingers mushroom	黄指菇
+material	yellowcoat mushroom	黄衣菇

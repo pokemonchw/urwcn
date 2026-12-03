@@ -77,6 +77,8 @@ const ValueFormat value_formats[]={
     {0x4ba29,0x4b800,4,"unit",{"native_real"}},
     {0x4ba67,0x4b800,4,"unit",{"native_real"}},
     {0x4bac0,0x4b800,4,"unit",{"native_real"}},
+    // 542F2A combines this animal's actual size and AD4F0 name.
+    {0x142f2a,0x142d30,4,"corpse",{"bound","bound"}},
 };
 struct FormatPending {u32 owner;MessageText text;};
 std::vector<FormatPending> value_format_pending;

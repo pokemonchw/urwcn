@@ -136,6 +136,13 @@ foreach($key in @($entries.Keys | Where-Object { $_.StartsWith('message.literal.
     $entries['message.value.message.history.'+(Hex-Text (History-Body $literal))]=$target
     $entries['message.value.message.history.'+(Hex-Text (History-Body (History-Case $literal)))]=$target
 }
+# 4E9320 records each selected incantation line with its native preserve-case
+# flag set.  Its saved body has the initial color marker removed by 4F6510.
+foreach($key in @($entries.Keys | Where-Object { $_.StartsWith('message.value.prayer.message.') })) {
+    $prefix='message.value.prayer.message.'
+    $line=[Text.Encoding]::UTF8.GetString([Convert]::FromHexString($key.Substring($prefix.Length)))
+    $entries['message.value.message.history.'+(Hex-Text (History-Body $line))]=(History-Body $entries[$key])
+}
 # The native SOUND_NORMAL slot selects one of these complete SND_PRES words.
 # Keep the same selected word identity inside the history sentence grammar.
 foreach($entry in $resource.entries | Where-Object key -eq 'SND_PRES') {

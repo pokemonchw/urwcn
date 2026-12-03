@@ -1,0 +1,39 @@
+producer	selection_va	native_source	argument_or_result	translation_domain
+541F70	5424EB/542559/5425F2	"What of my items you'd prefer in this trade?"	player option text; native command [TRADE SUGGESTION] remains English	conversation.form
+537D60	53802E	I don't want to be greedy so it's best that you make the offer.	complete sentence; direct 538395	conversation.form
+537D60	53807E	I think you simply don't have enough valuable goods to complete this trade.	complete sentence; direct 538395	conversation.form
+537D60	53820C	It takes more than this but at this point, how about your	prefix; more than ten listed kinds; 53836A then list	conversation.form
+537D60	53827A	I think it's best if you make the offers now.	complete sentence; no selected list items	conversation.form
+537D60	538284	It's hard to decide but at this point, how about your	prefix; 53836A then list	conversation.form
+537D60	5382CF	You don't seem to be carring anything that actually interests me.	complete sentence; no selected list items	conversation.form
+537D60	5382D9	I doubt you have enough to complete this trade, but I'm somewhat interested in your	prefix; 53836A then list	conversation.form
+537D60	53832C	I think we could come to an agreement if you would give me your	prefix; 53836A then list, possibly empty	conversation.form
+537D60	53819A	 (being worn)	one native item; record worn bit 20h	conversation.form
+537D60	5381CC	, 	append after each selected item; 5627A0 owns final joining	list
+537D60	538381	%s.	5627A0 actual list output; 538387 format; 538395 display	conversation.form.t.l
+5372B0	537568	It's you who wants %s, not me.	EBP-31Ch plural item; common 537D43	conversation.form.t.t
+5372B0	537613	I'm afraid that %s is too much for me to carry right now.	EBP-1ECh singular item; common 537D43	conversation.form.t.t
+5372B0	537624	I wouldn't want to reject those %s, but I'm too burdened to carry them.	EBP-31Ch plural item; common 537D43	conversation.form.t.t
+5372B0	537633	We want furs - tanned furs. Thick and fine furs of the north. You understand?	complete literal copied to 0A61A638	conversation.form
+5372B0	5376A0	What!? You consider %s valuable? Well, I do not.	EBP-1ECh singular item; common 537D43	conversation.form.t.t
+5372B0	5376EB	%s? Those aren't needed.	EBP-1ECh singular item after native uppercase; common 537D43	conversation.form.t.t
+5372B0	537701	You try to trade with %s? No thanks.	EBP-1ECh singular item, including corpse path; common 537D43	conversation.form.t.t
+5372B0	537843	We don't need that many %s.	EBP-31Ch plural item; common 537D43	conversation.form.t.t
+5372B0	537854	No thanks, we have enough %s already.	EBP-31Ch plural item; common 537D43	conversation.form.t.t
+5372B0	537AC7	No, we don't need more %s. We have decent reserves already.	EBP-74h: that/meat/fish/meat products/fish products; common 537D43	conversation.form.t.t
+5372B0	5378E2/5378F3	that	default EBP-74h value for 537AC7; later matching conditions can replace it	conversation.form
+5372B0	53790C/537938	meat	465D40 category 01F4h selects EBP-74h; later matching conditions can replace it	material.word
+5372B0	537972/53799C	fish	465D40 category 01EAh selects EBP-74h; later matching conditions can replace it	material.word
+5372B0	5379D6/537A18	meat products	465D40 category 0212h selects EBP-74h; later matching condition can replace it	conversation.form
+5372B0	537A3F/537A7B	fish products	465D40 category 0213h selects EBP-74h	conversation.form
+5372B0	537B42	That %s is not yours.	EBP-1ECh singular item; common 537D43	conversation.form.t.t
+5372B0	537C5A	I don't need any more %s.	537C51 -> 451770 actual plural item return; common 537D43	conversation.form.t.t
+5372B0	537C89	That %s is not of quality I expect.	EBP-1ECh singular item; common 537D43	conversation.form.t.t
+5372B0	537CA3	I certainly don't want your unknown %s.	EBP-1ECh singular item; common 537D43	conversation.form.t.t
+5372B0	537CD3	Have that %s tanned first then let's see about it.	EBP-1ECh singular item; common 537D43	conversation.form.t.t
+5372B0	537D14	That %s is unworthy in this barter.	EBP-1ECh singular item; common 537D43	conversation.form.t.t
+5372B0	537D39	%s? No thank you.	EBP-1ECh singular item after native uppercase; common 537D43	conversation.form.t.t
+5383B0	53840C	No, I don't want you to add anything there. I want you to start over and make a new offer.	complete sentence; 538425 display	conversation.form
+5383B0	53849D	006F2C30 inventory selection result	455060 CARRY_NOTHING or ITEM_INVALID/ITEM_IN_USE; 5384A2 display	message.template / conversation.form
+5383B0	53866F	However, the rest of your offer is accepted.	complete sentence; partial acceptance	conversation.form
+5383B0	538695	That was completely unacceptable offer.	complete sentence; complete rejection	conversation.form

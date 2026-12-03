@@ -1,0 +1,28 @@
+key	native_line	mood	native_text	tags	zh_cn
+TRADE_LETS_BARTER	3	:(	And just what did you <reptitle_trading> think of offering?	<reptitle_trading>	你这个<reptitle_trading>，到底打算拿什么来换？
+TRADE_LETS_BARTER	4	:|	So let's barter! What have you got to offer, <plr_identity>?	<plr_identity>	那就交易吧！你有什么可以拿来换，<plr_identity>？
+TRADE_LETS_BARTER	5	:)	My pleasure to start trading with <reptitle_trading_ind>.	<reptitle_trading_ind>	很高兴和<reptitle_trading_ind>做买卖。
+TRADE_ACCEPT_OFFER	8	:(	Maybe I just might accept this offer. Do we have a deal now, <plr_bad_name>?	<plr_bad_name>	我也许可以接受这个价。就这么成交了，<plr_bad_name>？
+TRADE_ACCEPT_OFFER	9	:|	I do accept your offer. Shall we close the deal then?		我接受你的出价。那就成交？
+TRADE_ACCEPT_OFFER	10	:)	This will do just fine. I'm happy with this deal if you are?		这些正合适。我很满意，你也觉得可以就成交吧？
+TRADE_DEAL	13	:(	So be it, <plr_bad_name>.	<plr_bad_name>	就这样吧，<plr_bad_name>。
+TRADE_DEAL	14	:|	We have to come to an agreement over this trade.		这笔交易总得谈妥才行。
+TRADE_DEAL	15	:)	Thank you once again, <plr_identity>.	<plr_identity>	再次感谢，<plr_identity>。
+TRADE_GENEROUS_DEAL	18	:(	I'm pleasantly surprised. Maybe you are not <reptitle_trading_ind> after all.	<reptitle_trading_ind>	真叫我意外。也许你并不是<reptitle_trading_ind>。
+TRADE_GENEROUS_DEAL	19	:|	Thank you, <plr_identity>. That was generous.	<plr_identity>	谢谢你，<plr_identity>。真慷慨。
+TRADE_GENEROUS_DEAL	20	:)	Many thanks, <plr_identity>! You are not only <reptitle_trading_ind>, but generous too.	<plr_identity> <reptitle_trading_ind>	非常感谢，<plr_identity>！你不但是<reptitle_trading_ind>，而且很慷慨。
+NPC_CAN_TRADE	24	:(	There are few things I could trade away, <plr_bad_name>, although I would prefer to do so with someone other than you.	<plr_bad_name>	我有些东西可以交易，<plr_bad_name>，不过更想卖给别人。
+NPC_CAN_TRADE	25	:|	I have some goods to trade.		我有些货物可以交易。
+NPC_CAN_TRADE	26	:)	If you find my goods interesting I'm happy to trade with you, <plr_identity>.	<plr_identity>	如果你看得上我的货物，我很乐意和你交易，<plr_identity>。
+NPC_CANT_TRADE	29	:(	I do not trade my goods.		我的东西不拿来交易。
+NPC_CANT_TRADE	30	:|	Sorry, <plr_identity>. I've got nothing to trade.	<plr_identity>	抱歉，<plr_identity>。我没什么可以交易的。
+NPC_CANT_TRADE	31	:)	I'm sorry to disappoint <reptitle_tra_ind>, but I don't have anything to trade.	<reptitle_tra_ind>	抱歉让<reptitle_tra_ind>失望了，我没什么可交易的。
+TRADE_BRIEFING	34	:|	If you like the goods around here, just pick up the ones you need and come talk to me about trading for them. 		你要是看上了这里的货物，就拿起需要的东西，来找我谈怎么换。
+TRADE_BANNED	37		Leave our goods alone! We do not trade.		别动我们的东西！我们不做买卖。
+TRADE_STOPPAGE	43		For the time being we keep our goods to ourselves and do not trade with anyone.		眼下我们要留着这些东西，谁来也不换。
+FAILED_PAYMENT	52	:(	Bah! You better be prepared next time!		呸！下次最好准备好了再来！
+FAILED_PAYMENT	53	:|	Next time come barter only when you are up to it.		下次想好了再来交易。
+FAILED_PAYMENT	54	:)	Hmph! I though you were reliable when it comes to trading.		哼！我还以为你做买卖挺可靠。
+DROP_OUR_GOODS	64	:(	Drop our goods right now, you <reptitle_stealing>!	<reptitle_stealing>	马上放下我们的东西，你这个<reptitle_stealing>！
+DROP_OUR_GOODS	65	:|	Drop our goods right now!		马上放下我们的东西！
+DROP_OUR_GOODS	66	:)	I have to ask you to drop our goods now!		请你现在就放下我们的东西！

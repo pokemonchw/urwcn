@@ -56,15 +56,6 @@
       ]
     },
     {
-      "source": " Press [SPACE] or click mouse to continue. ",
-      "slots": "",
-      "kind": "t",
-      "target": " 按 [SPACE] 或单击鼠标继续。 ",
-      "origins": [
-        "005b1ae4"
-      ]
-    },
-    {
       "source": " Seeing them is one thing, manners to notice their messages is another, more important thing.",
       "slots": "",
       "kind": "t",
@@ -947,15 +938,6 @@
       ]
     },
     {
-      "source": "{0} {1}.",
-      "slots": "tn",
-      "kind": "t",
-      "target": "{0}{1}。",
-      "origins": [
-        "005b2ef4"
-      ]
-    },
-    {
       "source": "{0} Thank you for your help. Well, let's settle that reward of yours now, shall we?",
       "slots": "t",
       "kind": "t",
@@ -1182,9 +1164,9 @@
     },
     {
       "source": "{0}. He lives nearby in a village {1}.",
-      "slots": "nn",
+      "slots": "ng",
       "kind": "t",
-      "target": "{0}。他住在附近一个叫{1}的村庄。",
+      "target": "{0}。他住在{1}的一个村庄。",
       "origins": [
         "005cbbd8"
       ]
@@ -1462,7 +1444,7 @@
     },
     {
       "source": "Agreed. I will escort you to {0}.",
-      "slots": "n",
+      "slots": "k",
       "kind": "t",
       "target": "说定了，我会护送你去{0}。",
       "origins": [
@@ -2004,7 +1986,7 @@
     },
     {
       "source": "Any {0} village with decent folk is where I want to get. And when we reach the destination, know that a reward awaits. See, to compensate your efforts, I offer {1}. I'd like to set forth as soon as you are ready, in few days anyway.",
-      "slots": "tt",
+      "slots": "kt",
       "kind": "t",
       "target": "我想去任何一个住着正派人家的{0}村庄。到了目的地，你就能得到报酬。为了答谢你的辛劳，我愿意给你{1}。只要你准备好了，我就想尽快出发，总之最好这几天就走。",
       "origins": [
@@ -2357,7 +2339,7 @@
     },
     {
       "source": "But {0} there is a village with a sage.",
-      "slots": "t",
+      "slots": "g",
       "kind": "t",
       "target": "不过，{0}有个村庄，里面住着一位智者。",
       "origins": [
@@ -2384,7 +2366,7 @@
     },
     {
       "source": "But if I think about it, I guess it might have been {0}.",
-      "slots": "n",
+      "slots": "g",
       "kind": "t",
       "target": "仔细想想，我猜可能是{0}。",
       "origins": [
@@ -3178,7 +3160,7 @@
     },
     {
       "source": "Extra eyes and ears are needed if you happen to roam {0} from here, {1}. We've got {2} missing in the forest there.",
-      "slots": "tpt",
+      "slots": "gpC",
       "kind": "t",
       "target": "{1}，如果你正好会去这里{0}一带走动，请帮忙多留个心眼。我们有只{2}在那片森林里失踪了。",
       "origins": [
@@ -3529,7 +3511,7 @@
     },
     {
       "source": "From {0} to {1}",
-      "slots": "tt",
+      "slots": "kk",
       "kind": "t",
       "target": "从{0}到{1}",
       "origins": [
@@ -4098,9 +4080,9 @@
     },
     {
       "source": "He lives nearby in a village {0}. {1} is his name.",
-      "slots": "nn",
+      "slots": "gn",
       "kind": "t",
-      "target": "他住在附近的{0}村庄，名字叫{1}。",
+      "target": "他住在{0}的一个村庄，名字叫{1}。",
       "origins": [
         "005cb3d4"
       ]
@@ -4621,6 +4603,15 @@
       ]
     },
     {
+      "source": "I am called {0}.",
+      "slots": "n",
+      "kind": "t",
+      "target": "我叫{0}。",
+      "origins": [
+        "539800: 4CF610 selects one of 5 native introduction prefixes and NPC+30 name"
+      ]
+    },
+    {
       "source": "I am hungry. It's your duty to provide me with enough food.",
       "slots": "",
       "kind": "t",
@@ -4966,7 +4957,7 @@
       "source": "I doubt you have enough to complete this trade, but I'm somewhat interested in your",
       "slots": "",
       "kind": "t",
-      "target": "我怀疑你带的东西不够完成这笔交易，不过我对你的",
+      "target": "我怀疑你带的东西不够完成这笔交易，不过我有点想要你的",
       "origins": [
         "005b2818"
       ]
@@ -5425,7 +5416,7 @@
     },
     {
       "source": "I need to go to {0} and would rather travel in a company with somebody who knows the route. So, I was thinking maybe you could be of use to me.",
-      "slots": "n",
+      "slots": "k",
       "kind": "t",
       "target": "我得去{0}，更愿意和熟悉路的人结伴走。所以，我在想，也许你能帮到我。",
       "origins": [
@@ -5479,7 +5470,7 @@
     },
     {
       "source": "I remember building my shelter at {0}.",
-      "slots": "t",
+      "slots": "g",
       "kind": "t",
       "target": "我记得是在{0}搭起了庇护所。",
       "origins": [
@@ -5679,7 +5670,7 @@
     },
     {
       "source": "I sure did! And I was lucky it didn't end up to be the last time for me to roam in forests of {0}. Down with them pitiless bunch!",
-      "slots": "n",
+      "slots": "g",
       "kind": "t",
       "target": "当然见过！幸运的是，那没有成为我最后一次走进{0}的森林。愿那帮无情的家伙遭殃！",
       "origins": [
@@ -5799,7 +5790,7 @@
       "source": "I think we could come to an agreement if you would give me your",
       "slots": "",
       "kind": "t",
-      "target": "如果你肯给我你的",
+      "target": "我想我们可以成交，条件是你给我你的",
       "origins": [
         "005b2870"
       ]
@@ -5887,7 +5878,7 @@
     },
     {
       "source": "I was able to follow it for {0} to the {1} from here, but then the trail went cold. That was some days ago and now the tracks have all faded, but the poor {2} is likely somewhere around there...in the forest cover.",
-      "slots": "ttt",
+      "slots": "ggC",
       "kind": "t",
       "target": "我从这里往{1}追了{0}，后来就失去了踪迹。那已经是几天前的事了，如今足迹都消失了，可怜的{2}很可能还在那一带……被森林隐去了。",
       "origins": [
@@ -5905,7 +5896,7 @@
     },
     {
       "source": "I was careless and the {0} ran away from me right outside the village. For sure I went after it, searching and calling, and followed the trail until it went cold but I swear the {1} was nowhere to be found. It's been days without a trace or {2} of it and I'm starting to fear it really may have gotten in the forest cover.",
-      "slots": "ttt",
+      "slots": "CCt",
       "kind": "t",
       "target": "我一不留神，那只{0}就在村外跑掉了。我当然追了上去，一边找一边呼唤，沿着足迹一直追到失去踪迹，可那只{1}真的不知去向。好几天了，既没有痕迹，也没有它的{2}，我开始担心它真的被森林隐去了。",
       "origins": [
@@ -6264,6 +6255,15 @@
       ]
     },
     {
+      "source": "I'm {0}.",
+      "slots": "n",
+      "kind": "t",
+      "target": "我是{0}。",
+      "origins": [
+        "539800: 4CF610 selects one of 5 native introduction prefixes and NPC+30 name"
+      ]
+    },
+    {
       "source": "I'm a mere negotiator between the people and the spirit world.",
       "slots": "",
       "kind": "t",
@@ -6405,6 +6405,15 @@
       "target": "别人叫我",
       "origins": [
         "005b16b0"
+      ]
+    },
+    {
+      "source": "I'm known as {0}.",
+      "slots": "n",
+      "kind": "t",
+      "target": "别人叫我{0}。",
+      "origins": [
+        "539800: 4CF610 selects one of 5 native introduction prefixes and NPC+30 name"
       ]
     },
     {
@@ -6571,7 +6580,7 @@
     },
     {
       "source": "I'm sure they aren't stupid to have stayed there for a long time. Tresspassers have brought us rumors from every corner of {0} so they are on the move a lot.",
-      "slots": "n",
+      "slots": "g",
       "kind": "t",
       "target": "他们应该不会蠢到一直待在那里。来往的人从{0}各处带来他们的传闻，可见他们经常转移。",
       "origins": [
@@ -7068,7 +7077,7 @@
     },
     {
       "source": "It is {0} village.",
-      "slots": "t",
+      "slots": "k",
       "kind": "t",
       "target": "那是个{0}村庄。",
       "origins": [
@@ -7077,7 +7086,7 @@
     },
     {
       "source": "It is {0}.",
-      "slots": "t",
+      "slots": "g",
       "kind": "t",
       "target": "它在{0}。",
       "origins": [
@@ -7169,14 +7178,14 @@
       "source": "It takes more than this but at this point, how about your",
       "slots": "",
       "kind": "t",
-      "target": "这些还不够，不过眼下，你的",
+      "target": "这些还不够，不过先给我你的",
       "origins": [
         "005b272c"
       ]
     },
     {
       "source": "It was {0} from the village {1}. He confessed and apologized but didn't say much more and left hastily. Sweaty he was, and looked like not having slept for days.",
-      "slots": "nn",
+      "slots": "cg",
       "kind": "t",
       "target": "是{1}村的{0}。他承认了，也道了歉，却没多说什么便匆匆走了。他满头大汗，看上去好几天没睡了。",
       "origins": [
@@ -7203,7 +7212,7 @@
     },
     {
       "source": "It was {0}. ",
-      "slots": "n",
+      "slots": "g",
       "kind": "t",
       "target": "是{0}。",
       "origins": [
@@ -7302,7 +7311,7 @@
     },
     {
       "source": "It's {0}.",
-      "slots": "t",
+      "slots": "g",
       "kind": "t",
       "target": "就在{0}。",
       "origins": [
@@ -7367,7 +7376,7 @@
       "source": "It's hard to decide but at this point, how about your",
       "slots": "",
       "kind": "t",
-      "target": "难作取舍，不过眼下，你的",
+      "target": "难作取舍，不过先给我你的",
       "origins": [
         "005b2798"
       ]
@@ -8170,7 +8179,7 @@
     },
     {
       "source": "My last trapping site lies {0} at {1}. ",
-      "slots": "tt",
+      "slots": "gg",
       "kind": "t",
       "target": "我上次设陷阱的地方在{0}的{1}。",
       "origins": [
@@ -8184,6 +8193,15 @@
       "target": "我的名字是",
       "origins": [
         "005b16cc"
+      ]
+    },
+    {
+      "source": "My name is {0}.",
+      "slots": "n",
+      "kind": "t",
+      "target": "我的名字是{0}。",
+      "origins": [
+        "539800: 4CF610 selects one of 5 native introduction prefixes and NPC+30 name"
       ]
     },
     {
@@ -8215,9 +8233,9 @@
     },
     {
       "source": "My uncle {0} lives in a village {1}. If forest maids still interest you just go find him.",
-      "slots": "nn",
+      "slots": "ng",
       "kind": "t",
-      "target": "我叔叔{0}住在{1}村。你要是还对森林少女感兴趣，就去找他吧。",
+      "target": "我叔叔{0}住在{1}的一个村庄。你要是还对森林少女感兴趣，就去找他吧。",
       "origins": [
         "005c86f8"
       ]
@@ -8557,7 +8575,7 @@
     },
     {
       "source": "Not here, but you can find a {0} blacksmith in a village {1}.",
-      "slots": "tn",
+      "slots": "tg",
       "kind": "t",
       "target": "这里没有，不过你可以在{1}的一个村庄找到一位{0}铁匠。",
       "origins": [
@@ -9523,7 +9541,7 @@
     },
     {
       "source": "One of them commanded me to hand over my belongings and others joked about robbing at {0} getting boringly easy.",
-      "slots": "n",
+      "slots": "g",
       "kind": "t",
       "target": "其中一人命令我交出财物，其他人则笑着说，在{0}抢劫实在太容易，容易得都无聊了。",
       "origins": [
@@ -9604,7 +9622,7 @@
     },
     {
       "source": "Our {0} might know spells for the purpose, but it may be a different story to get him to speak.",
-      "slots": "n",
+      "slots": "t",
       "kind": "t",
       "target": "我们的{0}也许知道有关的咒语，不过能不能让他开口就是另一回事了。",
       "origins": [
@@ -9613,7 +9631,7 @@
     },
     {
       "source": "Our {0} says this {1} is in the forest cover, that is, hidden and covered by spirits of the forest. He claims that it can't be found by any of us, but I wouldn't want to give up the search.",
-      "slots": "nt",
+      "slots": "cC",
       "kind": "t",
       "target": "我们的{0}说，这只{1}被森林隐去了，也就是被森林精灵藏了起来。他声称我们谁都找不到它，可我还是不想放弃寻找。",
       "origins": [
@@ -9640,7 +9658,7 @@
     },
     {
       "source": "Our water supply is {0}.",
-      "slots": "t",
+      "slots": "g",
       "kind": "t",
       "target": "我们的水源在{0}。",
       "origins": [
@@ -10153,7 +10171,7 @@
     },
     {
       "source": "So, here we are, at {0}. Thank you for escorting me.",
-      "slots": "n",
+      "slots": "k",
       "kind": "t",
       "target": "好了，我们到{0}了。谢谢你护送我。",
       "origins": [
@@ -10777,7 +10795,7 @@
     },
     {
       "source": "Tell me {0} fellow, would you possibly be travelling back at your homeland anytime soon? To {1}, I mean.",
-      "slots": "tt",
+      "slots": "kk",
       "kind": "t",
       "target": "这位{0}朋友，你最近会回故乡一趟吗？我是说，去{1}。",
       "origins": [
@@ -11709,7 +11727,7 @@
     },
     {
       "source": "There is a {0} in the {1} {2}.",
-      "slots": "ttt",
+      "slots": "ggg",
       "kind": "t",
       "target": "在{1}的{2}有一处{0}。",
       "origins": [
@@ -11816,6 +11834,15 @@
       ]
     },
     {
+      "source": "They call me {0}.",
+      "slots": "n",
+      "kind": "t",
+      "target": "大家叫我{0}。",
+      "origins": [
+        "539800: 4CF610 selects one of 5 native introduction prefixes and NPC+30 name"
+      ]
+    },
+    {
       "source": "They can run off you know. For sure we've been searching but the forest has hid it good.",
       "slots": "",
       "kind": "t",
@@ -11853,7 +11880,7 @@
     },
     {
       "source": "They move around {0} and can be lurking anywhere out there now. Sneaky forest robbers! Every sighting of them seems to come from a bit different location. First it was trespassing wanderers who told us having been robbed on their way, but now our {1} has met them too!",
-      "slots": "nn",
+      "slots": "gn",
       "kind": "t",
       "target": "他们在{0}一带活动，现在可能藏在任何地方。狡猾的林中强盗！每次目击传来的地点都不太一样。起初只是路过的旅人说途中遭了抢，如今连我们的{1}也碰见他们了！",
       "origins": [
@@ -11998,9 +12025,9 @@
     },
     {
       "source": "To {0}, he lives in a village {1}. If you deliver my message to {2} and return a reply within {3}, you have earned a little reward.",
-      "slots": "nnnt",
+      "slots": "ngnt",
       "kind": "t",
-      "target": "送给{0}，他住在{1}村。如果你能把口信送到{2}那里，并在{3}内带回答复，就能得到一点报酬。",
+      "target": "送给{0}，他住在{1}的一个村庄。如果你能把口信送到{2}那里，并在{3}内带回答复，就能得到一点报酬。",
       "origins": [
         "005c2b60"
       ]
@@ -13574,7 +13601,7 @@
     },
     {
       "source": "Would you be able and willing to escort me to {0}? After reaching any village there I can continue on my own, but for the travel trough the wilderness I'd gladly rely on somebody who knows the route and can keep a wayfarer safe.",
-      "slots": "t",
+      "slots": "k",
       "kind": "t",
       "target": "你有能力、也愿意护送我去{0}吗？到了那里的任意一个村庄，我就能独自继续走。但穿过荒野时，我还是愿意依靠一个熟悉道路、能保护旅人安全的人。",
       "origins": [
@@ -14575,6 +14602,33 @@
       ]
     },
     {
+      "source": "You want to return our so on.",
+      "slots": "",
+      "kind": "t",
+      "target": "你想归还我们的物品，清单略。",
+      "origins": [
+        "00538925 + 00538a64 + 00538ae6"
+      ]
+    },
+    {
+      "source": "You want to return our {0} and so on.",
+      "slots": "l",
+      "kind": "t",
+      "target": "你想归还我们的{0}等物品。",
+      "origins": [
+        "00538925 + 00538a31 + 00538a64 + 00538ae6"
+      ]
+    },
+    {
+      "source": "You want to return our {0}.",
+      "slots": "l",
+      "kind": "t",
+      "target": "你想归还我们的{0}。",
+      "origins": [
+        "00538925 + 00538950 + 00538a31 + 00538ae6"
+      ]
+    },
+    {
       "source": "You were right! I did meet the spirit of the forest!",
       "slots": "",
       "kind": "t",
@@ -15250,15 +15304,6 @@
       "target": "亲爱的{0}",
       "origins": [
         "identity"
-      ]
-    },
-    {
-      "source": "he",
-      "slots": "",
-      "kind": "t",
-      "target": "他",
-      "origins": [
-        "005b2efc"
       ]
     },
     {
@@ -16145,7 +16190,7 @@
     },
     {
       "source": "we've got some {0} troubles",
-      "slots": "t",
+      "slots": "C",
       "kind": "t",
       "target": "我们遇到了些{0}方面的麻烦",
       "origins": [
@@ -16225,24 +16270,6 @@
       ]
     },
     {
-      "source": "{0} {1}",
-      "slots": "ap",
-      "kind": "p",
-      "target": "{1}{0}",
-      "origins": [
-        "55DFC0 player name and culture"
-      ]
-    },
-    {
-      "source": "{0} {1}",
-      "slots": "ct",
-      "kind": "t",
-      "target": "{0}{1}",
-      "origins": [
-        "534D90 emote descriptor and complete action"
-      ]
-    },
-    {
       "source": "{0}, {1}",
       "slots": "ll",
       "kind": "l",
@@ -16303,6 +16330,15 @@
       "target": "他们是森林强盗，知道避开聚落才更安全！附近所有的{0}人中，只有我们的{1}遇见过他们，而且是在远离聚落的地方。邻村的人没见过他们，甚至很少听说，可谁知道树林里是否已经躺着无声的尸体！听过{2}的见闻，我们很清楚这帮人有多残忍无情。",
       "origins": [
         "54BDB6 native concatenation"
+      ]
+    },
+    {
+      "source": " Press [SPACE] or click mouse to continue. ",
+      "slots": "",
+      "kind": "t",
+      "target": " 按 [SPACE] 或单击鼠标继续。 ",
+      "origins": [
+        "005b1ae4"
       ]
     },
     {
@@ -16522,15 +16558,6 @@
       ]
     },
     {
-      "source": "unknown time",
-      "slots": "",
-      "kind": "h",
-      "target": "未知时长",
-      "origins": [
-        "urw_defs.txt:82"
-      ]
-    },
-    {
       "source": "after a while",
       "slots": "",
       "kind": "t",
@@ -16542,19 +16569,19 @@
     {
       "source": "unknown time",
       "slots": "",
+      "kind": "h",
+      "target": "未知时长",
+      "origins": [
+        "urw_defs.txt:82"
+      ]
+    },
+    {
+      "source": "unknown time",
+      "slots": "",
       "kind": "t",
       "target": "未知时长",
       "origins": [
         "4199B0 native time branch"
-      ]
-    },
-    {
-      "source": "{0} {1}",
-      "slots": "ii",
-      "kind": "i",
-      "target": "{0}{1}",
-      "origins": [
-        "451B51,4525A3 complete lexical composition"
       ]
     },
     {
@@ -16568,20 +16595,22 @@
     },
     {
       "source": "{0} ({1} leash)",
-      "slots": "ic",
+      "slots": "iC",
       "kind": "i",
       "target": "{0}（{1}牵绳）",
       "origins": [
-        "451F10"
+        "451F10",
+        "451770:525A3 and 452640:52AAE native lowercase actor output"
       ]
     },
     {
       "source": "{0} (tied to {1})",
-      "slots": "ic",
+      "slots": "iC",
       "kind": "i",
       "target": "{0}（拴在{1}上）",
       "origins": [
-        "451F38"
+        "451F38",
+        "451770:525A3 and 452640:52AAE native lowercase actor output"
       ]
     },
     {
@@ -16594,12 +16623,48 @@
       ]
     },
     {
+      "source": "{0} (being worn)",
+      "slots": "i",
+      "kind": "l",
+      "target": "{0}（穿戴中）",
+      "origins": [
+        "537D60:53819A item worn flag"
+      ]
+    },
+    {
       "source": "{0} called {1}",
       "slots": "in",
       "kind": "i",
       "target": "{0}，名叫{1}",
       "origins": [
         "native named item source"
+      ]
+    },
+    {
+      "source": "{0} {1}",
+      "slots": "ap",
+      "kind": "p",
+      "target": "{1}{0}",
+      "origins": [
+        "55DFC0 player name and culture"
+      ]
+    },
+    {
+      "source": "{0} {1}",
+      "slots": "ct",
+      "kind": "t",
+      "target": "{0}{1}",
+      "origins": [
+        "534D90 emote descriptor and complete action"
+      ]
+    },
+    {
+      "source": "{0} {1}",
+      "slots": "ii",
+      "kind": "i",
+      "target": "{0}{1}",
+      "origins": [
+        "451B51,4525A3 complete lexical composition"
       ]
     },
     {
@@ -16798,6 +16863,15 @@
       "target": "她",
       "origins": [
         "539890 native female pronoun"
+      ]
+    },
+    {
+      "source": "he",
+      "slots": "",
+      "kind": "t",
+      "target": "他",
+      "origins": [
+        "005b2efc"
       ]
     },
     {
@@ -17018,7 +17092,7 @@
     },
     {
       "source": "It was {0}. {1}",
-      "slots": "nt",
+      "slots": "gt",
       "kind": "t",
       "target": "是{0}。{1}",
       "origins": [
@@ -17038,7 +17112,7 @@
     },
     {
       "source": "My last trapping site lies {0} at {1}. {2}",
-      "slots": "ttt",
+      "slots": "ggt",
       "kind": "t",
       "target": "我上次设陷阱的地方在{0}的{1}。{2}",
       "origins": [

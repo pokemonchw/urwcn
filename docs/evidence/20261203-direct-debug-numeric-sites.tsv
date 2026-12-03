@@ -1,0 +1,22 @@
+callsite	format_va	format	category	parameter_domains	evidence
+0040372c	0058c940	ready day: %u (in %u days) plrday: %u	message_numeric	numeric	Original local buffer is passed to 5010C0.
+00403768	0058c968	set_day: %d wither month: %d 	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0041f9bb	005918ec	todnäk fat: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0041fa09	005918fc	todnäk real: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0044e4ac	00598b84	Heitetään kohtaan %d,%d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+00454abe	00595a60	remitemdebt returned: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+004ab8cf	005a01e0	kuulohavainto - npc %d, kuulee %d,%d paikassa %d-metelin	message_numeric	numeric	Original local buffer is passed to 5010C0.
+004ac11a	005a024c	cre #%d vs plr: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0052a867	005b06ec	Missile osumatarkistus. NPC: %d (%d,%d) laatu: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0052a963	005b0720	missile_aiming_modifier active: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0052a988	005b0744	TargetSizeModifier active: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0052ab57	005b07b0	rndvelocity %.2f - %d  rndmovedodge %d - %d.	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0052ac9a	005b0804	Laatu vs Movedodge random: %d/%d - %d/%d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+0052adfc	005b0848	Missile OSUU olentoon: %d - osumalaatu: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+00531b5f	005b1220	viocheck: %d/%d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+00532dcc	005b1530	haavat: %d hyokkaavyys: %d	message_numeric	numeric	Original local buffer is passed to 5010C0.
+00583000	005dca50	Tuli sytytetty ensimmäisen kerran tällä paikalla %d paivaa sitten	message_numeric	numeric	Original local buffer passes through ? %s into 4F6510.
+00583110	005dcad0	Nuotion ikä minuutteina: %d | tunteina: %d | päivinä: %d	message_numeric	numeric	Original local buffer passes through ? %s into 4F6510.
+00583175	005dcb0c	Viimeksi poltettu määrä: %d	message_numeric	numeric	Original local buffer passes through ? %s into 4F6510.
+005831ec	005dcb28	Viimeisin lämpöarvo: %d	message_numeric	numeric	Original local buffer passes through ? %s into 4F6510.
+00583251	005dcb40	Kokonaispalomäärä: %d	message_numeric	numeric	Original local buffer passes through ? %s into 4F6510.

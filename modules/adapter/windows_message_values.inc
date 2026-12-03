@@ -27,7 +27,6 @@ const Site sites[]={
     {0x167b15,0x167880,Kind::track_age},
     {0xd7d02,0xd4ef0,Kind::injury_label},
     {0xd7fdf,0xd4ef0,Kind::injury_label},
-    {0xd50d0,0xd4600,Kind::bodypart},
     {0x166b,0x15eff0,Kind::plural},
     {0x17ff,0x15eff0,Kind::plural},
     {0x18f7,0x15eff0,Kind::plural},
@@ -612,7 +611,7 @@ MessageText pattern(const char* domain,const char* original,std::initializer_lis
     return native_message_source::format(message_source_lookup(domain,original),values,
         std::vector<std::string>(values.size(),"%s"));
 }
-MessageText npc_source(const Pending& call) {
+MessageText npc_source(const Pending& call,u32 site) {
     const auto index=static_cast<std::int32_t>(call.ecx);const auto flags=call.edx;
     if(index==-1) return message_source_lookup("npc","human");
     const auto* creature=at<unsigned char>(0x5d51400+static_cast<u32>(index)*0x568);
@@ -620,6 +619,14 @@ MessageText npc_source(const Pending& call) {
     const auto gender=creature[0xcf],known=creature[0x1dc];
     const auto* description=reinterpret_cast<const char*>(creature+8);
     const auto* proper_name=reinterpret_cast<const char*>(creature+0x30);
+    const auto proper=[&] {
+        if(site==0x51efd || site==0x51f25)
+            // These two AD4F0 results enter 451770's suffix, whose complete
+            // native item name subsequently passes through 4D4020.
+            return native_message_source::concat({native_message_source::original(
+                windows_conversation_sources::native_lowercase_actor(proper_name))});
+        return message_source_identity(proper_name);
+    };
     if(flags&1) return message_source_lookup("npc",category==1 ? "human":description);
     auto text=message_source_lookup("npc",description);
     if(category!=1) {
@@ -644,16 +651,16 @@ MessageText npc_source(const Pending& call) {
                 text=native_message_source::concat({text,message_source_lookup("npc"," doe")});
         }
     }
-    if(flags&8) return pattern("npc","%s the %s",{message_source_identity(proper_name),text});
+    if(flags&8) return pattern("npc","%s the %s",{proper(),text});
     const auto description_text=text;bool definite=true;
     if((known&1) || (category==1 && *at<u32>(0xa2d28a0)!=0)) {
-        text=message_source_identity(proper_name);
+        text=proper();
         if(flags&4) text=pattern("npc","%s the %s",{text,description_text});
-        if(flags&2) text=message_source_identity(proper_name);
+        if(flags&2) text=proper();
         definite=false;
     }
     if(known&2) {
-        text=message_source_identity(proper_name);if(flags&2) definite=false;
+        text=proper();if(flags&2) definite=false;
         if(flags&4) {text=pattern("npc","%s called %s",{description_text,text});definite=true;}
     }
     if((flags&2) && definite) text=pattern("article","the %s",{text});
@@ -713,7 +720,7 @@ const char* transform_domain(u32 site) {
     case 0x2c82f:case 0xa0996:case 0xc0d9a:case 0x14bba8:case 0x14bbc9:
     case 0x14f2d1:case 0x14f36b:case 0x167ada:return "npc";
     case 0x41cb2:return "menu.recipe";
-    case 0x2da73:case 0x2da9d:return "identity";
+    case 0x2da73:case 0x2da9d:return "culture.native";
     case 0xd5348:return "status";
     case 0x58452:case 0x9f972:case 0xa35fd:case 0xdabac:
     case 0x11bb2e:case 0x11bc90:case 0x17d182:return "posture";
@@ -780,7 +787,7 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     case Kind::quality:call.text=message_source_lookup("item.quality",original);break;
     case Kind::tree:call.text=message_source_lookup("tree",original);break;
     case Kind::direction:call.text=message_source_lookup("direction",original);break;
-    case Kind::npc:call.text=npc_source(call);break;
+    case Kind::npc:call.text=npc_source(call,site.site);break;
     case Kind::proper:call.text=message_source_identity(original);break;
     case Kind::track_age:call.text=message_source_lookup("track-age",original);break;
     case Kind::identity:call.text=identity_source(call,original);break;
@@ -799,7 +806,12 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
         break;
     }
     case Kind::hunger:case Kind::thirst:call.text=message_source_lookup("status",original);break;
-    case Kind::trap:call.text=source("trap",original);break;
+    // 405340 copies either a 452640 item or 563190 activity; its empty
+    // activity branch emits the native literal "useless old trap".
+    case Kind::trap:
+        call.text=std::strcmp(original,"useless old trap")==0
+            ? message_source_lookup("trap",original):source("bound",original);
+        break;
     case Kind::work:call.text=message_source_lookup("work",original);break;
     case Kind::activity:call.text=message_source_lookup("activity",original);break;
     case Kind::activity_copy:case Kind::work_item:case Kind::silhouette:case Kind::construction:
@@ -833,7 +845,18 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     const bool transformed=kind==Kind::plural || kind==Kind::singular ||
         kind==Kind::indefinite || kind==Kind::definite || kind==Kind::lowercase || kind==Kind::encounter;
     auto text=transformed ? native_message_source::concat({call.text}):call.text;
-    text.original=message_source_utf8(original);capture_copy(site,event,text);pending.pop_back();
+    text.original=message_source_utf8(original);
+    // 405340 immediately copies either lowercased item or activity to EDI,
+    // then returns that original English buffer to its native caller.
+    if(site.site==0x539f || site.site==0x53cc)
+        message_bind_copy(ptr<char>(event.frame->edi),original,text);
+    // 4AE3F0 returns its EBP-4 ring buffer after copying 4AD4F0's result.
+    if(site.site==0xae444)
+        message_bind_copy(ptr<char>(*ptr<u32>(event.frame->ebp-4)),original,text);
+    // 4ADCA0 copies the selected size adjective to its profile accumulator.
+    if(site.site==0xadcfe)
+        message_bind_copy(ptr<char>(event.frame->ebp-0x1938),original,text);
+    capture_copy(site,event,text);pending.pop_back();
     message_bind_source(original,text);observe_value(site.site,site.target,original,text);
     windows_message_items::observe_value(site.site,site.target,original,text);return Status::ok;
 }

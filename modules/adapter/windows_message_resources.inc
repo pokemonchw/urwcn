@@ -306,8 +306,18 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     case chat_finish: {
         auto& chat=chats.back();
         const auto status=chat.body.status;
-        if(chat.active && chat.body.present && status==Status::ok)
-            message_bind_source(ptr<char>(chat.body.owner),chat.body.source);
+        if(chat.active && chat.body.present && status==Status::ok) {
+            auto source=std::move(chat.body.source);
+            if(chat.body.key=="TRADE_DEAL" || chat.body.key=="TRADE_GENEROUS_DEAL" ||
+               chat.body.key=="TRADE_LETS_BARTER" || chat.body.key=="TRADE_ACCEPT_OFFER" ||
+               chat.body.key=="TRADE_BRIEFING" || chat.body.key=="TRADE_STOPPAGE" ||
+               chat.body.key=="TRADE_BANNED" || chat.body.key=="DROP_OUR_GOODS" ||
+               chat.body.key=="NPC_CAN_TRADE" || chat.body.key=="NPC_CANT_TRADE") {
+                source=native_message_source::concat({std::move(source)});
+                source.key="trade-resource.native";
+            }
+            message_bind_source(ptr<char>(chat.body.owner),std::move(source));
+        }
         chats.pop_back();
         return status;
     }

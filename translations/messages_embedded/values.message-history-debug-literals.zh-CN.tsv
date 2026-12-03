@@ -1,0 +1,42 @@
+# History bodies of the same native wrapped literals.
+message.history	 TRANSPORT ON	 运输中
+message.history	 TEKODATA_F suljettu	 制作数据文件已关闭
+message.history	 Tee - tekoheaders read	 制作：已读取制作数据头
+message.history	 Move | not free item!	 移动：物品不是自由物品！
+message.history	 Kay_Tarvikelista	 检查所需物品列表
+message.history	 Save COLLECT.PLR	 保存 COLLECT.PLR
+message.history	 Save COLLECT2.PLR	 保存 COLLECT2.PLR
+message.history	 Fopen	 打开文件
+message.history	 Written	 已写入
+message.history	 Soc check	 聚落检查
+message.history	 SocQuestCreator: Min days played mismatch	 聚落任务生成器：游戏天数不满足最低要求
+message.history	 SocQuestCreator: Month mismatch	 聚落任务生成器：月份不符合条件
+message.history	 SocQuestCreator not generating quest	 聚落任务生成器：不生成任务
+message.history	 Still got debt!	 仍有债务！
+message.history	 Rem itemdebt	 移除物品债务
+message.history	 Debtrefresh: Got debt	 刷新债务：仍有债务
+message.history	 Ice check - breaks	 冰面检查：破裂
+message.history	 Turvass!	 安全！
+message.history	 Read next Tekodata	 读取下一条制作数据
+message.history	 TACTICAL_ADVANTAGE tupla - ei tulosta	 战术优势重复，没有结果
+message.history	 NO NewQuestsAllowed -- max open qsts exist	 不允许新任务：进行中的任务已达上限
+message.history	 Esc under PLR	 玩家下方的物品
+message.history	 Fire esc	 火焰物品
+message.history	 Ruhoa käsitellään.	 正在处理尸体。
+message.history	 Metsästys ohi - ei löydetty koordinaatteja	 狩猎结束——未找到坐标
+message.history	 Not free item!	 物品不是自由物品！
+message.history	 SocQuestCreator: NO NewQuestsAllowed	 聚落任务生成器：不允许新任务
+message.history	 -- ignored in QSTDEBMODE, proceeding	 ——调试模式下忽略，继续执行
+message.history	 SocQuestCreator: Socfam mismatch	 聚落任务生成器：聚落熟悉度不符合条件
+message.history	 -- ignoring in debug mode	 ——调试模式下忽略
+message.history	  -- not generated, quest function returned 0.	  ——未生成，任务函数返回 0。
+message.history	 SocQuestCreator: Population mismatch	 聚落任务生成器：人口不符合条件
+message.history	  ++ QUEST GENERATED	  ++ 已生成任务
+message.history	 Crust check - breaks	 冰壳检查：破裂
+message.history	 Pysyvä viha tarkistus	 永久敌意检查
+message.history	 TACTICAL_ADVANTAGE molemmille - ei tulosta!	 双方都有战术优势，没有结果！
+message.history	 MOVEDODGE kaytossa	 正在使用移动闪避
+message.history	 Movedodge voitti velocityn! Ei osu.	 移动闪避胜过速度！未命中。
+message.history	 Pakeksi!	 逃走了！
+message.history	 NO NewQuestsAllowed -- max generated qsts exist	 不允许新任务：已生成的任务达到上限
+message.history	 Olento väisti missilen!	 生物躲开了投射物！

@@ -716,6 +716,23 @@ Status finish_event(const NativeEvent& event,DispatchResult& result,Status nativ
     if(metadata_entry==metadata.end() || metadata_entry->second.kind!=HookKind::call ||
         native_ui_scene::materializing()) return Status::ok;
     const auto& hook=metadata_entry->second;
+    // These conversation titles use the confirmed native Panel/Heading calls.
+    // Their native owner manages the resulting UI; do not retain a second
+    // component or page snapshot.
+    if(windows_build::is_3891() &&
+       ((hook.site_rva==0x13418E && hook.target_rva==0x116270) ||
+        (hook.site_rva==0x134242 && hook.target_rva==0x116270) ||
+        (hook.site_rva==0x134312 && hook.target_rva==0xF8F80) ||
+        (hook.site_rva==0x134E75 && hook.target_rva==0x10E910) ||
+        (hook.site_rva==0x134E89 && hook.target_rva==0x114680)))
+        return Status::ok;
+    if(windows_build::is_3891() && hook.target_rva==0x10E5A0) {
+        switch(hook.site_rva) {
+        case 0x134842:case 0x1348A6:case 0x1348D4:case 0x134923:
+        case 0x134956:case 0x1349BB:case 0x134A65:case 0x134AAD:
+            return Status::ok;
+        }
+    }
     if((hook.target_rva==0xCF790 || hook.target_rva==0xCF990) && input.text) {
         event.frame->edx=input.edx;
         if(hook.target_rva==0xCF790) native_menu_component::bind_constructor_title(event.token,*input.text);

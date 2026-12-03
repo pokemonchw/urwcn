@@ -138,8 +138,8 @@ item	Grass trousers	草裤
 item	Grey hat	灰帽
 item	Moss trousers	苔藓裤
 item	Tree lichen overcoat	树上地衣外套
-item	Lake reed shirt	湖苇衬衫
 item	Lake reed	湖苇
+item	Lake reed shirt	湖苇衬衫
 item	Lake reed root	湖苇根
 item	Lamellar cuirass	札甲胸甲
 item	Lamellar forearm guards	札甲前臂护甲
@@ -404,6 +404,7 @@ article	the %s	%s
 corpse	 (partially skinned)	（部分剥皮）
 corpse	 (skinned)	（已剥皮）
 corpse	 [og weight: %.2f - now %.2f] Tornpct:%d	 [原重：%.2f - 现重：%.2f] 破损率：%d
+corpse	 [age: %u]	 [年龄：%u]
 identity	%s	%s
 identity	%s fellow	%s伙伴
 identity	%s friend	%s朋友
@@ -757,8 +758,8 @@ item	grass trousers	草裤
 item	grey hat	灰帽
 item	moss trousers	苔藓裤
 item	tree lichen overcoat	树上地衣外套
-item	lake reed shirt	湖苇衬衫
 item	lake reed	湖苇
+item	lake reed shirt	湖苇衬衫
 item	lake reed root	湖苇根
 item	lamellar cuirass	札甲胸甲
 item	lamellar forearm guards	札甲前臂护甲

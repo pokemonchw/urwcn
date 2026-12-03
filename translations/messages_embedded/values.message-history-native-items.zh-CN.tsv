@@ -1,0 +1,38 @@
+# Complete 451770/452640 item message bodies; FE2B0 reads the original F6510 history text.
+message.history.form	You use the lit {0} to start the fire.	你用点燃的{0}生火。
+message.history.form	You use the lit {0} nearby to start the fire.	你用附近点燃的{0}生火。
+message.history.form	Your {0} has burnt out and can't be lighted.	你的{0}已经燃尽，无法点燃。
+message.history.form	The {0} is full already!	{0}已经满了!
+message.history.form	You use the whole {0} as a bait, hoping for bigger fish to get attracted in it.	你把整只{0}用作鱼饵，希望能吸引更大的鱼。
+message.history.form	You use pieces of {0} as a bait.	你把{0}切成小块用作鱼饵。
+message.history.form	That {0} is unknown to you.	你不认识这种{0}。
+message.history.form	You know the {0} is poisonous.	你知道{0}有毒。
+message.history.form	You have removed the {0} haft from its head.	你已经把{0}的柄从头部拆下。
+message.history.form	The {0} doesn't have a separate head and haft to remove!	{0}的头部和柄并非独立部件，无法拆卸!
+message.history.form	One ft {0} is too short to be shortened anymore.	一英尺长的{0}已经太短，无法继续截短。
+message.history.form	Now select another {0} to join them together.	现在再选择一段{0}，把它们接在一起。
+message.history.form	The {0} drops on the ground.	{0}掉到了地上。
+message.history.form	Your worn out {0} breaks apart.	你那磨损严重的{0}散架了。
+message.history.form	Emptying the {0} will discard its contents for good.	清空{0}会永久丢弃其中的物品。
+message.history.form	{0} is completely full!	{0}已经完全装满!
+message.history.form	You've got a full {0} now.	你现在有一只装满的{0}了。
+message.history.form	This {0} has no teeth to remove.	这件{0}没有可取下的牙齿。
+message.history.form	You got {0}.	你得到了{0}。
+message.history.form	The string of your {0} breaks!	你的{0}上的弦断了!
+message.history.form	The {0} doesn't have enough capacity for the selected ingredients.	{0}装不下选定的材料。
+message.history.form	All of the {0} will be used which is far more than needed. You can cancel the task and shorten it to required length at will.	整件{0}都会被消耗，远超所需。你可以取消任务，自行将它截短至所需长度。
+message.history.form	That {0} is too short for the purpose.	这件{0}太短，无法满足要求。
+message.history.form	{0} has burnt out.	{0}已经燃尽。
+message.history.form	Light of the {0} is fading.	{0}的光正在变弱。
+message.history.form	You carve some shards of the {0} into an ant nest as a sacrifice.	你从{0}上削下一些碎片，放进蚁穴作为祭品。
+message.history.form	The {0} got used completely.	{0}已经完全用尽。
+message.history.form	For some reason, this doesn't feel like the right place nor time to sacrifice the {0}.	不知为何，你觉得此时此地并不适合献祭{0}。
+message.history.form	You managed to harvest {0} from this tree.	你成功从这棵树上采集到了{0}。
+message.history.form	The {0} breaks!	{0}断了!
+message.history.form	You removed {0} from that fishing rod.	你从那根鱼竿上取下了{0}。
+message.history.form	You have unstrung the {0}.	你解下了{0}上的弦。
+message.history.form	Now you have a {0}.	你现在有一件{0}了。
+message.history.form	Now you have a strung {0} ready to use.	你现在有一件已上弦、可以使用的{0}了。
+message.history.form	You stroke the {0}.	你抚摸着{0}。
+message.history.form	There's no special way to apply {0}.	{0}没有特殊用法。
+message.history.form	You are about to discard {0}.	你准备丢弃{0}。

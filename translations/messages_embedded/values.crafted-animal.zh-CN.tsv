@@ -2,8 +2,22 @@ crafted-animal-format	%s-skin	%s生皮
 crafted-animal-format	clean %s-skin	刮净的%s生皮
 crafted-animal-format	De-haired %s-skin	脱毛的%s生皮
 crafted-animal-format	de-haired %s-skin	脱毛的%s生皮
+crafted-animal-format	Cured %s-skin	腌制的%s生皮
+crafted-animal-format	cured %s-skin	腌制的%s生皮
+crafted-animal-format	Cured de-haired %s-skin	腌制的脱毛%s生皮
+crafted-animal-format	cured de-haired %s-skin	腌制的脱毛%s生皮
+crafted-animal-format	Soaked %s-skin	浸泡的%s生皮
+crafted-animal-format	soaked %s-skin	浸泡的%s生皮
+crafted-animal-format	Tanning %s-skin	鞣制中的%s生皮
+crafted-animal-format	tanning %s-skin	鞣制中的%s生皮
+crafted-animal-format	Rinsed %s-skin	漂洗的%s生皮
+crafted-animal-format	rinsed %s-skin	漂洗的%s生皮
 crafted-animal-format	%s fur	%s毛皮
 crafted-animal-format	%s leather	%s皮革
+crafted-animal-format	%s fat	%s脂肪
+crafted-animal-format	%s bone	%s骨头
+crafted-animal-format	%s skull	%s头骨
+crafted-animal-format	%s tendon	%s肌腱
 material.animal	creature	生物
 material.animal	human	人
 material.animal	boar	公猪

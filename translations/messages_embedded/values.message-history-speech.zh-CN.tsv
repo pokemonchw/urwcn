@@ -1,0 +1,56 @@
+# NPC_SAYS / NPC_SHOUTS outer templates and native utterances.
+message.history.speech.form	{0} says: "{1}"	{0}说：“{1}”
+message.history.speech.form	{0} shouts: "{1}"	{0}大喊：“{1}”
+message.history.speech.form	You hear someone uttering: "{0}"	你听到有人说：“{0}”
+message.history.speech.form	You hear someone shouting: "{0}"	你听到有人大喊：“{0}”
+npc.speech	Come here!	到这儿来！
+npc.speech	You need to pay for those goods right now!	你现在就得付清那些货物的钱！
+npc.speech	You have begged for beating, troublemaker!	你这是自找苦吃，捣蛋鬼！
+npc.speech	Get away from here immediately!	马上离开这里！
+npc.speech	Leave now, or we will have to force you to leave!	现在就走，否则我们只能赶你走！
+npc.speech	Stop, you mischief-maker! I need to tell you something!	站住，捣蛋鬼！我有话要对你说！
+npc.speech	Go away, now!	现在就走开！
+npc.speech	When you've picked all the items you want, come chat with us and trade for the goods.	挑好想要的东西后，来找我们谈谈，交易这些货物。
+npc.speech	I have something for you.	我有东西要给你。
+npc.speech	Come get what is now yours.	来拿走现在属于你的东西。
+npc.speech	Come, I want you to have it.	过来，我想把它送给你。
+npc.speech	Follow me and get your gift.	跟我来拿你的礼物。
+npc.speech	Catch me, and I'm yours.	抓住我，我就是你的。
+npc.speech	Come play with me.	来和我玩吧。
+npc.speech	You want to follow me. Yes, you do.	你想跟着我，对吧。
+npc.speech	Can you catch me?	你能抓到我吗？
+npc.speech	Don't you dare to leave with unpaid goods!	你敢拿着没付钱的货物离开试试！
+npc.speech	Come back you thief! I saw you carry our goods!	回来，你这个贼！我看见你拿走了我们的货物！
+npc.speech	You have found something to barter about? Let's talk about it.	你找到可以交换的东西了？我们谈谈吧。
+npc.speech	I'm really in no condition for this.	我现在的身体状况实在做不了这事。
+npc.speech	I don't have a weapon for this.	我没有做这事所需的武器。
+npc.speech	This is all rotten!	这些全都腐烂了！
+npc.speech	This is not my fight!	这不是我的战斗！
+npc.speech	Won't you behave now?	你就不能老实点吗？
+npc.speech	I won't do that! See, I've hurt myself enough already.	我不干！看，我已经伤得够重了。
+npc.speech	I won't do that!	我不干！
+npc.speech	Ok, I'll go light a fire.	好，我去生火。
+npc.speech	But we have a perfectly good fire already burning.	可是我们已经有一堆烧得好好的火了。
+npc.speech	I'm afraid I'm unable to light a proper fire here.	恐怕我没法在这里生起合适的火。
+npc.speech	Very well. I go fell some good, big trunks down.	好，我去砍些粗壮的树干。
+npc.speech	I will, as soon as you make sure I have proper equipment and we have proper trees around here.	只要你替我备好合适的工具，并确保附近有合适的树木，我就会动手。
+npc.speech	Very well. I'll start carving.	好，我这就开始削木。
+npc.speech	I will, as soon as you make sure I have proper equipment and there are proper trunks around.	只要你替我备好合适的工具，并确保附近有合适的树干，我就会动手。
+npc.speech	Very well. I'll start splitting.	好，我这就开始劈木。
+npc.speech	I will do my best.	我会尽力。
+npc.speech	I'm afraid there is nothing butcher here. Bring me at a carcass if there is one.	恐怕这里没有可以分割的猎物。要是有兽尸，拿来给我吧。
+npc.speech	Very well. I'll start roasting.	好，我这就开始烤肉。
+npc.speech	I don't have anything to cook.	我没有可以烹饪的东西。
+npc.speech	As you wish.	如你所愿。
+npc.speech	Alright, let's move together again.	好，我们继续一起走吧。
+npc.speech	Alright, I will stay here. But whatever you have in mind don't let it take for too long.	好，我会留在这里。不过不管你打算做什么，别让我等太久。
+npc.speech	No, I won't stay here. We need to find a decent place where I can wait.	不，我不会留在这里。我们得找个合适的地方让我等候。
+npc.speech	Appreciate what you are given and the forest will be pleased.	珍惜你得到的馈赠，森林便会高兴。
+npc.speech	The forest is fair to those who are fair to the the forest.	善待森林的人，也会得到森林的公平对待。
+npc.speech	Roam and hunt freely, but always remember that in the woods you are a guest in my house.	尽管自由漫游、狩猎，但要记住，在森林里你是我家的客人。
+npc.speech	The time has come to close my gates and hide the trails from you.	现在该关上我的大门，让你找不到那些踪迹了。
+npc.speech	Don't be surprised if you find the animals evading your traps and your arrows.	如果你发现动物避开了你的陷阱和箭矢，可别惊讶。
+npc.speech	I will keep what is mine - the animals. You can keep what is yours - your empty hands.	我要留下属于我的动物。你可以留下属于你的东西——你那空空的双手。
+npc.speech	My flock will roam on your path.	我的兽群会在你的路上漫游。
+npc.speech	The doors of my storehouses are open for you - take what you need.	我的仓库大门为你敞开——拿走你需要的吧。
+npc.speech	May your tracking be successful, your traps bountiful, and your arrows accurate!	愿你追踪顺利、陷阱收获丰盈、箭无虚发！

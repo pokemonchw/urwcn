@@ -1,0 +1,13 @@
+producer	site_or_boundary	source	operands	zh_cn
+533EF0	534083 -> 5339B0	You've got.	no eligible records	你拿了……
+533EF0	533F95 + 533FAA + 533FE1 -> 534083	You've got {0}.	452640 actual item list	你拿了{0}。
+533EF0	534021 -> 534083	You've got so on.	first item reaches 200-byte cumulative threshold	你拿了些货物，清单略。
+533EF0	533FE1 + 534021 -> 534083	You've got {0} and so on.	accepted items plus native truncation marker	你拿了{0}等物品。
+5388A0	538925 + 538A31 -> 538AE6	You want to return our {0}.	452640 actual return list	你想归还我们的{0}。
+5388A0	538A64 -> 538AE6	You want to return our so on.	first item exceeds 149-byte threshold	你想归还我们的物品，清单略。
+5388A0	538A31 + 538A64 -> 538AE6	You want to return our {0} and so on.	accepted return items plus native truncation marker	你想归还我们的{0}等物品。
+533EF0	5340D1	That's what you have to pay for.	mode == 3 or native valuation == 0	这就是你得付账的东西。
+533EF0	534116	#{0} {1}*{2}	native debug flag; record index, item index, quantity	#{0} {1}*{2}
+533EF0	53412E	"""I would like to pay my debt."""	native [PAY DEBT] command	“我想还清欠账。”
+51A140 / 51D1C0	51ABDD / 51D379	I need some equipment to %s.	563840 selected action; bound format.005ad6a8	我需要一些工具才能%s。
+546200	546D75 -> 546D86	No, %s. We are not talking. Go.	4846C0 selected player identity	不，%s。我们没什么好谈的，走吧。

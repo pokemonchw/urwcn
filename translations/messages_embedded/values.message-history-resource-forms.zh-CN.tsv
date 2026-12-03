@@ -1,0 +1,78 @@
+# Native message resource bodies after tag expansion and history marker removal.
+message.history.form	There's {0} in your way!	{0}挡住了你的去路！
+message.history.form	{0} wakes up.	{0}醒来了。
+message.history.form	Huh? It's not possible to haft {0}!	咦？{0}没法装柄！
+message.history.form	{0} opens a gate.	{0}打开了一扇栅门。
+message.history.form	{0} closes a gate.	{0}关上了一扇栅门。
+message.history.form	{0} drops down on the ground.	{0}掉落在地。
+message.history.form	{0} falls prone.	{0}扑倒在地。
+message.history.form	The {0} here is not finished yet. You may not pick it up.	这里的{0}还没做完，不能拿走。
+message.history.form	The {0} here aren't finished yet. You may not pick them up.	这里的{0}还没做完，不能拿走。
+message.history.form	{0} is not carrying anything!	{0}身上什么也没带！
+message.history.form	Burden of {0} is too much for {1} to carry!	{0}太重，{1}扛不动！
+message.history.form	{0} is buried in the bog.	{0}陷进沼泽了。
+message.history.form	{0} falls through the ice.	{0}掉进了冰窟窿。
+message.history.form	{0} manages to get back on the ice.	{0}成功爬回了冰面。
+message.history.form	{0} dies.	{0}死了。
+message.history.form	{0} sighs once, then stays laying dead still.	{0}叹了口气，随后躺着一动不动，死去了。
+message.history.form	{0} seems to have drowned.	{0}似乎溺死了。
+message.history.form	{0} withdraws from your way.	{0}让开了你的去路。
+message.history.form	{0} gets some distance.	{0}拉开了一些距离。
+message.history.form	{0} seems alert. 	{0}显得很警觉。
+message.history.form	{0} doesn't respond.	{0}没有回应。
+message.history.form	{0} is startled by your attempt to make a conversation.	你想搭话，却惊动了{0}。
+message.history.form	{0} starts talking to you...	{0}开始与你交谈……
+message.history.form	{0} is now put on the leash.	{0}已拴上牵绳。
+message.history.form	You unleash {0}.	你解开了{0}的牵绳。
+message.history.form	You untie {0}.	你解开了{0}的绳子。
+message.history.form	The {0} doesn't fly quite that far.	{0}飞不了那么远。
+message.history.form	The {0} hits the slope in between.	{0}撞上了中间的斜坡。
+message.history.form	You swing your arm back preparing to throw {0}.	你将手臂向后摆，准备投掷{0}。
+message.history.form	You draw your {0} and prepare to shoot.	你拉开{0}，准备射击。
+message.history.form	You prepare to fire your {0}.	你准备发射{0}。
+message.history.form	You start packing items on {0}.	你开始把物品装到{0}身上。
+message.history.form	You packed {0} on {1}.	你把{0}装到了{1}身上。
+message.history.form	You start unpacking items from {0}.	你开始从{0}身上卸下物品。
+message.history.form	You start picking items from {0}.	你开始从{0}那里拿取物品。
+message.history.form	You push {0} into water and jump aboard.	你将{0}推入水中，跳了上去。
+message.history.form	Your {0} is overloaded and won't move until you ease the load.	你的{0}超载了，减轻负载后才能移动。
+message.history.form	You lower {0} into the water and start dragging it to find a fish to scoop in.	你把{0}放入水中，开始拖动，寻找可以捞起的鱼。
+message.history.form	You prepare to strike your {0} at the fish that may approach here.	你举好{0}，准备刺向游到这里的鱼。
+message.history.form	This is shallow waters fishing method. It's too deep to fish with {0} here.	这种捕鱼方式只适合浅水。这里太深，无法使用{0}捕鱼。
+message.history.form	That {0} is damaged and worn out beyond usable condition.	{0}已经损坏磨破，无法再用了。
+message.history.form	It's not possible to consume plain {0}!	不能直接食用{0}！
+message.history.form	{0} here isn't ripe for harvesting yet.	这里的{0}还没成熟，不能收获。
+message.history.form	{0} here isn't ripe yet, but there are young leaves already.	这里的{0}还没成熟，不过已经长出了嫩叶。
+message.history.form	{0} here isn't ripe yet, but can be harvested for fibre already.	这里的{0}还没成熟，不过已经可以收割取纤维。
+message.history.form	You need to be wading to reach the lake bottom for harvesting {0}!	你得涉水才能够到湖底，采收{0}！
+message.history.form	{0} needs to be gathered by harvesting! 	{0}必须通过收割采集！
+message.history.form	{0} doesn't require harvesting, but is gathered by picking up.	{0}不必收割，直接采摘即可。
+message.history.form	To gather the seeds as well you need to harvest {0} by using your AGRICULTURE-skill.	要同时收集种子，必须使用农业技能收割{0}。
+message.history.form	To gather the seeds, harvest {0} after its flowering period.	要收集种子，请等{0}花期过后再收割。
+message.history.form	This {0} no longer provides any yield nor carries any usable parts.	这株{0}已经没有产物，也没有可用的部分了。
+message.history.form	This early-harvested {0} doesn't provide any yield.	这株提前收割的{0}没有产物。
+message.history.form	This {0} doesn't carry usable parts to pick, try to harvest and thresh it.	这株{0}没有可采摘的部分，试着收割后脱粒。
+message.history.form	The {0} here has been picked already!	这里的{0}已经采摘过了！
+message.history.form	Ok. You harvested down {0}.	好了，你收割了{0}。
+message.history.form	It's too late to plant {0} this year.	今年种{0}已经太晚了。
+message.history.form	Ok. You planted a patch of {0} here. Time will tell how many will sprout.	好了，你在这里种下了一片{0}。过些时候就知道能发芽多少了。
+message.history.form	There's nothing to fill your {0} with.	没有东西可用来装满你的{0}。
+message.history.form	You fill {0} with water.	你给{0}装满了水。
+message.history.form	To fill that {0} you need water or an animal to milk.	要装满{0}，需要水或能够挤奶的动物。
+message.history.form	{0} makes it clear that you are not allowed to milk her.	{0}明确表示不让你挤奶。
+message.history.form	Milk {0}? Nay, think again.	给{0}挤奶？不行，再想想吧。
+message.history.form	Alright. Thank you for the milk, {0}.	好啦，谢谢你的奶，{0}。
+message.history.form	It seems {0} can't yield any more milk today.	{0}今天似乎已经挤不出更多奶了。
+message.history.form	{0} is having a dry period. No milk until the next spring.	{0}正处于干奶期，要到明年春天才能产奶。
+message.history.form	You empty {0} to have it filled again.	你倒空了{0}，好重新装东西。
+message.history.form	You fail to maintain the quality of {0} during this step.	这一步做得不好，{0}的品质下降了。
+message.history.form	You proceed to extract fibres from {0} simply by hand.	你开始徒手从{0}中抽取纤维。
+message.history.form	That is too few! You need at least {0} to extract practical amount of fibre.	太少了！至少需要{0}，才能提取出够用的纤维。
+message.history.form	You cannot wear double {0}.	你不能同时穿戴两件{0}。
+message.history.form	{0} tilts its head in confusion.	{0}困惑地歪着头。
+message.history.form	{0} gives a questioning expression.	{0}露出疑惑的神情。
+message.history.form	{0} gives you a happy look.	{0}高兴地望着你。
+message.history.form	{0} smiles happily.	{0}高兴地笑了。
+message.history.form	You light {0}.	你点燃了{0}。
+message.history.form	You put out {0}.	你熄灭了{0}。
+message.history.form	You gently set {0} on the ground as a sacrifice.	你轻轻地把{0}放在地上，作为祭品。

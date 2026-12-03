@@ -31,6 +31,11 @@ foreach($row in $rows | Where-Object domain -CEQ 'tree' | Sort-Object source -Ca
     $output.Add('    '+(Quote $row.source)+',')
 }
 $output.Add('};')
+$output.Add('constexpr const char* flora_names[]{')
+foreach($row in $rows | Where-Object domain -CEQ 'nameatom' | Sort-Object source -CaseSensitive -Unique) {
+    $output.Add('    '+(Quote $row.source)+',')
+}
+$output.Add('};')
 $output.Add('constexpr Pattern crafted_patterns[]{')
 # More specific authored literal pieces precede their generic recipe relatives.
 foreach($row in $rows | Where-Object domain -CEQ 'crafted-name-format' | Where-Object source -CNE '%s ' | Sort-Object @{Expression={$_.source.Length};Descending=$true},source -Unique) {

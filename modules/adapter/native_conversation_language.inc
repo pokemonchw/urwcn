@@ -261,6 +261,10 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
             const auto speaker=event.id==player_panel?1u:0u;
             source.speech[speaker].clear();
         }
+        // 534242 passes the original player-name field directly to Panel.
+        // Its text scope lasts exactly for that native call, with no retained
+        // component or duplicated panel geometry.
+        if(event.id==player_panel && windows_build::is_3891()) begin(event,Scope::titled_panel);
         const auto status=event.id==npc_panel && windows_build::is_3891()
             ? bind_conversation_text(event,event.arguments[2]) : unicode_title(event,event.arguments[2]);
         handled=status!=Status::ok;return status;
@@ -283,8 +287,10 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         handled=true;return Status::ok;
     }
     if(event.id==emote_text) {
-        if(windows_build::is_3891())
+        if(windows_build::is_3891()) {
+            begin(event,Scope::hud_centered,event.arguments[3]);
             return lend_conversation_display(event,event.arguments[1],Scope::hud_centered,event.arguments[3]);
+        }
         const auto original=ptr<const char>(event.arguments[1]);
         if(native_name_input::requires_unicode(original)) {
             begin(event,Scope::profile_identity_unicode);

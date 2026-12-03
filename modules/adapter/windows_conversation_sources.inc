@@ -6,6 +6,7 @@ struct Form {const char* source;const char* slots;char kind;const char* order;co
 struct Lexeme {const char* source;const char* domain;const char* key;char kind;};
 const Form forms[]{
 #include "windows_conversation_forms.inc"
+#include "windows_conversation_speech_forms.inc"
 #include "windows_memorial_forms.inc"
 };
 const Lexeme lexemes[]{
@@ -52,6 +53,7 @@ const Grammar& grammar() {static const Grammar value;return value;}
 bool parse(const std::string&,char,Text&);
 bool accepts(char input,char source) {
     if(input=='t') return true;
+    if(input=='C') return source=='c';
     // 48E4F0's persisted memorial location is either a plain generated place
     // or its native terrain/culture prefix followed by that same place.
     if(input=='L') return source=='L' || source=='g';
@@ -70,6 +72,23 @@ bool domain(const std::string& input,char kind,Text& output) {
         output=native_message_source::original(input);return true;
     }
     return parse(input,kind,output);
+}
+bool item_actor_domain(const std::string& input,char kind,Text& output) {
+    return domain(input,kind=='c'?'C':kind,output);
+}
+std::string native_lowercase_actor(const char* name) {
+    std::string lower;
+    const auto to_lower=*at<int (__cdecl *)(int)>(0x18C504);
+    for(auto* p=reinterpret_cast<const unsigned char*>(name);*p;) {
+        const auto bytes=native_name_input::span(p);
+        if(bytes) {lower.append(reinterpret_cast<const char*>(p),bytes);p+=bytes;continue;}
+        auto value=static_cast<unsigned char>(to_lower(*p++));
+        // 4D408E..4D40B5 selects these exact native Nordic substitutions.
+        if(value==0x84 || value==0x8e || value==0xc4) value=0xe4;
+        else if(value==0x94 || value==0x99 || value==0xd6) value=0xf6;
+        lower.push_back(static_cast<char>(value));
+    }
+    return message_source_utf8(lower.c_str());
 }
 using Domain=bool (*)(const std::string&,char,Text&);
 bool match(const Rule& rule,const std::string& input,std::size_t slot,std::size_t position,
@@ -125,12 +144,13 @@ bool parse(const std::string& input,char kind,Text& output) {
             output=native_message_source::lookup(TextComponent::message_value,lexeme->key,lexeme->domain);return true;
         }
     }
-    if(kind=='c') {
+    if(kind=='c' || kind=='C') {
         // AD4F0's proper-name branch reads +30h in the two adjacent native
         // 500-record actor banks (40CF80..40CFA7, 40D318..40D34A).
         // Match actual names in those fields, never arbitrary unknown English.
         for(u32 actor=0;actor<1000;++actor) {
-            if(input!=message_source_utf8(at<char>(0x5D51430+actor*0x568))) continue;
+            const auto* name=at<char>(0x5D51430+actor*0x568);
+            if(input!=(kind=='C'?native_lowercase_actor(name):message_source_utf8(name))) continue;
             output=native_message_source::original(input);return true;
         }
     }
@@ -138,7 +158,7 @@ bool parse(const std::string& input,char kind,Text& output) {
         if(!accepts(kind,rule.kind)) continue;
         std::vector<std::string> operands(rule.slots.size());
         std::vector<Text> values;
-        if(!match(rule,input,0,0,operands,values)) continue;
+        if(!match(rule,input,0,0,operands,values,kind=='C'?item_actor_domain:domain)) continue;
         // Original parameter order and Chinese grammatical order are both
         // explicit static metadata. Keep each proper name in its own operand.
         output={};output.kind=native_message_source::Kind::format;output.original=input;
@@ -194,8 +214,32 @@ Status utf8(const char* original,std::string& output) {
     return status==Status::ok?message_project_source(text,true,output):status;
 }
 Status bind_line(native_menu_component::Handle menu,u32 row,const char* label) {
+    // 542786 copies the actual ChatOption records into the native menu.
+    for(u32 i=0;i<10;++i) {
+        const auto* option=at<char>(0xA21289C+i*0x19C);
+        const auto found=windows_messages::values.find(address(option));
+        if(found==windows_messages::values.end() || found->second.source!=option ||
+           found->second.text.key!="trade-animal-option.native" || std::strcmp(label,option)!=0) continue;
+        std::string translated;const auto status=message_project_source(found->second.text,true,translated);
+        if(status==Status::unavailable) {
+            const auto original=message_source_utf8(label);
+            native_menu_model::bind_row(menu,row,native_text_resource::original_text(original.c_str()),{});
+        } else if(status==Status::ok)
+            native_menu_model::bind_row(menu,row,windows_inventory::expression(option,found->second.text),{});
+        return status==Status::unavailable ? Status::ok : status;
+    }
     const auto* suffix=std::strchr(label,'.')+1;
-    Text text;const auto status=source(suffix,text);
+    Text text;auto status=source(suffix,text);
+    if(status==Status::ok) {
+        std::string translated;status=message_project_source(text,true,translated);
+    }
+    if(status==Status::unavailable) {
+        // The actual native row includes its key prefix; keep that complete
+        // input when its conversation translation is unavailable.
+        const auto original=message_source_utf8(label);
+        native_menu_model::bind_row(menu,row,native_text_resource::original_text(original.c_str()),{});
+        return Status::ok;
+    }
     if(status!=Status::ok) return status;
     native_menu_model::bind_row(menu,row,windows_inventory::expression(suffix,text),std::string(label,suffix));
     return Status::ok;
@@ -225,6 +269,27 @@ Status lend_conversation_sentence(const NativeEvent& event) {
     const auto* original=ptr<const char>(event.frame->ecx);
     const auto* trade=native_conversation_language::constructing ?
         native_conversation_language::constructing_sentence : conversation_trade_source(event);
+    const auto caller=*ptr<const u32>(event.frame->ebp+4);
+    const auto caller_rva=caller-static_cast<u32>(host->image_base);
+    const char* key=nullptr;
+    switch(caller_rva) {
+    case 0x13EE4B:key="trade-animal.native";break;
+    case 0x142461:key="trade-animal-list.native";break;
+    case 0x136DAC:key="trade-delivery.native";break;
+    case 0x136D73:case 0x1369A6:case 0x138D37:case 0x138E1B:
+    case 0x13DAB6:case 0x13DD26:case 0x13DE30:case 0x13DFF6:
+    case 0x14060B:case 0x140AD1:case 0x14130F:case 0x141353:case 0x1413A1:
+    // The two consecutive native responses in the trade-ban branch.
+    case 0x141702:case 0x141713:
+        key="trade-resource.native";break;
+    }
+    if(!native_conversation_language::constructing && key) {
+        const auto found=windows_messages::values.find(event.frame->ecx);
+        if(found!=windows_messages::values.end() && found->second.source==original &&
+           (found->second.text.key==key ||
+            (caller_rva==0x141713 && found->second.text.key=="trade-demand.native")))
+            trade=&found->second.text;
+    }
     auto status=trade ? message_project_source(*trade,true,utf8) :
         windows_conversation_sources::utf8(original,utf8);
     // A missing translation leaves the accepted native input in ECX.  The
@@ -238,12 +303,11 @@ Status lend_conversation_sentence(const NativeEvent& event) {
     auto loan=event;loan.token=0xFFFFFFF600000000ull|event.frame->ebp;
     return lend_text(loan,display,event.frame->ecx,Scope::allocation);
 }
-Status lend_conversation_display(const NativeEvent& event,u32& input,Scope scope,u32 outline=0) {
+Status lend_conversation_display(const NativeEvent& event,u32& input,Scope scope,u32 outline) {
     windows_conversation_sources::Text text;
     auto status=windows_conversation_sources::source(ptr<const char>(input),text);
     if(status!=Status::ok) return status;
     const auto source=windows_inventory::expression(ptr<const char>(input),text);
-    native_component_binding::bind_source(event,source);
     if(!chinese_enabled) return Status::ok;
     std::vector<char> encoded;
     status=native_text_resource::resolve_source(source,resolve_display_text,encode_component_original,encoded);

@@ -1,0 +1,66 @@
+# Native combat pronouns and attack words used in retained messages.
+combat.attack.noun	thrust	刺击
+combat.attack.noun	strike	劈砍
+combat.attack.noun	blow	敲击
+combat.attack.noun	shot	射击
+combat.attack.noun	throw	投掷
+combat.attack.noun	punch	拳击
+combat.attack.noun	kick	踢击
+combat.attack.noun	snap	咬击
+combat.attack.noun	claw	爪击
+combat.attack.noun	hug	搂压
+combat.attack.noun	butt	顶撞
+combat.attack.noun	bite	咬击
+combat.attack.noun	beak	啄击
+combat.attack.noun	attack	攻击
+combat.attack.verb	to stab	刺向
+combat.attack.verb	to slash	劈砍
+combat.attack.verb	to swing	挥击
+combat.attack.verb	to shoot	射击
+combat.attack.verb	to throw	投向
+combat.attack.verb	to punch	拳击
+combat.attack.verb	to kick	踢击
+combat.attack.verb	to nip	轻咬
+combat.attack.verb	to snap at	猛咬
+combat.attack.verb	to bite	撕咬
+combat.attack.verb	to claw	爪击
+combat.attack.verb	to smack	拍击
+combat.attack.verb	to crush	压碎
+combat.attack.verb	to ram	顶撞
+combat.attack.verb	to charge	冲撞
+combat.attack.verb	to gore	角挑
+combat.attack.verb	to savage	猛咬
+combat.attack.verb	to strike	突袭咬向
+combat.attack.verb	to peck	啄击
+combat.attack.verb	to scratch	抓挠
+combat.attack.hits	shot hits	射击命中
+combat.attack.hits	throw lands	投掷命中
+combat.attack.hits	teeth snap	牙齿咬住
+combat.attack.hits	jaws bite	双颚咬住
+combat.attack.hits	fangs tear	獠牙撕扯着
+combat.attack.hits	claws rip	利爪撕开
+combat.attack.hits	paw slams	爪掌拍中
+combat.attack.hits	paws grab	双爪抓住
+combat.attack.hits	maw lunges	大口咬向
+combat.attack.hits	hoof stabs	蹄子踢中
+combat.attack.hits	horns charge	犄角撞上
+combat.attack.hits	charge hits	冲撞击中
+combat.attack.hits	antlers rake	鹿角划过
+combat.attack.hits	claws slash	利爪划开
+combat.attack.hits	jaws snap	双颚猛咬
+combat.attack.hits	fangs lunge	毒牙刺向
+combat.attack.hits	beak thrusts	鸟喙刺中
+combat.attack.hits	claws swipe	利爪扫过
+combat.attack.hits	body lunges	身体扑向
+combat.pronoun.subject	you	你
+combat.pronoun.subject	he	他
+combat.pronoun.subject	she	她
+combat.pronoun.subject	it	它
+combat.pronoun.object	you	你
+combat.pronoun.object	him	他
+combat.pronoun.object	her	她
+combat.pronoun.object	it	它
+combat.pronoun.genitive	your	你的
+combat.pronoun.genitive	his	他的
+combat.pronoun.genitive	her	她的
+combat.pronoun.genitive	its	它的

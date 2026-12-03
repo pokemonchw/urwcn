@@ -40,8 +40,10 @@ $configurationText = $configuration | ConvertTo-Json -Compress
 $sha = [Security.Cryptography.SHA256]::Create()
 $queueKey = ([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($PSScriptRoot.ToLowerInvariant())))).Replace('-','').Substring(0,24)
 $sha.Dispose()
-$stateMutex = [Threading.Mutex]::new($false, "Local\URWCNQueueState-$queueKey")
-$runnerMutex = [Threading.Mutex]::new($false, "Local\URWCNQueueRunner-$queueKey")
+# Requests may originate in different terminal sessions. Both locks must use
+# the same cross-session namespace so only one runner owns this build tree.
+$stateMutex = [Threading.Mutex]::new($false, "Global\URWCNQueueState-$queueKey")
+$runnerMutex = [Threading.Mutex]::new($false, "Global\URWCNQueueRunner-$queueKey")
 $configurationFile = Join-Path $queue 'configuration.json'
 $request = [ordered]@{ RequestId=$requestId; Modules=@($Module | Sort-Object -Unique); FullGraph=(!$Module); Configuration=$configuration; SubmittedAt=[DateTimeOffset]::UtcNow.ToString('o') }
 $stateMutex.WaitOne() | Out-Null

@@ -3045,6 +3045,60 @@
     },
     {
       "file": "urw_combat.txt",
+      "line": 644,
+      "key": "ACTIVITY_PROFILE",
+      "selector": "FALLEN",
+      "kind": "branch",
+      "source": "fallen",
+      "target": "倒地"
+    },
+    {
+      "file": "urw_combat.txt",
+      "line": 645,
+      "key": "ACTIVITY_PROFILE",
+      "selector": "SLEEPING",
+      "kind": "branch",
+      "source": "sleeping",
+      "target": "睡眠中"
+    },
+    {
+      "file": "urw_combat.txt",
+      "line": 646,
+      "key": "ACTIVITY_PROFILE",
+      "selector": "AGGRESSIVE",
+      "kind": "branch",
+      "source": "aggressive",
+      "target": "充满敌意"
+    },
+    {
+      "file": "urw_combat.txt",
+      "line": 647,
+      "key": "ACTIVITY_PROFILE",
+      "selector": "ESCAPING",
+      "kind": "branch",
+      "source": "escaping",
+      "target": "逃跑中"
+    },
+    {
+      "file": "urw_combat.txt",
+      "line": 648,
+      "key": "ACTIVITY_PROFILE",
+      "selector": "IN_SHOCK",
+      "kind": "branch",
+      "source": "prone lying",
+      "target": "伏地不起"
+    },
+    {
+      "file": "urw_combat.txt",
+      "line": 649,
+      "key": "ACTIVITY_PROFILE",
+      "selector": "UNCONSCIOUS",
+      "kind": "branch",
+      "source": "unconscious",
+      "target": "昏迷"
+    },
+    {
+      "file": "urw_combat.txt",
       "line": 650,
       "key": "ACTIVITY_PROFILE",
       "selector": "FLYING",

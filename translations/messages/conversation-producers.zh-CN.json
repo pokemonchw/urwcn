@@ -1030,7 +1030,7 @@
       "source": "start trading about",
       "slots": "",
       "kind": "t",
-      "target": "买下",
+      "target": "购买",
       "origins": [
         "NPC SelectInventory callers: 538461, 53B73D, 53DD80"
       ]

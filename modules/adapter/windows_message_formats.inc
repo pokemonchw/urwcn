@@ -3,9 +3,10 @@
 // complete Ghidra caller / native disassembly records named there.
 // Original buffers, formats, arguments and return values remain native.
 
+namespace windows_conversation_sources { Status source(const char*,MessageText&); }
 namespace windows_message_formats {
 constexpr u32 first_hook=0xb600;
-enum class Kind { signed32,signed_long32,unsigned32,real64,character,domain,descriptor,bound,optional_bound,control,literal };
+enum class Kind { signed32,signed_long32,unsigned32,real64,character,domain,descriptor,bound,optional_bound,control,literal,speech };
 struct Parameter {
     u32 word;
     const char* conversion;
@@ -29,7 +30,7 @@ const Entry entries[]{
     {0x63df,0x18d458,"format.0058d458",{{2,"%s",Kind::bound,nullptr}}},
     {0x64a9,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.0058d49c"},{3,"%s",Kind::bound,nullptr},{4,"%s",Kind::literal,"format.0058d494"}}},
     {0x69af,0x0,nullptr,{{2,"%s",Kind::bound,nullptr}}},
-    {0x6d5b,0x18d4d8,"format.0058d4d8",{{2,"%s",Kind::domain,"bodypart"}}},
+    {0x6d5b,0x18d4d8,"format.0058d4d8",{{2,"%s",Kind::bound,nullptr}}},
     {0x6e1a,0x18d4ec,"format.0058d4ec",{{2,"%s",Kind::bound,nullptr}}},
     {0x6e41,0x0,nullptr,{{2,"%s",Kind::bound,nullptr}}},
     {0xb857,0x18e290,"format.0058e290",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::control,nullptr}}},
@@ -245,10 +246,10 @@ const Entry entries[]{
     {0x6224f,0x199270,"format.00599270",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::domain,"tool-suitability"}}},
     {0x622b1,0x18d4ec,"format.0058d4ec",{{2,"%s",Kind::bound,nullptr}}},
     {0x622c6,0x199290,"format.00599290",{{2,"%s",Kind::bound,nullptr}}},
-    {0x622f7,0x19929c,"format.0059929c",{{2,"%s",Kind::domain,"quality"}}},
-    {0x622f7,0x1992bc,"format.005992bc",{{2,"%s",Kind::domain,"quality"}}},
-    {0x62385,0x1992e4,"format.005992e4",{{2,"%s",Kind::domain,"quality"}}},
-    {0x62385,0x199308,"format.00599308",{{2,"%s",Kind::domain,"quality"}}},
+    {0x622f7,0x19929c,"format.0059929c",{{2,"%s",Kind::domain,"item.quality"}}},
+    {0x622f7,0x1992bc,"format.005992bc",{{2,"%s",Kind::domain,"item.quality"}}},
+    {0x62385,0x1992e4,"format.005992e4",{{2,"%s",Kind::domain,"item.quality"}}},
+    {0x62385,0x199308,"format.00599308",{{2,"%s",Kind::domain,"item.quality"}}},
     {0x624d5,0x19932c,"format.0059932c",{{2,"%s",Kind::bound,nullptr}}},
     {0x62674,0x199330,"format.00599330",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x626a4,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
@@ -413,7 +414,7 @@ const Entry entries[]{
     {0xd5595,0x1a529c,"format.005a529c",{{2,"%s",Kind::domain,"status"}}},
     {0xd5651,0x1a52a8,"format.005a52a8",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0xd56b1,0x1a529c,"format.005a529c",{{2,"%s",Kind::domain,"status"}}},
-    {0xd6c95,0x1a53f4,"format.005a53f4",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"bodypart"}}},
+    {0xd6c95,0x1a53f4,"format.005a53f4",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::bound,nullptr}}},
     {0xd817e,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.005a5570"},{3,"%s",Kind::bound,nullptr},{4,"%s",Kind::domain,"injury-change"}}},
     {0xd81f8,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.005a5584"},{3,"%s",Kind::bound,nullptr},{4,"%s",Kind::literal,"format.005a5578"}}},
     {0xd8da9,0x1a579c,"format.005a579c",{{2,"%s",Kind::bound,nullptr}}},
@@ -544,7 +545,7 @@ const Entry entries[]{
     {0x11da7a,0x196064,"format.00596064",{{2,"%s",Kind::bound,nullptr}}},
     {0x11de3a,0x1ade5c,"format.005ade5c",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::bound,nullptr}}},
     {0x11ee5a,0x1ade5c,"format.005ade5c",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::bound,nullptr}}},
-    {0x11f0c9,0x1ae128,"format.005ae128",{{2,"%s",Kind::domain,"action"}}},
+    {0x11f0c9,0x1ae128,"format.005ae128",{{2,"%s",Kind::bound,nullptr}}},
     {0x11fb0f,0x1ae250,"format.005ae250",{{2,"%s",Kind::domain,"terrain"}}},
     {0x1202ff,0x0,nullptr,{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::bound,nullptr}}},
     {0x120534,0x1ae78c,"format.005ae78c",{{2,"%s",Kind::bound,nullptr}}},
@@ -695,7 +696,7 @@ const Entry entries[]{
     {0x16b13f,0x1d9b54,"format.005d9b54",{{2,"%d",Kind::signed32,nullptr}}},
     {0x16b3ea,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x16c130,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
-    {0x16c1ce,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.005d9d48"},{3,"%s",Kind::domain,"bodypart"},{4,"%s",Kind::control,nullptr}}},
+    {0x16c1ce,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.005d9d48"},{3,"%s",Kind::bound,nullptr},{4,"%s",Kind::control,nullptr}}},
     {0x16c5ae,0x1d9de4,"format.005d9de4",{{2,"%s",Kind::bound,nullptr}}},
     {0x16c9a6,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.005d9f70"},{3,"%s",Kind::descriptor,nullptr},{4,"%s",Kind::bound,nullptr}}},
     {0x16ca35,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.005d9f94"},{3,"%s",Kind::descriptor,nullptr},{4,"%s",Kind::bound,nullptr}}},
@@ -909,7 +910,7 @@ const Entry entries[]{
     {0x17c5f1,0x1dc088,"format.005dc088",{{2,"%d",Kind::signed32,nullptr}}},
     {0x17c622,0x1dc09c,"format.005dc09c",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x17c666,0x1dc0b8,"format.005dc0b8",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr}}},
-    {0x17c6ac,0x1dc0dc,"format.005dc0dc",{{2,"%s",Kind::domain,"material"},{3,"%s",Kind::domain,"material"}}},
+    {0x17c6ac,0x1dc0dc,"format.005dc0dc",{{2,"%s",Kind::domain,"material.field"},{3,"%s",Kind::bound,nullptr}}},
     {0x17c6ee,0x1dc0f8,"format.005dc0f8",{{2,"%s",Kind::descriptor,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr}}},
     {0x17c745,0x1dc114,"format.005dc114",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr},{6,"%d",Kind::signed32,nullptr},{7,"%d",Kind::signed32,nullptr},{8,"%d",Kind::signed32,nullptr}}},
     {0x17cf55,0x1dc2a4,"format.005dc2a4",{{2,"%d",Kind::signed32,nullptr}}},
@@ -930,7 +931,7 @@ const Entry entries[]{
     {0x183389,0x1dcb78,"format.005dcb78",{{2,"%.2f",Kind::real64,nullptr}}},
     {0x1833bf,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x1838a1,0x1dcba4,"format.005dcba4",{{2,"%.2f",Kind::real64,nullptr}}},
-    {0x183ade,0x1dcbc0,"format.005dcbc0",{{2,"%s",Kind::domain,"bodypart"}}},
+    {0x183ade,0x1dcbc0,"format.005dcbc0",{{2,"%s",Kind::bound,nullptr}}},
     {0x183b14,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x183b53,0x1dcbd8,"format.005dcbd8",{{2,"%d",Kind::signed32,nullptr}}},
     {0x183b89,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
@@ -944,10 +945,11 @@ const Entry entries[]{
     {0x184104,0x1dcc88,"format.005dcc88",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x18413d,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x1842db,0x1dcc94,"format.005dcc94",{{2,"%s",Kind::bound,nullptr}}},
-    {0x18444a,0x1dcc98,"format.005dcc98",{{2,"%s",Kind::domain,"bodypart"},{3,"%d",Kind::signed32,nullptr}}},
+    {0x18444a,0x1dcc98,"format.005dcc98",{{2,"%s",Kind::bound,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x18447f,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
-    {0x1844bb,0x1dccb8,"format.005dccb8",{{2,"%s",Kind::domain,"bodypart"}}},
-    {0x18454a,0x1dcce8,"format.005dcce8",{{2,"%s",Kind::domain,"frost-severity"},{3,"%s",Kind::domain,"bodypart"}}},
+    // 4D4600 binds the selected BODYPART resource to its returned buffer.
+    {0x1844bb,0x1dccb8,"format.005dccb8",{{2,"%s",Kind::bound,nullptr}}},
+    {0x18454a,0x1dcce8,"format.005dcce8",{{2,"%s",Kind::domain,"frost-severity"},{3,"%s",Kind::bound,nullptr}}},
     // 52C110's three native friendly-fire diagnostic branches. Append so
     // the existing stable CALL IDs retain their original identities.
     {0x12c39a,0x1b0ac4,"format.005b0ac4",{{2,"%s",Kind::bound,nullptr},{3,"%d",Kind::signed32,nullptr}}},
@@ -958,6 +960,80 @@ const Entry entries[]{
     {0x46564,0x197088,"format.00597088",{{2,"%s",Kind::domain,"terrain"}}},
     // 462780's native debug branch prints the selected material's full name.
     {0x628b3,0x199348,"format.00599348",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::bound,nullptr}}},
+    // 51E24F consumes 451770's actual item; 51FCF1 consumes one of the
+    // three strings selected in 51F970 for the collected branches.
+    {0x11e24f,0x1adf00,"format.005adf00",{{2,"%s",Kind::bound,nullptr}}},
+    {0x11fcf1,0x1ae398,"format.005ae398",{{2,"%s",Kind::domain,"natural.yield"}}},
+    // 42CE50 copies each item's record to 5915258 before formatting the
+    // +9 descriptor; the existing debug wrapper consumes this buffer.
+    {0x2d30c,0x1923fc,"format.005923fc",{{2,"%s",Kind::descriptor,nullptr}}},
+    {0x2d3fc,0x1923fc,"format.005923fc",{{2,"%s",Kind::descriptor,nullptr}}},
+    // 51E2CE receives two copied, lowercased 563190 activity labels.
+    {0x11e2ce,0x1ade5c,"format.005ade5c",{{2,"%s",Kind::domain,"activity"},{3,"%s",Kind::domain,"activity"}}},
+    // 51ABDD and 51E587 consume the actual bound action and completion time.
+    {0x11abdd,0x1ad6a8,"format.005ad6a8",{{2,"%s",Kind::bound,nullptr}}},
+    {0x11e587,0x1966f0,"format.005966f0",{{2,"%s",Kind::bound,nullptr}}},
+    // 51BD01 uses the single native climbing restriction literal.
+    {0x11bd01,0x1d8270,"format.005d8270",{{2,"%s",Kind::domain,"action"}}},
+    // 432876 copies the actual lowercased fish item name; 4328B9 expands
+    // the selected visible splash resource with that native local value.
+    {0x32876,0x18c670,"format.0058c670",{{2,"%s",Kind::bound,nullptr}}},
+    {0x328b9,0x0,nullptr,{{2,"%s",Kind::bound,nullptr}}},
+    // The two NPC speech helpers format their selected resource with the
+    // exact utterance passed by the native caller.
+    {0x25780,0x0,nullptr,{{2,"%s",Kind::speech,nullptr}}},
+    {0x25910,0x0,nullptr,{{2,"%s",Kind::speech,nullptr}}},
+    // Debug inputs assembled before the native ? %s / 5010C0 wrappers.
+    {0x13bcf,0x1909f0,"format.005909f0",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"}}},
+    {0x2341c,0x191ac8,"format.00591ac8",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%d",Kind::signed32,nullptr},{5,"%s",Kind::domain,"npc"},{6,"%d",Kind::signed32,nullptr}}},
+    {0x2370c,0x191ac8,"format.00591ac8",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%d",Kind::signed32,nullptr},{5,"%s",Kind::domain,"npc"},{6,"%d",Kind::signed32,nullptr}}},
+    {0x23643,0x191af8,"format.00591af8",{{2,"%s",Kind::domain,"npc"}}},
+    {0x239d6,0x191b34,"format.00591b34",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%s",Kind::domain,"npc"}}},
+    {0x23ac5,0x191b64,"format.00591b64",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%s",Kind::domain,"npc"}}},
+    {0x23e37,0x191b8c,"format.00591b8c",{{2,"%s",Kind::domain,"npc"},{3,"%d",Kind::signed32,nullptr}}},
+    {0x24001,0x191bb8,"format.00591bb8",{{2,"%s",Kind::domain,"npc"},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr}}},
+    {0x24439,0x191bf0,"format.00591bf0",{{2,"%s",Kind::domain,"npc"},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%s",Kind::descriptor,nullptr}}},
+    {0x25c55,0x191d04,"format.00591d04",{{2,"%d",Kind::signed32,nullptr}}},
+    // Additional wrapped item, plant and skill diagnostics, with arguments
+    // recovered from the source record or the actual native value builder.
+    {0x329f7,0x1931e8,"format.005931e8",{{2,"%s",Kind::descriptor,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr}}},
+    {0x3add5,0x194394,"format.00594394",{{2,"%s",Kind::descriptor,nullptr},{3,"%s",Kind::domain,"item"}}},
+    {0x5795f,0x195da8,"format.00595da8",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::descriptor,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr}}},
+    {0x5a4ab,0x1962e8,"format.005962e8",{{2,"%s",Kind::descriptor,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%.2f",Kind::real64,nullptr}}},
+    {0x681fe,0x19a8ec,"format.0059a8ec",{{2,"%s",Kind::bound,nullptr}}},
+    {0x68512,0x19a8fc,"format.0059a8fc",{{2,"%s",Kind::descriptor,nullptr},{3,"%d",Kind::signed32,nullptr}}},
+    {0x6b291,0x19acbc,"format.0059acbc",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%s",Kind::bound,nullptr}}},
+    {0x122bd1,0x1af008,"format.005af008",{{2,"%s",Kind::domain,"skill"},{3,"%d",Kind::signed32,nullptr}}},
+    {0x122c6b,0x1af028,"format.005af028",{{2,"%s",Kind::domain,"skill"},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr},{6,"%d",Kind::signed32,nullptr}}},
+    {0x12af59,0x1b0864,"format.005b0864",{{2,"%s",Kind::descriptor,nullptr},{3,"%.2f",Kind::real64,nullptr},{5,"%.2f",Kind::real64,nullptr},{7,"%.2f",Kind::real64,nullptr}}},
+    {0x12b358,0x1b08d4,"format.005b08d4",{{2,"%s",Kind::descriptor,nullptr}}},
+    {0x12b401,0x1b08e4,"format.005b08e4",{{2,"%s",Kind::descriptor,nullptr}}},
+    {0x12b57b,0x1b0908,"format.005b0908",{{2,"%s",Kind::domain,"skill"},{3,"%d",Kind::signed32,nullptr}}},
+    // Native social/stock diagnostics use the selected creature or item.
+    {0x818d0,0x19bef0,"format.0059bef0",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%s",Kind::control,nullptr}}},
+    {0x823b1,0x19c0ec,"format.0059c0ec",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"quest.debug.role"},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr}}},
+    {0x82554,0x19c254,"format.0059c254",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"}}},
+    {0x86e98,0x19ca40,"format.0059ca40",{{2,"%s",Kind::bound,nullptr}}},
+    {0x8737c,0x19ca88,"format.0059ca88",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::descriptor,nullptr},{4,"%d",Kind::signed32,nullptr}}},
+    {0x87c11,0x19caa0,"format.0059caa0",{{2,"%s",Kind::descriptor,nullptr},{3,"%d",Kind::signed32,nullptr}}},
+    {0xaaa3c,0x1a0058,"format.005a0058",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"}}},
+    {0xaf533,0x1a06c0,"format.005a06c0",{{2,"%s",Kind::bound,nullptr},{3,"%d",Kind::signed32,nullptr}}},
+    {0xaf732,0x1a06dc,"format.005a06dc",{{2,"%s",Kind::bound,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr}}},
+    {0x12aa4b,0x1b0778,"format.005b0778",{{2,"%d",Kind::signed32,nullptr}}},
+    {0x27d83,0x191f18,"format.00591f18",{{2,"%s",Kind::domain,"npc"}}},
+    {0x2a954,0x191f18,"format.00591f18",{{2,"%s",Kind::domain,"npc"}}},
+    {0x32c38,0x193224,"format.00593224",{{2,"%s",Kind::descriptor,nullptr}}},
+    {0x54a89,0x195a40,"format.00595a40",{{2,"%s",Kind::bound,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr}}},
+    {0x54b1f,0x195a7c,"format.00595a7c",{{2,"%s",Kind::bound,nullptr},{3,"%d",Kind::signed32,nullptr}}},
+    {0x54da5,0x195a98,"format.00595a98",{{2,"%s",Kind::domain,"npc"}}},
+    {0x5a8ad,0x196388,"format.00596388",{{2,"%s",Kind::descriptor,nullptr}}},
+    {0x5aaa5,0x196388,"format.00596388",{{2,"%s",Kind::descriptor,nullptr}}},
+    {0x87307,0x19ca64,"format.0059ca64",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::descriptor,nullptr},{4,"%d",Kind::signed32,nullptr}}},
+    {0x8ab62,0x19d0a4,"format.0059d0a4",{{2,"%s",Kind::bound,nullptr}}},
+    {0xad3f0,0x1a02fc,"format.005a02fc",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%d",Kind::signed32,nullptr},{5,"%s",Kind::domain,"npc"}}},
+    {0xdbb85,0x1a5e2c,"format.005a5e2c",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%d",Kind::signed32,nullptr}}},
+    {0x127b2b,0x1b0438,"format.005b0438",{{2,"%s",Kind::control,nullptr},{3,"%d",Kind::signed32,nullptr}}},
+#include "windows_message_formats_additional_numeric.inc"
 };
 
 // This is only the synchronous before/after state of one native sprintf call.
@@ -1039,10 +1115,13 @@ MessageText parameter_source(const NativeEvent& event,const Parameter& parameter
     case Kind::optional_bound:
         return message_source_bound(ptr<char>(word));
     case Kind::control:
-        // Only an individually proven control/punctuation constant uses this.
+        // Only individually proven native control data or identifiers use this.
         return message_source_identity(ptr<char>(word));
     case Kind::literal:
         return message_source_template(parameter.tag,ptr<char>(word));
+    case Kind::speech: {
+        return windows_npc_speech::source(ptr<char>(word));
+    }
     }
     return {};
 }

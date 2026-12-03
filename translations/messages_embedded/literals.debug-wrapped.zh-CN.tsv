@@ -1,0 +1,42 @@
+# Exact embedded strings passed to the native ? %s debug wrapper.
+TRANSPORT ON	运输中
+TEKODATA_F suljettu	制作数据文件已关闭
+Tee - tekoheaders read	制作：已读取制作数据头
+move | not free item!	移动：物品不是自由物品！
+Kay_Tarvikelista	检查所需物品列表
+save COLLECT.PLR	保存 COLLECT.PLR
+save COLLECT2.PLR	保存 COLLECT2.PLR
+fopen	打开文件
+written	已写入
+soc check	聚落检查
+SocQuestCreator: min days played mismatch	聚落任务生成器：游戏天数不满足最低要求
+SocQuestCreator: month mismatch	聚落任务生成器：月份不符合条件
+SocQuestCreator not generating quest	聚落任务生成器：不生成任务
+Still got debt!	仍有债务！
+rem itemdebt	移除物品债务
+debtrefresh: got debt	刷新债务：仍有债务
+ice check - breaks	冰面检查：破裂
+Turvass!	安全！
+read next Tekodata	读取下一条制作数据
+TACTICAL_ADVANTAGE tupla - ei tulosta	战术优势重复，没有结果
+NO NewQuestsAllowed -- max open qsts exist	不允许新任务：进行中的任务已达上限
+Esc under PLR	玩家下方的物品
+Fire esc	火焰物品
+Ruhoa käsitellään.	正在处理尸体。
+Metsästys ohi - ei löydetty koordinaatteja	狩猎结束——未找到坐标
+not free item!	物品不是自由物品！
+SocQuestCreator: NO NewQuestsAllowed	聚落任务生成器：不允许新任务
+ -- ignored in QSTDEBMODE, proceeding	 ——调试模式下忽略，继续执行
+SocQuestCreator: socfam mismatch	聚落任务生成器：聚落熟悉度不符合条件
+ -- ignoring in debug mode	 ——调试模式下忽略
+   -- not generated, quest function returned 0.	   ——未生成，任务函数返回 0。
+SocQuestCreator: population mismatch	聚落任务生成器：人口不符合条件
+   ++ QUEST GENERATED	   ++ 已生成任务
+crust check - breaks	冰壳检查：破裂
+Pysyvä viha tarkistus	永久敌意检查
+TACTICAL_ADVANTAGE molemmille - ei tulosta!	双方都有战术优势，没有结果！
+MOVEDODGE kaytossa	正在使用移动闪避
+Movedodge voitti velocityn! ei osu.	移动闪避胜过速度！未命中。
+pakeksi!	逃走了！
+NO NewQuestsAllowed -- max generated qsts exist	不允许新任务：已生成的任务达到上限
+Olento väisti missilen!	生物躲开了投射物！

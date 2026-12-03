@@ -1,0 +1,10 @@
+domain	source	target
+message.history.skill-penalty	Your {0} {1} {2}.	你的{0}{1}，{2}。
+message.history.skill-penalty	Your {0} {1} {2}!	你的{0}{1}，{2}！
+message.history.skill-penalty	Your {0} {1} .	你的{0}{1}。
+message.history.skill-penalty	Your {0} {1} !	你的{0}{1}！
+message.history.skill-penalty	already unskilled {0} attempt	本就生疏的{0}尝试
+message.history.skill-penalty	{0} attempt	{0}尝试
+message.history.skill-penalty	{0} performance	{0}表现
+message.history.skill-penalty	{0} expertise	{0}技艺
+message.history.skill-penalty	mastery in {0}	精湛的{0}技艺
