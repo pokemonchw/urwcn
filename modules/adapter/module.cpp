@@ -1521,6 +1521,19 @@ Status translate_culture_back(const char*,const char* topic,std::vector<char>& e
 Status bind_conversation_text(const NativeEvent&,u32&);
 Status lend_conversation_sentence(const NativeEvent&);
 Status lend_conversation_display(const NativeEvent&,u32&,Scope,u32);
+const MessageText* conversation_trade_source(const NativeEvent& event) {
+    const auto caller=*ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base);
+    const char* key;
+    switch(caller) {
+    case 0x134088:key="trade-debt.native";break;
+    case 0x138AEB:key="trade-return.native";break;
+    default:return nullptr;
+    }
+    const auto found=windows_messages::values.find(event.frame->ecx);
+    if(found==windows_messages::values.end() || found->second.source!=ptr<const char>(event.frame->ecx) ||
+       found->second.text.key!=key) return nullptr;
+    return &found->second.text;
+}
 #include "native_conversation_language.inc"
 #include "native_generic_menu_language.inc"
 #include "native_debug_input_language.inc"

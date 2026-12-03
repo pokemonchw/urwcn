@@ -222,7 +222,14 @@ Status bind_chat_line_record(const NativeEvent& event) {
 Status lend_conversation_sentence(const NativeEvent& event) {
     if(!chinese_enabled || !windows_build::is_3891()) return Status::ok;
     std::string utf8;
-    auto status=windows_conversation_sources::utf8(ptr<const char>(event.frame->ecx),utf8);
+    const auto* original=ptr<const char>(event.frame->ecx);
+    const auto* trade=native_conversation_language::constructing ?
+        native_conversation_language::constructing_sentence : conversation_trade_source(event);
+    auto status=trade ? message_project_source(*trade,true,utf8) :
+        windows_conversation_sources::utf8(original,utf8);
+    // A missing translation leaves the accepted native input in ECX.  The
+    // original word flow consumes it and a redraw can finish normally.
+    if(status==Status::unavailable) return Status::ok;
     if(status!=Status::ok) return status;
     // Only this read-only native word-flow invocation sees the UTF-8 loan.
     // Its accepted English sentence remains with the existing logical owner.

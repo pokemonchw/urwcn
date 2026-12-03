@@ -1334,7 +1334,9 @@ conversation.form	You're out of your mind, maiden. Now get out of my way.	姑娘
 conversation.form	You're welcome.	不客气。
 conversation.form	You're welcome. I'm glad to have helped.	不客气。能帮上忙，我很高兴。
 conversation.form	You've got 	你拿了
+conversation.form	You've got so on.	你拿了些货物，清单略。
 conversation.form	You've got some goods you want, so let's barter.	你已经挑好了想要的货物，那就来交易吧。
+conversation.form	You've got.	你拿了……
 conversation.form	Your help is appreciated, but be careful.	谢谢你愿意帮忙，不过务必小心。
 conversation.form	Your last trapping site?	你上次设陷阱的地方？
 conversation.form	Your offer is accepted. I will go after the robbers.	你的条件我接受。我会去追捕强盗。
@@ -1471,6 +1473,7 @@ conversation.form	shuts up.	不再说话了。
 conversation.form	skilled	熟练
 conversation.form	skilled expert	熟练专家
 conversation.form	snatches some of your items.	抢走了你的一些物品。
+conversation.form	so on	等等
 conversation.form	so on,	等等，
 conversation.form	some	一些
 conversation.form	some chores	一些杂活
@@ -1589,6 +1592,9 @@ conversation.form.t.g	on a small {0} island	在一座小小的{0}岛上
 conversation.form.t.g	within a deep chasm in the {0}	在{0}的一道深沟里
 conversation.form.t.gt	I have heard there's a treasure {0}. If you care to help me, I can tell you where it's said to be hidden. There is {1} to be found.	我听说{0}有一处宝藏。如果你愿意帮我，我可以告诉你传说中的藏匿地点。那里能找到{1}。
 conversation.form.t.gt	treasure of {0} {1}	{0}{1}的宝藏
+conversation.form.t.l	You've got {0} and so on.	你拿了{0}等物品。
+conversation.form.t.l	You've got {0}.	你拿了{0}。
+conversation.form.t.l	{0}.	{0}。
 conversation.form.t.n	"Alright, and where is {0} then?"	"好吧，那{0}在哪里？"
 conversation.form.t.n	"I am looking for somebody called {0}?"	"我在找一个叫{0}的人。"
 conversation.form.t.n	"I might want to talk to {0}."	"我想和{0}谈谈。"

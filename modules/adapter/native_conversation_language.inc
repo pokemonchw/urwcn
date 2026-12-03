@@ -3,13 +3,19 @@
 // There are no output lines, coordinates, styles, frames or drawing records.
 namespace native_conversation_language {
 using Root=native_root_component::RootRevision;
-struct Paragraph {std::vector<std::string> sentences;};
+struct Paragraph {
+    std::vector<std::string> sentences;
+    // Native trade-list and refusal producers supply these semantic inputs.
+    // It contains no translated text, layout, drawing state or UI positions.
+    std::map<u32,MessageText> trade_sources;
+};
 struct Source {u32 actor;std::array<std::vector<Paragraph>,2> speech;};
 std::map<Root,Source> sources;
 bool constructing{},emote_constructing{};
 u32 actor{};
 Root constructing_root{};
 Status construction_status{};
+const MessageText* constructing_sentence{};
 enum Hook:u32 {
     background=0x5240,npc_panel,player_panel,npc_input,player_input,
     npc_scalar,player_scalar,npc_fit,npc_tail_fit,npc_advance,npc_tail_advance,
@@ -128,6 +134,8 @@ Status accepted(const NativeEvent& event,u32 speaker) {
     // instead would include that space in the preceding word-fit operation.
     auto& speech=sources.find(native_root_component::current())->second.speech[speaker];
     if(speech.empty()) speech.emplace_back();
+    const auto* trade=conversation_trade_source(event);
+    if(trade) speech.back().trade_sources.emplace(static_cast<u32>(speech.back().sentences.size()),*trade);
     speech.back().sentences.push_back(std::move(original));
     return lend_conversation_sentence(event);
 }
@@ -159,13 +167,18 @@ Status rebuild() {
                 const native_component_calls::NoArgumentCall boundary{address(at<void>(0x13867B))};
                 native_component_calls::urwcn_component_skill_help(&boundary);
             }
-            for(const auto& sentence:source.speech[speaker][index].sentences) {
+            const auto& paragraph=source.speech[speaker][index];
+            for(std::size_t sentence_index=0;sentence_index<paragraph.sentences.size();++sentence_index) {
+                const auto& sentence=paragraph.sentences[sentence_index];
                 // Parser input remains an ordinary native string: byte Nordic
                 // data and UTF-8 names, with the native substitutions inverted.
                 std::vector<char> original;
                 status=encode_parser_original(sentence.c_str(),original);
                 if(status!=Status::ok) break;
+                const auto bound=paragraph.trade_sources.find(static_cast<u32>(sentence_index));
+                constructing_sentence=bound==paragraph.trade_sources.end()?nullptr:&bound->second;
                 reinterpret_cast<void (__fastcall *)(const char*)>(host->image_base+(speaker?0x134350:0x1339B0))(original.data());
+                constructing_sentence=nullptr;
                 status=construction_status;
             }
         }
@@ -309,19 +322,19 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     }
     if(event.id==npc_fit || event.id==npc_tail_fit || event.id==player_fit) {
         const bool player=event.id==player_fit;
-        if(unicode(event,player)) {
+        if(chinese_enabled || unicode(event,player)) {
             u32 measured{};const auto status=width(event,player,measured);if(status!=Status::ok) return status;
             event.frame->eax=event.frame->esi+measured;
             event.frame->edx=*at<u32>(player?0x1E97A4:0x1E9798);
             // The original CMP and its wrap branch remain outside this hook.
-            // Only their character-width operand is expanded for Unicode.
+            // Use the same full-string font width as this native text call.
             result.skip_original=1;
         }
     }
     if(event.id==npc_advance || event.id==npc_tail_advance ||
        event.id==player_advance || event.id==player_tail_advance) {
         const bool player=event.id==player_advance || event.id==player_tail_advance;
-        if(unicode(event,player)) {
+        if(chinese_enabled || unicode(event,player)) {
             u32 measured{};const auto status=width(event,player,measured);if(status!=Status::ok) return status;
             event.frame->eax=*at<u32>(player?0x1E979C:0x1E97A0)+measured;
             if(event.id==npc_advance) {
@@ -367,10 +380,25 @@ std::vector<std::uint8_t> save() {
             }
         }
     }
+    // Append an optional extension after the unchanged original section, so
+    // existing readers consume the same accepted English sentence records.
+    u32 trade_count=0;
+    for(const auto& [root,source]:sources)
+        for(const auto& paragraph:source.speech[0]) trade_count+=static_cast<u32>(paragraph.trade_sources.size());
+    append(output,trade_count);
+    for(const auto& [root,source]:sources) {
+        const auto& speech=source.speech[0];
+        for(u32 paragraph=0;paragraph<speech.size();++paragraph)
+            for(const auto& [sentence,text]:speech[paragraph].trade_sources) {
+                append(output,root);append(output,paragraph);append(output,sentence);
+                native_message_source::write(output,text);
+            }
+    }
     return output;
 }
-void restore(const void* payload,u32) {
+void restore(const void* payload,u32 size) {
     sources.clear();constructing=emote_constructing=false;actor=0;constructing_root=0;construction_status=Status::ok;
+    constructing_sentence=nullptr;
     const auto* cursor=static_cast<const std::uint8_t*>(payload);
     const auto count=read<u32>(cursor);
     for(u32 i=0;i<count;++i) {
@@ -387,6 +415,16 @@ void restore(const void* payload,u32) {
             }
         }
         sources.emplace(root,std::move(source));
+    }
+    // A section produced by the preceding adapter ends at the original data.
+    if(cursor!=static_cast<const std::uint8_t*>(payload)+size) {
+        const auto count=read<u32>(cursor);
+        for(u32 i=0;i<count;++i) {
+            const auto root=read<Root>(cursor);
+            const auto paragraph=read<u32>(cursor),sentence=read<u32>(cursor);
+            sources.find(root)->second.speech[0][paragraph].trade_sources.emplace(
+                sentence,native_message_source::read(cursor));
+        }
     }
 }
 }

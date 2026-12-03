@@ -1,0 +1,14 @@
+producer_va	literal_va	condition_or_order	native_text	zh_cn
+005386c0	005b2988	ratio > DAT_005dd300	is just a few more things away	只差几件就够了
+005386c0	005b29a8	ratio <= DAT_005dd300	is pleasantly close	已经很接近了
+005386c0	005b29bc	ratio <= DAT_005dd2f0; later write	is getting promising	越来越有希望
+005386c0	005b29d4	ratio <= DAT_005dd2d8; later write	compensates for two-thirds	抵得上三分之二
+005386c0	005b29f0	ratio <= DAT_005dd2b0; later write	is halfway there	已经够了一半
+005386c0	005b2a04	ratio <= DAT_005dd144; later write	needs to be doubled	还得增加一倍
+005386c0	005b2a18	ratio <= DAT_005dd290; later write	needs to be tripled	还得增加两倍
+005386c0	005b2a2c	ratio <= DAT_005dd280; later write	is a good start	是个不错的开头
+005386c0	005b2a3c	ratio <= DAT_005dd250; later write	is only a start	只是个开头
+005386c0	005b2a4c	ratio <= DAT_005dd228; last write	is very marginal	还远远不够
+005337f0	005b1618	initial output	I would like you to pay for the goods you've got.	你拿走的那些货物，我希望你付清价钱。
+005337f0	005b164c	eligible actor and DAT_0a616061 == 1	You've got some goods you want, so let's barter.	你已经挑好了想要的货物，那就来交易吧。
+005337f0	005b1680	eligible actor and DAT_0a616061 == 2	You need to pay your debt right now.	你现在就得把欠账还清。

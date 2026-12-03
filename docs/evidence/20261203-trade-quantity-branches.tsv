@@ -1,0 +1,10 @@
+native_portion_selector	native_target_va	native_noun_or_operation	native_singular_call	native_plural_call	translated_source
+0	452A56	no portion construction			actual item name
+1 and values above 8	452985	fistful/fistfuls	45298F	452996	grammar / fistful/fistfuls
+2	45282E	pinch/pinches	452838	45283F	grammar / pinch/pinches
+3	452862	bunch/bunches	45286C	452873	grammar / bunch/bunches
+4	4528C8	pile/piles	4528D2	4528D9	grammar / pile/piles
+5	452902	%d ft; then native 4529DF restores item and 452A0A appends measured length			item / (%s) with native unit source
+6	452955	ball/balls; native 452A0A also appends measured length	45295F	452966	grammar / ball/balls and item / (%s)
+7	452925	sheet/sheets	45292F	452936	grammar / sheet/sheets
+8	452895	bundle/bundles	45289F	4528A6	grammar / bundle/bundles

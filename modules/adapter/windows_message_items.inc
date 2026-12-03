@@ -182,6 +182,9 @@ Status finish(const NativeEvent& event) {
         observe_value(frame.callsite,producer,ptr<char>(owner),frame.body);
         windows_message_values::observe_value(frame.callsite,producer,ptr<char>(owner),frame.body);
     } else {
+        if(frame.status==Status::unavailable && frame.kind==Kind::quantity &&
+           (frame.callsite==0x133f95 || frame.callsite==0x13893b))
+            message_bind_source(ptr<char>(owner),message_source_identity(ptr<char>(owner)));
         observe_status(frame.callsite,producer,frame.status);
     }
     return frame.status;

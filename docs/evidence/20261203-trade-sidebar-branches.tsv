@@ -1,0 +1,11 @@
+display_va	condition	native_input	zh_cn_or_source
+534842	mode is 2, 3, 10 or 11; trade state is 0	You are bargaining about	你正在商谈换取
+5348A6	mode is 3; trade state is 0	animals.	动物。
+5348A6	mode is 11; trade state is 0	companionship services.	结伴服务。
+5348A6	mode is 2 or 10; trade state is 0	some goods.	一些货物。
+5348D4	mode is 2, 3, 10 or 11; trade state is nonzero	You are bargaining about	你正在商谈换取
+534923	mode is 2, 3, 10 or 11; trade state is nonzero	0A6205E0	原生交易目标；物品、动物与欠债来源见交易建议证据
+534956	mode is 2, 3, 10 or 11; trade state is nonzero	and are willing to trade your	并愿意用你的
+5349BB	mode is 2, 3, 10 or 11; trade state is nonzero; first selected slot is empty	(no items selected yet)	（尚未选择物品）
+534A65	mode is 2, 3, 10 or 11; trade state is nonzero; each nonempty selected slot	452640 result after native 534A04 copy and 534A1C/534A23 truncation	实际物品来源及原生截短结果
+534AAD	mode is 2, 3, 10 or 11; trade state is nonzero	for it.	来换取它。

@@ -14693,6 +14693,42 @@
       ]
     },
     {
+      "source": "You've got.",
+      "slots": "",
+      "kind": "t",
+      "target": "你拿了……",
+      "origins": [
+        "00533ef0:0053405e:empty debt list"
+      ]
+    },
+    {
+      "source": "You've got so on.",
+      "slots": "",
+      "kind": "t",
+      "target": "你拿了些货物，清单略。",
+      "origins": [
+        "00533ef0:00534021:truncation before the first item"
+      ]
+    },
+    {
+      "source": "You've got {0}.",
+      "slots": "l",
+      "kind": "t",
+      "target": "你拿了{0}。",
+      "origins": [
+        "00533ef0:0053405e:complete debt list"
+      ]
+    },
+    {
+      "source": "You've got {0} and so on.",
+      "slots": "l",
+      "kind": "t",
+      "target": "你拿了{0}等物品。",
+      "origins": [
+        "00533ef0:00534021:truncation after listed items"
+      ]
+    },
+    {
       "source": "You've got some goods you want, so let's barter.",
       "slots": "",
       "kind": "t",
@@ -15700,6 +15736,15 @@
       "target": "抢走了你的一些物品。",
       "origins": [
         "005b4748"
+      ]
+    },
+    {
+      "source": "so on",
+      "slots": "",
+      "kind": "t",
+      "target": "等等",
+      "origins": [
+        "005b1814"
       ]
     },
     {
@@ -16960,6 +17005,15 @@
       "origins": [
         "005b8270",
         "native quest paragraph concatenation"
+      ]
+    },
+    {
+      "source": "{0}.",
+      "slots": "l",
+      "kind": "t",
+      "target": "{0}。",
+      "origins": [
+        "537D60:538381 list display; 5627A0 conjunction"
       ]
     },
     {
