@@ -363,10 +363,11 @@ MessageText select_source(SourceKind kind,const char* native) {
     case SourceKind::section:return message_source_lookup("menu.section",native);
     case SourceKind::treatment:return message_source_lookup("treatment",native);
     case SourceKind::bodypart: {
-        // 52D215/31F/41F/51F copy this same native resource result and only
-        // uppercase the first byte before passing their local to 4FFB30.
-        auto source=message_source_bound(at<char>(0xa224eb0));
-        source.original=message_source_utf8(native);return source;
+        // 561B00 supplies the resource spelling used by the catalog.
+        // 52D215/31F/41F/51F pass a capitalized copy to 4FFB30.
+        auto source=native_message_source::concat({message_source_bound(at<char>(0xa224eb0))});
+        source.original=message_source_utf8(native);
+        return source;
     }
     }
     return {};

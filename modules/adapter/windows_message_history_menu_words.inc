@@ -1,5 +1,6 @@
-// Exact title, label, section and recipe leaves from values*.zh-CN.tsv.
+// Exact title, label, section, recipe and aiming body-part leaves.
 // 100846 serializes these native menu inputs; no UI records are held.
+{"Abdomen","message.history","abdomen", 'O'},
 {"ANIMAL GROUP COMMANDS","menu.title","ANIMAL GROUP COMMANDS", 'M'},
 {"APRON","menu.recipe","APRON", 'O'},
 {"ARROW SHAFT","menu.recipe","ARROW SHAFT", 'O'},
@@ -248,6 +249,7 @@
 {"NORTH-WEST CORNER OF A KOTA","menu.recipe","NORTH-WEST CORNER OF A KOTA", 'O'},
 {"NORTHERN WALL","menu.recipe","NORTHERN WALL", 'O'},
 {"NORTHERN WALL OF A KOTA","menu.recipe","NORTHERN WALL OF A KOTA", 'O'},
+{"Neck","message.history","neck", 'O'},
 {"Netting needle","menu.recipe","Netting needle", 'O'},
 {"None","menu.label","None", 'O'},
 {"North-east corner","menu.recipe","North-east corner", 'O'},
@@ -329,6 +331,7 @@
 {"Side","menu.label","Side", 'O'},
 {"Ski pole","menu.recipe","Ski pole", 'O'},
 {"Skis","menu.recipe","Skis", 'O'},
+{"Skull","message.history","skull", 'O'},
 {"Sleep","menu.label","Sleep", 'O'},
 {"Sleeping bunk","menu.recipe","Sleeping bunk", 'O'},
 {"Smoked fish soup","menu.recipe","Smoked fish soup", 'O'},
@@ -366,6 +369,7 @@
 {"Table","menu.recipe","Table", 'O'},
 {"Textilecraft","menu.label","Textilecraft", 'O'},
 {"Textiles & Yarn","menu.label","Textiles & Yarn", 'O'},
+{"Thorax","message.history","thorax", 'O'},
 {"Timber","menu.label","Timber", 'O'},
 {"Timbercraft option","menu.title","Timbercraft option", 'M'},
 {"Tools","menu.label","Tools", 'O'},
