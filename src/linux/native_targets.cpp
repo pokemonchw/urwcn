@@ -27,7 +27,6 @@ std::unordered_map<Texture*,TextureOwner> textures;
 struct Api : scoped::NativeSdl {
     Surface* (*CreateRGBSurface)(u32,int,int,int,u32,u32,u32,u32);
     Surface* (*ConvertSurface)(Surface*,const PixelFormat*,u32);
-    void (*FreeSurface)(Surface*);
     Renderer* (*CreateSoftwareRenderer)(Surface*);
     void (*DestroyRenderer)(Renderer*);
     Texture* (*CreateTexture)(Renderer*,u32,int,int,int);
@@ -384,7 +383,7 @@ void install(const linux_host::Hooks& hooks) {
     resident=&hooks;
 #define BIND(name) api.name=reinterpret_cast<decltype(api.name)>(dlsym(RTLD_DEFAULT,"SDL_" #name))
     BIND(UpperBlit); BIND(UpperBlitScaled); BIND(FillRect);
-    BIND(CreateRGBSurface); BIND(ConvertSurface); BIND(FreeSurface);
+    BIND(CreateRGBSurface); BIND(ConvertSurface); BIND(ConvertSurfaceFormat); BIND(FreeSurface);
     BIND(CreateSoftwareRenderer); BIND(DestroyRenderer); BIND(CreateTexture); BIND(CreateTextureFromSurface);
     BIND(DestroyTexture); BIND(QueryTexture); BIND(RenderCopy); BIND(SetRenderTarget);
     BIND(RenderGetScale); BIND(RenderSetScale); BIND(RenderGetLogicalSize); BIND(GetRendererOutputSize);

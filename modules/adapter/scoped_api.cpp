@@ -171,10 +171,21 @@ int blit(const NativeSdl& api,Surface* src,const Rect* src_rect,
 
     const Rect physical_source=physical_rect(clipped.source,src_scale);
     Rect physical_target=physical_rect(clipped.target,dst_scale);
-    const auto copy=(physical_source.w==physical_target.w &&
-                     physical_source.h==physical_target.h)
-        ? api.UpperBlit:api.UpperBlitScaled;
-    return copy(src,&physical_source,dst,&physical_target);
+    if(physical_source.w==physical_target.w && physical_source.h==physical_target.h)
+        return api.UpperBlit(src,&physical_source,dst,&physical_target);
+    // SDL 2.30's indexed blitters do not accept SDL_COPY_NEAREST. The native
+    // armour silhouettes are indexed, color-keyed PNGs; losing their scaled
+    // copy also removes the boundary used by the original flood fill.
+    // SDL converts the palette, color key and modulation for this one copy.
+    // The temporary owns no UI state and is freed before the call returns.
+    if(src->format->palette) {
+        auto* converted=api.ConvertSurfaceFormat(src,render::rgba32,0);
+        if(!converted) return -1;
+        const int result=api.UpperBlitScaled(converted,&physical_source,dst,&physical_target);
+        api.FreeSurface(converted);
+        return result;
+    }
+    return api.UpperBlitScaled(src,&physical_source,dst,&physical_target);
 }
 
 int fill(const NativeSdl& api,Surface* dst,const Rect* rect,

@@ -16,6 +16,8 @@ struct NativeSdl {
     int (__cdecl *UpperBlit)(Surface*, const Rect*, Surface*, Rect*);
     int (__cdecl *UpperBlitScaled)(Surface*, const Rect*, Surface*, Rect*);
     int (__cdecl *FillRect)(Surface*, const Rect*, std::uint32_t);
+    Surface* (__cdecl *ConvertSurfaceFormat)(Surface*, std::uint32_t, std::uint32_t);
+    void (__cdecl *FreeSurface)(Surface*);
 };
 
 // A null scale denotes the original image's pixel coordinate space.

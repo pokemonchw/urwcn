@@ -44,7 +44,6 @@ SurfaceDestroying component_surface_retirement{};
 struct Api : scoped::NativeSdl {
     Surface* (__cdecl *CreateRGBSurface)(u32,int,int,int,u32,u32,u32,u32);
     Surface* (__cdecl *ConvertSurface)(Surface*,const PixelFormat*,u32);
-    void (__cdecl *FreeSurface)(Surface*);
     int (__cdecl *GetSurfaceBlendMode)(Surface*,int*);
     int (__cdecl *SetSurfaceBlendMode)(Surface*,int);
     int (__cdecl *GetSurfaceAlphaMod)(Surface*,std::uint8_t*);
@@ -403,7 +402,7 @@ Status initialize(std::uintptr_t image_base,HMODULE sdl) {
     base=image_base;
 #define BIND(name) api.name=reinterpret_cast<decltype(api.name)>(GetProcAddress(sdl,"SDL_" #name)); if(!api.name) return Status::unavailable
     BIND(UpperBlit); BIND(UpperBlitScaled); BIND(FillRect);
-    BIND(CreateRGBSurface); BIND(ConvertSurface); BIND(FreeSurface);
+    BIND(CreateRGBSurface); BIND(ConvertSurface); BIND(ConvertSurfaceFormat); BIND(FreeSurface);
     BIND(GetSurfaceBlendMode); BIND(SetSurfaceBlendMode); BIND(GetSurfaceAlphaMod); BIND(SetSurfaceAlphaMod);
     BIND(GetSurfaceColorMod); BIND(SetSurfaceColorMod); BIND(HasColorKey); BIND(GetColorKey); BIND(SetColorKey);
     BIND(SetSurfaceRLE); BIND(CreateSoftwareRenderer); BIND(DestroyRenderer);
