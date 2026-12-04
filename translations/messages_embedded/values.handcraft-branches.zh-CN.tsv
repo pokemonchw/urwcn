@@ -39,6 +39,7 @@ handcraft.ui	Continuing: 	继续进度：
 handcraft.ui	    Effort: 	体力消耗：
 handcraft.ui	Wait, or press [ESC] to cancel.	请稍候，或按 [ESC] 取消。
 handcraft.ui	You may continue afterwards.	你可以稍后继续。
+handcraft.ui	 [SPACE] to continue -- [ESC] cancel 	 [空格] 继续 -- [ESC] 取消 
 handcraft.work.format	%s ...	%s……
 handcraft.work.format	REPAIR WORN-OUT %s	修补磨损的%s
 handcraft.work.unit	hour	小时

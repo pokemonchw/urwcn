@@ -1,0 +1,302 @@
+kind	owner_va_or_resource	call_va	source_va	source	target	semantic_key	native_consumer
+材料名称	0046c8b0	0046c9f2	005997b8	Shovel	铁铲	message.value.craft-requirement.53686f76656c	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c932	00599794	Axe	斧头	message.value.craft-requirement.417865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c938	00599798	Knife	刀	message.value.craft-requirement.4b6e696665	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c93e	005997a8	Cutting weapon	切割武器	message.value.craft-requirement.43757474696e6720776561706f6e	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c926	00599f74	Cutting weapon or by hand	切割武器或徒手	message.value.craft-requirement.43757474696e6720776561706f6e206f722062792068616e64	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c90e	0058d530	Water	水	message.value.craft-requirement.5761746572	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c91a	00599514	Fire	火	message.value.craft-requirement.46697265	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c914	0059951c	Flour	面粉	message.value.craft-requirement.466c6f7572	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c8fc	0059ae5c	Heated fireplace	烧热的炉灶	message.value.craft-requirement.4865617465642066697265706c616365	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c902	0059afe8	Milk	奶	message.value.craft-requirement.4d696c6b	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c944	00599bdc	Cover for kota	科塔帐篷的篷布	message.value.craft-requirement.436f76657220666f72206b6f7461	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9b6	0059b470	Bark for floats	制作浮子的树皮	message.value.craft-requirement.4261726b20666f7220666c6f617473	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c956	0059b5d8	Spear haft	矛杆	message.value.craft-requirement.53706561722068616674	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c95c	00598880	Spear head	矛头	message.value.craft-requirement.53706561722068656164	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c94a	0059b50c	Axe haft	斧柄	message.value.craft-requirement.4178652068616674	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c950	0059b590	Axe head	斧头刃部	message.value.craft-requirement.4178652068656164	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c974	0059b878	Broad axe	宽刃斧	message.value.craft-requirement.42726f616420617865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c97a	0059b884	Carving axe	刨削斧	message.value.craft-requirement.43617276696e6720617865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c980	0059b890	Woodsman's axe	伐木斧	message.value.craft-requirement.576f6f64736d616e277320617865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c986	0059b8a0	Stone-axe	石斧	message.value.craft-requirement.53746f6e652d617865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c98c	0059b8ac	Splitting axe	劈柴斧	message.value.craft-requirement.53706c697474696e6720617865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c96e	00596e34	Handaxe	手斧	message.value.craft-requirement.48616e64617865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c968	00598368	Battleaxe	战斧	message.value.craft-requirement.426174746c65617865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c8ea	0059aef4	Flail	连枷	message.value.craft-requirement.466c61696c	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c8e4	0059bb54	Sickle	镰刀	message.value.craft-requirement.5369636b6c65	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9bc	0059ba00	Small knife	小刀	message.value.craft-requirement.536d616c6c206b6e696665	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9c2	0059ba0c	Broad knife	宽刃刀	message.value.craft-requirement.42726f6164206b6e696665	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9c8	0059ba18	Northern knife	北方刀	message.value.craft-requirement.4e6f72746865726e206b6e696665	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9ce	0059ba28	Kaumolais knife	考莫刀	message.value.craft-requirement.4b61756d6f6c616973206b6e696665	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9d4	0059ba38	Fisher's knife	渔刀	message.value.craft-requirement.4669736865722773206b6e696665	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c908	00599790	Log	原木	message.value.craft-requirement.4c6f67	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c992	00599ec8	Slender trunk	细树干	message.value.craft-requirement.536c656e646572207472756e6b	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9da	0059ba48	Spruce twig	云杉枝	message.value.craft-requirement.5370727563652074776967	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c920	00599b04	Branch	树枝	message.value.craft-requirement.4272616e6368	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9e0	0059ba88	Birch twig	桦树枝	message.value.craft-requirement.42697263682074776967	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c962	0059bb74	Shingle	木瓦	message.value.craft-requirement.5368696e676c65	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c92c	0059bb5c	Axe or carving knife	斧头或雕刻刀	message.value.craft-requirement.417865206f722063617276696e67206b6e696665	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c8f6	0059af98	Hammering tool	锤击工具	message.value.craft-requirement.48616d6d6572696e6720746f6f6c	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c8f0	005998d4	Beater	敲打工具	message.value.craft-requirement.426561746572	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c8de	0059aee4	Threshing tool	脱粒工具	message.value.craft-requirement.546872657368696e6720746f6f6c	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9e6	0059bb8c	Vasta	桑拿桦枝束	message.value.craft-requirement.5661737461	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c99e	0059b29c	Sewing needle	缝衣针	message.value.craft-requirement.536577696e67206e6565646c65	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c998	00599ef8	Fishhook	鱼钩	message.value.craft-requirement.46697368686f6f6b	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9a4	0059b310	Arrowhead	箭头	message.value.craft-requirement.4172726f7768656164	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9aa	0059981c	Arrow shaft	箭杆	message.value.craft-requirement.4172726f77207368616674	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9b0	0059b3f0	Arrow shaft blank	箭杆坯料	message.value.craft-requirement.4172726f7720736861667420626c616e6b	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046c9ec	00598354	Stone	石块	message.value.craft-requirement.53746f6e65	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb85	0059b8bc	Northern spear	北方长矛	message.value.craft-requirement.4e6f72746865726e207370656172	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb7f	0059ba94	Wooden shovel	木铲	message.value.craft-requirement.576f6f64656e2073686f76656c	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb73	0059888c	Shovel blade	铲头	message.value.craft-requirement.53686f76656c20626c616465	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb79	0059b6fc	Shovel haft	铲柄	message.value.craft-requirement.53686f76656c2068616674	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cae9	0059b200	Water-use yarn	可在水中使用的纱线	message.value.craft-requirement.57617465722d757365207961726e	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cae3	00599e88	Yarn	纱线	message.value.craft-requirement.5961726e	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046caef	00599548	Cord	细绳	message.value.craft-requirement.436f7264	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca29	0059bb18	Withe	柔韧枝条	message.value.craft-requirement.5769746865	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb01	0059b7c8	Thin cordage	细绳	message.value.craft-requirement.5468696e20636f7264616765	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb07	00597570	Tying equipment	捆扎材料	message.value.craft-requirement.5479696e672065717569706d656e74	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb2b	00599418	Pot	锅	message.value.craft-requirement.506f74	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb0d	0059b804	Strong cordage	结实的绳索	message.value.craft-requirement.5374726f6e6720636f7264616765	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cadd	00599540	Rope	粗绳	message.value.craft-requirement.526f7065	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb13	00599788	Staff	木杆	message.value.craft-requirement.5374616666	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb37	00599b54	Cloth	布料	message.value.craft-requirement.436c6f7468	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb3d	0059b9bc	Bandage material	绷带材料	message.value.craft-requirement.42616e64616765206d6174657269616c	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb6d	0059bb7c	Wooden canteen	木水壶	message.value.craft-requirement.576f6f64656e2063616e7465656e	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cafb	00599fc8	Spindle or by hand	纺锤或徒手	message.value.craft-requirement.5370696e646c65206f722062792068616e64	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca77	0059adf0	Cooking pot	烹饪锅	message.value.craft-requirement.436f6f6b696e6720706f74	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca71	0059ae50	Boiling pot	煮锅	message.value.craft-requirement.426f696c696e6720706f74	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca95	0059b028	Container	容器	message.value.craft-requirement.436f6e7461696e6572	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca65	0059aff0	Grinding stone	磨石	message.value.craft-requirement.4772696e64696e672073746f6e65	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb49	0059967c	Sapling	树苗	message.value.craft-requirement.5361706c696e67	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046caf5	00599b24	Tree trunk	树干	message.value.craft-requirement.54726565207472756e6b	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb31	00599884	Block of wood	木块	message.value.craft-requirement.426c6f636b206f6620776f6f64	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb19	00599830	Wooden stake	木桩	message.value.craft-requirement.576f6f64656e207374616b65	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb43	0059b9d0	Birch-bark strip	桦树皮条	message.value.craft-requirement.42697263682d6261726b207374726970	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca3b	0059bb30	Tooth	牙齿	message.value.craft-requirement.546f6f7468	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca4d	0059bb48	Animal hide	动物毛皮	message.value.craft-requirement.416e696d616c2068696465	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca53	00599550	Leather	皮革	message.value.craft-requirement.4c656174686572	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca41	0059bb38	Skull	头骨	message.value.craft-requirement.536b756c6c	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca2f	0059bb20	Antler	鹿角	message.value.craft-requirement.416e746c6572	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca47	0059bb40	Feather	羽毛	message.value.craft-requirement.46656174686572	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca35	0059bb28	Bone	骨头	message.value.craft-requirement.426f6e65	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb67	00599cb8	Raw ingredients	生食材	message.value.craft-requirement.52617720696e6772656469656e7473	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb61	0059b9f4	Seasoning	调味料	message.value.craft-requirement.536561736f6e696e67	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca83	0059b010	Grasses	草	message.value.craft-requirement.47726173736573	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca6b	0059b000	Berries	浆果	message.value.craft-requirement.42657272696573	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca89	0059b018	Pods	豆荚	message.value.craft-requirement.506f6473	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca59	0059afa8	Root vegetables	根茎蔬菜	message.value.craft-requirement.526f6f7420766567657461626c6573	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca7d	0059b008	Seeds	种子	message.value.craft-requirement.5365656473	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca8f	0059b020	Grains	谷粒	message.value.craft-requirement.477261696e73	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb5b	0059b9ec	Herbs	草药	message.value.craft-requirement.4865726273	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb55	0059b9e4	Flowers	花朵	message.value.craft-requirement.466c6f77657273	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb25	00599fdc	Fibre	纤维	message.value.craft-requirement.4669627265	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb1f	005940f4	Turnip	芜菁	message.value.craft-requirement.5475726e6970	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca5f	00599724	Vegetables	蔬菜	message.value.craft-requirement.566567657461626c6573	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046caa1	0059b040	Raw fish	生鱼	message.value.craft-requirement.5261772066697368	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046caa7	0059b04c	Raw or salted fish	生鱼或咸鱼	message.value.craft-requirement.526177206f722073616c7465642066697368	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046caad	0059b060	Raw or salted meat	生肉或咸肉	message.value.craft-requirement.526177206f722073616c746564206d656174	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cad7	0059adac	Raw meat or fish	生肉或生鱼	message.value.craft-requirement.526177206d656174206f722066697368	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046ca9b	0059b034	Raw meat	生肉	message.value.craft-requirement.526177206d656174	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cacb	0059b098	Salted meat	咸肉	message.value.craft-requirement.53616c746564206d656174	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cac5	0059b0b0	Smoked meat	熏肉	message.value.craft-requirement.536d6f6b6564206d656174	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cab3	0059b074	Dried fish	鱼干	message.value.craft-requirement.44726965642066697368	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cabf	0059b0a4	Dried meat	肉干	message.value.craft-requirement.4472696564206d656174	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cad1	0059b08c	Salted fish	咸鱼	message.value.craft-requirement.53616c7465642066697368	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cab9	0059b080	Smoked fish	熏鱼	message.value.craft-requirement.536d6f6b65642066697368	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb4f	00599524	Mushrooms	蘑菇	message.value.craft-requirement.4d757368726f6f6d73	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cb9d	00597bbc	Javelin	标枪	message.value.craft-requirement.4a6176656c696e	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cba3	00596e3c	Spear	长矛	message.value.craft-requirement.5370656172	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cbaf	0059b8cc	Kaumolais spear	考莫长矛	message.value.craft-requirement.4b61756d6f6c616973207370656172	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cbb5	0059b8dc	Trident	三齿鱼叉	message.value.craft-requirement.54726964656e74	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cbbb	0059b8e4	Small trident	小鱼叉	message.value.craft-requirement.536d616c6c2074726964656e74	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cbc1	0059b8f4	Wide trident	宽鱼叉	message.value.craft-requirement.576964652074726964656e74	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cba9	00596274	Ango	安戈倒钩矛	message.value.craft-requirement.416e676f	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+材料名称	0046c8b0	0046cbe1	0059bb94	A specific item	指定物品	message.value.craft-requirement.41207370656369666963206974656d	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+默认记录名称	0046bbf0	0046be3a	0059b4c4	Bowstring	弓弦	message.value.craft-requirement.426f77737472696e67	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+默认记录名称	0046bbf0	0046be9e	0059b75c	Netting needle	织网梭	message.value.craft-requirement.4e657474696e67206e6565646c65	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+默认记录名称	0046bbf0	0046bffa	005968f4	Fur	毛皮	message.value.craft-requirement.467572	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+默认记录名称	0046bbf0	0046c4b0	00599600	Tanning material	鞣皮材料	message.value.craft-requirement.54616e6e696e67206d6174657269616c	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+默认记录名称	0046bbf0	0046bda3	0059a024	Axe or sturdy carving knife	斧头或结实的雕刻刀	message.value.craft-requirement.417865206f72207374757264792063617276696e67206b6e696665	原生名称绑定→464730格式→465006/46522E；默认记录名称由46BBF0构建
+默认材料说明	0046bbf0	0046c0bb	00599420	Almost any big stone can be used as a primitive grinding stone.	几乎任何大石头都可以用作简易磨石。	message.value.craft-requirement-description.416c6d6f737420616e79206269672073746f6e652063616e20626520757365642061732061207072696d6974697665206772696e64696e672073746f6e652e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c00c	00599558	Use your hideworking skill to tan a skin of non fur-bearing animal to get leather.	使用制皮技能鞣制无毛动物的皮，可以制成皮革。	message.value.craft-requirement-description.55736520796f75722068696465776f726b696e6720736b696c6c20746f2074616e206120736b696e206f66206e6f6e206675722d62656172696e6720616e696d616c20746f20676574206c6561746865722e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bcde	005998e0	A club is the most useful beater but stones or pieces of firewood will work as a beater as well.	木棒最适合用作敲打工具，石头或柴块也可以。	message.value.craft-requirement-description.4120636c756220697320746865206d6f73742075736566756c20626561746572206275742073746f6e6573206f7220706965636573206f662066697265776f6f642077696c6c20776f726b2061732061206265617465722061732077656c6c2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bf95	00599bf0	Leather, fur or cured skin of a large animal - typically a reindeer leather.	大型动物的皮革、毛皮或处理过的皮，通常使用驯鹿皮革。	message.value.craft-requirement-description.4c6561746865722c20667572206f7220637572656420736b696e206f662061206c6172676520616e696d616c202d207479706963616c6c792061207265696e64656572206c6561746865722e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c15e	00599cc8	Any unprepared meat, fish, mushrooms, berries, vegetables or herbs.	任何未加工的肉、鱼、蘑菇、浆果、蔬菜或草药。	message.value.craft-requirement-description.416e7920756e7072657061726564206d6561742c20666973682c206d757368726f6f6d732c20626572726965732c20766567657461626c6573206f722068657262732e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c46c	00599d10	Flowers and leaves of various plants, which can be harvested by using the AGRICULTURE skill.	各种植物的花和叶，可以使用农耕技能采集。	message.value.craft-requirement-description.466c6f7765727320616e64206c6561766573206f6620766172696f757320706c616e74732c2077686963682063616e20626520686172766573746564206279207573696e6720746865204147524943554c5455524520736b696c6c2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bcae	00599d70	A fireplace can be used as an oven after burning proper amount of wood there, but not before the fire has completely burnt out.	炉灶烧过足量木柴后可以用作烤炉，但必须等火完全熄灭。	message.value.craft-requirement-description.412066697265706c6163652063616e206265207573656420617320616e206f76656e206166746572206275726e696e672070726f70657220616d6f756e74206f6620776f6f642074686572652c20627574206e6f74206265666f72652074686520666972652068617320636f6d706c6574656c79206275726e74206f75742e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c483	00599df0	Various seeds and leaves can be used to bring extra flavour or nutritional value to food.	各种种子和叶子可以增加食物的风味或营养。	message.value.craft-requirement-description.566172696f757320736565647320616e64206c65617665732063616e206265207573656420746f206272696e6720657874726120666c61766f7572206f72206e7574726974696f6e616c2076616c756520746f20666f6f642e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c427	00599e4c	Birch-bark can be harvested by using the TIMBERCRAFT skill.	可以使用木工技能采集桦树皮。	message.value.craft-requirement-description.42697263682d6261726b2063616e20626520686172766573746564206279207573696e67207468652054494d424552435241465420736b696c6c2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bf14	00599ed8	Fell small trees to get these.	砍倒小树可以取得这些材料。	message.value.craft-requirement-description.46656c6c20736d616c6c20747265657320746f206765742074686573652e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bf5d	00599f40	Use TIMBERCRAFT skill to cut twigs from a spruce.	使用木工技能可以从云杉上砍取嫩枝。	message.value.craft-requirement-description.5573652054494d424552435241465420736b696c6c20746f206375742074776967732066726f6d2061207370727563652e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bd8c	00599f90	To do the this by hand just skip the item selection.	若要徒手完成，跳过物品选择即可。	message.value.craft-requirement-description.546f20646f2074686520746869732062792068616e64206a75737420736b697020746865206974656d2073656c656374696f6e2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c3b4	00599fe4	Use textilecraft skill to extract fibres from certain plants.	使用纺织技能可以从某些植物中提取纤维。	message.value.craft-requirement-description.5573652074657874696c65637261667420736b696c6c20746f2065787472616374206669627265732066726f6d206365727461696e20706c616e74732e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bd9e	0059a040	Axe is preferred, but a sturdy knife for chopping and carving wood can be used as a substitute. 	最好使用斧头，也可以用能劈砍和雕刻木材的结实刀具代替。	message.value.craft-requirement-description.417865206973207072656665727265642c20627574206120737475726479206b6e69666520666f722063686f7070696e6720616e642063617276696e6720776f6f642063616e2062652075736564206173206120737562737469747574652e20	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bff5	0059ad60	Use hideworking skill to tan a skin of a fur-bearing animal to get hide.	使用制皮技能鞣制有毛动物的皮，可以制成毛皮。	message.value.craft-requirement-description.5573652068696465776f726b696e6720736b696c6c20746f2074616e206120736b696e206f662061206675722d62656172696e6720616e696d616c20746f2067657420686964652e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c05f	0059adc0	A pot durable enough for all kinds of cooking.	足够结实、可用于各种烹饪的锅。	message.value.craft-requirement-description.4120706f742064757261626c6520656e6f75676820666f7220616c6c206b696e6473206f6620636f6f6b696e672e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c076	0059ae00	A vessel for boiling-based cooking can be either an iron pot or birch-bark pot.	用于煮食的容器，可以是铁锅或桦皮锅。	message.value.craft-requirement-description.412076657373656c20666f7220626f696c696e672d626173656420636f6f6b696e672063616e2062652065697468657220616e2069726f6e20706f74206f722062697263682d6261726b20706f742e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bcc2	0059ae70	Almost any stave, staff and even a club can be used as a primitive threshing tool if proper flail isn't available.	没有合适的连枷时，几乎任何木棍、手杖，甚至木棒，都可以用作简易脱粒工具。	message.value.craft-requirement-description.416c6d6f737420616e792073746176652c20737461666620616e64206576656e206120636c75622063616e20626520757365642061732061207072696d697469766520746872657368696e6720746f6f6c2069662070726f70657220666c61696c2069736e277420617661696c61626c652e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bcf0	0059af00	Weapon or tool that be used to hammer things in place. The butt of an axe is commonly used but clubs, pieces of firewood or stones can be used as well.	可用于敲击固定物件的武器或工具。通常使用斧背，也可以使用木棒、柴块或石头。	message.value.craft-requirement-description.576561706f6e206f7220746f6f6c2074686174206265207573656420746f2068616d6d6572207468696e677320696e20706c6163652e205468652062757474206f6620616e2061786520697320636f6d6d6f6e6c7920757365642062757420636c7562732c20706965636573206f662066697265776f6f64206f722073746f6e65732063616e20626520757365642061732077656c6c2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c0a4	0059afb8	Any vegetables excluding berries and mushrooms.	任何蔬菜，不包括浆果和蘑菇。	message.value.craft-requirement-description.416e7920766567657461626c6573206578636c7564696e67206265727269657320616e64206d757368726f6f6d732e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c272	0059b0bc	Various types of cord can be crafted by yourself.	你可以自行制作各种细绳。	message.value.craft-requirement-description.566172696f7573207479706573206f6620636f72642063616e206265206372616674656420627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c289	0059b0f0	Felled tree sapling.	砍倒的树苗。	message.value.craft-requirement-description.46656c6c65642074726565207361706c696e672e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c2ce	0059b108	Some yarn, cord, rope, and so on. You can craft various types of tying equipment by yourself.	纱线、细绳或绳索等。你可以自行制作各种捆绑材料。	message.value.craft-requirement-description.536f6d65207961726e2c20636f72642c20726f70652c20616e6420736f206f6e2e20596f752063616e20637261667420766172696f7573207479706573206f66207479696e672065717569706d656e7420627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c2e5	0059b168	You can make yarn by yourself using textilecraft skill.	你可以使用纺织技能自行制作纱线。	message.value.craft-requirement-description.596f752063616e206d616b65207961726e20627920796f757273656c66207573696e672074657874696c65637261667420736b696c6c2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c2fc	0059b1a0	Any yarn other than sinew yarn. You can make yarn from plant fibres using textilecraft skill.	除筋线以外的任何纱线。你可以使用纺织技能将植物纤维制成纱线。	message.value.craft-requirement-description.416e79207961726e206f74686572207468616e2073696e6577207961726e2e20596f752063616e206d616b65207961726e2066726f6d20706c616e7420666962726573207573696e672074657874696c65637261667420736b696c6c2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bdb0	0059b210	You can make fishhooks by yourself from wood or bone.	你可以用木头或骨头自行制作鱼钩。	message.value.craft-requirement-description.596f752063616e206d616b652066697368686f6f6b7320627920796f757273656c662066726f6d20776f6f64206f7220626f6e652e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bdc7	0059b248	You can make bone needles by yourself, or obtain iron needles from a blacksmith.	你可以自行制作骨针，也可以向铁匠购买铁针。	message.value.craft-requirement-description.596f752063616e206d616b6520626f6e65206e6565646c657320627920796f757273656c662c206f72206f627461696e2069726f6e206e6565646c65732066726f6d206120626c61636b736d6974682e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bdde	0059b2b0	Arrowheads can be made of iron, bone or rock. You can craft some arrowheads by yourself too.	箭头可以用铁、骨头或石块制成。你也可以自行制作一些箭头。	message.value.craft-requirement-description.4172726f7768656164732063616e206265206d616465206f662069726f6e2c20626f6e65206f7220726f636b2e20596f752063616e20637261667420736f6d65206172726f77686561647320627920796f757273656c6620746f6f2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bdf0	0059b320	The shafts used in arrowmaking need to be crafted separately. You can make them by yourself.	制箭所用的箭杆需要另行制作，你可以自行制作箭杆。	message.value.craft-requirement-description.54686520736861667473207573656420696e206172726f776d616b696e67206e65656420746f20626520637261667465642073657061726174656c792e20596f752063616e206d616b65207468656d20627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046be07	0059b380	Either leaf tree saplings or wood slats work as a shaft blanks. Wood slats are lumber you can make by yourself.	阔叶树苗或木条都可以作为箭杆坯料。木条是可以自行加工的木料。	message.value.craft-requirement-description.456974686572206c6561662074726565207361706c696e6773206f7220776f6f6420736c61747320776f726b206173206120736861667420626c616e6b732e20576f6f6420736c61747320617265206c756d62657220796f752063616e206d616b6520627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046be1e	0059b408	Net floats are made of either birch or pine bark. These can harvested by using the TIMBERCRAFT skill.	渔网浮子用桦树皮或松树皮制成。可以使用木材加工技能采集这些树皮。	message.value.craft-requirement-description.4e657420666c6f61747320617265206d616465206f6620656974686572206269726368206f722070696e65206261726b2e2054686573652063616e20686172766573746564206279207573696e67207468652054494d424552435241465420736b696c6c2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046be35	0059b480	Bowstrings need to be crafted separately out of yarn or thin cord.	弓弦需要用纱线或细绳另行制作。	message.value.craft-requirement-description.426f77737472696e6773206e65656420746f20626520637261667465642073657061726174656c79206f7574206f66207961726e206f72207468696e20636f72642e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046be47	0059b4d0	Axe hafts are carved of wood and be crafted by yourself.	斧柄用木材削成，你可以自行制作。	message.value.craft-requirement-description.4178652068616674732061726520636172766564206f6620776f6f6420616e64206265206372616674656420627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046be5e	0059b518	There are many kind of iron axe heads for different types of axes. They need to hafted to make a proper working axe.	不同种类的斧头使用不同的铁斧头部件。需要装上柄，才能成为可用的斧头。	message.value.craft-requirement-description.546865726520617265206d616e79206b696e64206f662069726f6e2061786520686561647320666f7220646966666572656e74207479706573206f6620617865732e2054686579206e65656420746f2068616674656420746f206d616b6520612070726f70657220776f726b696e67206178652e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046be70	0059b59c	Spear hafts are carved of wood and be crafted by yourself.	矛柄用木材削成，你可以自行制作。	message.value.craft-requirement-description.53706561722068616674732061726520636172766564206f6620776f6f6420616e64206265206372616674656420627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046be87	0059b5e8	There are many kind of iron spear heads for different types of spears. They need to hafted to make a proper working spear.	不同种类的矛使用不同的铁矛头。需要给矛头装上柄，才能成为可用的矛。	message.value.craft-requirement-description.546865726520617265206d616e79206b696e64206f662069726f6e20737065617220686561647320666f7220646966666572656e74207479706573206f66207370656172732e2054686579206e65656420746f2068616674656420746f206d616b6520612070726f70657220776f726b696e672073706561722e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c313	0059b668	Shovel blade is part of the shovel. It needs to hafted to make a proper working shovel.	铲头是铲子的部件，需要装上柄才能成为可用的铲子。	message.value.craft-requirement-description.53686f76656c20626c6164652069732070617274206f66207468652073686f76656c2e204974206e6565647320746f2068616674656420746f206d616b6520612070726f70657220776f726b696e672073686f76656c2e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c32a	0059b6c0	Shovel hafts are carved of wood and be crafted by yourself.	铲柄用木材削成，你可以自行制作。	message.value.craft-requirement-description.53686f76656c2068616674732061726520636172766564206f6620776f6f6420616e64206265206372616674656420627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046be99	0059b708	Netting needle is a wooden tool used to make nets. It can be crafted by yourself.	织网梭是用于编织渔网的木制工具，你可以自行制作。	message.value.craft-requirement-description.4e657474696e67206e6565646c65206973206120776f6f64656e20746f6f6c207573656420746f206d616b65206e6574732e2049742063616e206265206372616674656420627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c341	0059b770	Thin cordage such as yarn or cord. You can craft various tying equipment by yourself.	纱线或细绳等较细的绳线。你可以自行制作各种捆绑材料。	message.value.craft-requirement-description.5468696e20636f72646167652073756368206173207961726e206f7220636f72642e20596f752063616e20637261667420766172696f7573207479696e672065717569706d656e7420627920796f757273656c662e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c358	0059b7d8	Ropes, or strong spruce withes can be used.	可以使用绳索或结实的云杉柔枝绑条。	message.value.craft-requirement-description.526f7065732c206f72207374726f6e6720737072756365207769746865732063616e20626520757365642e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c36f	0059b814	Staves can be made from slender tree trunks.	可以用细树干制作木杖。	message.value.craft-requirement-description.5374617665732063616e206265206d6164652066726f6d20736c656e6465722074726565207472756e6b732e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c386	0059b844	Wooden stakes can be made from slender tree trunks.	可以用细树干制作木桩。	message.value.craft-requirement-description.576f6f64656e207374616b65732063616e206265206d6164652066726f6d20736c656e6465722074726565207472756e6b732e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c3f9	0059b908	A length of any type of cloth. Cloth is available for trade among certain cultures.	一段任意种类的布料。可以向某些民族交易购买布料。	message.value.craft-requirement-description.41206c656e677468206f6620616e792074797065206f6620636c6f74682e20436c6f746820697320617661696c61626c6520666f7220747261646520616d6f6e67206365727461696e2063756c74757265732e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c410	0059b960	Bandages can be cut from clothing, including leather and fur, or from a length of cloth.	可以将衣物（包括皮衣和毛皮衣物）或一段布料裁成绷带。	message.value.craft-requirement-description.42616e64616765732063616e206265206375742066726f6d20636c6f7468696e672c20696e636c7564696e67206c65617468657220616e64206675722c206f722066726f6d2061206c656e677468206f6620636c6f74682e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046bf74	0059ba54	Use TIMBERCRAFT skill to cut twigs from a birch.	使用木材加工技能从桦树上砍取嫩枝。	message.value.craft-requirement-description.5573652054494d424552435241465420736b696c6c20746f206375742074776967732066726f6d20612062697263682e	469182参数3→46918F；空说明分支不生成文字
+默认材料说明	0046bbf0	0046c4ab	0059baa8	Either alder/willow bark (peeled by using timbercraft skill) or animal fat can be used as a tanning material.	桤木或柳树的树皮（用木材加工技能剥取）以及动物脂肪，都可以用作鞣皮材料。	message.value.craft-requirement-description.45697468657220616c6465722f77696c6c6f77206261726b20287065656c6564206279207573696e672074696d626572637261667420736b696c6c29206f7220616e696d616c206661742063616e206265207573656420617320612074616e6e696e67206d6174657269616c2e	469182参数3→46918F；空说明分支不生成文字
+直接消息分支	00464730	0046482f	005991b8	!Bug in IdkohtaTarvike() function. Report!	!IdkohtaTarvike()函数出错。请报告!	message.literal.2142756720696e2049646b6f68746154617276696b6528292066756e6374696f6e2e205265706f727421	原生4F6510度量／分页／当次字形
+直接消息分支	00464730	0046493f	005991b8	!Bug in IdkohtaTarvike() function. Report!	!IdkohtaTarvike()函数出错。请报告!	message.literal.2142756720696e2049646b6f68746154617276696b6528292066756e6374696f6e2e205265706f727421	原生4F6510度量／分页／当次字形
+直接消息分支	00464730	00464a65	005991b8	!Bug in IdkohtaTarvike() function. Report!	!IdkohtaTarvike()函数出错。请报告!	message.literal.2142756720696e2049646b6f68746154617276696b6528292066756e6374696f6e2e205265706f727421	原生4F6510度量／分页／当次字形
+原生格式	00464730	00464b12	0059a0f4	%s * %u	%s×%u	message.value.requirement-msg.2573202a202575	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464b39	0059a0fc	 (of %u)	（共%u）	message.value.requirement-msg.20286f6620257529	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464bba	005958ac	%s of %s	%s%s	message.value.requirement-msg.2573206f66202573	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464c04	005958ac	%s of %s	%s%s	message.value.requirement-msg.2573206f66202573	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464c57	005958ac	%s of %s	%s%s	message.value.requirement-msg.2573206f66202573	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464caa	0058c680	%s %s	%s%s	message.value.requirement-msg.2573202573	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464d1b	0058c680	%s %s	%s%s	message.value.requirement-msg.2573202573	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464dc8	0059a110	%s %s * %u	%s%s×%u	message.value.requirement-msg.2573202573202a202575	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464e1f	0059a11c	%s of %s * %u	%s%s×%u	message.value.requirement-msg.2573206f66202573202a202575	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464e85	005958ac	%s of %s	%s%s	message.value.requirement-msg.2573206f66202573	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464ebb	0058c670	%s	%s	message.value.requirement-msg.2573	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00464eff	0059a0f4	%s * %u	%s×%u	message.value.requirement-msg.2573202a202575	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	0046505c	0059a168	?(%d) 	？（%d）	message.value.requirement-msg.3f2825642920	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	00465180	0059a198	 - preferably %s.	，最好使用%s。	message.value.requirement-msg.202d2070726566657261626c792025732e	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	004651be	0059a1ac	 (%s).	（%s）。	message.value.requirement-msg.20282573292e	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+原生格式	00464730	004651e4	0059a1b4	 - preferably of %s.	，最好选用%s。	message.value.requirement-msg.202d2070726566657261626c79206f662025732e	windows_message_value_builders.inc→原生追加／复制→465006/46522E
+直接消息分支	00464730	0046522e	0059a13c	Ok, you have all the necessary equipment!	好了，所需装备已经齐全!	message.literal.4f6b2c20796f75206861766520616c6c20746865206e65636573736172792065717569706d656e7421	原生4F6510度量／分页／当次字形
+原生格式	00468ac0	00468d28	0059a92c	rejected: %s data #%d (chosen already)	已排除：%s；数据#%d（已经选中）	message.format.0059a92c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00468dc4	0059a954	check: %s data #%d	检查：%s；数据#%d	message.format.0059a954	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00468e59	0059a968	sopiva: %s data: %d,%d	适用：%s；数据：%d,%d	message.format.0059a968	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00468eff	0059a980	start_invsearch laatu:%d hyvyys:%d	开始搜索物品栏；质量：%d；适用程度：%d	message.format.0059a980	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00468f34	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00469014	0059a9a4	invsopiva: %s inv: %d	物品栏中的适用物品：%s；位置：%d	message.format.0059a9a4	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00469048	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00469182	005a9f48	%s%s%s	%s%s%s	message.format.005a9f38	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00469222	0059a9f8	:Using %s is optional. Press [ESC] to skip the item selection.	:可以选择使用%s，也可以按[ESC]跳过物品选择。	message.format.0059a9f8	windows_message_formats.inc；实际参数来源→4F6510
+直接消息分支	00468ac0	00469380	00595ef0	!Canceled.	!已取消。	message.literal.2143616e63656c65642e	原生4F6510度量／分页／当次字形
+原生格式	00468ac0	004693e7	0059aa68	paras invstash: %s	物品栏中的最佳储备：%s	message.format.0059aa68	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	004693e7	0059aa7c	paras datastash: %s	地图中的最佳储备：%s	message.format.0059aa7c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	0046941c	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	004694b8	0059aa90	!%u pieces at a time is the maximum. Selecting %u pieces.	!一次最多处理%u件。已选取%u件。	message.format.0059aa90	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	004695e0	0058d4ec	the %s	%s	message.format.0058d4ec	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	0046963d	0058d4ec	the %s	%s	message.format.0058d4ec	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	00469f18	0059aad0	!All of the %s will be used which is far more than needed. You can cancel the task and shorten it to required length at will.	!整件%s都会被消耗，远超所需。你可以取消任务，自行将它截短至所需长度。	message.format.0059aad0	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	0046a08d	0059ab50	!That %s is too short for the purpose.	!这件%s太短，无法满足要求。	message.format.0059ab50	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	00468ac0	0046a1c2	0059aad0	!All of the %s will be used which is far more than needed. You can cancel the task and shorten it to required length at will.	!整件%s都会被消耗，远超所需。你可以取消任务，自行将它截短至所需长度。	message.format.0059aad0	windows_message_formats.inc；实际参数来源→4F6510
+直接消息分支	0046a940	0046aa4f	0059ab8c	Ok. You're at suitable terrain.	好的，这里的地形合适。	message.literal.4f6b2e20596f75277265206174207375697461626c65207465727261696e2e	原生4F6510度量／分页／当次字形
+直接消息分支	0046a940	0046aac8	0059abac	!The setting you are at now doesn't meet the requirements!	!当前环境不符合要求!	message.literal.215468652073657474696e6720796f7520617265206174206e6f7720646f65736e2774206d6565742074686520726571756972656d656e747321	原生4F6510度量／分页／当次字形
+直接消息分支	0046a940	0046abe2	0059abf0	Ok. You're standing on suitable location.	好的，你脚下的位置合适。	message.literal.4f6b2e20596f75277265207374616e64696e67206f6e207375697461626c65206c6f636174696f6e2e	原生4F6510度量／分页／当次字形
+直接消息分支	0046a940	0046ad3b	0059abac	!The setting you are at now doesn't meet the requirements!	!当前环境不符合要求!	message.literal.215468652073657474696e6720796f7520617265206174206e6f7720646f65736e2774206d6565742074686520726571756972656d656e747321	原生4F6510度量／分页／当次字形
+直接消息分支	0046a940	0046ad3b	0059ac50	!You should have the carcass nearby on the ground, one step away at the most.	!尸体应该放在附近的地面上，离你最多一步。	message.literal.21596f752073686f756c642068617665207468652063617263617373206e6561726279206f6e207468652067726f756e642c206f6e652073746570206177617920617420746865206d6f73742e	原生4F6510度量／分页／当次字形
+直接消息分支	0046a940	0046ad7c	0059ac28	Ok. You're at suitable location.	好的，你所在的位置合适。	message.literal.4f6b2e20596f75277265206174207375697461626c65206c6f636174696f6e2e	原生4F6510度量／分页／当次字形
+直接消息分支	0046a940	0046ae90	0059a88c	Ok. There's a carcass beside you.	好的，你身旁有一具尸体。	message.literal.4f6b2e2054686572652773206120636172636173732062657369646520796f752e	原生4F6510度量／分页／当次字形
+直接消息分支	0046a940	0046aeaf	0059a88c	Ok. There's a carcass beside you.	好的，你身旁有一具尸体。	message.literal.4f6b2e2054686572652773206120636172636173732062657369646520796f752e	原生4F6510度量／分页／当次字形
+直接消息分支	0046a940	0046afa6	0059abac	!The setting you are at now doesn't meet the requirements!	!当前环境不符合要求!	message.literal.215468652073657474696e6720796f7520617265206174206e6f7720646f65736e2774206d6565742074686520726571756972656d656e747321	原生4F6510度量／分页／当次字形
+原生格式	0046a940	0046b117	0059acb0	#%d ot: %d	#%d；对象类型：%d	message.format.0059acb0	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	0046a940	0046b147	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	0046b760	0046b7b8	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	0046b760	0046b834	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	0046b760	0046b8a6	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	0046b760	0046b8fe	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	0046b760	0046b957	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+原生格式	0046b760	0046b9a0	005aad9c	? %s	? %s	message.format.005aad8c	windows_message_formats.inc；实际参数来源→4F6510
+直接消息分支	0046b760	0046ba34	00595ef0	!Canceled.	!已取消。	message.literal.2143616e63656c65642e	原生4F6510度量／分页／当次字形
+原生格式	00465250	00465282	005a9f48	%s%s%s	%s%s%s	message.format.005a9f38	windows_message_formats.inc；实际参数来源→4F6510
+直接消息分支	00465d40	00466efc	0059a3c4	Ok. There's a fire near you.	好的，你附近有火。	message.literal.4f6b2e205468657265277320612066697265206e65617220796f752e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	00466f0b	0059a3e8	!There's no fire! You should stand next to an open fire or a burning fireplace.	!附近没有火!请站到篝火或正在燃烧的壁炉旁边。	message.literal.2154686572652773206e6f20666972652120596f752073686f756c64207374616e64206e65787420746f20616e206f70656e2066697265206f722061206275726e696e672066697265706c6163652e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	00466f0b	0059a550	!You should be standing next to a heated, not burning fireplace or a burnt-out campfire with still warm remains!	!请站到烧热但已不燃烧的壁炉旁，或仍有温热余烬的熄灭篝火旁!	message.literal.21596f752073686f756c64206265207374616e64696e67206e65787420746f2061206865617465642c206e6f74206275726e696e672066697265706c616365206f722061206275726e742d6f75742063616d70666972652077697468207374696c6c207761726d2072656d61696e7321	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	00466f0b	0059a5e8	!The weather doesn't suite the task. It's too warm and humid at the moment!	!天气不适合这项工作，现在太温暖潮湿了!	message.literal.21546865207765617468657220646f65736e277420737569746520746865207461736b2e204974277320746f6f207761726d20616e642068756d696420617420746865206d6f6d656e7421	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	00466f0b	0059a6c8	!There's no proper place or rig here to where to set the meat/fish to dry!	!这里没有适合晾肉或晾鱼的地方或架子!	message.literal.2154686572652773206e6f2070726f70657220706c616365206f7220726967206865726520746f20776865726520746f2073657420746865206d6561742f6669736820746f2064727921	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	004670d8	0059a4b8	!The fire is still burning briskly. You need to wait for the embers.	!火还烧得很旺，你需要等它变成余烬。	message.literal.215468652066697265206973207374696c6c206275726e696e6720627269736b6c792e20596f75206e65656420746f207761697420666f722074686520656d626572732e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	004670d8	0059a500	!There are no glowing embers around!	!附近没有炽热的余烬!	message.literal.21546865726520617265206e6f20676c6f77696e6720656d626572732061726f756e6421	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	004670f5	0059a438	Ok. There's decent amount of glowing embers.	好的，这里有足够的炽热余烬。	message.literal.4f6b2e205468657265277320646563656e7420616d6f756e74206f6620676c6f77696e6720656d626572732e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	00467104	0059a468	!There's too little amount of embers. That won't keep hot for long enough.	!余烬太少，无法维持足够长时间的热度。	message.literal.215468657265277320746f6f206c6974746c6520616d6f756e74206f6620656d626572732e205468617420776f6e2774206b65657020686f7420666f72206c6f6e6720656e6f7567682e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	00467132	0059a528	Ok. There's a burnt-out fire near you.	好的，你附近有一堆已经燃尽的火。	message.literal.4f6b2e20546865726527732061206275726e742d6f75742066697265206e65617220796f752e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	00467243	0059a634	Ok. The weather now is suitable for the task.	好的，现在的天气适合这项工作。	message.literal.4f6b2e205468652077656174686572206e6f77206973207375697461626c6520666f7220746865207461736b2e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	0046729d	0059a664	!You should be outside of the building!	!你应该待在建筑外面!	message.literal.21596f752073686f756c64206265206f757473696465206f6620746865206275696c64696e6721	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	004674bd	0059a68c	Ok. There's a proper place for the dried meat/fish here.	好的，这里有适合晾肉或晾鱼的地方。	message.literal.4f6b2e205468657265277320612070726f70657220706c61636520666f7220746865206472696564206d6561742f6669736820686572652e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	004677b2	0059a720	Ok. This is a suitable workplace for weaving a net.	好的，这里适合织网。	message.literal.4f6b2e20546869732069732061207375697461626c6520776f726b706c61636520666f722077656176696e672061206e65742e	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	004677cf	0059a758	!There's no suitable solid structure for weaving the net at this location!	!这里没有适合用来织网的牢固支架!	message.literal.2154686572652773206e6f207375697461626c6520736f6c69642073747275637475726520666f722077656176696e6720746865206e65742061742074686973206c6f636174696f6e21	原生4F6510度量／分页／当次字形
+直接消息分支	00465d40	0046799a	0059a7c4	!That cooking vessel is in unusable condition!	!这件炊具已经无法使用!	message.literal.215468617420636f6f6b696e672076657373656c20697320696e20756e757361626c6520636f6e646974696f6e21	原生4F6510度量／分页／当次字形
+原生格式	0044b2f0	0044b3cb	00598510	%.1f	%.1f	message.value.unit.252e3166	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b2f0	0044b3f2	00598518	%.2f	%.2f	message.value.unit.252e3266	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b2f0	0044b431	00598520	%.0f	%.0f	message.value.unit.252e3066	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b2f0	0044b458	00598520	%.0f	%.0f	message.value.unit.252e3066	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b2f0	0044b47b	00598520	%.0f	%.0f	message.value.unit.252e3066	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b2f0	0044b64e	00598510	%.1f	%.1f	message.value.unit.252e3166	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b2f0	0044b676	00598518	%.2f	%.2f	message.value.unit.252e3266	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b2f0	0044b6eb	00598520	%.0f	%.0f	message.value.unit.252e3066	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b800	0044b8e9	00598510	%.1f	%.1f	message.value.unit.252e3166	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b800	0044b910	00598518	%.2f	%.2f	message.value.unit.252e3266	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b800	0044b94f	00598520	%.0f	%.0f	message.value.unit.252e3066	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b800	0044b972	00598520	%.0f	%.0f	message.value.unit.252e3066	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b800	0044ba29	00598510	%.1f	%.1f	message.value.unit.252e3166	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b800	0044ba67	00598518	%.2f	%.2f	message.value.unit.252e3266	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b800	0044ba67	00598520	%.0f	%.0f	message.value.unit.252e3066	原生数值精度与单位构建；native_real保持原数值及格式
+原生格式	0044b800	0044bac0	00598520	%.0f	%.0f	message.value.unit.252e3066	原生数值精度与单位构建；native_real保持原数值及格式
+组件完整文本	00464730	00464797	0059a0a8	To do this, you need the following equipment, materials and/or articles:	完成这项工作需要以下工具、材料或物品：	message.value.handcraft.ui.546f20646f20746869732c20796f75206e6565642074686520666f6c6c6f77696e672065717569706d656e742c206d6174657269616c7320616e642f6f722061727469636c65733a	原生Words/Paragraph或DrawButton；同次测量、字形、缓存
+组件完整文本	004f5a30	004f5a70	005a9d70	 [SPACE] to continue -- [ESC] cancel 	 [空格] 继续 -- [ESC] 取消 	message.value.handcraft.ui.205b53504143455d20746f20636f6e74696e7565202d2d205b4553435d2063616e63656c20	原生Words/Paragraph或DrawButton；同次测量、字形、缓存
+原生追加语法	00464730	见windows_message_requirement_value.inc		, or 	，或	message.value.requirement-msg.2c206f7220	原生逐次追加；保留已选择材料来源
+原生追加语法	00464730	见windows_message_requirement_value.inc		 or by hand	或徒手	message.value.requirement-msg.206f722062792068616e64	原生逐次追加；保留已选择材料来源
+原生追加语法	00464730	见windows_message_requirement_value.inc		You need 	你需要	message.value.requirement-msg.596f75206e65656420	原生逐次追加；保留已选择材料来源
+原生追加语法	00464730	见windows_message_requirement_value.inc		You may optionally use 	你也可以使用	message.value.requirement-msg.596f75206d6179206f7074696f6e616c6c792075736520	原生逐次追加；保留已选择材料来源
+原生追加语法	00464730	见windows_message_requirement_value.inc		.	。	message.value.requirement-msg.2e	原生逐次追加；保留已选择材料来源
+原生复制文本	00468ac0	004691c1	0059a9bc	:To do this by hand press [esc] to skip the item selection.	:若要徒手操作，请按 [esc] 跳过物品选择。	message.literal.3a546f20646f20746869732062792068616e64207072657373205b6573635d20746f20736b697020746865206974656d2073656c656374696f6e2e	原生完整字面复制或调试包装→4F6510；不翻译其内部文件名
+原生复制文本	0046b760	0046b7a3	0059ad04	Kay_Tarvikelista	检查所需物品列表	message.literal.4b61795f54617276696b656c69737461	原生完整字面复制或调试包装→4F6510；不翻译其内部文件名
+原生复制文本	0046b760	0046b81f	0059ad24	save COLLECT.PLR	保存 COLLECT.PLR	message.literal.7361766520434f4c4c4543542e504c52	原生完整字面复制或调试包装→4F6510；不翻译其内部文件名
+原生复制文本	0046b760	0046b891	0059ad38	save COLLECT2.PLR	保存 COLLECT2.PLR	message.literal.7361766520434f4c4c454354322e504c52	原生完整字面复制或调试包装→4F6510；不翻译其内部文件名
+原生复制文本	0046b760	0046b8e9	0059ad4c	fopen	打开文件	message.literal.666f70656e	原生完整字面复制或调试包装→4F6510；不翻译其内部文件名
+原生复制文本	0046b760	0046b942	0059ad54	written	已写入	message.literal.7772697474656e	原生完整字面复制或调试包装→4F6510；不翻译其内部文件名
+物品选择标题／动作	00468ac0	00469265		Select required equipment	选择所需工具	message.value.inventory.ui.53656c6563742072657175697265642065717569706d656e74	原生Inventory→windows_inventory；不修改原动作值
+物品选择标题／动作	00468ac0	00469265		use	使用的工具	message.value.inventory.verb.757365	原生Inventory→windows_inventory；不修改原动作值
+推荐树种	0055e2c0	0055e307	005a3e30	pine	松	message.value.tree.70696e65	55E3B0位掩码→562930原生列表→4651E4
+推荐树种	0055e2c0	0055e31b	005a3e38	birch	桦	message.value.tree.6269726368	55E3B0位掩码→562930原生列表→4651E4
+推荐树种	0055e2c0	0055e34f	005a3e40	rowan	花楸	message.value.tree.726f77616e	55E3B0位掩码→562930原生列表→4651E4
+推荐树种	0055e2c0	0055e365	005a3e48	alder	桤	message.value.tree.616c646572	55E3B0位掩码→562930原生列表→4651E4
+推荐树种	0055e2c0	0055e331	005a3e58	spruce	云杉	message.value.tree.737072756365	55E3B0位掩码→562930原生列表→4651E4
+推荐树种	0055e2c0	0055e37b	005a3e50	aspen	山杨	message.value.tree.617370656e	55E3B0位掩码→562930原生列表→4651E4
+资源模板	OUT_OF_ITEMS	urw_msg.txt:258		!You don't have anything to %s.	!你没有可以%s的东西。	message.template.OUT_OF_ITEMS.21596f7520646f6e2774206861766520616e797468696e6720746f2025732e	原生561B00及已有资源参数边界→4F6510
+资源模板	RAWMAT_INVALID	urw_msg.txt:744		!<item> doesn't work as %s!	!<item>不能用作%s！	message.template.RAWMAT_INVALID.213c6974656d3e20646f65736e277420776f726b20617320257321	原生561B00及已有资源参数边界→4F6510
+资源模板	REQ_MORE	urw_msg.txt:769		_That's not enough. Select some more.	_这些还不够，再选一些。	message.template.REQ_MORE.5f546861742773206e6f7420656e6f7567682e2053656c65637420736f6d65206d6f72652e	原生561B00及已有资源参数边界→4F6510
+资源模板	REQ_NEARBY	urw_msg.txt:775		+%s nearby will be used.	+将使用附近的%s。	message.template.REQ_NEARBY.2b2573206e65617262792077696c6c20626520757365642e	原生561B00及已有资源参数边界→4F6510
+资源模板	REQ_INV	urw_msg.txt:780		+%s in your inventory will be used.	+将使用你物品栏中的%s。	message.template.REQ_INV.2b257320696e20796f757220696e76656e746f72792077696c6c20626520757365642e	原生561B00及已有资源参数边界→4F6510
+资源模板	REQ_WATER_OK	urw_msg.txt:785		There is plenty of water nearby.	附近有充足的水。	message.template.REQ_WATER_OK.546865726520697320706c656e7479206f66207761746572206e65617262792e	原生561B00及已有资源参数边界→4F6510
+原生状态符号	00464730	00464f23		X	X	原文语义	原生条件选符号；本次完整DrawButton作用域，不生成翻译
+原生状态符号	00464730	00464f23		-	-	原文语义	原生条件选符号；本次完整DrawButton作用域，不生成翻译
+原生状态符号	00464730	00464f23		 	 	原文语义	原生条件选符号；本次完整DrawButton作用域，不生成翻译
+数值单位	0044b2f0	0044b367	00598508	lb	磅	message.value.unit.6c62	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b2f0	0044b381	0059850c	kg	千克	message.value.unit.6b67	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b800	0044b890	00598540	ft	英尺	message.value.unit.6674	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b2f0	0044b73b	00598528	 lb	磅	message.value.unit.206c62	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b2f0	0044b75a	0059852c	 lbs	磅	message.value.unit.206c6273	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b2f0	0044b77f	00598534	 oz	盎司	message.value.unit.206f7a	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b2f0	0044b7ba	00598538	 kg	千克	message.value.unit.206b67	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b2f0	0044b7da	0059853c	 g	克	message.value.unit.2067	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b800	0044bafa	00598544	 ft	英尺	message.value.unit.206674	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b800	0044bb1a	00598548	 in	英寸	message.value.unit.20696e	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b800	0044bb4e	0059854c	 m	米	message.value.unit.206d	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b800	0044bb7a	00598550	 cm	厘米	message.value.unit.20636d	原生单位设置、单复数和短单位分支；原生构建→绑定→464730
+数值单位	0044b800	0044b8aa		m	米	message.value.unit.6d	原生单位独立返回分支；非固定屏幕标签
+继续／分页标签	004f5b00	004f5ba9	005a9da4	       Press [SPACE] to continue    	按 [空格] 继续	message.continue	windows_message_display.inc::continuation；原生消息计数决定
+继续／分页标签	004f5b00	004f5ba9	005a9dcc	   [SPACE] for more -- [ESC] skip   	[空格] 查看后续 -- [ESC] 跳过	message.more	windows_message_display.inc::continuation；原生消息计数决定

@@ -1,9 +1,10 @@
 // Complete native requirement-window and work-progress consumers. Their
 // original owners retain layout, work state, timing, input and cached pixels.
-// Evidence: docs/evidence/20261112-handcraft-business-native.md.
+// Evidence: docs/evidence/20261112-handcraft-business-native.md and
+// docs/evidence/20261204-requirement-window-all-text.md.
 namespace windows_handcraft_work {
 enum Hook:u32 { text_first=0x18D00,words=0x18D20,paragraph };
-enum class Source { ui,activity,work_title,effort,duration,requirement };
+enum class Source { ui,activity,work_title,effort,duration,requirement,marker };
 struct TextCall {u32 site,target;Source source;};
 constexpr TextCall texts[]{
     {0x88FC8,0x116270,Source::work_title},
@@ -15,13 +16,17 @@ constexpr TextCall texts[]{
     {0x89585,0x10E5A0,Source::duration},
     {0x89796,0x10E5A0,Source::ui},
     {0x64785,0x116270,Source::activity},
-    {0x65006,0x10E5A0,Source::requirement}
+    {0x65006,0x10E5A0,Source::requirement},
+    // 464F23 selects X, '-' or a blank from native requirement state.
+    // 4F5A70 supplies the complete continue/cancel label before its input loop.
+    {0x64F23,0x114680,Source::marker},
+    {0xF5A70,0x114680,Source::ui}
 };
 void append_hooks(std::vector<HookSpec>& hooks) {
     if(!windows_build::is_3891()) return;
     for(u32 i=0;i<std::size(texts);++i)
         hooks.push_back(call(text_first+i,texts[i].site,texts[i].target,
-            texts[i].target==0x116270 ? 5 : 3));
+            texts[i].target==0x116270 ? 5 : texts[i].target==0x114680 ? 1 : 3));
     hooks.push_back(call(words,0x64797,0x162300,0));
     hooks.push_back(call(paragraph,0x647B1,0x10EB40,4));
 }
@@ -82,9 +87,11 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
     case Source::effort:source=message_source_lookup("handcraft.work.effort",original);break;
     case Source::duration:source=duration(original);break;
     case Source::requirement:source=message_source_bound(original);break;
+    case Source::marker:source=native_message_source::original(message_source_utf8(original));break;
     case Source::ui:source=message_source_lookup("handcraft.ui",original);break;
     }
     return windows_inventory::consume_source(e,windows_inventory::expression(original,source),argument,
-        c.target==0x116270 ? Scope::titled_panel : Scope::text);
+        c.target==0x116270 ? Scope::titled_panel :
+        c.target==0x114680 ? Scope::plain_button : Scope::text);
 }
 }

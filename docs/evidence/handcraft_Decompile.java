@@ -46,6 +46,8 @@ public class handcraft_Decompile extends GhidraScript {
             {"00562300","void __fastcall Words(int reset, char *text);"},
             {"0050e5a0","void __fastcall ShowText(int x, int y, char *text, unsigned int color, unsigned int outline);"},
             {"0050eb40","void __fastcall Paragraph(int x, int y, int width, int height, unsigned int color, unsigned int outline);"},
+            {"00514680","void __fastcall DrawButton(int x, int y, char *label);"},
+            {"004f5a30","unsigned char __cdecl ContinueCancel(void);"},
             {"00516270","void __fastcall Panel(int x, int y, int width, int height, char *title, unsigned int style, unsigned int flags);"}
         };
         for(String[] signature:signatures)
