@@ -49,6 +49,7 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
     if(e.id==frame) {begin(e,Scope::wounds_frame);return Status::ok;}
     if(e.id==paragraph) {begin(e,Scope::paragraph,e.arguments[3]);return Status::ok;}
     if(e.id==title) {
+        if(in(Scope::armour_frame)) return windows_armour::heading(e);
         if(in(Scope::wounds_frame))
             return windows_culture_lend(e,"wounds.title",e.frame->ecx,Scope::titled_panel);
         return Status::ok;

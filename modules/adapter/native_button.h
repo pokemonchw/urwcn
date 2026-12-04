@@ -32,10 +32,13 @@ inline std::string visible_text(const char* text,std::size_t bytes) {
 }
 
 template<class Measure>
-inline Status width(const NativeEvent& event,DispatchResult& result,Measure measure) {
+inline Status width(const NativeEvent& event,DispatchResult& result,Measure measure,bool dotted=false) {
     render::Metrics measured{};
     const auto* source=label(event);
-    const auto visible=visible_text(source,std::strlen(source));
+    // 1146B3 has already located the native '.' separator for dotted rows;
+    // the repeated cap tiles cover only the prefix, before that separator.
+    const auto bytes=dotted ? static_cast<std::size_t>(std::strchr(source+1,'.')-source) : std::strlen(source);
+    const auto visible=visible_text(source,bytes);
     const auto status=measure(visible.c_str(),measured);
     if(status!=Status::ok) return status;
     // 1146DD: MOV [EBP-98],ESI. The original background repeats an eight-unit

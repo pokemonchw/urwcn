@@ -114,6 +114,7 @@ enum class Scope : u32 {
     known_map_control_first=0x108,known_map_help=0x10E,wounds_help=0x10F,
     known_map_dialog_control_first=0x110,
     wounds_frame=0x118,hud_condition=0x119,
+    armour_frame=0x11A,armour_button,armour_preview,
     message_pending=0x200, message_body=0x201
 };
 struct Active {
@@ -761,8 +762,9 @@ Status dispatch_native(const NativeEvent& e,DispatchResult& result) {
         if(e.id==about_version_format) status=formatted(e,TextComponent::about_version,ptr<char>(e.arguments[2]));
         if(e.id==about_copyright_format) status=formatted(e,TextComponent::about_copyright,ptr<char>(e.arguments[2]));
         if(e.id==about_publisher_format) status=formatted(e,TextComponent::about_publisher,nullptr);
-        if(e.id==about_button_character && !std::strchr(native_button::label(e),'.') &&
-           (in(Scope::plain_button) || native_name_input::contains_display(native_button::label(e))))
+        if(e.id==about_button_character && (in(Scope::armour_button) ||
+           (!std::strchr(native_button::label(e),'.') &&
+            (in(Scope::plain_button) || native_name_input::contains_display(native_button::label(e))))))
             status=native_button::character(e);
         if(e.id==ancestors_page_format) {
             const auto value=std::to_string(static_cast<std::int32_t>(e.arguments[2]))+" / "+
@@ -969,15 +971,16 @@ Status dispatch_native(const NativeEvent& e,DispatchResult& result) {
         return lend_text(e,encoded,e.arguments[0],Scope::plain_button);
     }
     case about_button_width:
+        if(in(Scope::armour_button)) return native_button::width(e,result,metrics,true);
         if(in(Scope::plain_button)) return native_button::width(e,result,metrics);
         if(native_name_input::contains_display(native_button::label(e)) &&
            !std::strchr(native_button::label(e),'.')) return native_button::width(e,result,metrics);
         break;
     case about_button_text:
-        if(in(Scope::plain_button)) begin(e,Scope::text,e.arguments[2]);
+        if(in(Scope::plain_button) || in(Scope::armour_button)) begin(e,Scope::text,e.arguments[2]);
         break;
     case about_button_advance:
-        if(in(Scope::plain_button) || (native_name_input::contains_display(native_button::label(e))
+        if(in(Scope::plain_button) || in(Scope::armour_button) || (native_name_input::contains_display(native_button::label(e))
             && !std::strchr(native_button::label(e),'.')))
             return native_button::advance(e,result,metrics);
         break;
@@ -1047,6 +1050,8 @@ Status dispatch_native(const NativeEvent& e,DispatchResult& result) {
         if(in(Scope::setup_exit) || in(Scope::character_creation_label)) begin(e,Scope::text,e.arguments[2]);
         break;
     case setup_exit_width:
+        if(in(Scope::armour_button))
+            return native_button::unmarked_row_width(e,result,metrics);
         if(in(Scope::setup_exit) || native_name_input::contains_display(ptr<char>(e.frame->edi))) {
             if(!std::strchr(ptr<char>(e.frame->edi),'.'))
                 return native_button::unmarked_row_width(e,result,metrics);
@@ -1288,6 +1293,7 @@ HookSpec inline_hook(u32 id,u32 site,std::initializer_list<unsigned char> bytes)
 #include "windows_profile_extras.inc"
 #include "windows_creation.inc"
 #include "windows_skills_spells.inc"
+namespace windows_armour { Status heading(const NativeEvent&);Status preview_text(const NativeEvent&); }
 #include "windows_encyclopedia.inc"
 #include "native_full_language.inc"
 #include "native_encyclopedia_wait_language.inc"
@@ -1567,6 +1573,7 @@ bool quest_tag_source(const char*,MessageText&);
 #include "windows_conversation_text.inc"
 #include "windows_wielded.inc"
 #include "windows_hud_map_text.inc"
+#include "windows_armour.inc"
 #include "windows_wounds.inc"
 #include "windows_memorial.inc"
 #include "windows_game_tasks.inc"
@@ -1635,7 +1642,7 @@ Status dispatch_windows_messages(const NativeEvent& event,DispatchResult& result
             windows_message_hearing::dispatch,windows_message_weather::dispatch,
             windows_message_debug_sources::dispatch,windows_message_combat_body::dispatch,
             windows_message_audit_copies::dispatch,windows_message_late_sources::dispatch,
-            windows_wielded::dispatch,windows_hud_map_text::dispatch,windows_wounds::dispatch,
+            windows_wielded::dispatch,windows_hud_map_text::dispatch,windows_wounds::dispatch,windows_armour::dispatch,
             windows_conversation_text::dispatch,windows_memorial::dispatch,windows_game_tasks::dispatch,
             windows_message_log::dispatch,windows_combat_help::dispatch,windows_handcraft_work::dispatch}) {
         const auto status=dispatch(event,result,handled);
@@ -1674,6 +1681,7 @@ void append_windows_message_hooks(std::vector<HookSpec>& hooks) {
     windows_wielded::append_hooks(hooks);
     windows_hud_map_text::append_hooks(hooks);
     windows_wounds::append_hooks(hooks);
+    windows_armour::append_hooks(hooks);
     windows_memorial::append_hooks(hooks);
     windows_game_tasks::append_hooks(hooks);
     windows_message_log::append_hooks(hooks);

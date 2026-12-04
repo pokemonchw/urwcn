@@ -342,6 +342,9 @@ Status dispatch_windows_encyclopedia(const NativeEvent& e,DispatchResult& result
         if(e.phase==NativePhase::before) begin(e,Scope::known_map_help);
         return Status::ok;
     }
+    if(e.phase==NativePhase::before && in(Scope::armour_preview) &&
+       (e.id==we_preview_title || e.id==we_preview_summary || e.id==we_preview_button))
+        return windows_armour::preview_text(e);
     if(e.id>=we_map_control_first && e.id<we_map_control_first+std::size(windows_map_control_calls)) {
         if(e.phase==NativePhase::before) {
             begin(e,static_cast<Scope>(static_cast<u32>(Scope::known_map_control_first)+e.id-we_map_control_first));

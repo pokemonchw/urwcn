@@ -209,6 +209,18 @@ Status dispatch_windows_creation(const NativeEvent& e,DispatchResult& result,boo
         }
         break;
     case creation_button_prefix_width:
+        if(in(Scope::armour_button)) {
+            // CFAF0 has split its local copy at '.'. CFC4C stores this native
+            // width; CFC84/CFC8B still remove the original highlight cells.
+            const auto* original=ptr<char>(e.frame->ebp-0x408);
+            const auto visible=native_button::visible_text(original,std::strlen(original));
+            render::Metrics measured{};
+            const auto status=metrics(visible.c_str(),measured);
+            if(status!=Status::ok) return status;
+            e.frame->eax=static_cast<u32>(measured.logical_width+10+(std::strchr(original,'<') ? 16 : 0));
+            result.skip_original=1;
+            return Status::ok;
+        }
         if(contains_display(ptr<char>(e.frame->ebp-0x408))) {
             if(!std::strchr(ptr<char>(e.frame->edi),'.'))
                 return native_button::unmarked_row_width(e,result,metrics);

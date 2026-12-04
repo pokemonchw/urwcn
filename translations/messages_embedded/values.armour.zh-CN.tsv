@@ -1,0 +1,30 @@
+armour.ui	ARMOUR COVERAGE STATISTICS	护甲覆盖统计
+armour.ui	COVERAGE ASPECTS:	防护类型：
+armour.ui	INFERIOR PROTECTION	防护较差
+armour.ui	 AVERAGE PROTECTION	防护一般
+armour.ui	SUPERIOR PROTECTION	防护优良
+armour.ui	 <B>LUNT .Blunt attacks	<B>钝击.钝击攻击
+armour.ui	 <P>OINT .Point (stab) attacks	<P>穿刺.穿刺攻击
+armour.ui	<S>QUEEZE.Squeezing attacks	<S>挤压.挤压攻击
+armour.ui	 <E>DGE  .Edge attacks	<E>砍削.砍削攻击
+armour.ui	 <T>EAR  .Tear (bite/claw) attacks	<T>撕裂.撕咬与抓挠攻击
+armour.ui	 <W>ARMTH.Protection against cold	<W>保暖.抵御寒冷
+armour.ui	<A>VERAGE.Average (excluding warmth)	<A>平均.平均防护（不含保暖）
+armour.ui	ESC.Exit	ESC.退出
+armour.ui	OVERALL ARMOUR COVERAGE	整体护甲覆盖
+armour.ui	SELECTED ARMOUR COVERAGE	所选护甲覆盖
+armour.ui	...against: 	防护类型：
+armour.ui	...against: BLUNT	防护类型：钝击
+armour.ui	...against: POINT	防护类型：穿刺
+armour.ui	...against: SQUEEZE	防护类型：挤压
+armour.ui	...against: EDGE	防护类型：砍削
+armour.ui	...against: TEAR	防护类型：撕裂
+armour.ui	...against: WARMTH	防护类型：保暖
+armour.ui	...against: ALL (AVERAGE)	防护类型：全部（平均）
+armour.ui	Various coverage aspects show your armour protection	各项覆盖指标显示你的护甲
+armour.ui	against different kind of attacks. Some armours can	对不同攻击的防护能力。有些护甲
+armour.ui	be very protective against some attacks but can't maybe	能有效抵御某些攻击，却可能
+armour.ui	absorb other kind of attacks at all. This is mostly	完全无法吸收其他攻击的伤害。这主要
+armour.ui	a matter of armour material. See more information from	取决于护甲材料。更多信息请查阅
+armour.ui	the game info browser.	游戏百科。
+armour.ui	ARMOUR MATERIALS	护甲材料
