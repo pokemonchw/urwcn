@@ -629,6 +629,12 @@ Status finish_event(const NativeEvent& event,DispatchResult&,Status native_dispa
     if(metadata_entry==metadata.end() || metadata_entry->second.kind!=HookKind::call ||
         native_ui_scene::materializing()) return Status::ok;
     const auto& hook=metadata_entry->second;
+    // F5B00 owns this complete pagination button and its wait/cache lifetime.
+    // windows_message_display already lends the selected complete label.
+    // A retained Button would prepare begin_event's original English input
+    // again and overwrite that translated argument before the native CALL.
+    if(hook.site_rva==0xF5BA9 && hook.target_rva==0x114680)
+        return Status::ok;
     // These conversation titles use the confirmed native Panel/Heading calls.
     // Their native owner manages the resulting UI; do not retain a second
     // component or page snapshot.
