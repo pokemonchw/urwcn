@@ -373,7 +373,10 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         } else if(event.id==object_overflow_copy) {
             message_bind_source(ptr<char>(frame-0x1474),message_source_bound(ptr<char>(frame-0x474)));
         } else if(event.id==object_fixed) {
-            const auto offset=*ptr<u32>(frame-0x1480);
+            // 507C42 restores the object offset to EDI before 507C6D/507C83
+            // reuse EBP-1484..EBP-147D for the burnt fire's double value.
+            // Both 507CA8/507CEE reach this hook with the offset still in EDI.
+            const auto offset=event.frame->edi;
             const auto type=*at<unsigned char>(0xa2d28ac+offset);
             if(type==8 || type==0x62 || type==0x63)
                 message_bind_source(ptr<char>(frame-0x474),message_source_lookup("object-description",ptr<char>(frame-0x474)));
