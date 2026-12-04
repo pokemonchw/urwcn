@@ -33673,6 +33673,15 @@ message.value.geography.size.6c6172676520	大片
 message.value.geography.size.736d616c6c20	小片
 message.value.geography.size.74696e7920	极小片
 message.value.geography.snow.	
+message.value.geography.snow.416e6b6c65206465657020736e6f77	齐踝的积雪
+message.value.geography.snow.43616c66206465657020736e6f77	齐小腿的积雪
+message.value.geography.snow.4368657374206465657020736e6f77	齐胸的积雪
+message.value.geography.snow.46697374206465657020736e6f77	一拳深的积雪
+message.value.geography.snow.4b6e6565206465657020736e6f77	齐膝的积雪
+message.value.geography.snow.4c657373207468616e20616e6b6c65206465657020736e6f77	不及脚踝的积雪
+message.value.geography.snow.4d6f7265207468616e207761697374206465657020736e6f77	没过腰部的积雪
+message.value.geography.snow.5468696768206465657020736e6f77	齐大腿的积雪
+message.value.geography.snow.5761697374206465657020736e6f77	齐腰的积雪
 message.value.geography.snow.616e6b6c65206465657020736e6f77	齐踝的积雪
 message.value.geography.snow.63616c66206465657020736e6f77	齐小腿的积雪
 message.value.geography.snow.6368657374206465657020736e6f77	齐胸的积雪

@@ -1,0 +1,39 @@
+group	native_branch_va	native_condition	literal_va	domain	native_source	chinese
+snow	0055e626	n < 10	immediate NUL	geography.snow		
+snow	0055e633	10 <= n < 30	005d7880	geography.snow	very faint snow	极少的积雪
+snow	0055e647	30 <= n < 40	005d7890	geography.snow	faint snow	少量积雪
+snow	0055e66f	40 <= n < 60	005d789c	geography.snow	very thin snow	很薄的积雪
+snow	0055e69f	60 <= n < 80	005d78ac	geography.snow	thin snow	薄薄的积雪
+snow	0055e6bf	80 <= n < 130	005d78b8	geography.snow	fist deep snow	一拳深的积雪
+snow	0055e6f2	130 <= n < 150	005d78c8	geography.snow	less than ankle deep snow	不及脚踝的积雪
+snow	0055e720	150 <= n < 200	005d78e4	geography.snow	ankle deep snow	齐踝的积雪
+snow	0055e737	200 <= n < 300	005d78f4	geography.snow	calf deep snow	齐小腿的积雪
+snow	0055e76a	300 <= n < 400	005d7904	geography.snow	knee deep snow	齐膝的积雪
+snow	0055e79d	400 <= n < 600	005d7914	geography.snow	thigh deep snow	齐大腿的积雪
+snow	0055e7b4	600 <= n < 800	005d7924	geography.snow	waist deep snow	齐腰的积雪
+snow	0055e7cb	800 <= n < 1000	005d7934	geography.snow	more than waist deep snow	没过腰部的积雪
+snow	0055e7f9	1000 <= n	005d7950	geography.snow	chest deep snow	齐胸的积雪
+crust	0055e846	n < 10	immediate NUL	geography.crust		
+crust	0055e853	10 <= n < 40	005d7960	geography.crust	faint crust	薄微的雪壳
+crust	0055e871	40 <= n < 70	005d796c	geography.crust	thin crust	薄雪壳
+crust	0055e899	70 <= n < 90	005d7978	geography.crust	mediocre crust	厚度适中的雪壳
+crust	0055e8c9	90 <= n < 150	005d7988	geography.crust	hard crust	硬雪壳
+crust	0055e8f4	150 <= n	005d7994	geography.crust	solid crust	坚实的雪壳
+tree-condition	00494caa	tree index < 10000 and work progress > 0	0059d794	geography.tree-condition	partially felled	部分砍伐
+tree-condition	00494d2e	tree flag bit 2	0059d7a8	geography.tree-condition	bark harvested	已采树皮
+tree-open	00494d7c	nonempty tree condition	0059d7b8	geography.terrain-part	 (	（
+tree-close	00494dcc	nonempty tree condition	0059a1cc	geography.terrain-part	)	）
+sapling	0040782c	native sapling predicate from 4192D0 is true	0058d524	geography.terrain-part	 sapling	树苗
+snow-join	00494f22	nonempty crust	0059d7bc	geography.terrain-part	 with 	，表面有
+ground-prefix	00495018	local Ground, surface low 3 bits = 1	0059d7d4	geography.terrain-prefix	Lichen covered 	覆有地衣的
+ground-prefix	00494ff7	local Ground, surface low 3 bits = 2	0059d7c4	geography.terrain-prefix	Moss covered 	覆有苔藓的
+ground	004950cf	surface class from 491CC0 = 2	0059d7e4	geography.terrain-part	Crag	岩崖
+ground	004950ee	surface class from 491CC0 = 1	0059d7ec	geography.terrain-part	Base rock	基岩
+ground	004950aa	surface class from 491CC0 = 64	0059d7f8	geography.terrain-part	Marshland	沼泽地
+snow-append	0049514a	nonempty snow description and depth < 80	0059d804	geography.terrain-part	, and 	，以及
+tree-condition-combined	00494cf9/00494d0c	both original tree conditions	0059149c	geography.tree-condition	partially felled, bark harvested	部分砍伐，已采树皮
+ice	00494e3f	native final ice depth > 0	immediate Ice	geography.terrain-part	Ice	冰面
+ground-prefix-empty	00495023	no selected cover prefix	native cleared buffer	geography.terrain-prefix		
+skip-snow	00494f8f/00494fb4	strstr(options, sentinel) succeeds	0058ca84	internal option	[skip snow]	原选项值保持；原生清空雪描述
+snow-overwrite	00495121	nonempty snow description and depth >= 80	native selected buffer	composition	snow [+ with + crust]	保留原生组合；外层承载原生首字母大写结果
+base-copy	004951b0	completed ground description is empty	native selected base	terrain / composition	407730 return, or Ice	保留原生选中的完整基底来源

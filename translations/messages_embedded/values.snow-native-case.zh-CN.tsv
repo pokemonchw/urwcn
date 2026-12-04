@@ -1,0 +1,13 @@
+# 494BC0: snow depth >= 80 selects snow_overwrite; 4951C6/4951D4
+# applies native sentence case. These are actual standalone snow inputs
+# retained as geography.snow lookups by the previous Adapter.
+domain	source	translation
+geography.snow	Fist deep snow	一拳深的积雪
+geography.snow	Less than ankle deep snow	不及脚踝的积雪
+geography.snow	Ankle deep snow	齐踝的积雪
+geography.snow	Calf deep snow	齐小腿的积雪
+geography.snow	Knee deep snow	齐膝的积雪
+geography.snow	Thigh deep snow	齐大腿的积雪
+geography.snow	Waist deep snow	齐腰的积雪
+geography.snow	More than waist deep snow	没过腰部的积雪
+geography.snow	Chest deep snow	齐胸的积雪

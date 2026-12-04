@@ -317,7 +317,14 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
                 break;
             case Kind::combined:case Kind::location:case Kind::place_display:
             case Kind::nearby:case Kind::area:case Kind::region_location:
-            case Kind::sapling:case Kind::terrain_description:break;
+            case Kind::sapling:break;
+            case Kind::terrain_description:
+                // 4951C6/4951D4 lowercases the completed description, then
+                // capitalizes its first byte. Keep that native result on a
+                // composition root, preserving every producer's lookup key
+                // (notably 55E5F0's lowercase standalone snow description).
+                frame.body=native_message_source::concat({std::move(frame.body)});
+                break;
             }
         }
         frame.body.original=message_source_utf8(original);
