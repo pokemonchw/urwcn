@@ -142,7 +142,9 @@ bool match(const Rule& rule,const std::string& input,std::size_t slot,std::size_
     const auto& next=rule.literals[slot+1];
     const auto variable=rule.variables[slot];
     const bool repeated=std::find(rule.variables.begin(),rule.variables.begin()+slot,variable)!=rule.variables.begin()+slot;
-    auto end=next.empty()?position:input.find(next,position);
+    // The last operand followed by an empty suffix must consume all remaining
+    // input. Shorter endpoints cannot complete this same native production.
+    auto end=next.empty()?(slot+1==rule.variables.size()?input.size():position):input.find(next,position);
     while(end!=std::string::npos && end<=input.size()) {
         const auto operand=input.substr(position,end-position);
         if(!repeated) operands[variable]=operand;

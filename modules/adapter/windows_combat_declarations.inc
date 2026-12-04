@@ -52,7 +52,12 @@ bool word(const std::string& input,char kind,Text& output) {
 }
 // Independent recursive domain for recorded item text. The shared ordinary
 // conversation parser's actor-name lookup is not part of this consumer.
+bool lexical_impl(const std::string&,char,Text&);
 bool lexical(const std::string& input,char kind,Text& output) {
+    windows_message_history::ParseSession session;
+    return session.resolve(windows_message_history::ParseDomain::item,input,kind,output,lexical_impl);
+}
+bool lexical_impl(const std::string& input,char kind,Text& output) {
     if(kind=='c' || kind=='C') {
         // 451F10/451F38 embed a lowercased actor description in an item.
         // The history already contains that text; it must not consult actors.
@@ -105,6 +110,7 @@ const std::vector<Rule>& rules() {
     return value;
 }
 bool parse(const std::string& input,MessageText& output) {
+    windows_message_history::ParseSession session;
     const auto& patterns=rules();
     for(std::size_t index=0;index<patterns.size();++index) {
         const auto& rule=patterns[index];
