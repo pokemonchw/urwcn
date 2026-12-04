@@ -1,0 +1,39 @@
+native_call	action_source	native_value_or_condition
+403ED4	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+404066	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+404A1F	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+405ADD	原 PE 常量 0058C616	空串；4DC790 使用 do that
+406391	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+431634	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+4318FE	4311E0 当次局部缓冲	fish like this / fish with fishing rod / fish with lippo
+44199D	原 PE 常量 005967F0	craft that
+44375E	原 PE 常量 00596A9C	make a net
+443DEF	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+444019	原 PE 常量 00596BC0	remove hafts
+444546	原 PE 常量 00596D40	haft weapons or tools
+444AB1	原 PE 常量 00596E44	make arrows
+445726	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+44E055	原 PE 常量 00598A14	throw anything
+44E1A6	原 PE 常量 00598B24	shoot a bow
+4586F6	原 PE 常量 00595FCC	wield anything
+4A01F1	原 PE 常量 0059E52C	wade
+5022D9	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+5184AB	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+5187F7	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51901E	原 PE 常量 005AD22C	make a bowstring
+519942	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51AB3E	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51BBB0	原 PE 常量 005AD8F0	swim
+51BE74	原 PE 常量 0059F660	climb
+51C8AA	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51D4E9	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51DE8B	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51E2F0	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51E652	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51F087	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51F9B2	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+51FD48	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+520207	563840 → 563190/4D4020	原调用实际传入的活动编号；返回值或 do that
+520BAE	原 PE 常量 005AE9F0	do the retting
+521AD8	原 PE 常量 005AEDE4	do the drying
+5661F0	原 PE 常量 005D9360	use a shovel

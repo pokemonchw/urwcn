@@ -1,0 +1,34 @@
+原生格式调用	原格式	作者词值 / 非显示原因	静态条件
+004afa48	hinta: %.2f (= %.2f rahaa)	价格：%.2f（相当于%.2f货币）	调试开启时加入原词流
+004afb2c	AGE: %d months (%d dats)	年龄：%d个月（%d天）	调试开启时加入原词流
+004afb64	days_played:%u ensitap.:%d (%d)<br>	游戏天数：%u 首次接触：%d（%d）<br>	调试开启时加入原词流
+004afbdc	energy: %d/%d obstacle:%d<br>	体力：%d/%d 障碍：%d<br>	调试开启时加入原词流
+004afc0b	ruokavalio #1:%u #2:%u<br>	饮食 #1：%u #2：%u<br>	调试开启时加入原词流
+004afc39	lauma: %d lstatus: %d<br>	群体：%d 群体状态：%d<br>	调试开启时加入原词流
+004afc96	PUUHA: %d (aika: %d) PAAPUUHA: %d saalistaako:%d<br>	活动：%d（时间：%d）主要活动：%d 是否狩猎：%d<br>	调试开启时加入原词流
+004afcc9	NPC: %d SOTU: %u OMISTAJA: %d QUEST: %u<br>	人物：%d SOTU：%u 主人：%d 任务：%u<br>	调试开启时加入原词流
+004afd17	%s/%d.QST	内部 .QST 路径，非显示文本	仅供原文件读取
+004afd78	crt: %d now: %u completed: %d	被后续格式覆盖，未追加	不作为显示文本
+004afdb8	HERBLORE: %d<br>SWIMMING: %d<br>CROSSBOW: %d<br>	草药学：%d<br>游泳：%d<br>弩术：%d<br>	调试开启时加入原词流
+004afe07	Paino: %.2f (Keskip.: %2.f Kerroin:%d)<br>	重量：%.2f（平均：%2.f；系数：%d）<br>	调试开启时加入原词流
+004afe46	Load: %d, Encumbrance: %d Injury:%d<br>	负重：%d；累赘：%d；伤势：%d<br>	调试开启时加入原词流
+004aff24	Fatigue rate: %.2f, Fatigue: %.2f<br>	疲劳增长率：%.2f；疲劳：%.2f<br>	调试开启时加入原词流
+004affa0	INVA o-j:%.2f v-j:%.2f o-k:%.2f v-k:%.2f<br>	伤残比例；右腿：%.2f；左腿：%.2f；右臂：%.2f；左臂：%.2f<br>	调试开启时加入原词流
+004afff6	km/h kaynti:%d max:%d - actual: %d (%d km/h)<br>	速度；步行：%d；最大：%d；实际：%d（%d千米/小时）<br>	调试开启时加入原词流
+004b001e	LastActionBit: %d<br>	上次行动标记：%d<br>	调试开启时加入原词流
+004b0065	korkeus: %.2f keskipiste: %.2f<br>	高度：%.2f；重心：%.2f<br>	调试开启时加入原词流
+004b009d	Pako x,y: %d,%d (viimeisin x,y: %d,%d)<br>	逃跑坐标：%d,%d（上次坐标：%d,%d）<br>	调试开启时加入原词流
+004b015d	Moraali<br>Karta:%d Pakene:%d Hyokkaa:%d<br>	士气<br>回避：%d；逃跑：%d；攻击：%d<br>	调试开启时加入原词流
+004b0188	Varovaisuus:%d<br>	谨慎程度：%d<br>	调试开启时加入原词流
+004b0309	Hinta: %.2f (=%d rahaa)<br>	价格：%.2f（相当于%d货币）<br>	调试开启时加入原词流
+004b0353	''%s'' ''%s''<br>	“%s” “%s”<br>	调试开启时加入原词流
+004b0389	SOC<br>soc: %u<br>perinta: : %d<br>vio_theft: %d<br>	聚落<br>聚落编号：%u<br>追讨：%d<br>盗窃违规：%d<br>	调试开启时加入原词流
+004b03b8	KOTI ISOX,ISOY: %d,%d<br>	家园的大地图坐标：%d,%d<br>	调试开启时加入原词流
+004b03e8	reclaim_needed: %d<br>gotdebt: %d<br>	需要追回：%d<br>负债：%d<br>	调试开启时加入原词流
+004b0418	banish: %d (until %d day)<br>	驱逐：%d（至第%d天）<br>	调试开启时加入原词流
+004b0450	violence: %d bfagg: %d murder: %d 	暴力行为：%d；bfagg：%d；谋杀：%d 	调试开启时加入原词流
+004b048e	maksuhairiot: %d everdebt: %.2f<br>	拖欠次数：%d；累计债务：%.2f<br>	调试开启时加入原词流
+004af8d4	RV0: 后接 16 个按位选择的“1”或“.”，再接<br>	保留 RV0 标识与实际位标记	调试开启时按角色记录 +524h 生成并加入原词流
+004b012f	bfdom: 后接 8 个按位选择的“1”或“.”	保留 bfdom 标识与实际位标记	调试开启时按角色记录 +1DDh 生成并加入原词流
+004af533	%s (%d),	%s（%d），	调试开启时覆盖穿戴项，另经 4AF575 发送消息，再转小写加入原词流
+004af732	%s (#%d stat %d - bfown %d),	%s（编号%d，状态%d，所有权%d），	调试开启时覆盖携带项，另经 4AF770 发送消息，再转小写加入原词流

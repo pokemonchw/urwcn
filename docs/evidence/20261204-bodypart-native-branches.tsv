@@ -1,0 +1,20 @@
+native_index	human_or_no_actor	other_actor	actor_category_15h
+0	skull	skull	skull
+1	eye	eye	eye
+2	face	face	face
+3	neck	neck	neck
+4	shoulder	shoulder	thorax
+5	upper arm	foreleg	wing
+6	elbow	elbow	wing
+7	forearm	foreleg	wing
+8	hand	paw / hoof	wing
+9	thorax	thorax	thorax
+10	abdomen	abdomen	abdomen
+11	hip	hip	shank
+12	groin	abdomen	abdomen
+13	thigh	hindleg	shank
+14	knee	knee	shank
+15	calf	hindleg	shank
+16	foot	paw / hoof	shank
+17	tail	tail	tail
+18	wing	wing	wing

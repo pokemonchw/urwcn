@@ -22,7 +22,7 @@ DOMAINS = {
     'material', 'material.animal', 'material.cut-native', 'material.cut',
     'material.field', 'material.word', 'nameatom', 'nearby-object', 'npc',
     'object-description', 'posture', 'quest.culture', 'quest.need', 'quest.title',
-    'reputation', 'skill', 'sound', 'spell', 'status', 'terrain', 'time', 'injury',
+    'reputation', 'skill', 'sound', 'sound.noun', 'spell', 'status', 'terrain', 'time', 'injury',
     'track-age', 'track-kind', 'track-size', 'track-subject', 'treatment', 'tree',
     'unit', 'work', 'treasure', 'weather.description',
 }
@@ -135,6 +135,9 @@ def main():
             # 48E420: Finnish proper name, then A8F50(flags=1)'s English gloss.
             if domain == 'geography.format' and original == '%s "%s"': slots = 'ng'
             if domain == 'geography.format' and original == 'at the region called %s': slots = 'g'
+            # 49C300 receives both area names from the native terrain table.
+            if domain == 'geography.format' and original == '%s%s area': slots = 'gH'
+            if domain == 'geography.format' and original == 'border location of %s%s area right next to %s in the %s': slots = 'gHHg'
             imported = 'conversation.lexical.' + domain
             forms.append(dict(source=source, target=target, slots=slots, kind=kind,
                               domain=imported, origins=['existing semantic source: ' + domain]))
@@ -163,6 +166,13 @@ def main():
         for source in spellings:
             lexemes[(source, domain)] = original
 
+    place_glosses = {}
+    for line in (ROOT / 'translations/messages/place-glosses.zh-CN.tsv').read_text().splitlines():
+        if not line or line.startswith('#'):
+            continue
+        source, target = line.split('\t', 1)
+        place_glosses[source] = target
+
     # A8F50 joins the two confirmed place-name tables. Only a trailing prefix
     # underscore and a leading suffix underscore become the joining space;
     # this is the native English-gloss branch, never a proper-name rewrite.
@@ -172,11 +182,14 @@ def main():
                 source = prefix[:-1] + ' ' + (suffix[1:] if suffix.startswith('_') else suffix)
             else:
                 source = prefix + (' ' + suffix[1:] if suffix.startswith('_') else suffix)
+            target = first + second
+            if source in place_glosses:
+                target = place_glosses[source]
             for spelling in sorted({source, source.lower(), source[:1].upper() + source[1:]}):
                 domain = 'conversation.place'
-                forms.append(dict(source=spelling, target=first+second, slots='', kind='g',
+                forms.append(dict(source=spelling, target=target, slots='', kind='g',
                                   domain=domain, origins=['4A8F50 English-gloss table join']))
-                values[(domain, spelling)] = first + second
+                values[(domain, spelling)] = target
 
     # Prefixes/suffixes below are complete native authored append operands.
     appends = sorted({r['source'] for r in authored if not r['slots'] and

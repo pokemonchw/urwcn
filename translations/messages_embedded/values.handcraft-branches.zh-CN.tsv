@@ -129,6 +129,14 @@ action	repair worn-out clothes	修补破旧衣物
 action	repair worn-out net	修补破旧渔网
 action	sinew yarn	制作筋线
 action	spin yarn	纺纱
+action	throw anything	投掷物品
+action	shoot a bow	射箭
+action	wield anything	持用物品
+action	wade	涉水
+action	use a shovel	使用铲子
+action	fish like this	这样捕鱼
+action	fish with fishing rod	用钓竿捕鱼
+action	fish with lippo	用抄网捕鱼
 menu.title	CONTAINERS	容器
 menu.title	FISHING	钓鱼器具
 menu.title	FUR CLOTHES	毛皮衣物

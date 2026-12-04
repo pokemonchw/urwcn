@@ -1,0 +1,105 @@
+native_spelling	candidate_order	domain	catalog_key	formal_chinese
+Beautiful	1	item.quality	beautiful	精美的
+Beautiful	2	material.word	beautiful	美丽的
+Beautiful	3	nameatom	beautiful	美丽的
+Birch	1	material.word	birch	桦木
+Birch	2	tree	birch	桦
+Birch-bark	1	item	birch-bark	桦树皮
+Birch-bark	2	material.word	birch-bark	桦皮
+Block of wood	1	item	block of wood	木块
+Block of wood	2	item.wood	block of wood	%s木块
+Flower	1	grammar	Flower/flowers	花朵
+Flower	2	material.word	flower	花
+Flowers	1	grammar	flower/flowers	花朵
+Flowers	2	material.word	flowers	花
+Hemp	1	item	hemp	大麻
+Hemp	2	item.alternate	hemp	大麻
+Hemp	3	material	hemp	大麻纤维
+Hemp	4	material.field	hemp	大麻
+Hemp	5	material.word	hemp	大麻纤维
+Leaves	1	grammar	leaf/leaves	叶子
+Leaves	2	material.word	leaves	叶
+Mixed	1	crafted-material	Mixed	混合
+Mixed	2	material	mixed	混合材料
+Mixed	3	material.field	mixed	混合材料
+Mixed	4	material.word	mixed	混合材料
+Nettle	1	item	nettle	荨麻
+Nettle	2	item.alternate	nettle	荨麻
+Nettle	3	material	nettle	荨麻纤维
+Nettle	4	material.field	nettle	荨麻
+Nettle	5	material.word	nettle	荨麻纤维
+Rotten	1	corpse	rotten	腐烂的
+Rotten	2	material.word	rotten	腐烂
+Unknown	1	item	unknown	未知
+Unknown	2	material	unknown	未知材料
+Unknown	3	material.field	unknown	未知材料
+Wood slat	1	item	wood slat	木条
+Wood slat	2	item.wood	wood slat	%s木条
+Wooden bowl	1	item	wooden bowl	木碗
+Wooden bowl	2	item.wood	wooden bowl	%s木碗
+Wooden canteen	1	item	wooden canteen	木水壶
+Wooden canteen	2	item.wood	wooden canteen	%s木水壶
+Wooden cup	1	item	wooden cup	木杯
+Wooden cup	2	item.wood	wooden cup	%s木杯
+Wooden fishhook	1	item	wooden fishhook	木鱼钩
+Wooden fishhook	2	item.wood	wooden fishhook	%s木鱼钩
+Wooden mug	1	item	wooden mug	木马克杯
+Wooden mug	2	item.wood	wooden mug	%s木马克杯
+Wooden shovel	1	item	wooden shovel	木铲
+Wooden shovel	2	item.wood	wooden shovel	%s木铲
+Wooden stake	1	item	wooden stake	木桩
+Wooden stake	2	item.wood	wooden stake	%s木桩
+Wooden tub	1	item	wooden tub	木盆
+Wooden tub	2	item.wood	wooden tub	%s木盆
+beautiful	1	item.quality	beautiful	精美的
+beautiful	2	material.word	beautiful	美丽的
+beautiful	3	nameatom	beautiful	美丽的
+birch	1	material.word	birch	桦木
+birch	2	tree	birch	桦
+birch-bark	1	item	birch-bark	桦树皮
+birch-bark	2	material.word	birch-bark	桦皮
+block of wood	1	item	block of wood	木块
+block of wood	2	item.wood	block of wood	%s木块
+flower	1	grammar	flower/flowers	花朵
+flower	2	material.word	flower	花
+flowers	1	grammar	flower/flowers	花朵
+flowers	2	material.word	flowers	花
+hemp	1	item	hemp	大麻
+hemp	2	item.alternate	hemp	大麻
+hemp	3	material	hemp	大麻纤维
+hemp	4	material.field	hemp	大麻
+hemp	5	material.word	hemp	大麻纤维
+leaves	1	grammar	leaf/leaves	叶子
+leaves	2	material.word	leaves	叶
+mixed	1	crafted-material	Mixed	混合
+mixed	2	material	mixed	混合材料
+mixed	3	material.field	mixed	混合材料
+mixed	4	material.word	mixed	混合材料
+nettle	1	item	nettle	荨麻
+nettle	2	item.alternate	nettle	荨麻
+nettle	3	material	nettle	荨麻纤维
+nettle	4	material.field	nettle	荨麻
+nettle	5	material.word	nettle	荨麻纤维
+rotten	1	corpse	rotten	腐烂的
+rotten	2	material.word	rotten	腐烂
+unknown	1	item	unknown	未知
+unknown	2	material	unknown	未知材料
+unknown	3	material.field	unknown	未知材料
+wood slat	1	item	wood slat	木条
+wood slat	2	item.wood	wood slat	%s木条
+wooden bowl	1	item	wooden bowl	木碗
+wooden bowl	2	item.wood	wooden bowl	%s木碗
+wooden canteen	1	item	wooden canteen	木水壶
+wooden canteen	2	item.wood	wooden canteen	%s木水壶
+wooden cup	1	item	wooden cup	木杯
+wooden cup	2	item.wood	wooden cup	%s木杯
+wooden fishhook	1	item	wooden fishhook	木鱼钩
+wooden fishhook	2	item.wood	wooden fishhook	%s木鱼钩
+wooden mug	1	item	wooden mug	木马克杯
+wooden mug	2	item.wood	wooden mug	%s木马克杯
+wooden shovel	1	item	wooden shovel	木铲
+wooden shovel	2	item.wood	wooden shovel	%s木铲
+wooden stake	1	item	wooden stake	木桩
+wooden stake	2	item.wood	wooden stake	%s木桩
+wooden tub	1	item	wooden tub	木盆
+wooden tub	2	item.wood	wooden tub	%s木盆

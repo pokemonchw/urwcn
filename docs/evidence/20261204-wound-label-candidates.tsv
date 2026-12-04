@@ -1,0 +1,1297 @@
+native_table_index	injury_name	native_bodypart	side_condition	native_label	history_label_after_lowercase	chinese_history_label	bleeding_condition	native_label_with_bleeding	chinese_history_label_with_bleeding
+4	Bruise	skull	0 或 2	Bruise in left skull	bruise in left skull	左头颅的瘀伤	人物非 -1 且出血字段非零	Bruise in left skull (bleeding)	左头颅的瘀伤（流血）
+4	Bruise	skull	1	Bruise in right skull	bruise in right skull	右头颅的瘀伤	人物非 -1 且出血字段非零	Bruise in right skull (bleeding)	右头颅的瘀伤（流血）
+4	Bruise	skull	其他	Bruise in skull	bruise in skull	头颅的瘀伤	人物非 -1 且出血字段非零	Bruise in skull (bleeding)	头颅的瘀伤（流血）
+4	Bruise	eye	0 或 2	Bruise in left eye	bruise in left eye	左眼的瘀伤	人物非 -1 且出血字段非零	Bruise in left eye (bleeding)	左眼的瘀伤（流血）
+4	Bruise	eye	1	Bruise in right eye	bruise in right eye	右眼的瘀伤	人物非 -1 且出血字段非零	Bruise in right eye (bleeding)	右眼的瘀伤（流血）
+4	Bruise	eye	其他	Bruise in eye	bruise in eye	眼睛的瘀伤	人物非 -1 且出血字段非零	Bruise in eye (bleeding)	眼睛的瘀伤（流血）
+4	Bruise	face	0 或 2	Bruise in left face	bruise in left face	左面部的瘀伤	人物非 -1 且出血字段非零	Bruise in left face (bleeding)	左面部的瘀伤（流血）
+4	Bruise	face	1	Bruise in right face	bruise in right face	右面部的瘀伤	人物非 -1 且出血字段非零	Bruise in right face (bleeding)	右面部的瘀伤（流血）
+4	Bruise	face	其他	Bruise in face	bruise in face	面部的瘀伤	人物非 -1 且出血字段非零	Bruise in face (bleeding)	面部的瘀伤（流血）
+4	Bruise	neck	0 或 2	Bruise in left neck	bruise in left neck	左颈部的瘀伤	人物非 -1 且出血字段非零	Bruise in left neck (bleeding)	左颈部的瘀伤（流血）
+4	Bruise	neck	1	Bruise in right neck	bruise in right neck	右颈部的瘀伤	人物非 -1 且出血字段非零	Bruise in right neck (bleeding)	右颈部的瘀伤（流血）
+4	Bruise	neck	其他	Bruise in neck	bruise in neck	颈部的瘀伤	人物非 -1 且出血字段非零	Bruise in neck (bleeding)	颈部的瘀伤（流血）
+4	Bruise	shoulder	0 或 2	Bruise in left shoulder	bruise in left shoulder	左肩部的瘀伤	人物非 -1 且出血字段非零	Bruise in left shoulder (bleeding)	左肩部的瘀伤（流血）
+4	Bruise	shoulder	1	Bruise in right shoulder	bruise in right shoulder	右肩部的瘀伤	人物非 -1 且出血字段非零	Bruise in right shoulder (bleeding)	右肩部的瘀伤（流血）
+4	Bruise	shoulder	其他	Bruise in shoulder	bruise in shoulder	肩部的瘀伤	人物非 -1 且出血字段非零	Bruise in shoulder (bleeding)	肩部的瘀伤（流血）
+4	Bruise	upper arm	0 或 2	Bruise in left upper arm	bruise in left upper arm	左上臂的瘀伤	人物非 -1 且出血字段非零	Bruise in left upper arm (bleeding)	左上臂的瘀伤（流血）
+4	Bruise	upper arm	1	Bruise in right upper arm	bruise in right upper arm	右上臂的瘀伤	人物非 -1 且出血字段非零	Bruise in right upper arm (bleeding)	右上臂的瘀伤（流血）
+4	Bruise	upper arm	其他	Bruise in upper arm	bruise in upper arm	上臂的瘀伤	人物非 -1 且出血字段非零	Bruise in upper arm (bleeding)	上臂的瘀伤（流血）
+4	Bruise	elbow	0 或 2	Bruise in left elbow	bruise in left elbow	左肘部的瘀伤	人物非 -1 且出血字段非零	Bruise in left elbow (bleeding)	左肘部的瘀伤（流血）
+4	Bruise	elbow	1	Bruise in right elbow	bruise in right elbow	右肘部的瘀伤	人物非 -1 且出血字段非零	Bruise in right elbow (bleeding)	右肘部的瘀伤（流血）
+4	Bruise	elbow	其他	Bruise in elbow	bruise in elbow	肘部的瘀伤	人物非 -1 且出血字段非零	Bruise in elbow (bleeding)	肘部的瘀伤（流血）
+4	Bruise	forearm	0 或 2	Bruise in left forearm	bruise in left forearm	左前臂的瘀伤	人物非 -1 且出血字段非零	Bruise in left forearm (bleeding)	左前臂的瘀伤（流血）
+4	Bruise	forearm	1	Bruise in right forearm	bruise in right forearm	右前臂的瘀伤	人物非 -1 且出血字段非零	Bruise in right forearm (bleeding)	右前臂的瘀伤（流血）
+4	Bruise	forearm	其他	Bruise in forearm	bruise in forearm	前臂的瘀伤	人物非 -1 且出血字段非零	Bruise in forearm (bleeding)	前臂的瘀伤（流血）
+4	Bruise	foreleg	0 或 2	Bruise in left foreleg	bruise in left foreleg	左前腿的瘀伤	人物非 -1 且出血字段非零	Bruise in left foreleg (bleeding)	左前腿的瘀伤（流血）
+4	Bruise	foreleg	1	Bruise in right foreleg	bruise in right foreleg	右前腿的瘀伤	人物非 -1 且出血字段非零	Bruise in right foreleg (bleeding)	右前腿的瘀伤（流血）
+4	Bruise	foreleg	其他	Bruise in foreleg	bruise in foreleg	前腿的瘀伤	人物非 -1 且出血字段非零	Bruise in foreleg (bleeding)	前腿的瘀伤（流血）
+4	Bruise	hand	0 或 2	Bruise in left hand	bruise in left hand	左手的瘀伤	人物非 -1 且出血字段非零	Bruise in left hand (bleeding)	左手的瘀伤（流血）
+4	Bruise	hand	1	Bruise in right hand	bruise in right hand	右手的瘀伤	人物非 -1 且出血字段非零	Bruise in right hand (bleeding)	右手的瘀伤（流血）
+4	Bruise	hand	其他	Bruise in hand	bruise in hand	手的瘀伤	人物非 -1 且出血字段非零	Bruise in hand (bleeding)	手的瘀伤（流血）
+4	Bruise	paw	0 或 2	Bruise in left paw	bruise in left paw	左爪掌的瘀伤	人物非 -1 且出血字段非零	Bruise in left paw (bleeding)	左爪掌的瘀伤（流血）
+4	Bruise	paw	1	Bruise in right paw	bruise in right paw	右爪掌的瘀伤	人物非 -1 且出血字段非零	Bruise in right paw (bleeding)	右爪掌的瘀伤（流血）
+4	Bruise	paw	其他	Bruise in paw	bruise in paw	爪掌的瘀伤	人物非 -1 且出血字段非零	Bruise in paw (bleeding)	爪掌的瘀伤（流血）
+4	Bruise	thorax	0 或 2	Bruise in left thorax	bruise in left thorax	左胸部的瘀伤	人物非 -1 且出血字段非零	Bruise in left thorax (bleeding)	左胸部的瘀伤（流血）
+4	Bruise	thorax	1	Bruise in right thorax	bruise in right thorax	右胸部的瘀伤	人物非 -1 且出血字段非零	Bruise in right thorax (bleeding)	右胸部的瘀伤（流血）
+4	Bruise	thorax	其他	Bruise in thorax	bruise in thorax	胸部的瘀伤	人物非 -1 且出血字段非零	Bruise in thorax (bleeding)	胸部的瘀伤（流血）
+4	Bruise	abdomen	0 或 2	Bruise in left abdomen	bruise in left abdomen	左腹部的瘀伤	人物非 -1 且出血字段非零	Bruise in left abdomen (bleeding)	左腹部的瘀伤（流血）
+4	Bruise	abdomen	1	Bruise in right abdomen	bruise in right abdomen	右腹部的瘀伤	人物非 -1 且出血字段非零	Bruise in right abdomen (bleeding)	右腹部的瘀伤（流血）
+4	Bruise	abdomen	其他	Bruise in abdomen	bruise in abdomen	腹部的瘀伤	人物非 -1 且出血字段非零	Bruise in abdomen (bleeding)	腹部的瘀伤（流血）
+4	Bruise	hip	0 或 2	Bruise in left hip	bruise in left hip	左髋部的瘀伤	人物非 -1 且出血字段非零	Bruise in left hip (bleeding)	左髋部的瘀伤（流血）
+4	Bruise	hip	1	Bruise in right hip	bruise in right hip	右髋部的瘀伤	人物非 -1 且出血字段非零	Bruise in right hip (bleeding)	右髋部的瘀伤（流血）
+4	Bruise	hip	其他	Bruise in hip	bruise in hip	髋部的瘀伤	人物非 -1 且出血字段非零	Bruise in hip (bleeding)	髋部的瘀伤（流血）
+4	Bruise	groin	0 或 2	Bruise in left groin	bruise in left groin	左腹股沟的瘀伤	人物非 -1 且出血字段非零	Bruise in left groin (bleeding)	左腹股沟的瘀伤（流血）
+4	Bruise	groin	1	Bruise in right groin	bruise in right groin	右腹股沟的瘀伤	人物非 -1 且出血字段非零	Bruise in right groin (bleeding)	右腹股沟的瘀伤（流血）
+4	Bruise	groin	其他	Bruise in groin	bruise in groin	腹股沟的瘀伤	人物非 -1 且出血字段非零	Bruise in groin (bleeding)	腹股沟的瘀伤（流血）
+4	Bruise	thigh	0 或 2	Bruise in left thigh	bruise in left thigh	左大腿的瘀伤	人物非 -1 且出血字段非零	Bruise in left thigh (bleeding)	左大腿的瘀伤（流血）
+4	Bruise	thigh	1	Bruise in right thigh	bruise in right thigh	右大腿的瘀伤	人物非 -1 且出血字段非零	Bruise in right thigh (bleeding)	右大腿的瘀伤（流血）
+4	Bruise	thigh	其他	Bruise in thigh	bruise in thigh	大腿的瘀伤	人物非 -1 且出血字段非零	Bruise in thigh (bleeding)	大腿的瘀伤（流血）
+4	Bruise	knee	0 或 2	Bruise in left knee	bruise in left knee	左膝部的瘀伤	人物非 -1 且出血字段非零	Bruise in left knee (bleeding)	左膝部的瘀伤（流血）
+4	Bruise	knee	1	Bruise in right knee	bruise in right knee	右膝部的瘀伤	人物非 -1 且出血字段非零	Bruise in right knee (bleeding)	右膝部的瘀伤（流血）
+4	Bruise	knee	其他	Bruise in knee	bruise in knee	膝部的瘀伤	人物非 -1 且出血字段非零	Bruise in knee (bleeding)	膝部的瘀伤（流血）
+4	Bruise	calf	0 或 2	Bruise in left calf	bruise in left calf	左小腿的瘀伤	人物非 -1 且出血字段非零	Bruise in left calf (bleeding)	左小腿的瘀伤（流血）
+4	Bruise	calf	1	Bruise in right calf	bruise in right calf	右小腿的瘀伤	人物非 -1 且出血字段非零	Bruise in right calf (bleeding)	右小腿的瘀伤（流血）
+4	Bruise	calf	其他	Bruise in calf	bruise in calf	小腿的瘀伤	人物非 -1 且出血字段非零	Bruise in calf (bleeding)	小腿的瘀伤（流血）
+4	Bruise	shank	0 或 2	Bruise in left shank	bruise in left shank	左胫部的瘀伤	人物非 -1 且出血字段非零	Bruise in left shank (bleeding)	左胫部的瘀伤（流血）
+4	Bruise	shank	1	Bruise in right shank	bruise in right shank	右胫部的瘀伤	人物非 -1 且出血字段非零	Bruise in right shank (bleeding)	右胫部的瘀伤（流血）
+4	Bruise	shank	其他	Bruise in shank	bruise in shank	胫部的瘀伤	人物非 -1 且出血字段非零	Bruise in shank (bleeding)	胫部的瘀伤（流血）
+4	Bruise	foot	0 或 2	Bruise in left foot	bruise in left foot	左脚的瘀伤	人物非 -1 且出血字段非零	Bruise in left foot (bleeding)	左脚的瘀伤（流血）
+4	Bruise	foot	1	Bruise in right foot	bruise in right foot	右脚的瘀伤	人物非 -1 且出血字段非零	Bruise in right foot (bleeding)	右脚的瘀伤（流血）
+4	Bruise	foot	其他	Bruise in foot	bruise in foot	脚的瘀伤	人物非 -1 且出血字段非零	Bruise in foot (bleeding)	脚的瘀伤（流血）
+4	Bruise	hindleg	0 或 2	Bruise in left hindleg	bruise in left hindleg	左后腿的瘀伤	人物非 -1 且出血字段非零	Bruise in left hindleg (bleeding)	左后腿的瘀伤（流血）
+4	Bruise	hindleg	1	Bruise in right hindleg	bruise in right hindleg	右后腿的瘀伤	人物非 -1 且出血字段非零	Bruise in right hindleg (bleeding)	右后腿的瘀伤（流血）
+4	Bruise	hindleg	其他	Bruise in hindleg	bruise in hindleg	后腿的瘀伤	人物非 -1 且出血字段非零	Bruise in hindleg (bleeding)	后腿的瘀伤（流血）
+4	Bruise	hoof	0 或 2	Bruise in left hoof	bruise in left hoof	左蹄子的瘀伤	人物非 -1 且出血字段非零	Bruise in left hoof (bleeding)	左蹄子的瘀伤（流血）
+4	Bruise	hoof	1	Bruise in right hoof	bruise in right hoof	右蹄子的瘀伤	人物非 -1 且出血字段非零	Bruise in right hoof (bleeding)	右蹄子的瘀伤（流血）
+4	Bruise	hoof	其他	Bruise in hoof	bruise in hoof	蹄子的瘀伤	人物非 -1 且出血字段非零	Bruise in hoof (bleeding)	蹄子的瘀伤（流血）
+4	Bruise	tail	0 或 2	Bruise in left tail	bruise in left tail	左尾巴的瘀伤	人物非 -1 且出血字段非零	Bruise in left tail (bleeding)	左尾巴的瘀伤（流血）
+4	Bruise	tail	1	Bruise in right tail	bruise in right tail	右尾巴的瘀伤	人物非 -1 且出血字段非零	Bruise in right tail (bleeding)	右尾巴的瘀伤（流血）
+4	Bruise	tail	其他	Bruise in tail	bruise in tail	尾巴的瘀伤	人物非 -1 且出血字段非零	Bruise in tail (bleeding)	尾巴的瘀伤（流血）
+4	Bruise	wing	0 或 2	Bruise in left wing	bruise in left wing	左翅膀的瘀伤	人物非 -1 且出血字段非零	Bruise in left wing (bleeding)	左翅膀的瘀伤（流血）
+4	Bruise	wing	1	Bruise in right wing	bruise in right wing	右翅膀的瘀伤	人物非 -1 且出血字段非零	Bruise in right wing (bleeding)	右翅膀的瘀伤（流血）
+4	Bruise	wing	其他	Bruise in wing	bruise in wing	翅膀的瘀伤	人物非 -1 且出血字段非零	Bruise in wing (bleeding)	翅膀的瘀伤（流血）
+5	Fracture	skull	0 或 2	Fracture in left skull	fracture in left skull	左头颅的骨折	人物非 -1 且出血字段非零	Fracture in left skull (bleeding)	左头颅的骨折（流血）
+5	Fracture	skull	1	Fracture in right skull	fracture in right skull	右头颅的骨折	人物非 -1 且出血字段非零	Fracture in right skull (bleeding)	右头颅的骨折（流血）
+5	Fracture	skull	其他	Fracture in skull	fracture in skull	头颅的骨折	人物非 -1 且出血字段非零	Fracture in skull (bleeding)	头颅的骨折（流血）
+5	Fracture	eye	0 或 2	Fracture in left eye	fracture in left eye	左眼的骨折	人物非 -1 且出血字段非零	Fracture in left eye (bleeding)	左眼的骨折（流血）
+5	Fracture	eye	1	Fracture in right eye	fracture in right eye	右眼的骨折	人物非 -1 且出血字段非零	Fracture in right eye (bleeding)	右眼的骨折（流血）
+5	Fracture	eye	其他	Fracture in eye	fracture in eye	眼睛的骨折	人物非 -1 且出血字段非零	Fracture in eye (bleeding)	眼睛的骨折（流血）
+5	Fracture	face	0 或 2	Fracture in left face	fracture in left face	左面部的骨折	人物非 -1 且出血字段非零	Fracture in left face (bleeding)	左面部的骨折（流血）
+5	Fracture	face	1	Fracture in right face	fracture in right face	右面部的骨折	人物非 -1 且出血字段非零	Fracture in right face (bleeding)	右面部的骨折（流血）
+5	Fracture	face	其他	Fracture in face	fracture in face	面部的骨折	人物非 -1 且出血字段非零	Fracture in face (bleeding)	面部的骨折（流血）
+5	Fracture	neck	0 或 2	Fracture in left neck	fracture in left neck	左颈部的骨折	人物非 -1 且出血字段非零	Fracture in left neck (bleeding)	左颈部的骨折（流血）
+5	Fracture	neck	1	Fracture in right neck	fracture in right neck	右颈部的骨折	人物非 -1 且出血字段非零	Fracture in right neck (bleeding)	右颈部的骨折（流血）
+5	Fracture	neck	其他	Fracture in neck	fracture in neck	颈部的骨折	人物非 -1 且出血字段非零	Fracture in neck (bleeding)	颈部的骨折（流血）
+5	Fracture	shoulder	0 或 2	Fracture in left shoulder	fracture in left shoulder	左肩部的骨折	人物非 -1 且出血字段非零	Fracture in left shoulder (bleeding)	左肩部的骨折（流血）
+5	Fracture	shoulder	1	Fracture in right shoulder	fracture in right shoulder	右肩部的骨折	人物非 -1 且出血字段非零	Fracture in right shoulder (bleeding)	右肩部的骨折（流血）
+5	Fracture	shoulder	其他	Fracture in shoulder	fracture in shoulder	肩部的骨折	人物非 -1 且出血字段非零	Fracture in shoulder (bleeding)	肩部的骨折（流血）
+5	Fracture	upper arm	0 或 2	Fracture in left upper arm	fracture in left upper arm	左上臂的骨折	人物非 -1 且出血字段非零	Fracture in left upper arm (bleeding)	左上臂的骨折（流血）
+5	Fracture	upper arm	1	Fracture in right upper arm	fracture in right upper arm	右上臂的骨折	人物非 -1 且出血字段非零	Fracture in right upper arm (bleeding)	右上臂的骨折（流血）
+5	Fracture	upper arm	其他	Fracture in upper arm	fracture in upper arm	上臂的骨折	人物非 -1 且出血字段非零	Fracture in upper arm (bleeding)	上臂的骨折（流血）
+5	Fracture	elbow	0 或 2	Fracture in left elbow	fracture in left elbow	左肘部的骨折	人物非 -1 且出血字段非零	Fracture in left elbow (bleeding)	左肘部的骨折（流血）
+5	Fracture	elbow	1	Fracture in right elbow	fracture in right elbow	右肘部的骨折	人物非 -1 且出血字段非零	Fracture in right elbow (bleeding)	右肘部的骨折（流血）
+5	Fracture	elbow	其他	Fracture in elbow	fracture in elbow	肘部的骨折	人物非 -1 且出血字段非零	Fracture in elbow (bleeding)	肘部的骨折（流血）
+5	Fracture	forearm	0 或 2	Fracture in left forearm	fracture in left forearm	左前臂的骨折	人物非 -1 且出血字段非零	Fracture in left forearm (bleeding)	左前臂的骨折（流血）
+5	Fracture	forearm	1	Fracture in right forearm	fracture in right forearm	右前臂的骨折	人物非 -1 且出血字段非零	Fracture in right forearm (bleeding)	右前臂的骨折（流血）
+5	Fracture	forearm	其他	Fracture in forearm	fracture in forearm	前臂的骨折	人物非 -1 且出血字段非零	Fracture in forearm (bleeding)	前臂的骨折（流血）
+5	Fracture	foreleg	0 或 2	Fracture in left foreleg	fracture in left foreleg	左前腿的骨折	人物非 -1 且出血字段非零	Fracture in left foreleg (bleeding)	左前腿的骨折（流血）
+5	Fracture	foreleg	1	Fracture in right foreleg	fracture in right foreleg	右前腿的骨折	人物非 -1 且出血字段非零	Fracture in right foreleg (bleeding)	右前腿的骨折（流血）
+5	Fracture	foreleg	其他	Fracture in foreleg	fracture in foreleg	前腿的骨折	人物非 -1 且出血字段非零	Fracture in foreleg (bleeding)	前腿的骨折（流血）
+5	Fracture	hand	0 或 2	Fracture in left hand	fracture in left hand	左手的骨折	人物非 -1 且出血字段非零	Fracture in left hand (bleeding)	左手的骨折（流血）
+5	Fracture	hand	1	Fracture in right hand	fracture in right hand	右手的骨折	人物非 -1 且出血字段非零	Fracture in right hand (bleeding)	右手的骨折（流血）
+5	Fracture	hand	其他	Fracture in hand	fracture in hand	手的骨折	人物非 -1 且出血字段非零	Fracture in hand (bleeding)	手的骨折（流血）
+5	Fracture	paw	0 或 2	Fracture in left paw	fracture in left paw	左爪掌的骨折	人物非 -1 且出血字段非零	Fracture in left paw (bleeding)	左爪掌的骨折（流血）
+5	Fracture	paw	1	Fracture in right paw	fracture in right paw	右爪掌的骨折	人物非 -1 且出血字段非零	Fracture in right paw (bleeding)	右爪掌的骨折（流血）
+5	Fracture	paw	其他	Fracture in paw	fracture in paw	爪掌的骨折	人物非 -1 且出血字段非零	Fracture in paw (bleeding)	爪掌的骨折（流血）
+5	Fracture	thorax	0 或 2	Fracture in left thorax	fracture in left thorax	左胸部的骨折	人物非 -1 且出血字段非零	Fracture in left thorax (bleeding)	左胸部的骨折（流血）
+5	Fracture	thorax	1	Fracture in right thorax	fracture in right thorax	右胸部的骨折	人物非 -1 且出血字段非零	Fracture in right thorax (bleeding)	右胸部的骨折（流血）
+5	Fracture	thorax	其他	Fracture in thorax	fracture in thorax	胸部的骨折	人物非 -1 且出血字段非零	Fracture in thorax (bleeding)	胸部的骨折（流血）
+5	Fracture	abdomen	0 或 2	Fracture in left abdomen	fracture in left abdomen	左腹部的骨折	人物非 -1 且出血字段非零	Fracture in left abdomen (bleeding)	左腹部的骨折（流血）
+5	Fracture	abdomen	1	Fracture in right abdomen	fracture in right abdomen	右腹部的骨折	人物非 -1 且出血字段非零	Fracture in right abdomen (bleeding)	右腹部的骨折（流血）
+5	Fracture	abdomen	其他	Fracture in abdomen	fracture in abdomen	腹部的骨折	人物非 -1 且出血字段非零	Fracture in abdomen (bleeding)	腹部的骨折（流血）
+5	Fracture	hip	0 或 2	Fracture in left hip	fracture in left hip	左髋部的骨折	人物非 -1 且出血字段非零	Fracture in left hip (bleeding)	左髋部的骨折（流血）
+5	Fracture	hip	1	Fracture in right hip	fracture in right hip	右髋部的骨折	人物非 -1 且出血字段非零	Fracture in right hip (bleeding)	右髋部的骨折（流血）
+5	Fracture	hip	其他	Fracture in hip	fracture in hip	髋部的骨折	人物非 -1 且出血字段非零	Fracture in hip (bleeding)	髋部的骨折（流血）
+5	Fracture	groin	0 或 2	Fracture in left groin	fracture in left groin	左腹股沟的骨折	人物非 -1 且出血字段非零	Fracture in left groin (bleeding)	左腹股沟的骨折（流血）
+5	Fracture	groin	1	Fracture in right groin	fracture in right groin	右腹股沟的骨折	人物非 -1 且出血字段非零	Fracture in right groin (bleeding)	右腹股沟的骨折（流血）
+5	Fracture	groin	其他	Fracture in groin	fracture in groin	腹股沟的骨折	人物非 -1 且出血字段非零	Fracture in groin (bleeding)	腹股沟的骨折（流血）
+5	Fracture	thigh	0 或 2	Fracture in left thigh	fracture in left thigh	左大腿的骨折	人物非 -1 且出血字段非零	Fracture in left thigh (bleeding)	左大腿的骨折（流血）
+5	Fracture	thigh	1	Fracture in right thigh	fracture in right thigh	右大腿的骨折	人物非 -1 且出血字段非零	Fracture in right thigh (bleeding)	右大腿的骨折（流血）
+5	Fracture	thigh	其他	Fracture in thigh	fracture in thigh	大腿的骨折	人物非 -1 且出血字段非零	Fracture in thigh (bleeding)	大腿的骨折（流血）
+5	Fracture	knee	0 或 2	Fracture in left knee	fracture in left knee	左膝部的骨折	人物非 -1 且出血字段非零	Fracture in left knee (bleeding)	左膝部的骨折（流血）
+5	Fracture	knee	1	Fracture in right knee	fracture in right knee	右膝部的骨折	人物非 -1 且出血字段非零	Fracture in right knee (bleeding)	右膝部的骨折（流血）
+5	Fracture	knee	其他	Fracture in knee	fracture in knee	膝部的骨折	人物非 -1 且出血字段非零	Fracture in knee (bleeding)	膝部的骨折（流血）
+5	Fracture	calf	0 或 2	Fracture in left calf	fracture in left calf	左小腿的骨折	人物非 -1 且出血字段非零	Fracture in left calf (bleeding)	左小腿的骨折（流血）
+5	Fracture	calf	1	Fracture in right calf	fracture in right calf	右小腿的骨折	人物非 -1 且出血字段非零	Fracture in right calf (bleeding)	右小腿的骨折（流血）
+5	Fracture	calf	其他	Fracture in calf	fracture in calf	小腿的骨折	人物非 -1 且出血字段非零	Fracture in calf (bleeding)	小腿的骨折（流血）
+5	Fracture	shank	0 或 2	Fracture in left shank	fracture in left shank	左胫部的骨折	人物非 -1 且出血字段非零	Fracture in left shank (bleeding)	左胫部的骨折（流血）
+5	Fracture	shank	1	Fracture in right shank	fracture in right shank	右胫部的骨折	人物非 -1 且出血字段非零	Fracture in right shank (bleeding)	右胫部的骨折（流血）
+5	Fracture	shank	其他	Fracture in shank	fracture in shank	胫部的骨折	人物非 -1 且出血字段非零	Fracture in shank (bleeding)	胫部的骨折（流血）
+5	Fracture	foot	0 或 2	Fracture in left foot	fracture in left foot	左脚的骨折	人物非 -1 且出血字段非零	Fracture in left foot (bleeding)	左脚的骨折（流血）
+5	Fracture	foot	1	Fracture in right foot	fracture in right foot	右脚的骨折	人物非 -1 且出血字段非零	Fracture in right foot (bleeding)	右脚的骨折（流血）
+5	Fracture	foot	其他	Fracture in foot	fracture in foot	脚的骨折	人物非 -1 且出血字段非零	Fracture in foot (bleeding)	脚的骨折（流血）
+5	Fracture	hindleg	0 或 2	Fracture in left hindleg	fracture in left hindleg	左后腿的骨折	人物非 -1 且出血字段非零	Fracture in left hindleg (bleeding)	左后腿的骨折（流血）
+5	Fracture	hindleg	1	Fracture in right hindleg	fracture in right hindleg	右后腿的骨折	人物非 -1 且出血字段非零	Fracture in right hindleg (bleeding)	右后腿的骨折（流血）
+5	Fracture	hindleg	其他	Fracture in hindleg	fracture in hindleg	后腿的骨折	人物非 -1 且出血字段非零	Fracture in hindleg (bleeding)	后腿的骨折（流血）
+5	Fracture	hoof	0 或 2	Fracture in left hoof	fracture in left hoof	左蹄子的骨折	人物非 -1 且出血字段非零	Fracture in left hoof (bleeding)	左蹄子的骨折（流血）
+5	Fracture	hoof	1	Fracture in right hoof	fracture in right hoof	右蹄子的骨折	人物非 -1 且出血字段非零	Fracture in right hoof (bleeding)	右蹄子的骨折（流血）
+5	Fracture	hoof	其他	Fracture in hoof	fracture in hoof	蹄子的骨折	人物非 -1 且出血字段非零	Fracture in hoof (bleeding)	蹄子的骨折（流血）
+5	Fracture	tail	0 或 2	Fracture in left tail	fracture in left tail	左尾巴的骨折	人物非 -1 且出血字段非零	Fracture in left tail (bleeding)	左尾巴的骨折（流血）
+5	Fracture	tail	1	Fracture in right tail	fracture in right tail	右尾巴的骨折	人物非 -1 且出血字段非零	Fracture in right tail (bleeding)	右尾巴的骨折（流血）
+5	Fracture	tail	其他	Fracture in tail	fracture in tail	尾巴的骨折	人物非 -1 且出血字段非零	Fracture in tail (bleeding)	尾巴的骨折（流血）
+5	Fracture	wing	0 或 2	Fracture in left wing	fracture in left wing	左翅膀的骨折	人物非 -1 且出血字段非零	Fracture in left wing (bleeding)	左翅膀的骨折（流血）
+5	Fracture	wing	1	Fracture in right wing	fracture in right wing	右翅膀的骨折	人物非 -1 且出血字段非零	Fracture in right wing (bleeding)	右翅膀的骨折（流血）
+5	Fracture	wing	其他	Fracture in wing	fracture in wing	翅膀的骨折	人物非 -1 且出血字段非零	Fracture in wing (bleeding)	翅膀的骨折（流血）
+6	Crush	skull	0 或 2	Crush in left skull	crush in left skull	左头颅的压伤	人物非 -1 且出血字段非零	Crush in left skull (bleeding)	左头颅的压伤（流血）
+6	Crush	skull	1	Crush in right skull	crush in right skull	右头颅的压伤	人物非 -1 且出血字段非零	Crush in right skull (bleeding)	右头颅的压伤（流血）
+6	Crush	skull	其他	Crush in skull	crush in skull	头颅的压伤	人物非 -1 且出血字段非零	Crush in skull (bleeding)	头颅的压伤（流血）
+6	Crush	eye	0 或 2	Crush in left eye	crush in left eye	左眼的压伤	人物非 -1 且出血字段非零	Crush in left eye (bleeding)	左眼的压伤（流血）
+6	Crush	eye	1	Crush in right eye	crush in right eye	右眼的压伤	人物非 -1 且出血字段非零	Crush in right eye (bleeding)	右眼的压伤（流血）
+6	Crush	eye	其他	Crush in eye	crush in eye	眼睛的压伤	人物非 -1 且出血字段非零	Crush in eye (bleeding)	眼睛的压伤（流血）
+6	Crush	face	0 或 2	Crush in left face	crush in left face	左面部的压伤	人物非 -1 且出血字段非零	Crush in left face (bleeding)	左面部的压伤（流血）
+6	Crush	face	1	Crush in right face	crush in right face	右面部的压伤	人物非 -1 且出血字段非零	Crush in right face (bleeding)	右面部的压伤（流血）
+6	Crush	face	其他	Crush in face	crush in face	面部的压伤	人物非 -1 且出血字段非零	Crush in face (bleeding)	面部的压伤（流血）
+6	Crush	neck	0 或 2	Crush in left neck	crush in left neck	左颈部的压伤	人物非 -1 且出血字段非零	Crush in left neck (bleeding)	左颈部的压伤（流血）
+6	Crush	neck	1	Crush in right neck	crush in right neck	右颈部的压伤	人物非 -1 且出血字段非零	Crush in right neck (bleeding)	右颈部的压伤（流血）
+6	Crush	neck	其他	Crush in neck	crush in neck	颈部的压伤	人物非 -1 且出血字段非零	Crush in neck (bleeding)	颈部的压伤（流血）
+6	Crush	shoulder	0 或 2	Crush in left shoulder	crush in left shoulder	左肩部的压伤	人物非 -1 且出血字段非零	Crush in left shoulder (bleeding)	左肩部的压伤（流血）
+6	Crush	shoulder	1	Crush in right shoulder	crush in right shoulder	右肩部的压伤	人物非 -1 且出血字段非零	Crush in right shoulder (bleeding)	右肩部的压伤（流血）
+6	Crush	shoulder	其他	Crush in shoulder	crush in shoulder	肩部的压伤	人物非 -1 且出血字段非零	Crush in shoulder (bleeding)	肩部的压伤（流血）
+6	Crush	upper arm	0 或 2	Crush in left upper arm	crush in left upper arm	左上臂的压伤	人物非 -1 且出血字段非零	Crush in left upper arm (bleeding)	左上臂的压伤（流血）
+6	Crush	upper arm	1	Crush in right upper arm	crush in right upper arm	右上臂的压伤	人物非 -1 且出血字段非零	Crush in right upper arm (bleeding)	右上臂的压伤（流血）
+6	Crush	upper arm	其他	Crush in upper arm	crush in upper arm	上臂的压伤	人物非 -1 且出血字段非零	Crush in upper arm (bleeding)	上臂的压伤（流血）
+6	Crush	elbow	0 或 2	Crush in left elbow	crush in left elbow	左肘部的压伤	人物非 -1 且出血字段非零	Crush in left elbow (bleeding)	左肘部的压伤（流血）
+6	Crush	elbow	1	Crush in right elbow	crush in right elbow	右肘部的压伤	人物非 -1 且出血字段非零	Crush in right elbow (bleeding)	右肘部的压伤（流血）
+6	Crush	elbow	其他	Crush in elbow	crush in elbow	肘部的压伤	人物非 -1 且出血字段非零	Crush in elbow (bleeding)	肘部的压伤（流血）
+6	Crush	forearm	0 或 2	Crush in left forearm	crush in left forearm	左前臂的压伤	人物非 -1 且出血字段非零	Crush in left forearm (bleeding)	左前臂的压伤（流血）
+6	Crush	forearm	1	Crush in right forearm	crush in right forearm	右前臂的压伤	人物非 -1 且出血字段非零	Crush in right forearm (bleeding)	右前臂的压伤（流血）
+6	Crush	forearm	其他	Crush in forearm	crush in forearm	前臂的压伤	人物非 -1 且出血字段非零	Crush in forearm (bleeding)	前臂的压伤（流血）
+6	Crush	foreleg	0 或 2	Crush in left foreleg	crush in left foreleg	左前腿的压伤	人物非 -1 且出血字段非零	Crush in left foreleg (bleeding)	左前腿的压伤（流血）
+6	Crush	foreleg	1	Crush in right foreleg	crush in right foreleg	右前腿的压伤	人物非 -1 且出血字段非零	Crush in right foreleg (bleeding)	右前腿的压伤（流血）
+6	Crush	foreleg	其他	Crush in foreleg	crush in foreleg	前腿的压伤	人物非 -1 且出血字段非零	Crush in foreleg (bleeding)	前腿的压伤（流血）
+6	Crush	hand	0 或 2	Crush in left hand	crush in left hand	左手的压伤	人物非 -1 且出血字段非零	Crush in left hand (bleeding)	左手的压伤（流血）
+6	Crush	hand	1	Crush in right hand	crush in right hand	右手的压伤	人物非 -1 且出血字段非零	Crush in right hand (bleeding)	右手的压伤（流血）
+6	Crush	hand	其他	Crush in hand	crush in hand	手的压伤	人物非 -1 且出血字段非零	Crush in hand (bleeding)	手的压伤（流血）
+6	Crush	paw	0 或 2	Crush in left paw	crush in left paw	左爪掌的压伤	人物非 -1 且出血字段非零	Crush in left paw (bleeding)	左爪掌的压伤（流血）
+6	Crush	paw	1	Crush in right paw	crush in right paw	右爪掌的压伤	人物非 -1 且出血字段非零	Crush in right paw (bleeding)	右爪掌的压伤（流血）
+6	Crush	paw	其他	Crush in paw	crush in paw	爪掌的压伤	人物非 -1 且出血字段非零	Crush in paw (bleeding)	爪掌的压伤（流血）
+6	Crush	thorax	0 或 2	Crush in left thorax	crush in left thorax	左胸部的压伤	人物非 -1 且出血字段非零	Crush in left thorax (bleeding)	左胸部的压伤（流血）
+6	Crush	thorax	1	Crush in right thorax	crush in right thorax	右胸部的压伤	人物非 -1 且出血字段非零	Crush in right thorax (bleeding)	右胸部的压伤（流血）
+6	Crush	thorax	其他	Crush in thorax	crush in thorax	胸部的压伤	人物非 -1 且出血字段非零	Crush in thorax (bleeding)	胸部的压伤（流血）
+6	Crush	abdomen	0 或 2	Crush in left abdomen	crush in left abdomen	左腹部的压伤	人物非 -1 且出血字段非零	Crush in left abdomen (bleeding)	左腹部的压伤（流血）
+6	Crush	abdomen	1	Crush in right abdomen	crush in right abdomen	右腹部的压伤	人物非 -1 且出血字段非零	Crush in right abdomen (bleeding)	右腹部的压伤（流血）
+6	Crush	abdomen	其他	Crush in abdomen	crush in abdomen	腹部的压伤	人物非 -1 且出血字段非零	Crush in abdomen (bleeding)	腹部的压伤（流血）
+6	Crush	hip	0 或 2	Crush in left hip	crush in left hip	左髋部的压伤	人物非 -1 且出血字段非零	Crush in left hip (bleeding)	左髋部的压伤（流血）
+6	Crush	hip	1	Crush in right hip	crush in right hip	右髋部的压伤	人物非 -1 且出血字段非零	Crush in right hip (bleeding)	右髋部的压伤（流血）
+6	Crush	hip	其他	Crush in hip	crush in hip	髋部的压伤	人物非 -1 且出血字段非零	Crush in hip (bleeding)	髋部的压伤（流血）
+6	Crush	groin	0 或 2	Crush in left groin	crush in left groin	左腹股沟的压伤	人物非 -1 且出血字段非零	Crush in left groin (bleeding)	左腹股沟的压伤（流血）
+6	Crush	groin	1	Crush in right groin	crush in right groin	右腹股沟的压伤	人物非 -1 且出血字段非零	Crush in right groin (bleeding)	右腹股沟的压伤（流血）
+6	Crush	groin	其他	Crush in groin	crush in groin	腹股沟的压伤	人物非 -1 且出血字段非零	Crush in groin (bleeding)	腹股沟的压伤（流血）
+6	Crush	thigh	0 或 2	Crush in left thigh	crush in left thigh	左大腿的压伤	人物非 -1 且出血字段非零	Crush in left thigh (bleeding)	左大腿的压伤（流血）
+6	Crush	thigh	1	Crush in right thigh	crush in right thigh	右大腿的压伤	人物非 -1 且出血字段非零	Crush in right thigh (bleeding)	右大腿的压伤（流血）
+6	Crush	thigh	其他	Crush in thigh	crush in thigh	大腿的压伤	人物非 -1 且出血字段非零	Crush in thigh (bleeding)	大腿的压伤（流血）
+6	Crush	knee	0 或 2	Crush in left knee	crush in left knee	左膝部的压伤	人物非 -1 且出血字段非零	Crush in left knee (bleeding)	左膝部的压伤（流血）
+6	Crush	knee	1	Crush in right knee	crush in right knee	右膝部的压伤	人物非 -1 且出血字段非零	Crush in right knee (bleeding)	右膝部的压伤（流血）
+6	Crush	knee	其他	Crush in knee	crush in knee	膝部的压伤	人物非 -1 且出血字段非零	Crush in knee (bleeding)	膝部的压伤（流血）
+6	Crush	calf	0 或 2	Crush in left calf	crush in left calf	左小腿的压伤	人物非 -1 且出血字段非零	Crush in left calf (bleeding)	左小腿的压伤（流血）
+6	Crush	calf	1	Crush in right calf	crush in right calf	右小腿的压伤	人物非 -1 且出血字段非零	Crush in right calf (bleeding)	右小腿的压伤（流血）
+6	Crush	calf	其他	Crush in calf	crush in calf	小腿的压伤	人物非 -1 且出血字段非零	Crush in calf (bleeding)	小腿的压伤（流血）
+6	Crush	shank	0 或 2	Crush in left shank	crush in left shank	左胫部的压伤	人物非 -1 且出血字段非零	Crush in left shank (bleeding)	左胫部的压伤（流血）
+6	Crush	shank	1	Crush in right shank	crush in right shank	右胫部的压伤	人物非 -1 且出血字段非零	Crush in right shank (bleeding)	右胫部的压伤（流血）
+6	Crush	shank	其他	Crush in shank	crush in shank	胫部的压伤	人物非 -1 且出血字段非零	Crush in shank (bleeding)	胫部的压伤（流血）
+6	Crush	foot	0 或 2	Crush in left foot	crush in left foot	左脚的压伤	人物非 -1 且出血字段非零	Crush in left foot (bleeding)	左脚的压伤（流血）
+6	Crush	foot	1	Crush in right foot	crush in right foot	右脚的压伤	人物非 -1 且出血字段非零	Crush in right foot (bleeding)	右脚的压伤（流血）
+6	Crush	foot	其他	Crush in foot	crush in foot	脚的压伤	人物非 -1 且出血字段非零	Crush in foot (bleeding)	脚的压伤（流血）
+6	Crush	hindleg	0 或 2	Crush in left hindleg	crush in left hindleg	左后腿的压伤	人物非 -1 且出血字段非零	Crush in left hindleg (bleeding)	左后腿的压伤（流血）
+6	Crush	hindleg	1	Crush in right hindleg	crush in right hindleg	右后腿的压伤	人物非 -1 且出血字段非零	Crush in right hindleg (bleeding)	右后腿的压伤（流血）
+6	Crush	hindleg	其他	Crush in hindleg	crush in hindleg	后腿的压伤	人物非 -1 且出血字段非零	Crush in hindleg (bleeding)	后腿的压伤（流血）
+6	Crush	hoof	0 或 2	Crush in left hoof	crush in left hoof	左蹄子的压伤	人物非 -1 且出血字段非零	Crush in left hoof (bleeding)	左蹄子的压伤（流血）
+6	Crush	hoof	1	Crush in right hoof	crush in right hoof	右蹄子的压伤	人物非 -1 且出血字段非零	Crush in right hoof (bleeding)	右蹄子的压伤（流血）
+6	Crush	hoof	其他	Crush in hoof	crush in hoof	蹄子的压伤	人物非 -1 且出血字段非零	Crush in hoof (bleeding)	蹄子的压伤（流血）
+6	Crush	tail	0 或 2	Crush in left tail	crush in left tail	左尾巴的压伤	人物非 -1 且出血字段非零	Crush in left tail (bleeding)	左尾巴的压伤（流血）
+6	Crush	tail	1	Crush in right tail	crush in right tail	右尾巴的压伤	人物非 -1 且出血字段非零	Crush in right tail (bleeding)	右尾巴的压伤（流血）
+6	Crush	tail	其他	Crush in tail	crush in tail	尾巴的压伤	人物非 -1 且出血字段非零	Crush in tail (bleeding)	尾巴的压伤（流血）
+6	Crush	wing	0 或 2	Crush in left wing	crush in left wing	左翅膀的压伤	人物非 -1 且出血字段非零	Crush in left wing (bleeding)	左翅膀的压伤（流血）
+6	Crush	wing	1	Crush in right wing	crush in right wing	右翅膀的压伤	人物非 -1 且出血字段非零	Crush in right wing (bleeding)	右翅膀的压伤（流血）
+6	Crush	wing	其他	Crush in wing	crush in wing	翅膀的压伤	人物非 -1 且出血字段非零	Crush in wing (bleeding)	翅膀的压伤（流血）
+7	Shallow cut	skull	0 或 2	Shallow cut in left skull	shallow cut in left skull	左头颅的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left skull (bleeding)	左头颅的浅割伤（流血）
+7	Shallow cut	skull	1	Shallow cut in right skull	shallow cut in right skull	右头颅的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right skull (bleeding)	右头颅的浅割伤（流血）
+7	Shallow cut	skull	其他	Shallow cut in skull	shallow cut in skull	头颅的浅割伤	人物非 -1 且出血字段非零	Shallow cut in skull (bleeding)	头颅的浅割伤（流血）
+7	Shallow cut	eye	0 或 2	Shallow cut in left eye	shallow cut in left eye	左眼的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left eye (bleeding)	左眼的浅割伤（流血）
+7	Shallow cut	eye	1	Shallow cut in right eye	shallow cut in right eye	右眼的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right eye (bleeding)	右眼的浅割伤（流血）
+7	Shallow cut	eye	其他	Shallow cut in eye	shallow cut in eye	眼睛的浅割伤	人物非 -1 且出血字段非零	Shallow cut in eye (bleeding)	眼睛的浅割伤（流血）
+7	Shallow cut	face	0 或 2	Shallow cut in left face	shallow cut in left face	左面部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left face (bleeding)	左面部的浅割伤（流血）
+7	Shallow cut	face	1	Shallow cut in right face	shallow cut in right face	右面部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right face (bleeding)	右面部的浅割伤（流血）
+7	Shallow cut	face	其他	Shallow cut in face	shallow cut in face	面部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in face (bleeding)	面部的浅割伤（流血）
+7	Shallow cut	neck	0 或 2	Shallow cut in left neck	shallow cut in left neck	左颈部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left neck (bleeding)	左颈部的浅割伤（流血）
+7	Shallow cut	neck	1	Shallow cut in right neck	shallow cut in right neck	右颈部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right neck (bleeding)	右颈部的浅割伤（流血）
+7	Shallow cut	neck	其他	Shallow cut in neck	shallow cut in neck	颈部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in neck (bleeding)	颈部的浅割伤（流血）
+7	Shallow cut	shoulder	0 或 2	Shallow cut in left shoulder	shallow cut in left shoulder	左肩部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left shoulder (bleeding)	左肩部的浅割伤（流血）
+7	Shallow cut	shoulder	1	Shallow cut in right shoulder	shallow cut in right shoulder	右肩部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right shoulder (bleeding)	右肩部的浅割伤（流血）
+7	Shallow cut	shoulder	其他	Shallow cut in shoulder	shallow cut in shoulder	肩部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in shoulder (bleeding)	肩部的浅割伤（流血）
+7	Shallow cut	upper arm	0 或 2	Shallow cut in left upper arm	shallow cut in left upper arm	左上臂的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left upper arm (bleeding)	左上臂的浅割伤（流血）
+7	Shallow cut	upper arm	1	Shallow cut in right upper arm	shallow cut in right upper arm	右上臂的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right upper arm (bleeding)	右上臂的浅割伤（流血）
+7	Shallow cut	upper arm	其他	Shallow cut in upper arm	shallow cut in upper arm	上臂的浅割伤	人物非 -1 且出血字段非零	Shallow cut in upper arm (bleeding)	上臂的浅割伤（流血）
+7	Shallow cut	elbow	0 或 2	Shallow cut in left elbow	shallow cut in left elbow	左肘部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left elbow (bleeding)	左肘部的浅割伤（流血）
+7	Shallow cut	elbow	1	Shallow cut in right elbow	shallow cut in right elbow	右肘部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right elbow (bleeding)	右肘部的浅割伤（流血）
+7	Shallow cut	elbow	其他	Shallow cut in elbow	shallow cut in elbow	肘部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in elbow (bleeding)	肘部的浅割伤（流血）
+7	Shallow cut	forearm	0 或 2	Shallow cut in left forearm	shallow cut in left forearm	左前臂的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left forearm (bleeding)	左前臂的浅割伤（流血）
+7	Shallow cut	forearm	1	Shallow cut in right forearm	shallow cut in right forearm	右前臂的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right forearm (bleeding)	右前臂的浅割伤（流血）
+7	Shallow cut	forearm	其他	Shallow cut in forearm	shallow cut in forearm	前臂的浅割伤	人物非 -1 且出血字段非零	Shallow cut in forearm (bleeding)	前臂的浅割伤（流血）
+7	Shallow cut	foreleg	0 或 2	Shallow cut in left foreleg	shallow cut in left foreleg	左前腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left foreleg (bleeding)	左前腿的浅割伤（流血）
+7	Shallow cut	foreleg	1	Shallow cut in right foreleg	shallow cut in right foreleg	右前腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right foreleg (bleeding)	右前腿的浅割伤（流血）
+7	Shallow cut	foreleg	其他	Shallow cut in foreleg	shallow cut in foreleg	前腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in foreleg (bleeding)	前腿的浅割伤（流血）
+7	Shallow cut	hand	0 或 2	Shallow cut in left hand	shallow cut in left hand	左手的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left hand (bleeding)	左手的浅割伤（流血）
+7	Shallow cut	hand	1	Shallow cut in right hand	shallow cut in right hand	右手的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right hand (bleeding)	右手的浅割伤（流血）
+7	Shallow cut	hand	其他	Shallow cut in hand	shallow cut in hand	手的浅割伤	人物非 -1 且出血字段非零	Shallow cut in hand (bleeding)	手的浅割伤（流血）
+7	Shallow cut	paw	0 或 2	Shallow cut in left paw	shallow cut in left paw	左爪掌的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left paw (bleeding)	左爪掌的浅割伤（流血）
+7	Shallow cut	paw	1	Shallow cut in right paw	shallow cut in right paw	右爪掌的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right paw (bleeding)	右爪掌的浅割伤（流血）
+7	Shallow cut	paw	其他	Shallow cut in paw	shallow cut in paw	爪掌的浅割伤	人物非 -1 且出血字段非零	Shallow cut in paw (bleeding)	爪掌的浅割伤（流血）
+7	Shallow cut	thorax	0 或 2	Shallow cut in left thorax	shallow cut in left thorax	左胸部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left thorax (bleeding)	左胸部的浅割伤（流血）
+7	Shallow cut	thorax	1	Shallow cut in right thorax	shallow cut in right thorax	右胸部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right thorax (bleeding)	右胸部的浅割伤（流血）
+7	Shallow cut	thorax	其他	Shallow cut in thorax	shallow cut in thorax	胸部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in thorax (bleeding)	胸部的浅割伤（流血）
+7	Shallow cut	abdomen	0 或 2	Shallow cut in left abdomen	shallow cut in left abdomen	左腹部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left abdomen (bleeding)	左腹部的浅割伤（流血）
+7	Shallow cut	abdomen	1	Shallow cut in right abdomen	shallow cut in right abdomen	右腹部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right abdomen (bleeding)	右腹部的浅割伤（流血）
+7	Shallow cut	abdomen	其他	Shallow cut in abdomen	shallow cut in abdomen	腹部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in abdomen (bleeding)	腹部的浅割伤（流血）
+7	Shallow cut	hip	0 或 2	Shallow cut in left hip	shallow cut in left hip	左髋部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left hip (bleeding)	左髋部的浅割伤（流血）
+7	Shallow cut	hip	1	Shallow cut in right hip	shallow cut in right hip	右髋部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right hip (bleeding)	右髋部的浅割伤（流血）
+7	Shallow cut	hip	其他	Shallow cut in hip	shallow cut in hip	髋部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in hip (bleeding)	髋部的浅割伤（流血）
+7	Shallow cut	groin	0 或 2	Shallow cut in left groin	shallow cut in left groin	左腹股沟的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left groin (bleeding)	左腹股沟的浅割伤（流血）
+7	Shallow cut	groin	1	Shallow cut in right groin	shallow cut in right groin	右腹股沟的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right groin (bleeding)	右腹股沟的浅割伤（流血）
+7	Shallow cut	groin	其他	Shallow cut in groin	shallow cut in groin	腹股沟的浅割伤	人物非 -1 且出血字段非零	Shallow cut in groin (bleeding)	腹股沟的浅割伤（流血）
+7	Shallow cut	thigh	0 或 2	Shallow cut in left thigh	shallow cut in left thigh	左大腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left thigh (bleeding)	左大腿的浅割伤（流血）
+7	Shallow cut	thigh	1	Shallow cut in right thigh	shallow cut in right thigh	右大腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right thigh (bleeding)	右大腿的浅割伤（流血）
+7	Shallow cut	thigh	其他	Shallow cut in thigh	shallow cut in thigh	大腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in thigh (bleeding)	大腿的浅割伤（流血）
+7	Shallow cut	knee	0 或 2	Shallow cut in left knee	shallow cut in left knee	左膝部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left knee (bleeding)	左膝部的浅割伤（流血）
+7	Shallow cut	knee	1	Shallow cut in right knee	shallow cut in right knee	右膝部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right knee (bleeding)	右膝部的浅割伤（流血）
+7	Shallow cut	knee	其他	Shallow cut in knee	shallow cut in knee	膝部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in knee (bleeding)	膝部的浅割伤（流血）
+7	Shallow cut	calf	0 或 2	Shallow cut in left calf	shallow cut in left calf	左小腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left calf (bleeding)	左小腿的浅割伤（流血）
+7	Shallow cut	calf	1	Shallow cut in right calf	shallow cut in right calf	右小腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right calf (bleeding)	右小腿的浅割伤（流血）
+7	Shallow cut	calf	其他	Shallow cut in calf	shallow cut in calf	小腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in calf (bleeding)	小腿的浅割伤（流血）
+7	Shallow cut	shank	0 或 2	Shallow cut in left shank	shallow cut in left shank	左胫部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left shank (bleeding)	左胫部的浅割伤（流血）
+7	Shallow cut	shank	1	Shallow cut in right shank	shallow cut in right shank	右胫部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right shank (bleeding)	右胫部的浅割伤（流血）
+7	Shallow cut	shank	其他	Shallow cut in shank	shallow cut in shank	胫部的浅割伤	人物非 -1 且出血字段非零	Shallow cut in shank (bleeding)	胫部的浅割伤（流血）
+7	Shallow cut	foot	0 或 2	Shallow cut in left foot	shallow cut in left foot	左脚的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left foot (bleeding)	左脚的浅割伤（流血）
+7	Shallow cut	foot	1	Shallow cut in right foot	shallow cut in right foot	右脚的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right foot (bleeding)	右脚的浅割伤（流血）
+7	Shallow cut	foot	其他	Shallow cut in foot	shallow cut in foot	脚的浅割伤	人物非 -1 且出血字段非零	Shallow cut in foot (bleeding)	脚的浅割伤（流血）
+7	Shallow cut	hindleg	0 或 2	Shallow cut in left hindleg	shallow cut in left hindleg	左后腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left hindleg (bleeding)	左后腿的浅割伤（流血）
+7	Shallow cut	hindleg	1	Shallow cut in right hindleg	shallow cut in right hindleg	右后腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right hindleg (bleeding)	右后腿的浅割伤（流血）
+7	Shallow cut	hindleg	其他	Shallow cut in hindleg	shallow cut in hindleg	后腿的浅割伤	人物非 -1 且出血字段非零	Shallow cut in hindleg (bleeding)	后腿的浅割伤（流血）
+7	Shallow cut	hoof	0 或 2	Shallow cut in left hoof	shallow cut in left hoof	左蹄子的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left hoof (bleeding)	左蹄子的浅割伤（流血）
+7	Shallow cut	hoof	1	Shallow cut in right hoof	shallow cut in right hoof	右蹄子的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right hoof (bleeding)	右蹄子的浅割伤（流血）
+7	Shallow cut	hoof	其他	Shallow cut in hoof	shallow cut in hoof	蹄子的浅割伤	人物非 -1 且出血字段非零	Shallow cut in hoof (bleeding)	蹄子的浅割伤（流血）
+7	Shallow cut	tail	0 或 2	Shallow cut in left tail	shallow cut in left tail	左尾巴的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left tail (bleeding)	左尾巴的浅割伤（流血）
+7	Shallow cut	tail	1	Shallow cut in right tail	shallow cut in right tail	右尾巴的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right tail (bleeding)	右尾巴的浅割伤（流血）
+7	Shallow cut	tail	其他	Shallow cut in tail	shallow cut in tail	尾巴的浅割伤	人物非 -1 且出血字段非零	Shallow cut in tail (bleeding)	尾巴的浅割伤（流血）
+7	Shallow cut	wing	0 或 2	Shallow cut in left wing	shallow cut in left wing	左翅膀的浅割伤	人物非 -1 且出血字段非零	Shallow cut in left wing (bleeding)	左翅膀的浅割伤（流血）
+7	Shallow cut	wing	1	Shallow cut in right wing	shallow cut in right wing	右翅膀的浅割伤	人物非 -1 且出血字段非零	Shallow cut in right wing (bleeding)	右翅膀的浅割伤（流血）
+7	Shallow cut	wing	其他	Shallow cut in wing	shallow cut in wing	翅膀的浅割伤	人物非 -1 且出血字段非零	Shallow cut in wing (bleeding)	翅膀的浅割伤（流血）
+8	Serious cut	skull	0 或 2	Serious cut in left skull	serious cut in left skull	左头颅的严重割伤	人物非 -1 且出血字段非零	Serious cut in left skull (bleeding)	左头颅的严重割伤（流血）
+8	Serious cut	skull	1	Serious cut in right skull	serious cut in right skull	右头颅的严重割伤	人物非 -1 且出血字段非零	Serious cut in right skull (bleeding)	右头颅的严重割伤（流血）
+8	Serious cut	skull	其他	Serious cut in skull	serious cut in skull	头颅的严重割伤	人物非 -1 且出血字段非零	Serious cut in skull (bleeding)	头颅的严重割伤（流血）
+8	Serious cut	eye	0 或 2	Serious cut in left eye	serious cut in left eye	左眼的严重割伤	人物非 -1 且出血字段非零	Serious cut in left eye (bleeding)	左眼的严重割伤（流血）
+8	Serious cut	eye	1	Serious cut in right eye	serious cut in right eye	右眼的严重割伤	人物非 -1 且出血字段非零	Serious cut in right eye (bleeding)	右眼的严重割伤（流血）
+8	Serious cut	eye	其他	Serious cut in eye	serious cut in eye	眼睛的严重割伤	人物非 -1 且出血字段非零	Serious cut in eye (bleeding)	眼睛的严重割伤（流血）
+8	Serious cut	face	0 或 2	Serious cut in left face	serious cut in left face	左面部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left face (bleeding)	左面部的严重割伤（流血）
+8	Serious cut	face	1	Serious cut in right face	serious cut in right face	右面部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right face (bleeding)	右面部的严重割伤（流血）
+8	Serious cut	face	其他	Serious cut in face	serious cut in face	面部的严重割伤	人物非 -1 且出血字段非零	Serious cut in face (bleeding)	面部的严重割伤（流血）
+8	Serious cut	neck	0 或 2	Serious cut in left neck	serious cut in left neck	左颈部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left neck (bleeding)	左颈部的严重割伤（流血）
+8	Serious cut	neck	1	Serious cut in right neck	serious cut in right neck	右颈部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right neck (bleeding)	右颈部的严重割伤（流血）
+8	Serious cut	neck	其他	Serious cut in neck	serious cut in neck	颈部的严重割伤	人物非 -1 且出血字段非零	Serious cut in neck (bleeding)	颈部的严重割伤（流血）
+8	Serious cut	shoulder	0 或 2	Serious cut in left shoulder	serious cut in left shoulder	左肩部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left shoulder (bleeding)	左肩部的严重割伤（流血）
+8	Serious cut	shoulder	1	Serious cut in right shoulder	serious cut in right shoulder	右肩部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right shoulder (bleeding)	右肩部的严重割伤（流血）
+8	Serious cut	shoulder	其他	Serious cut in shoulder	serious cut in shoulder	肩部的严重割伤	人物非 -1 且出血字段非零	Serious cut in shoulder (bleeding)	肩部的严重割伤（流血）
+8	Serious cut	upper arm	0 或 2	Serious cut in left upper arm	serious cut in left upper arm	左上臂的严重割伤	人物非 -1 且出血字段非零	Serious cut in left upper arm (bleeding)	左上臂的严重割伤（流血）
+8	Serious cut	upper arm	1	Serious cut in right upper arm	serious cut in right upper arm	右上臂的严重割伤	人物非 -1 且出血字段非零	Serious cut in right upper arm (bleeding)	右上臂的严重割伤（流血）
+8	Serious cut	upper arm	其他	Serious cut in upper arm	serious cut in upper arm	上臂的严重割伤	人物非 -1 且出血字段非零	Serious cut in upper arm (bleeding)	上臂的严重割伤（流血）
+8	Serious cut	elbow	0 或 2	Serious cut in left elbow	serious cut in left elbow	左肘部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left elbow (bleeding)	左肘部的严重割伤（流血）
+8	Serious cut	elbow	1	Serious cut in right elbow	serious cut in right elbow	右肘部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right elbow (bleeding)	右肘部的严重割伤（流血）
+8	Serious cut	elbow	其他	Serious cut in elbow	serious cut in elbow	肘部的严重割伤	人物非 -1 且出血字段非零	Serious cut in elbow (bleeding)	肘部的严重割伤（流血）
+8	Serious cut	forearm	0 或 2	Serious cut in left forearm	serious cut in left forearm	左前臂的严重割伤	人物非 -1 且出血字段非零	Serious cut in left forearm (bleeding)	左前臂的严重割伤（流血）
+8	Serious cut	forearm	1	Serious cut in right forearm	serious cut in right forearm	右前臂的严重割伤	人物非 -1 且出血字段非零	Serious cut in right forearm (bleeding)	右前臂的严重割伤（流血）
+8	Serious cut	forearm	其他	Serious cut in forearm	serious cut in forearm	前臂的严重割伤	人物非 -1 且出血字段非零	Serious cut in forearm (bleeding)	前臂的严重割伤（流血）
+8	Serious cut	foreleg	0 或 2	Serious cut in left foreleg	serious cut in left foreleg	左前腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in left foreleg (bleeding)	左前腿的严重割伤（流血）
+8	Serious cut	foreleg	1	Serious cut in right foreleg	serious cut in right foreleg	右前腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in right foreleg (bleeding)	右前腿的严重割伤（流血）
+8	Serious cut	foreleg	其他	Serious cut in foreleg	serious cut in foreleg	前腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in foreleg (bleeding)	前腿的严重割伤（流血）
+8	Serious cut	hand	0 或 2	Serious cut in left hand	serious cut in left hand	左手的严重割伤	人物非 -1 且出血字段非零	Serious cut in left hand (bleeding)	左手的严重割伤（流血）
+8	Serious cut	hand	1	Serious cut in right hand	serious cut in right hand	右手的严重割伤	人物非 -1 且出血字段非零	Serious cut in right hand (bleeding)	右手的严重割伤（流血）
+8	Serious cut	hand	其他	Serious cut in hand	serious cut in hand	手的严重割伤	人物非 -1 且出血字段非零	Serious cut in hand (bleeding)	手的严重割伤（流血）
+8	Serious cut	paw	0 或 2	Serious cut in left paw	serious cut in left paw	左爪掌的严重割伤	人物非 -1 且出血字段非零	Serious cut in left paw (bleeding)	左爪掌的严重割伤（流血）
+8	Serious cut	paw	1	Serious cut in right paw	serious cut in right paw	右爪掌的严重割伤	人物非 -1 且出血字段非零	Serious cut in right paw (bleeding)	右爪掌的严重割伤（流血）
+8	Serious cut	paw	其他	Serious cut in paw	serious cut in paw	爪掌的严重割伤	人物非 -1 且出血字段非零	Serious cut in paw (bleeding)	爪掌的严重割伤（流血）
+8	Serious cut	thorax	0 或 2	Serious cut in left thorax	serious cut in left thorax	左胸部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left thorax (bleeding)	左胸部的严重割伤（流血）
+8	Serious cut	thorax	1	Serious cut in right thorax	serious cut in right thorax	右胸部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right thorax (bleeding)	右胸部的严重割伤（流血）
+8	Serious cut	thorax	其他	Serious cut in thorax	serious cut in thorax	胸部的严重割伤	人物非 -1 且出血字段非零	Serious cut in thorax (bleeding)	胸部的严重割伤（流血）
+8	Serious cut	abdomen	0 或 2	Serious cut in left abdomen	serious cut in left abdomen	左腹部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left abdomen (bleeding)	左腹部的严重割伤（流血）
+8	Serious cut	abdomen	1	Serious cut in right abdomen	serious cut in right abdomen	右腹部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right abdomen (bleeding)	右腹部的严重割伤（流血）
+8	Serious cut	abdomen	其他	Serious cut in abdomen	serious cut in abdomen	腹部的严重割伤	人物非 -1 且出血字段非零	Serious cut in abdomen (bleeding)	腹部的严重割伤（流血）
+8	Serious cut	hip	0 或 2	Serious cut in left hip	serious cut in left hip	左髋部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left hip (bleeding)	左髋部的严重割伤（流血）
+8	Serious cut	hip	1	Serious cut in right hip	serious cut in right hip	右髋部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right hip (bleeding)	右髋部的严重割伤（流血）
+8	Serious cut	hip	其他	Serious cut in hip	serious cut in hip	髋部的严重割伤	人物非 -1 且出血字段非零	Serious cut in hip (bleeding)	髋部的严重割伤（流血）
+8	Serious cut	groin	0 或 2	Serious cut in left groin	serious cut in left groin	左腹股沟的严重割伤	人物非 -1 且出血字段非零	Serious cut in left groin (bleeding)	左腹股沟的严重割伤（流血）
+8	Serious cut	groin	1	Serious cut in right groin	serious cut in right groin	右腹股沟的严重割伤	人物非 -1 且出血字段非零	Serious cut in right groin (bleeding)	右腹股沟的严重割伤（流血）
+8	Serious cut	groin	其他	Serious cut in groin	serious cut in groin	腹股沟的严重割伤	人物非 -1 且出血字段非零	Serious cut in groin (bleeding)	腹股沟的严重割伤（流血）
+8	Serious cut	thigh	0 或 2	Serious cut in left thigh	serious cut in left thigh	左大腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in left thigh (bleeding)	左大腿的严重割伤（流血）
+8	Serious cut	thigh	1	Serious cut in right thigh	serious cut in right thigh	右大腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in right thigh (bleeding)	右大腿的严重割伤（流血）
+8	Serious cut	thigh	其他	Serious cut in thigh	serious cut in thigh	大腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in thigh (bleeding)	大腿的严重割伤（流血）
+8	Serious cut	knee	0 或 2	Serious cut in left knee	serious cut in left knee	左膝部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left knee (bleeding)	左膝部的严重割伤（流血）
+8	Serious cut	knee	1	Serious cut in right knee	serious cut in right knee	右膝部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right knee (bleeding)	右膝部的严重割伤（流血）
+8	Serious cut	knee	其他	Serious cut in knee	serious cut in knee	膝部的严重割伤	人物非 -1 且出血字段非零	Serious cut in knee (bleeding)	膝部的严重割伤（流血）
+8	Serious cut	calf	0 或 2	Serious cut in left calf	serious cut in left calf	左小腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in left calf (bleeding)	左小腿的严重割伤（流血）
+8	Serious cut	calf	1	Serious cut in right calf	serious cut in right calf	右小腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in right calf (bleeding)	右小腿的严重割伤（流血）
+8	Serious cut	calf	其他	Serious cut in calf	serious cut in calf	小腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in calf (bleeding)	小腿的严重割伤（流血）
+8	Serious cut	shank	0 或 2	Serious cut in left shank	serious cut in left shank	左胫部的严重割伤	人物非 -1 且出血字段非零	Serious cut in left shank (bleeding)	左胫部的严重割伤（流血）
+8	Serious cut	shank	1	Serious cut in right shank	serious cut in right shank	右胫部的严重割伤	人物非 -1 且出血字段非零	Serious cut in right shank (bleeding)	右胫部的严重割伤（流血）
+8	Serious cut	shank	其他	Serious cut in shank	serious cut in shank	胫部的严重割伤	人物非 -1 且出血字段非零	Serious cut in shank (bleeding)	胫部的严重割伤（流血）
+8	Serious cut	foot	0 或 2	Serious cut in left foot	serious cut in left foot	左脚的严重割伤	人物非 -1 且出血字段非零	Serious cut in left foot (bleeding)	左脚的严重割伤（流血）
+8	Serious cut	foot	1	Serious cut in right foot	serious cut in right foot	右脚的严重割伤	人物非 -1 且出血字段非零	Serious cut in right foot (bleeding)	右脚的严重割伤（流血）
+8	Serious cut	foot	其他	Serious cut in foot	serious cut in foot	脚的严重割伤	人物非 -1 且出血字段非零	Serious cut in foot (bleeding)	脚的严重割伤（流血）
+8	Serious cut	hindleg	0 或 2	Serious cut in left hindleg	serious cut in left hindleg	左后腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in left hindleg (bleeding)	左后腿的严重割伤（流血）
+8	Serious cut	hindleg	1	Serious cut in right hindleg	serious cut in right hindleg	右后腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in right hindleg (bleeding)	右后腿的严重割伤（流血）
+8	Serious cut	hindleg	其他	Serious cut in hindleg	serious cut in hindleg	后腿的严重割伤	人物非 -1 且出血字段非零	Serious cut in hindleg (bleeding)	后腿的严重割伤（流血）
+8	Serious cut	hoof	0 或 2	Serious cut in left hoof	serious cut in left hoof	左蹄子的严重割伤	人物非 -1 且出血字段非零	Serious cut in left hoof (bleeding)	左蹄子的严重割伤（流血）
+8	Serious cut	hoof	1	Serious cut in right hoof	serious cut in right hoof	右蹄子的严重割伤	人物非 -1 且出血字段非零	Serious cut in right hoof (bleeding)	右蹄子的严重割伤（流血）
+8	Serious cut	hoof	其他	Serious cut in hoof	serious cut in hoof	蹄子的严重割伤	人物非 -1 且出血字段非零	Serious cut in hoof (bleeding)	蹄子的严重割伤（流血）
+8	Serious cut	tail	0 或 2	Serious cut in left tail	serious cut in left tail	左尾巴的严重割伤	人物非 -1 且出血字段非零	Serious cut in left tail (bleeding)	左尾巴的严重割伤（流血）
+8	Serious cut	tail	1	Serious cut in right tail	serious cut in right tail	右尾巴的严重割伤	人物非 -1 且出血字段非零	Serious cut in right tail (bleeding)	右尾巴的严重割伤（流血）
+8	Serious cut	tail	其他	Serious cut in tail	serious cut in tail	尾巴的严重割伤	人物非 -1 且出血字段非零	Serious cut in tail (bleeding)	尾巴的严重割伤（流血）
+8	Serious cut	wing	0 或 2	Serious cut in left wing	serious cut in left wing	左翅膀的严重割伤	人物非 -1 且出血字段非零	Serious cut in left wing (bleeding)	左翅膀的严重割伤（流血）
+8	Serious cut	wing	1	Serious cut in right wing	serious cut in right wing	右翅膀的严重割伤	人物非 -1 且出血字段非零	Serious cut in right wing (bleeding)	右翅膀的严重割伤（流血）
+8	Serious cut	wing	其他	Serious cut in wing	serious cut in wing	翅膀的严重割伤	人物非 -1 且出血字段非零	Serious cut in wing (bleeding)	翅膀的严重割伤（流血）
+9	Deep cut	skull	0 或 2	Deep cut in left skull	deep cut in left skull	左头颅的深割伤	人物非 -1 且出血字段非零	Deep cut in left skull (bleeding)	左头颅的深割伤（流血）
+9	Deep cut	skull	1	Deep cut in right skull	deep cut in right skull	右头颅的深割伤	人物非 -1 且出血字段非零	Deep cut in right skull (bleeding)	右头颅的深割伤（流血）
+9	Deep cut	skull	其他	Deep cut in skull	deep cut in skull	头颅的深割伤	人物非 -1 且出血字段非零	Deep cut in skull (bleeding)	头颅的深割伤（流血）
+9	Deep cut	eye	0 或 2	Deep cut in left eye	deep cut in left eye	左眼的深割伤	人物非 -1 且出血字段非零	Deep cut in left eye (bleeding)	左眼的深割伤（流血）
+9	Deep cut	eye	1	Deep cut in right eye	deep cut in right eye	右眼的深割伤	人物非 -1 且出血字段非零	Deep cut in right eye (bleeding)	右眼的深割伤（流血）
+9	Deep cut	eye	其他	Deep cut in eye	deep cut in eye	眼睛的深割伤	人物非 -1 且出血字段非零	Deep cut in eye (bleeding)	眼睛的深割伤（流血）
+9	Deep cut	face	0 或 2	Deep cut in left face	deep cut in left face	左面部的深割伤	人物非 -1 且出血字段非零	Deep cut in left face (bleeding)	左面部的深割伤（流血）
+9	Deep cut	face	1	Deep cut in right face	deep cut in right face	右面部的深割伤	人物非 -1 且出血字段非零	Deep cut in right face (bleeding)	右面部的深割伤（流血）
+9	Deep cut	face	其他	Deep cut in face	deep cut in face	面部的深割伤	人物非 -1 且出血字段非零	Deep cut in face (bleeding)	面部的深割伤（流血）
+9	Deep cut	neck	0 或 2	Deep cut in left neck	deep cut in left neck	左颈部的深割伤	人物非 -1 且出血字段非零	Deep cut in left neck (bleeding)	左颈部的深割伤（流血）
+9	Deep cut	neck	1	Deep cut in right neck	deep cut in right neck	右颈部的深割伤	人物非 -1 且出血字段非零	Deep cut in right neck (bleeding)	右颈部的深割伤（流血）
+9	Deep cut	neck	其他	Deep cut in neck	deep cut in neck	颈部的深割伤	人物非 -1 且出血字段非零	Deep cut in neck (bleeding)	颈部的深割伤（流血）
+9	Deep cut	shoulder	0 或 2	Deep cut in left shoulder	deep cut in left shoulder	左肩部的深割伤	人物非 -1 且出血字段非零	Deep cut in left shoulder (bleeding)	左肩部的深割伤（流血）
+9	Deep cut	shoulder	1	Deep cut in right shoulder	deep cut in right shoulder	右肩部的深割伤	人物非 -1 且出血字段非零	Deep cut in right shoulder (bleeding)	右肩部的深割伤（流血）
+9	Deep cut	shoulder	其他	Deep cut in shoulder	deep cut in shoulder	肩部的深割伤	人物非 -1 且出血字段非零	Deep cut in shoulder (bleeding)	肩部的深割伤（流血）
+9	Deep cut	upper arm	0 或 2	Deep cut in left upper arm	deep cut in left upper arm	左上臂的深割伤	人物非 -1 且出血字段非零	Deep cut in left upper arm (bleeding)	左上臂的深割伤（流血）
+9	Deep cut	upper arm	1	Deep cut in right upper arm	deep cut in right upper arm	右上臂的深割伤	人物非 -1 且出血字段非零	Deep cut in right upper arm (bleeding)	右上臂的深割伤（流血）
+9	Deep cut	upper arm	其他	Deep cut in upper arm	deep cut in upper arm	上臂的深割伤	人物非 -1 且出血字段非零	Deep cut in upper arm (bleeding)	上臂的深割伤（流血）
+9	Deep cut	elbow	0 或 2	Deep cut in left elbow	deep cut in left elbow	左肘部的深割伤	人物非 -1 且出血字段非零	Deep cut in left elbow (bleeding)	左肘部的深割伤（流血）
+9	Deep cut	elbow	1	Deep cut in right elbow	deep cut in right elbow	右肘部的深割伤	人物非 -1 且出血字段非零	Deep cut in right elbow (bleeding)	右肘部的深割伤（流血）
+9	Deep cut	elbow	其他	Deep cut in elbow	deep cut in elbow	肘部的深割伤	人物非 -1 且出血字段非零	Deep cut in elbow (bleeding)	肘部的深割伤（流血）
+9	Deep cut	forearm	0 或 2	Deep cut in left forearm	deep cut in left forearm	左前臂的深割伤	人物非 -1 且出血字段非零	Deep cut in left forearm (bleeding)	左前臂的深割伤（流血）
+9	Deep cut	forearm	1	Deep cut in right forearm	deep cut in right forearm	右前臂的深割伤	人物非 -1 且出血字段非零	Deep cut in right forearm (bleeding)	右前臂的深割伤（流血）
+9	Deep cut	forearm	其他	Deep cut in forearm	deep cut in forearm	前臂的深割伤	人物非 -1 且出血字段非零	Deep cut in forearm (bleeding)	前臂的深割伤（流血）
+9	Deep cut	foreleg	0 或 2	Deep cut in left foreleg	deep cut in left foreleg	左前腿的深割伤	人物非 -1 且出血字段非零	Deep cut in left foreleg (bleeding)	左前腿的深割伤（流血）
+9	Deep cut	foreleg	1	Deep cut in right foreleg	deep cut in right foreleg	右前腿的深割伤	人物非 -1 且出血字段非零	Deep cut in right foreleg (bleeding)	右前腿的深割伤（流血）
+9	Deep cut	foreleg	其他	Deep cut in foreleg	deep cut in foreleg	前腿的深割伤	人物非 -1 且出血字段非零	Deep cut in foreleg (bleeding)	前腿的深割伤（流血）
+9	Deep cut	hand	0 或 2	Deep cut in left hand	deep cut in left hand	左手的深割伤	人物非 -1 且出血字段非零	Deep cut in left hand (bleeding)	左手的深割伤（流血）
+9	Deep cut	hand	1	Deep cut in right hand	deep cut in right hand	右手的深割伤	人物非 -1 且出血字段非零	Deep cut in right hand (bleeding)	右手的深割伤（流血）
+9	Deep cut	hand	其他	Deep cut in hand	deep cut in hand	手的深割伤	人物非 -1 且出血字段非零	Deep cut in hand (bleeding)	手的深割伤（流血）
+9	Deep cut	paw	0 或 2	Deep cut in left paw	deep cut in left paw	左爪掌的深割伤	人物非 -1 且出血字段非零	Deep cut in left paw (bleeding)	左爪掌的深割伤（流血）
+9	Deep cut	paw	1	Deep cut in right paw	deep cut in right paw	右爪掌的深割伤	人物非 -1 且出血字段非零	Deep cut in right paw (bleeding)	右爪掌的深割伤（流血）
+9	Deep cut	paw	其他	Deep cut in paw	deep cut in paw	爪掌的深割伤	人物非 -1 且出血字段非零	Deep cut in paw (bleeding)	爪掌的深割伤（流血）
+9	Deep cut	thorax	0 或 2	Deep cut in left thorax	deep cut in left thorax	左胸部的深割伤	人物非 -1 且出血字段非零	Deep cut in left thorax (bleeding)	左胸部的深割伤（流血）
+9	Deep cut	thorax	1	Deep cut in right thorax	deep cut in right thorax	右胸部的深割伤	人物非 -1 且出血字段非零	Deep cut in right thorax (bleeding)	右胸部的深割伤（流血）
+9	Deep cut	thorax	其他	Deep cut in thorax	deep cut in thorax	胸部的深割伤	人物非 -1 且出血字段非零	Deep cut in thorax (bleeding)	胸部的深割伤（流血）
+9	Deep cut	abdomen	0 或 2	Deep cut in left abdomen	deep cut in left abdomen	左腹部的深割伤	人物非 -1 且出血字段非零	Deep cut in left abdomen (bleeding)	左腹部的深割伤（流血）
+9	Deep cut	abdomen	1	Deep cut in right abdomen	deep cut in right abdomen	右腹部的深割伤	人物非 -1 且出血字段非零	Deep cut in right abdomen (bleeding)	右腹部的深割伤（流血）
+9	Deep cut	abdomen	其他	Deep cut in abdomen	deep cut in abdomen	腹部的深割伤	人物非 -1 且出血字段非零	Deep cut in abdomen (bleeding)	腹部的深割伤（流血）
+9	Deep cut	hip	0 或 2	Deep cut in left hip	deep cut in left hip	左髋部的深割伤	人物非 -1 且出血字段非零	Deep cut in left hip (bleeding)	左髋部的深割伤（流血）
+9	Deep cut	hip	1	Deep cut in right hip	deep cut in right hip	右髋部的深割伤	人物非 -1 且出血字段非零	Deep cut in right hip (bleeding)	右髋部的深割伤（流血）
+9	Deep cut	hip	其他	Deep cut in hip	deep cut in hip	髋部的深割伤	人物非 -1 且出血字段非零	Deep cut in hip (bleeding)	髋部的深割伤（流血）
+9	Deep cut	groin	0 或 2	Deep cut in left groin	deep cut in left groin	左腹股沟的深割伤	人物非 -1 且出血字段非零	Deep cut in left groin (bleeding)	左腹股沟的深割伤（流血）
+9	Deep cut	groin	1	Deep cut in right groin	deep cut in right groin	右腹股沟的深割伤	人物非 -1 且出血字段非零	Deep cut in right groin (bleeding)	右腹股沟的深割伤（流血）
+9	Deep cut	groin	其他	Deep cut in groin	deep cut in groin	腹股沟的深割伤	人物非 -1 且出血字段非零	Deep cut in groin (bleeding)	腹股沟的深割伤（流血）
+9	Deep cut	thigh	0 或 2	Deep cut in left thigh	deep cut in left thigh	左大腿的深割伤	人物非 -1 且出血字段非零	Deep cut in left thigh (bleeding)	左大腿的深割伤（流血）
+9	Deep cut	thigh	1	Deep cut in right thigh	deep cut in right thigh	右大腿的深割伤	人物非 -1 且出血字段非零	Deep cut in right thigh (bleeding)	右大腿的深割伤（流血）
+9	Deep cut	thigh	其他	Deep cut in thigh	deep cut in thigh	大腿的深割伤	人物非 -1 且出血字段非零	Deep cut in thigh (bleeding)	大腿的深割伤（流血）
+9	Deep cut	knee	0 或 2	Deep cut in left knee	deep cut in left knee	左膝部的深割伤	人物非 -1 且出血字段非零	Deep cut in left knee (bleeding)	左膝部的深割伤（流血）
+9	Deep cut	knee	1	Deep cut in right knee	deep cut in right knee	右膝部的深割伤	人物非 -1 且出血字段非零	Deep cut in right knee (bleeding)	右膝部的深割伤（流血）
+9	Deep cut	knee	其他	Deep cut in knee	deep cut in knee	膝部的深割伤	人物非 -1 且出血字段非零	Deep cut in knee (bleeding)	膝部的深割伤（流血）
+9	Deep cut	calf	0 或 2	Deep cut in left calf	deep cut in left calf	左小腿的深割伤	人物非 -1 且出血字段非零	Deep cut in left calf (bleeding)	左小腿的深割伤（流血）
+9	Deep cut	calf	1	Deep cut in right calf	deep cut in right calf	右小腿的深割伤	人物非 -1 且出血字段非零	Deep cut in right calf (bleeding)	右小腿的深割伤（流血）
+9	Deep cut	calf	其他	Deep cut in calf	deep cut in calf	小腿的深割伤	人物非 -1 且出血字段非零	Deep cut in calf (bleeding)	小腿的深割伤（流血）
+9	Deep cut	shank	0 或 2	Deep cut in left shank	deep cut in left shank	左胫部的深割伤	人物非 -1 且出血字段非零	Deep cut in left shank (bleeding)	左胫部的深割伤（流血）
+9	Deep cut	shank	1	Deep cut in right shank	deep cut in right shank	右胫部的深割伤	人物非 -1 且出血字段非零	Deep cut in right shank (bleeding)	右胫部的深割伤（流血）
+9	Deep cut	shank	其他	Deep cut in shank	deep cut in shank	胫部的深割伤	人物非 -1 且出血字段非零	Deep cut in shank (bleeding)	胫部的深割伤（流血）
+9	Deep cut	foot	0 或 2	Deep cut in left foot	deep cut in left foot	左脚的深割伤	人物非 -1 且出血字段非零	Deep cut in left foot (bleeding)	左脚的深割伤（流血）
+9	Deep cut	foot	1	Deep cut in right foot	deep cut in right foot	右脚的深割伤	人物非 -1 且出血字段非零	Deep cut in right foot (bleeding)	右脚的深割伤（流血）
+9	Deep cut	foot	其他	Deep cut in foot	deep cut in foot	脚的深割伤	人物非 -1 且出血字段非零	Deep cut in foot (bleeding)	脚的深割伤（流血）
+9	Deep cut	hindleg	0 或 2	Deep cut in left hindleg	deep cut in left hindleg	左后腿的深割伤	人物非 -1 且出血字段非零	Deep cut in left hindleg (bleeding)	左后腿的深割伤（流血）
+9	Deep cut	hindleg	1	Deep cut in right hindleg	deep cut in right hindleg	右后腿的深割伤	人物非 -1 且出血字段非零	Deep cut in right hindleg (bleeding)	右后腿的深割伤（流血）
+9	Deep cut	hindleg	其他	Deep cut in hindleg	deep cut in hindleg	后腿的深割伤	人物非 -1 且出血字段非零	Deep cut in hindleg (bleeding)	后腿的深割伤（流血）
+9	Deep cut	hoof	0 或 2	Deep cut in left hoof	deep cut in left hoof	左蹄子的深割伤	人物非 -1 且出血字段非零	Deep cut in left hoof (bleeding)	左蹄子的深割伤（流血）
+9	Deep cut	hoof	1	Deep cut in right hoof	deep cut in right hoof	右蹄子的深割伤	人物非 -1 且出血字段非零	Deep cut in right hoof (bleeding)	右蹄子的深割伤（流血）
+9	Deep cut	hoof	其他	Deep cut in hoof	deep cut in hoof	蹄子的深割伤	人物非 -1 且出血字段非零	Deep cut in hoof (bleeding)	蹄子的深割伤（流血）
+9	Deep cut	tail	0 或 2	Deep cut in left tail	deep cut in left tail	左尾巴的深割伤	人物非 -1 且出血字段非零	Deep cut in left tail (bleeding)	左尾巴的深割伤（流血）
+9	Deep cut	tail	1	Deep cut in right tail	deep cut in right tail	右尾巴的深割伤	人物非 -1 且出血字段非零	Deep cut in right tail (bleeding)	右尾巴的深割伤（流血）
+9	Deep cut	tail	其他	Deep cut in tail	deep cut in tail	尾巴的深割伤	人物非 -1 且出血字段非零	Deep cut in tail (bleeding)	尾巴的深割伤（流血）
+9	Deep cut	wing	0 或 2	Deep cut in left wing	deep cut in left wing	左翅膀的深割伤	人物非 -1 且出血字段非零	Deep cut in left wing (bleeding)	左翅膀的深割伤（流血）
+9	Deep cut	wing	1	Deep cut in right wing	deep cut in right wing	右翅膀的深割伤	人物非 -1 且出血字段非零	Deep cut in right wing (bleeding)	右翅膀的深割伤（流血）
+9	Deep cut	wing	其他	Deep cut in wing	deep cut in wing	翅膀的深割伤	人物非 -1 且出血字段非零	Deep cut in wing (bleeding)	翅膀的深割伤（流血）
+10	Minor puncture	skull	0 或 2	Minor puncture in left skull	minor puncture in left skull	左头颅的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left skull (bleeding)	左头颅的轻微刺伤（流血）
+10	Minor puncture	skull	1	Minor puncture in right skull	minor puncture in right skull	右头颅的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right skull (bleeding)	右头颅的轻微刺伤（流血）
+10	Minor puncture	skull	其他	Minor puncture in skull	minor puncture in skull	头颅的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in skull (bleeding)	头颅的轻微刺伤（流血）
+10	Minor puncture	eye	0 或 2	Minor puncture in left eye	minor puncture in left eye	左眼的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left eye (bleeding)	左眼的轻微刺伤（流血）
+10	Minor puncture	eye	1	Minor puncture in right eye	minor puncture in right eye	右眼的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right eye (bleeding)	右眼的轻微刺伤（流血）
+10	Minor puncture	eye	其他	Minor puncture in eye	minor puncture in eye	眼睛的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in eye (bleeding)	眼睛的轻微刺伤（流血）
+10	Minor puncture	face	0 或 2	Minor puncture in left face	minor puncture in left face	左面部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left face (bleeding)	左面部的轻微刺伤（流血）
+10	Minor puncture	face	1	Minor puncture in right face	minor puncture in right face	右面部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right face (bleeding)	右面部的轻微刺伤（流血）
+10	Minor puncture	face	其他	Minor puncture in face	minor puncture in face	面部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in face (bleeding)	面部的轻微刺伤（流血）
+10	Minor puncture	neck	0 或 2	Minor puncture in left neck	minor puncture in left neck	左颈部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left neck (bleeding)	左颈部的轻微刺伤（流血）
+10	Minor puncture	neck	1	Minor puncture in right neck	minor puncture in right neck	右颈部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right neck (bleeding)	右颈部的轻微刺伤（流血）
+10	Minor puncture	neck	其他	Minor puncture in neck	minor puncture in neck	颈部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in neck (bleeding)	颈部的轻微刺伤（流血）
+10	Minor puncture	shoulder	0 或 2	Minor puncture in left shoulder	minor puncture in left shoulder	左肩部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left shoulder (bleeding)	左肩部的轻微刺伤（流血）
+10	Minor puncture	shoulder	1	Minor puncture in right shoulder	minor puncture in right shoulder	右肩部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right shoulder (bleeding)	右肩部的轻微刺伤（流血）
+10	Minor puncture	shoulder	其他	Minor puncture in shoulder	minor puncture in shoulder	肩部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in shoulder (bleeding)	肩部的轻微刺伤（流血）
+10	Minor puncture	upper arm	0 或 2	Minor puncture in left upper arm	minor puncture in left upper arm	左上臂的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left upper arm (bleeding)	左上臂的轻微刺伤（流血）
+10	Minor puncture	upper arm	1	Minor puncture in right upper arm	minor puncture in right upper arm	右上臂的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right upper arm (bleeding)	右上臂的轻微刺伤（流血）
+10	Minor puncture	upper arm	其他	Minor puncture in upper arm	minor puncture in upper arm	上臂的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in upper arm (bleeding)	上臂的轻微刺伤（流血）
+10	Minor puncture	elbow	0 或 2	Minor puncture in left elbow	minor puncture in left elbow	左肘部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left elbow (bleeding)	左肘部的轻微刺伤（流血）
+10	Minor puncture	elbow	1	Minor puncture in right elbow	minor puncture in right elbow	右肘部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right elbow (bleeding)	右肘部的轻微刺伤（流血）
+10	Minor puncture	elbow	其他	Minor puncture in elbow	minor puncture in elbow	肘部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in elbow (bleeding)	肘部的轻微刺伤（流血）
+10	Minor puncture	forearm	0 或 2	Minor puncture in left forearm	minor puncture in left forearm	左前臂的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left forearm (bleeding)	左前臂的轻微刺伤（流血）
+10	Minor puncture	forearm	1	Minor puncture in right forearm	minor puncture in right forearm	右前臂的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right forearm (bleeding)	右前臂的轻微刺伤（流血）
+10	Minor puncture	forearm	其他	Minor puncture in forearm	minor puncture in forearm	前臂的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in forearm (bleeding)	前臂的轻微刺伤（流血）
+10	Minor puncture	foreleg	0 或 2	Minor puncture in left foreleg	minor puncture in left foreleg	左前腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left foreleg (bleeding)	左前腿的轻微刺伤（流血）
+10	Minor puncture	foreleg	1	Minor puncture in right foreleg	minor puncture in right foreleg	右前腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right foreleg (bleeding)	右前腿的轻微刺伤（流血）
+10	Minor puncture	foreleg	其他	Minor puncture in foreleg	minor puncture in foreleg	前腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in foreleg (bleeding)	前腿的轻微刺伤（流血）
+10	Minor puncture	hand	0 或 2	Minor puncture in left hand	minor puncture in left hand	左手的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left hand (bleeding)	左手的轻微刺伤（流血）
+10	Minor puncture	hand	1	Minor puncture in right hand	minor puncture in right hand	右手的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right hand (bleeding)	右手的轻微刺伤（流血）
+10	Minor puncture	hand	其他	Minor puncture in hand	minor puncture in hand	手的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in hand (bleeding)	手的轻微刺伤（流血）
+10	Minor puncture	paw	0 或 2	Minor puncture in left paw	minor puncture in left paw	左爪掌的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left paw (bleeding)	左爪掌的轻微刺伤（流血）
+10	Minor puncture	paw	1	Minor puncture in right paw	minor puncture in right paw	右爪掌的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right paw (bleeding)	右爪掌的轻微刺伤（流血）
+10	Minor puncture	paw	其他	Minor puncture in paw	minor puncture in paw	爪掌的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in paw (bleeding)	爪掌的轻微刺伤（流血）
+10	Minor puncture	thorax	0 或 2	Minor puncture in left thorax	minor puncture in left thorax	左胸部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left thorax (bleeding)	左胸部的轻微刺伤（流血）
+10	Minor puncture	thorax	1	Minor puncture in right thorax	minor puncture in right thorax	右胸部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right thorax (bleeding)	右胸部的轻微刺伤（流血）
+10	Minor puncture	thorax	其他	Minor puncture in thorax	minor puncture in thorax	胸部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in thorax (bleeding)	胸部的轻微刺伤（流血）
+10	Minor puncture	abdomen	0 或 2	Minor puncture in left abdomen	minor puncture in left abdomen	左腹部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left abdomen (bleeding)	左腹部的轻微刺伤（流血）
+10	Minor puncture	abdomen	1	Minor puncture in right abdomen	minor puncture in right abdomen	右腹部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right abdomen (bleeding)	右腹部的轻微刺伤（流血）
+10	Minor puncture	abdomen	其他	Minor puncture in abdomen	minor puncture in abdomen	腹部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in abdomen (bleeding)	腹部的轻微刺伤（流血）
+10	Minor puncture	hip	0 或 2	Minor puncture in left hip	minor puncture in left hip	左髋部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left hip (bleeding)	左髋部的轻微刺伤（流血）
+10	Minor puncture	hip	1	Minor puncture in right hip	minor puncture in right hip	右髋部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right hip (bleeding)	右髋部的轻微刺伤（流血）
+10	Minor puncture	hip	其他	Minor puncture in hip	minor puncture in hip	髋部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in hip (bleeding)	髋部的轻微刺伤（流血）
+10	Minor puncture	groin	0 或 2	Minor puncture in left groin	minor puncture in left groin	左腹股沟的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left groin (bleeding)	左腹股沟的轻微刺伤（流血）
+10	Minor puncture	groin	1	Minor puncture in right groin	minor puncture in right groin	右腹股沟的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right groin (bleeding)	右腹股沟的轻微刺伤（流血）
+10	Minor puncture	groin	其他	Minor puncture in groin	minor puncture in groin	腹股沟的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in groin (bleeding)	腹股沟的轻微刺伤（流血）
+10	Minor puncture	thigh	0 或 2	Minor puncture in left thigh	minor puncture in left thigh	左大腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left thigh (bleeding)	左大腿的轻微刺伤（流血）
+10	Minor puncture	thigh	1	Minor puncture in right thigh	minor puncture in right thigh	右大腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right thigh (bleeding)	右大腿的轻微刺伤（流血）
+10	Minor puncture	thigh	其他	Minor puncture in thigh	minor puncture in thigh	大腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in thigh (bleeding)	大腿的轻微刺伤（流血）
+10	Minor puncture	knee	0 或 2	Minor puncture in left knee	minor puncture in left knee	左膝部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left knee (bleeding)	左膝部的轻微刺伤（流血）
+10	Minor puncture	knee	1	Minor puncture in right knee	minor puncture in right knee	右膝部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right knee (bleeding)	右膝部的轻微刺伤（流血）
+10	Minor puncture	knee	其他	Minor puncture in knee	minor puncture in knee	膝部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in knee (bleeding)	膝部的轻微刺伤（流血）
+10	Minor puncture	calf	0 或 2	Minor puncture in left calf	minor puncture in left calf	左小腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left calf (bleeding)	左小腿的轻微刺伤（流血）
+10	Minor puncture	calf	1	Minor puncture in right calf	minor puncture in right calf	右小腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right calf (bleeding)	右小腿的轻微刺伤（流血）
+10	Minor puncture	calf	其他	Minor puncture in calf	minor puncture in calf	小腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in calf (bleeding)	小腿的轻微刺伤（流血）
+10	Minor puncture	shank	0 或 2	Minor puncture in left shank	minor puncture in left shank	左胫部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left shank (bleeding)	左胫部的轻微刺伤（流血）
+10	Minor puncture	shank	1	Minor puncture in right shank	minor puncture in right shank	右胫部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right shank (bleeding)	右胫部的轻微刺伤（流血）
+10	Minor puncture	shank	其他	Minor puncture in shank	minor puncture in shank	胫部的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in shank (bleeding)	胫部的轻微刺伤（流血）
+10	Minor puncture	foot	0 或 2	Minor puncture in left foot	minor puncture in left foot	左脚的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left foot (bleeding)	左脚的轻微刺伤（流血）
+10	Minor puncture	foot	1	Minor puncture in right foot	minor puncture in right foot	右脚的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right foot (bleeding)	右脚的轻微刺伤（流血）
+10	Minor puncture	foot	其他	Minor puncture in foot	minor puncture in foot	脚的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in foot (bleeding)	脚的轻微刺伤（流血）
+10	Minor puncture	hindleg	0 或 2	Minor puncture in left hindleg	minor puncture in left hindleg	左后腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left hindleg (bleeding)	左后腿的轻微刺伤（流血）
+10	Minor puncture	hindleg	1	Minor puncture in right hindleg	minor puncture in right hindleg	右后腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right hindleg (bleeding)	右后腿的轻微刺伤（流血）
+10	Minor puncture	hindleg	其他	Minor puncture in hindleg	minor puncture in hindleg	后腿的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in hindleg (bleeding)	后腿的轻微刺伤（流血）
+10	Minor puncture	hoof	0 或 2	Minor puncture in left hoof	minor puncture in left hoof	左蹄子的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left hoof (bleeding)	左蹄子的轻微刺伤（流血）
+10	Minor puncture	hoof	1	Minor puncture in right hoof	minor puncture in right hoof	右蹄子的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right hoof (bleeding)	右蹄子的轻微刺伤（流血）
+10	Minor puncture	hoof	其他	Minor puncture in hoof	minor puncture in hoof	蹄子的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in hoof (bleeding)	蹄子的轻微刺伤（流血）
+10	Minor puncture	tail	0 或 2	Minor puncture in left tail	minor puncture in left tail	左尾巴的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left tail (bleeding)	左尾巴的轻微刺伤（流血）
+10	Minor puncture	tail	1	Minor puncture in right tail	minor puncture in right tail	右尾巴的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right tail (bleeding)	右尾巴的轻微刺伤（流血）
+10	Minor puncture	tail	其他	Minor puncture in tail	minor puncture in tail	尾巴的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in tail (bleeding)	尾巴的轻微刺伤（流血）
+10	Minor puncture	wing	0 或 2	Minor puncture in left wing	minor puncture in left wing	左翅膀的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in left wing (bleeding)	左翅膀的轻微刺伤（流血）
+10	Minor puncture	wing	1	Minor puncture in right wing	minor puncture in right wing	右翅膀的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in right wing (bleeding)	右翅膀的轻微刺伤（流血）
+10	Minor puncture	wing	其他	Minor puncture in wing	minor puncture in wing	翅膀的轻微刺伤	人物非 -1 且出血字段非零	Minor puncture in wing (bleeding)	翅膀的轻微刺伤（流血）
+11	Serious puncture	skull	0 或 2	Serious puncture in left skull	serious puncture in left skull	左头颅的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left skull (bleeding)	左头颅的严重刺伤（流血）
+11	Serious puncture	skull	1	Serious puncture in right skull	serious puncture in right skull	右头颅的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right skull (bleeding)	右头颅的严重刺伤（流血）
+11	Serious puncture	skull	其他	Serious puncture in skull	serious puncture in skull	头颅的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in skull (bleeding)	头颅的严重刺伤（流血）
+11	Serious puncture	eye	0 或 2	Serious puncture in left eye	serious puncture in left eye	左眼的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left eye (bleeding)	左眼的严重刺伤（流血）
+11	Serious puncture	eye	1	Serious puncture in right eye	serious puncture in right eye	右眼的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right eye (bleeding)	右眼的严重刺伤（流血）
+11	Serious puncture	eye	其他	Serious puncture in eye	serious puncture in eye	眼睛的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in eye (bleeding)	眼睛的严重刺伤（流血）
+11	Serious puncture	face	0 或 2	Serious puncture in left face	serious puncture in left face	左面部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left face (bleeding)	左面部的严重刺伤（流血）
+11	Serious puncture	face	1	Serious puncture in right face	serious puncture in right face	右面部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right face (bleeding)	右面部的严重刺伤（流血）
+11	Serious puncture	face	其他	Serious puncture in face	serious puncture in face	面部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in face (bleeding)	面部的严重刺伤（流血）
+11	Serious puncture	neck	0 或 2	Serious puncture in left neck	serious puncture in left neck	左颈部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left neck (bleeding)	左颈部的严重刺伤（流血）
+11	Serious puncture	neck	1	Serious puncture in right neck	serious puncture in right neck	右颈部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right neck (bleeding)	右颈部的严重刺伤（流血）
+11	Serious puncture	neck	其他	Serious puncture in neck	serious puncture in neck	颈部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in neck (bleeding)	颈部的严重刺伤（流血）
+11	Serious puncture	shoulder	0 或 2	Serious puncture in left shoulder	serious puncture in left shoulder	左肩部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left shoulder (bleeding)	左肩部的严重刺伤（流血）
+11	Serious puncture	shoulder	1	Serious puncture in right shoulder	serious puncture in right shoulder	右肩部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right shoulder (bleeding)	右肩部的严重刺伤（流血）
+11	Serious puncture	shoulder	其他	Serious puncture in shoulder	serious puncture in shoulder	肩部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in shoulder (bleeding)	肩部的严重刺伤（流血）
+11	Serious puncture	upper arm	0 或 2	Serious puncture in left upper arm	serious puncture in left upper arm	左上臂的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left upper arm (bleeding)	左上臂的严重刺伤（流血）
+11	Serious puncture	upper arm	1	Serious puncture in right upper arm	serious puncture in right upper arm	右上臂的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right upper arm (bleeding)	右上臂的严重刺伤（流血）
+11	Serious puncture	upper arm	其他	Serious puncture in upper arm	serious puncture in upper arm	上臂的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in upper arm (bleeding)	上臂的严重刺伤（流血）
+11	Serious puncture	elbow	0 或 2	Serious puncture in left elbow	serious puncture in left elbow	左肘部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left elbow (bleeding)	左肘部的严重刺伤（流血）
+11	Serious puncture	elbow	1	Serious puncture in right elbow	serious puncture in right elbow	右肘部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right elbow (bleeding)	右肘部的严重刺伤（流血）
+11	Serious puncture	elbow	其他	Serious puncture in elbow	serious puncture in elbow	肘部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in elbow (bleeding)	肘部的严重刺伤（流血）
+11	Serious puncture	forearm	0 或 2	Serious puncture in left forearm	serious puncture in left forearm	左前臂的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left forearm (bleeding)	左前臂的严重刺伤（流血）
+11	Serious puncture	forearm	1	Serious puncture in right forearm	serious puncture in right forearm	右前臂的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right forearm (bleeding)	右前臂的严重刺伤（流血）
+11	Serious puncture	forearm	其他	Serious puncture in forearm	serious puncture in forearm	前臂的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in forearm (bleeding)	前臂的严重刺伤（流血）
+11	Serious puncture	foreleg	0 或 2	Serious puncture in left foreleg	serious puncture in left foreleg	左前腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left foreleg (bleeding)	左前腿的严重刺伤（流血）
+11	Serious puncture	foreleg	1	Serious puncture in right foreleg	serious puncture in right foreleg	右前腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right foreleg (bleeding)	右前腿的严重刺伤（流血）
+11	Serious puncture	foreleg	其他	Serious puncture in foreleg	serious puncture in foreleg	前腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in foreleg (bleeding)	前腿的严重刺伤（流血）
+11	Serious puncture	hand	0 或 2	Serious puncture in left hand	serious puncture in left hand	左手的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left hand (bleeding)	左手的严重刺伤（流血）
+11	Serious puncture	hand	1	Serious puncture in right hand	serious puncture in right hand	右手的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right hand (bleeding)	右手的严重刺伤（流血）
+11	Serious puncture	hand	其他	Serious puncture in hand	serious puncture in hand	手的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in hand (bleeding)	手的严重刺伤（流血）
+11	Serious puncture	paw	0 或 2	Serious puncture in left paw	serious puncture in left paw	左爪掌的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left paw (bleeding)	左爪掌的严重刺伤（流血）
+11	Serious puncture	paw	1	Serious puncture in right paw	serious puncture in right paw	右爪掌的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right paw (bleeding)	右爪掌的严重刺伤（流血）
+11	Serious puncture	paw	其他	Serious puncture in paw	serious puncture in paw	爪掌的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in paw (bleeding)	爪掌的严重刺伤（流血）
+11	Serious puncture	thorax	0 或 2	Serious puncture in left thorax	serious puncture in left thorax	左胸部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left thorax (bleeding)	左胸部的严重刺伤（流血）
+11	Serious puncture	thorax	1	Serious puncture in right thorax	serious puncture in right thorax	右胸部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right thorax (bleeding)	右胸部的严重刺伤（流血）
+11	Serious puncture	thorax	其他	Serious puncture in thorax	serious puncture in thorax	胸部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in thorax (bleeding)	胸部的严重刺伤（流血）
+11	Serious puncture	abdomen	0 或 2	Serious puncture in left abdomen	serious puncture in left abdomen	左腹部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left abdomen (bleeding)	左腹部的严重刺伤（流血）
+11	Serious puncture	abdomen	1	Serious puncture in right abdomen	serious puncture in right abdomen	右腹部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right abdomen (bleeding)	右腹部的严重刺伤（流血）
+11	Serious puncture	abdomen	其他	Serious puncture in abdomen	serious puncture in abdomen	腹部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in abdomen (bleeding)	腹部的严重刺伤（流血）
+11	Serious puncture	hip	0 或 2	Serious puncture in left hip	serious puncture in left hip	左髋部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left hip (bleeding)	左髋部的严重刺伤（流血）
+11	Serious puncture	hip	1	Serious puncture in right hip	serious puncture in right hip	右髋部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right hip (bleeding)	右髋部的严重刺伤（流血）
+11	Serious puncture	hip	其他	Serious puncture in hip	serious puncture in hip	髋部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in hip (bleeding)	髋部的严重刺伤（流血）
+11	Serious puncture	groin	0 或 2	Serious puncture in left groin	serious puncture in left groin	左腹股沟的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left groin (bleeding)	左腹股沟的严重刺伤（流血）
+11	Serious puncture	groin	1	Serious puncture in right groin	serious puncture in right groin	右腹股沟的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right groin (bleeding)	右腹股沟的严重刺伤（流血）
+11	Serious puncture	groin	其他	Serious puncture in groin	serious puncture in groin	腹股沟的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in groin (bleeding)	腹股沟的严重刺伤（流血）
+11	Serious puncture	thigh	0 或 2	Serious puncture in left thigh	serious puncture in left thigh	左大腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left thigh (bleeding)	左大腿的严重刺伤（流血）
+11	Serious puncture	thigh	1	Serious puncture in right thigh	serious puncture in right thigh	右大腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right thigh (bleeding)	右大腿的严重刺伤（流血）
+11	Serious puncture	thigh	其他	Serious puncture in thigh	serious puncture in thigh	大腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in thigh (bleeding)	大腿的严重刺伤（流血）
+11	Serious puncture	knee	0 或 2	Serious puncture in left knee	serious puncture in left knee	左膝部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left knee (bleeding)	左膝部的严重刺伤（流血）
+11	Serious puncture	knee	1	Serious puncture in right knee	serious puncture in right knee	右膝部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right knee (bleeding)	右膝部的严重刺伤（流血）
+11	Serious puncture	knee	其他	Serious puncture in knee	serious puncture in knee	膝部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in knee (bleeding)	膝部的严重刺伤（流血）
+11	Serious puncture	calf	0 或 2	Serious puncture in left calf	serious puncture in left calf	左小腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left calf (bleeding)	左小腿的严重刺伤（流血）
+11	Serious puncture	calf	1	Serious puncture in right calf	serious puncture in right calf	右小腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right calf (bleeding)	右小腿的严重刺伤（流血）
+11	Serious puncture	calf	其他	Serious puncture in calf	serious puncture in calf	小腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in calf (bleeding)	小腿的严重刺伤（流血）
+11	Serious puncture	shank	0 或 2	Serious puncture in left shank	serious puncture in left shank	左胫部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left shank (bleeding)	左胫部的严重刺伤（流血）
+11	Serious puncture	shank	1	Serious puncture in right shank	serious puncture in right shank	右胫部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right shank (bleeding)	右胫部的严重刺伤（流血）
+11	Serious puncture	shank	其他	Serious puncture in shank	serious puncture in shank	胫部的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in shank (bleeding)	胫部的严重刺伤（流血）
+11	Serious puncture	foot	0 或 2	Serious puncture in left foot	serious puncture in left foot	左脚的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left foot (bleeding)	左脚的严重刺伤（流血）
+11	Serious puncture	foot	1	Serious puncture in right foot	serious puncture in right foot	右脚的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right foot (bleeding)	右脚的严重刺伤（流血）
+11	Serious puncture	foot	其他	Serious puncture in foot	serious puncture in foot	脚的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in foot (bleeding)	脚的严重刺伤（流血）
+11	Serious puncture	hindleg	0 或 2	Serious puncture in left hindleg	serious puncture in left hindleg	左后腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left hindleg (bleeding)	左后腿的严重刺伤（流血）
+11	Serious puncture	hindleg	1	Serious puncture in right hindleg	serious puncture in right hindleg	右后腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right hindleg (bleeding)	右后腿的严重刺伤（流血）
+11	Serious puncture	hindleg	其他	Serious puncture in hindleg	serious puncture in hindleg	后腿的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in hindleg (bleeding)	后腿的严重刺伤（流血）
+11	Serious puncture	hoof	0 或 2	Serious puncture in left hoof	serious puncture in left hoof	左蹄子的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left hoof (bleeding)	左蹄子的严重刺伤（流血）
+11	Serious puncture	hoof	1	Serious puncture in right hoof	serious puncture in right hoof	右蹄子的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right hoof (bleeding)	右蹄子的严重刺伤（流血）
+11	Serious puncture	hoof	其他	Serious puncture in hoof	serious puncture in hoof	蹄子的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in hoof (bleeding)	蹄子的严重刺伤（流血）
+11	Serious puncture	tail	0 或 2	Serious puncture in left tail	serious puncture in left tail	左尾巴的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left tail (bleeding)	左尾巴的严重刺伤（流血）
+11	Serious puncture	tail	1	Serious puncture in right tail	serious puncture in right tail	右尾巴的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right tail (bleeding)	右尾巴的严重刺伤（流血）
+11	Serious puncture	tail	其他	Serious puncture in tail	serious puncture in tail	尾巴的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in tail (bleeding)	尾巴的严重刺伤（流血）
+11	Serious puncture	wing	0 或 2	Serious puncture in left wing	serious puncture in left wing	左翅膀的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in left wing (bleeding)	左翅膀的严重刺伤（流血）
+11	Serious puncture	wing	1	Serious puncture in right wing	serious puncture in right wing	右翅膀的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in right wing (bleeding)	右翅膀的严重刺伤（流血）
+11	Serious puncture	wing	其他	Serious puncture in wing	serious puncture in wing	翅膀的严重刺伤	人物非 -1 且出血字段非零	Serious puncture in wing (bleeding)	翅膀的严重刺伤（流血）
+12	Deep puncture	skull	0 或 2	Deep puncture in left skull	deep puncture in left skull	左头颅的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left skull (bleeding)	左头颅的深刺伤（流血）
+12	Deep puncture	skull	1	Deep puncture in right skull	deep puncture in right skull	右头颅的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right skull (bleeding)	右头颅的深刺伤（流血）
+12	Deep puncture	skull	其他	Deep puncture in skull	deep puncture in skull	头颅的深刺伤	人物非 -1 且出血字段非零	Deep puncture in skull (bleeding)	头颅的深刺伤（流血）
+12	Deep puncture	eye	0 或 2	Deep puncture in left eye	deep puncture in left eye	左眼的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left eye (bleeding)	左眼的深刺伤（流血）
+12	Deep puncture	eye	1	Deep puncture in right eye	deep puncture in right eye	右眼的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right eye (bleeding)	右眼的深刺伤（流血）
+12	Deep puncture	eye	其他	Deep puncture in eye	deep puncture in eye	眼睛的深刺伤	人物非 -1 且出血字段非零	Deep puncture in eye (bleeding)	眼睛的深刺伤（流血）
+12	Deep puncture	face	0 或 2	Deep puncture in left face	deep puncture in left face	左面部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left face (bleeding)	左面部的深刺伤（流血）
+12	Deep puncture	face	1	Deep puncture in right face	deep puncture in right face	右面部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right face (bleeding)	右面部的深刺伤（流血）
+12	Deep puncture	face	其他	Deep puncture in face	deep puncture in face	面部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in face (bleeding)	面部的深刺伤（流血）
+12	Deep puncture	neck	0 或 2	Deep puncture in left neck	deep puncture in left neck	左颈部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left neck (bleeding)	左颈部的深刺伤（流血）
+12	Deep puncture	neck	1	Deep puncture in right neck	deep puncture in right neck	右颈部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right neck (bleeding)	右颈部的深刺伤（流血）
+12	Deep puncture	neck	其他	Deep puncture in neck	deep puncture in neck	颈部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in neck (bleeding)	颈部的深刺伤（流血）
+12	Deep puncture	shoulder	0 或 2	Deep puncture in left shoulder	deep puncture in left shoulder	左肩部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left shoulder (bleeding)	左肩部的深刺伤（流血）
+12	Deep puncture	shoulder	1	Deep puncture in right shoulder	deep puncture in right shoulder	右肩部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right shoulder (bleeding)	右肩部的深刺伤（流血）
+12	Deep puncture	shoulder	其他	Deep puncture in shoulder	deep puncture in shoulder	肩部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in shoulder (bleeding)	肩部的深刺伤（流血）
+12	Deep puncture	upper arm	0 或 2	Deep puncture in left upper arm	deep puncture in left upper arm	左上臂的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left upper arm (bleeding)	左上臂的深刺伤（流血）
+12	Deep puncture	upper arm	1	Deep puncture in right upper arm	deep puncture in right upper arm	右上臂的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right upper arm (bleeding)	右上臂的深刺伤（流血）
+12	Deep puncture	upper arm	其他	Deep puncture in upper arm	deep puncture in upper arm	上臂的深刺伤	人物非 -1 且出血字段非零	Deep puncture in upper arm (bleeding)	上臂的深刺伤（流血）
+12	Deep puncture	elbow	0 或 2	Deep puncture in left elbow	deep puncture in left elbow	左肘部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left elbow (bleeding)	左肘部的深刺伤（流血）
+12	Deep puncture	elbow	1	Deep puncture in right elbow	deep puncture in right elbow	右肘部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right elbow (bleeding)	右肘部的深刺伤（流血）
+12	Deep puncture	elbow	其他	Deep puncture in elbow	deep puncture in elbow	肘部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in elbow (bleeding)	肘部的深刺伤（流血）
+12	Deep puncture	forearm	0 或 2	Deep puncture in left forearm	deep puncture in left forearm	左前臂的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left forearm (bleeding)	左前臂的深刺伤（流血）
+12	Deep puncture	forearm	1	Deep puncture in right forearm	deep puncture in right forearm	右前臂的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right forearm (bleeding)	右前臂的深刺伤（流血）
+12	Deep puncture	forearm	其他	Deep puncture in forearm	deep puncture in forearm	前臂的深刺伤	人物非 -1 且出血字段非零	Deep puncture in forearm (bleeding)	前臂的深刺伤（流血）
+12	Deep puncture	foreleg	0 或 2	Deep puncture in left foreleg	deep puncture in left foreleg	左前腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left foreleg (bleeding)	左前腿的深刺伤（流血）
+12	Deep puncture	foreleg	1	Deep puncture in right foreleg	deep puncture in right foreleg	右前腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right foreleg (bleeding)	右前腿的深刺伤（流血）
+12	Deep puncture	foreleg	其他	Deep puncture in foreleg	deep puncture in foreleg	前腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in foreleg (bleeding)	前腿的深刺伤（流血）
+12	Deep puncture	hand	0 或 2	Deep puncture in left hand	deep puncture in left hand	左手的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left hand (bleeding)	左手的深刺伤（流血）
+12	Deep puncture	hand	1	Deep puncture in right hand	deep puncture in right hand	右手的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right hand (bleeding)	右手的深刺伤（流血）
+12	Deep puncture	hand	其他	Deep puncture in hand	deep puncture in hand	手的深刺伤	人物非 -1 且出血字段非零	Deep puncture in hand (bleeding)	手的深刺伤（流血）
+12	Deep puncture	paw	0 或 2	Deep puncture in left paw	deep puncture in left paw	左爪掌的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left paw (bleeding)	左爪掌的深刺伤（流血）
+12	Deep puncture	paw	1	Deep puncture in right paw	deep puncture in right paw	右爪掌的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right paw (bleeding)	右爪掌的深刺伤（流血）
+12	Deep puncture	paw	其他	Deep puncture in paw	deep puncture in paw	爪掌的深刺伤	人物非 -1 且出血字段非零	Deep puncture in paw (bleeding)	爪掌的深刺伤（流血）
+12	Deep puncture	thorax	0 或 2	Deep puncture in left thorax	deep puncture in left thorax	左胸部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left thorax (bleeding)	左胸部的深刺伤（流血）
+12	Deep puncture	thorax	1	Deep puncture in right thorax	deep puncture in right thorax	右胸部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right thorax (bleeding)	右胸部的深刺伤（流血）
+12	Deep puncture	thorax	其他	Deep puncture in thorax	deep puncture in thorax	胸部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in thorax (bleeding)	胸部的深刺伤（流血）
+12	Deep puncture	abdomen	0 或 2	Deep puncture in left abdomen	deep puncture in left abdomen	左腹部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left abdomen (bleeding)	左腹部的深刺伤（流血）
+12	Deep puncture	abdomen	1	Deep puncture in right abdomen	deep puncture in right abdomen	右腹部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right abdomen (bleeding)	右腹部的深刺伤（流血）
+12	Deep puncture	abdomen	其他	Deep puncture in abdomen	deep puncture in abdomen	腹部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in abdomen (bleeding)	腹部的深刺伤（流血）
+12	Deep puncture	hip	0 或 2	Deep puncture in left hip	deep puncture in left hip	左髋部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left hip (bleeding)	左髋部的深刺伤（流血）
+12	Deep puncture	hip	1	Deep puncture in right hip	deep puncture in right hip	右髋部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right hip (bleeding)	右髋部的深刺伤（流血）
+12	Deep puncture	hip	其他	Deep puncture in hip	deep puncture in hip	髋部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in hip (bleeding)	髋部的深刺伤（流血）
+12	Deep puncture	groin	0 或 2	Deep puncture in left groin	deep puncture in left groin	左腹股沟的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left groin (bleeding)	左腹股沟的深刺伤（流血）
+12	Deep puncture	groin	1	Deep puncture in right groin	deep puncture in right groin	右腹股沟的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right groin (bleeding)	右腹股沟的深刺伤（流血）
+12	Deep puncture	groin	其他	Deep puncture in groin	deep puncture in groin	腹股沟的深刺伤	人物非 -1 且出血字段非零	Deep puncture in groin (bleeding)	腹股沟的深刺伤（流血）
+12	Deep puncture	thigh	0 或 2	Deep puncture in left thigh	deep puncture in left thigh	左大腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left thigh (bleeding)	左大腿的深刺伤（流血）
+12	Deep puncture	thigh	1	Deep puncture in right thigh	deep puncture in right thigh	右大腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right thigh (bleeding)	右大腿的深刺伤（流血）
+12	Deep puncture	thigh	其他	Deep puncture in thigh	deep puncture in thigh	大腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in thigh (bleeding)	大腿的深刺伤（流血）
+12	Deep puncture	knee	0 或 2	Deep puncture in left knee	deep puncture in left knee	左膝部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left knee (bleeding)	左膝部的深刺伤（流血）
+12	Deep puncture	knee	1	Deep puncture in right knee	deep puncture in right knee	右膝部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right knee (bleeding)	右膝部的深刺伤（流血）
+12	Deep puncture	knee	其他	Deep puncture in knee	deep puncture in knee	膝部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in knee (bleeding)	膝部的深刺伤（流血）
+12	Deep puncture	calf	0 或 2	Deep puncture in left calf	deep puncture in left calf	左小腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left calf (bleeding)	左小腿的深刺伤（流血）
+12	Deep puncture	calf	1	Deep puncture in right calf	deep puncture in right calf	右小腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right calf (bleeding)	右小腿的深刺伤（流血）
+12	Deep puncture	calf	其他	Deep puncture in calf	deep puncture in calf	小腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in calf (bleeding)	小腿的深刺伤（流血）
+12	Deep puncture	shank	0 或 2	Deep puncture in left shank	deep puncture in left shank	左胫部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left shank (bleeding)	左胫部的深刺伤（流血）
+12	Deep puncture	shank	1	Deep puncture in right shank	deep puncture in right shank	右胫部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right shank (bleeding)	右胫部的深刺伤（流血）
+12	Deep puncture	shank	其他	Deep puncture in shank	deep puncture in shank	胫部的深刺伤	人物非 -1 且出血字段非零	Deep puncture in shank (bleeding)	胫部的深刺伤（流血）
+12	Deep puncture	foot	0 或 2	Deep puncture in left foot	deep puncture in left foot	左脚的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left foot (bleeding)	左脚的深刺伤（流血）
+12	Deep puncture	foot	1	Deep puncture in right foot	deep puncture in right foot	右脚的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right foot (bleeding)	右脚的深刺伤（流血）
+12	Deep puncture	foot	其他	Deep puncture in foot	deep puncture in foot	脚的深刺伤	人物非 -1 且出血字段非零	Deep puncture in foot (bleeding)	脚的深刺伤（流血）
+12	Deep puncture	hindleg	0 或 2	Deep puncture in left hindleg	deep puncture in left hindleg	左后腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left hindleg (bleeding)	左后腿的深刺伤（流血）
+12	Deep puncture	hindleg	1	Deep puncture in right hindleg	deep puncture in right hindleg	右后腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right hindleg (bleeding)	右后腿的深刺伤（流血）
+12	Deep puncture	hindleg	其他	Deep puncture in hindleg	deep puncture in hindleg	后腿的深刺伤	人物非 -1 且出血字段非零	Deep puncture in hindleg (bleeding)	后腿的深刺伤（流血）
+12	Deep puncture	hoof	0 或 2	Deep puncture in left hoof	deep puncture in left hoof	左蹄子的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left hoof (bleeding)	左蹄子的深刺伤（流血）
+12	Deep puncture	hoof	1	Deep puncture in right hoof	deep puncture in right hoof	右蹄子的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right hoof (bleeding)	右蹄子的深刺伤（流血）
+12	Deep puncture	hoof	其他	Deep puncture in hoof	deep puncture in hoof	蹄子的深刺伤	人物非 -1 且出血字段非零	Deep puncture in hoof (bleeding)	蹄子的深刺伤（流血）
+12	Deep puncture	tail	0 或 2	Deep puncture in left tail	deep puncture in left tail	左尾巴的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left tail (bleeding)	左尾巴的深刺伤（流血）
+12	Deep puncture	tail	1	Deep puncture in right tail	deep puncture in right tail	右尾巴的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right tail (bleeding)	右尾巴的深刺伤（流血）
+12	Deep puncture	tail	其他	Deep puncture in tail	deep puncture in tail	尾巴的深刺伤	人物非 -1 且出血字段非零	Deep puncture in tail (bleeding)	尾巴的深刺伤（流血）
+12	Deep puncture	wing	0 或 2	Deep puncture in left wing	deep puncture in left wing	左翅膀的深刺伤	人物非 -1 且出血字段非零	Deep puncture in left wing (bleeding)	左翅膀的深刺伤（流血）
+12	Deep puncture	wing	1	Deep puncture in right wing	deep puncture in right wing	右翅膀的深刺伤	人物非 -1 且出血字段非零	Deep puncture in right wing (bleeding)	右翅膀的深刺伤（流血）
+12	Deep puncture	wing	其他	Deep puncture in wing	deep puncture in wing	翅膀的深刺伤	人物非 -1 且出血字段非零	Deep puncture in wing (bleeding)	翅膀的深刺伤（流血）
+13	Minor burn	skull	0 或 2	Minor burn in left skull	minor burn in left skull	左头颅的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left skull (bleeding)	左头颅的轻微烧伤（流血）
+13	Minor burn	skull	1	Minor burn in right skull	minor burn in right skull	右头颅的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right skull (bleeding)	右头颅的轻微烧伤（流血）
+13	Minor burn	skull	其他	Minor burn in skull	minor burn in skull	头颅的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in skull (bleeding)	头颅的轻微烧伤（流血）
+13	Minor burn	eye	0 或 2	Minor burn in left eye	minor burn in left eye	左眼的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left eye (bleeding)	左眼的轻微烧伤（流血）
+13	Minor burn	eye	1	Minor burn in right eye	minor burn in right eye	右眼的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right eye (bleeding)	右眼的轻微烧伤（流血）
+13	Minor burn	eye	其他	Minor burn in eye	minor burn in eye	眼睛的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in eye (bleeding)	眼睛的轻微烧伤（流血）
+13	Minor burn	face	0 或 2	Minor burn in left face	minor burn in left face	左面部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left face (bleeding)	左面部的轻微烧伤（流血）
+13	Minor burn	face	1	Minor burn in right face	minor burn in right face	右面部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right face (bleeding)	右面部的轻微烧伤（流血）
+13	Minor burn	face	其他	Minor burn in face	minor burn in face	面部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in face (bleeding)	面部的轻微烧伤（流血）
+13	Minor burn	neck	0 或 2	Minor burn in left neck	minor burn in left neck	左颈部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left neck (bleeding)	左颈部的轻微烧伤（流血）
+13	Minor burn	neck	1	Minor burn in right neck	minor burn in right neck	右颈部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right neck (bleeding)	右颈部的轻微烧伤（流血）
+13	Minor burn	neck	其他	Minor burn in neck	minor burn in neck	颈部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in neck (bleeding)	颈部的轻微烧伤（流血）
+13	Minor burn	shoulder	0 或 2	Minor burn in left shoulder	minor burn in left shoulder	左肩部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left shoulder (bleeding)	左肩部的轻微烧伤（流血）
+13	Minor burn	shoulder	1	Minor burn in right shoulder	minor burn in right shoulder	右肩部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right shoulder (bleeding)	右肩部的轻微烧伤（流血）
+13	Minor burn	shoulder	其他	Minor burn in shoulder	minor burn in shoulder	肩部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in shoulder (bleeding)	肩部的轻微烧伤（流血）
+13	Minor burn	upper arm	0 或 2	Minor burn in left upper arm	minor burn in left upper arm	左上臂的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left upper arm (bleeding)	左上臂的轻微烧伤（流血）
+13	Minor burn	upper arm	1	Minor burn in right upper arm	minor burn in right upper arm	右上臂的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right upper arm (bleeding)	右上臂的轻微烧伤（流血）
+13	Minor burn	upper arm	其他	Minor burn in upper arm	minor burn in upper arm	上臂的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in upper arm (bleeding)	上臂的轻微烧伤（流血）
+13	Minor burn	elbow	0 或 2	Minor burn in left elbow	minor burn in left elbow	左肘部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left elbow (bleeding)	左肘部的轻微烧伤（流血）
+13	Minor burn	elbow	1	Minor burn in right elbow	minor burn in right elbow	右肘部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right elbow (bleeding)	右肘部的轻微烧伤（流血）
+13	Minor burn	elbow	其他	Minor burn in elbow	minor burn in elbow	肘部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in elbow (bleeding)	肘部的轻微烧伤（流血）
+13	Minor burn	forearm	0 或 2	Minor burn in left forearm	minor burn in left forearm	左前臂的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left forearm (bleeding)	左前臂的轻微烧伤（流血）
+13	Minor burn	forearm	1	Minor burn in right forearm	minor burn in right forearm	右前臂的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right forearm (bleeding)	右前臂的轻微烧伤（流血）
+13	Minor burn	forearm	其他	Minor burn in forearm	minor burn in forearm	前臂的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in forearm (bleeding)	前臂的轻微烧伤（流血）
+13	Minor burn	foreleg	0 或 2	Minor burn in left foreleg	minor burn in left foreleg	左前腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left foreleg (bleeding)	左前腿的轻微烧伤（流血）
+13	Minor burn	foreleg	1	Minor burn in right foreleg	minor burn in right foreleg	右前腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right foreleg (bleeding)	右前腿的轻微烧伤（流血）
+13	Minor burn	foreleg	其他	Minor burn in foreleg	minor burn in foreleg	前腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in foreleg (bleeding)	前腿的轻微烧伤（流血）
+13	Minor burn	hand	0 或 2	Minor burn in left hand	minor burn in left hand	左手的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left hand (bleeding)	左手的轻微烧伤（流血）
+13	Minor burn	hand	1	Minor burn in right hand	minor burn in right hand	右手的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right hand (bleeding)	右手的轻微烧伤（流血）
+13	Minor burn	hand	其他	Minor burn in hand	minor burn in hand	手的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in hand (bleeding)	手的轻微烧伤（流血）
+13	Minor burn	paw	0 或 2	Minor burn in left paw	minor burn in left paw	左爪掌的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left paw (bleeding)	左爪掌的轻微烧伤（流血）
+13	Minor burn	paw	1	Minor burn in right paw	minor burn in right paw	右爪掌的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right paw (bleeding)	右爪掌的轻微烧伤（流血）
+13	Minor burn	paw	其他	Minor burn in paw	minor burn in paw	爪掌的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in paw (bleeding)	爪掌的轻微烧伤（流血）
+13	Minor burn	thorax	0 或 2	Minor burn in left thorax	minor burn in left thorax	左胸部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left thorax (bleeding)	左胸部的轻微烧伤（流血）
+13	Minor burn	thorax	1	Minor burn in right thorax	minor burn in right thorax	右胸部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right thorax (bleeding)	右胸部的轻微烧伤（流血）
+13	Minor burn	thorax	其他	Minor burn in thorax	minor burn in thorax	胸部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in thorax (bleeding)	胸部的轻微烧伤（流血）
+13	Minor burn	abdomen	0 或 2	Minor burn in left abdomen	minor burn in left abdomen	左腹部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left abdomen (bleeding)	左腹部的轻微烧伤（流血）
+13	Minor burn	abdomen	1	Minor burn in right abdomen	minor burn in right abdomen	右腹部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right abdomen (bleeding)	右腹部的轻微烧伤（流血）
+13	Minor burn	abdomen	其他	Minor burn in abdomen	minor burn in abdomen	腹部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in abdomen (bleeding)	腹部的轻微烧伤（流血）
+13	Minor burn	hip	0 或 2	Minor burn in left hip	minor burn in left hip	左髋部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left hip (bleeding)	左髋部的轻微烧伤（流血）
+13	Minor burn	hip	1	Minor burn in right hip	minor burn in right hip	右髋部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right hip (bleeding)	右髋部的轻微烧伤（流血）
+13	Minor burn	hip	其他	Minor burn in hip	minor burn in hip	髋部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in hip (bleeding)	髋部的轻微烧伤（流血）
+13	Minor burn	groin	0 或 2	Minor burn in left groin	minor burn in left groin	左腹股沟的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left groin (bleeding)	左腹股沟的轻微烧伤（流血）
+13	Minor burn	groin	1	Minor burn in right groin	minor burn in right groin	右腹股沟的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right groin (bleeding)	右腹股沟的轻微烧伤（流血）
+13	Minor burn	groin	其他	Minor burn in groin	minor burn in groin	腹股沟的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in groin (bleeding)	腹股沟的轻微烧伤（流血）
+13	Minor burn	thigh	0 或 2	Minor burn in left thigh	minor burn in left thigh	左大腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left thigh (bleeding)	左大腿的轻微烧伤（流血）
+13	Minor burn	thigh	1	Minor burn in right thigh	minor burn in right thigh	右大腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right thigh (bleeding)	右大腿的轻微烧伤（流血）
+13	Minor burn	thigh	其他	Minor burn in thigh	minor burn in thigh	大腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in thigh (bleeding)	大腿的轻微烧伤（流血）
+13	Minor burn	knee	0 或 2	Minor burn in left knee	minor burn in left knee	左膝部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left knee (bleeding)	左膝部的轻微烧伤（流血）
+13	Minor burn	knee	1	Minor burn in right knee	minor burn in right knee	右膝部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right knee (bleeding)	右膝部的轻微烧伤（流血）
+13	Minor burn	knee	其他	Minor burn in knee	minor burn in knee	膝部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in knee (bleeding)	膝部的轻微烧伤（流血）
+13	Minor burn	calf	0 或 2	Minor burn in left calf	minor burn in left calf	左小腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left calf (bleeding)	左小腿的轻微烧伤（流血）
+13	Minor burn	calf	1	Minor burn in right calf	minor burn in right calf	右小腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right calf (bleeding)	右小腿的轻微烧伤（流血）
+13	Minor burn	calf	其他	Minor burn in calf	minor burn in calf	小腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in calf (bleeding)	小腿的轻微烧伤（流血）
+13	Minor burn	shank	0 或 2	Minor burn in left shank	minor burn in left shank	左胫部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left shank (bleeding)	左胫部的轻微烧伤（流血）
+13	Minor burn	shank	1	Minor burn in right shank	minor burn in right shank	右胫部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right shank (bleeding)	右胫部的轻微烧伤（流血）
+13	Minor burn	shank	其他	Minor burn in shank	minor burn in shank	胫部的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in shank (bleeding)	胫部的轻微烧伤（流血）
+13	Minor burn	foot	0 或 2	Minor burn in left foot	minor burn in left foot	左脚的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left foot (bleeding)	左脚的轻微烧伤（流血）
+13	Minor burn	foot	1	Minor burn in right foot	minor burn in right foot	右脚的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right foot (bleeding)	右脚的轻微烧伤（流血）
+13	Minor burn	foot	其他	Minor burn in foot	minor burn in foot	脚的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in foot (bleeding)	脚的轻微烧伤（流血）
+13	Minor burn	hindleg	0 或 2	Minor burn in left hindleg	minor burn in left hindleg	左后腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left hindleg (bleeding)	左后腿的轻微烧伤（流血）
+13	Minor burn	hindleg	1	Minor burn in right hindleg	minor burn in right hindleg	右后腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right hindleg (bleeding)	右后腿的轻微烧伤（流血）
+13	Minor burn	hindleg	其他	Minor burn in hindleg	minor burn in hindleg	后腿的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in hindleg (bleeding)	后腿的轻微烧伤（流血）
+13	Minor burn	hoof	0 或 2	Minor burn in left hoof	minor burn in left hoof	左蹄子的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left hoof (bleeding)	左蹄子的轻微烧伤（流血）
+13	Minor burn	hoof	1	Minor burn in right hoof	minor burn in right hoof	右蹄子的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right hoof (bleeding)	右蹄子的轻微烧伤（流血）
+13	Minor burn	hoof	其他	Minor burn in hoof	minor burn in hoof	蹄子的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in hoof (bleeding)	蹄子的轻微烧伤（流血）
+13	Minor burn	tail	0 或 2	Minor burn in left tail	minor burn in left tail	左尾巴的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left tail (bleeding)	左尾巴的轻微烧伤（流血）
+13	Minor burn	tail	1	Minor burn in right tail	minor burn in right tail	右尾巴的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right tail (bleeding)	右尾巴的轻微烧伤（流血）
+13	Minor burn	tail	其他	Minor burn in tail	minor burn in tail	尾巴的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in tail (bleeding)	尾巴的轻微烧伤（流血）
+13	Minor burn	wing	0 或 2	Minor burn in left wing	minor burn in left wing	左翅膀的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in left wing (bleeding)	左翅膀的轻微烧伤（流血）
+13	Minor burn	wing	1	Minor burn in right wing	minor burn in right wing	右翅膀的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in right wing (bleeding)	右翅膀的轻微烧伤（流血）
+13	Minor burn	wing	其他	Minor burn in wing	minor burn in wing	翅膀的轻微烧伤	人物非 -1 且出血字段非零	Minor burn in wing (bleeding)	翅膀的轻微烧伤（流血）
+14	Serious burn	skull	0 或 2	Serious burn in left skull	serious burn in left skull	左头颅的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left skull (bleeding)	左头颅的严重烧伤（流血）
+14	Serious burn	skull	1	Serious burn in right skull	serious burn in right skull	右头颅的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right skull (bleeding)	右头颅的严重烧伤（流血）
+14	Serious burn	skull	其他	Serious burn in skull	serious burn in skull	头颅的严重烧伤	人物非 -1 且出血字段非零	Serious burn in skull (bleeding)	头颅的严重烧伤（流血）
+14	Serious burn	eye	0 或 2	Serious burn in left eye	serious burn in left eye	左眼的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left eye (bleeding)	左眼的严重烧伤（流血）
+14	Serious burn	eye	1	Serious burn in right eye	serious burn in right eye	右眼的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right eye (bleeding)	右眼的严重烧伤（流血）
+14	Serious burn	eye	其他	Serious burn in eye	serious burn in eye	眼睛的严重烧伤	人物非 -1 且出血字段非零	Serious burn in eye (bleeding)	眼睛的严重烧伤（流血）
+14	Serious burn	face	0 或 2	Serious burn in left face	serious burn in left face	左面部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left face (bleeding)	左面部的严重烧伤（流血）
+14	Serious burn	face	1	Serious burn in right face	serious burn in right face	右面部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right face (bleeding)	右面部的严重烧伤（流血）
+14	Serious burn	face	其他	Serious burn in face	serious burn in face	面部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in face (bleeding)	面部的严重烧伤（流血）
+14	Serious burn	neck	0 或 2	Serious burn in left neck	serious burn in left neck	左颈部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left neck (bleeding)	左颈部的严重烧伤（流血）
+14	Serious burn	neck	1	Serious burn in right neck	serious burn in right neck	右颈部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right neck (bleeding)	右颈部的严重烧伤（流血）
+14	Serious burn	neck	其他	Serious burn in neck	serious burn in neck	颈部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in neck (bleeding)	颈部的严重烧伤（流血）
+14	Serious burn	shoulder	0 或 2	Serious burn in left shoulder	serious burn in left shoulder	左肩部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left shoulder (bleeding)	左肩部的严重烧伤（流血）
+14	Serious burn	shoulder	1	Serious burn in right shoulder	serious burn in right shoulder	右肩部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right shoulder (bleeding)	右肩部的严重烧伤（流血）
+14	Serious burn	shoulder	其他	Serious burn in shoulder	serious burn in shoulder	肩部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in shoulder (bleeding)	肩部的严重烧伤（流血）
+14	Serious burn	upper arm	0 或 2	Serious burn in left upper arm	serious burn in left upper arm	左上臂的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left upper arm (bleeding)	左上臂的严重烧伤（流血）
+14	Serious burn	upper arm	1	Serious burn in right upper arm	serious burn in right upper arm	右上臂的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right upper arm (bleeding)	右上臂的严重烧伤（流血）
+14	Serious burn	upper arm	其他	Serious burn in upper arm	serious burn in upper arm	上臂的严重烧伤	人物非 -1 且出血字段非零	Serious burn in upper arm (bleeding)	上臂的严重烧伤（流血）
+14	Serious burn	elbow	0 或 2	Serious burn in left elbow	serious burn in left elbow	左肘部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left elbow (bleeding)	左肘部的严重烧伤（流血）
+14	Serious burn	elbow	1	Serious burn in right elbow	serious burn in right elbow	右肘部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right elbow (bleeding)	右肘部的严重烧伤（流血）
+14	Serious burn	elbow	其他	Serious burn in elbow	serious burn in elbow	肘部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in elbow (bleeding)	肘部的严重烧伤（流血）
+14	Serious burn	forearm	0 或 2	Serious burn in left forearm	serious burn in left forearm	左前臂的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left forearm (bleeding)	左前臂的严重烧伤（流血）
+14	Serious burn	forearm	1	Serious burn in right forearm	serious burn in right forearm	右前臂的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right forearm (bleeding)	右前臂的严重烧伤（流血）
+14	Serious burn	forearm	其他	Serious burn in forearm	serious burn in forearm	前臂的严重烧伤	人物非 -1 且出血字段非零	Serious burn in forearm (bleeding)	前臂的严重烧伤（流血）
+14	Serious burn	foreleg	0 或 2	Serious burn in left foreleg	serious burn in left foreleg	左前腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left foreleg (bleeding)	左前腿的严重烧伤（流血）
+14	Serious burn	foreleg	1	Serious burn in right foreleg	serious burn in right foreleg	右前腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right foreleg (bleeding)	右前腿的严重烧伤（流血）
+14	Serious burn	foreleg	其他	Serious burn in foreleg	serious burn in foreleg	前腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in foreleg (bleeding)	前腿的严重烧伤（流血）
+14	Serious burn	hand	0 或 2	Serious burn in left hand	serious burn in left hand	左手的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left hand (bleeding)	左手的严重烧伤（流血）
+14	Serious burn	hand	1	Serious burn in right hand	serious burn in right hand	右手的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right hand (bleeding)	右手的严重烧伤（流血）
+14	Serious burn	hand	其他	Serious burn in hand	serious burn in hand	手的严重烧伤	人物非 -1 且出血字段非零	Serious burn in hand (bleeding)	手的严重烧伤（流血）
+14	Serious burn	paw	0 或 2	Serious burn in left paw	serious burn in left paw	左爪掌的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left paw (bleeding)	左爪掌的严重烧伤（流血）
+14	Serious burn	paw	1	Serious burn in right paw	serious burn in right paw	右爪掌的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right paw (bleeding)	右爪掌的严重烧伤（流血）
+14	Serious burn	paw	其他	Serious burn in paw	serious burn in paw	爪掌的严重烧伤	人物非 -1 且出血字段非零	Serious burn in paw (bleeding)	爪掌的严重烧伤（流血）
+14	Serious burn	thorax	0 或 2	Serious burn in left thorax	serious burn in left thorax	左胸部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left thorax (bleeding)	左胸部的严重烧伤（流血）
+14	Serious burn	thorax	1	Serious burn in right thorax	serious burn in right thorax	右胸部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right thorax (bleeding)	右胸部的严重烧伤（流血）
+14	Serious burn	thorax	其他	Serious burn in thorax	serious burn in thorax	胸部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in thorax (bleeding)	胸部的严重烧伤（流血）
+14	Serious burn	abdomen	0 或 2	Serious burn in left abdomen	serious burn in left abdomen	左腹部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left abdomen (bleeding)	左腹部的严重烧伤（流血）
+14	Serious burn	abdomen	1	Serious burn in right abdomen	serious burn in right abdomen	右腹部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right abdomen (bleeding)	右腹部的严重烧伤（流血）
+14	Serious burn	abdomen	其他	Serious burn in abdomen	serious burn in abdomen	腹部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in abdomen (bleeding)	腹部的严重烧伤（流血）
+14	Serious burn	hip	0 或 2	Serious burn in left hip	serious burn in left hip	左髋部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left hip (bleeding)	左髋部的严重烧伤（流血）
+14	Serious burn	hip	1	Serious burn in right hip	serious burn in right hip	右髋部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right hip (bleeding)	右髋部的严重烧伤（流血）
+14	Serious burn	hip	其他	Serious burn in hip	serious burn in hip	髋部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in hip (bleeding)	髋部的严重烧伤（流血）
+14	Serious burn	groin	0 或 2	Serious burn in left groin	serious burn in left groin	左腹股沟的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left groin (bleeding)	左腹股沟的严重烧伤（流血）
+14	Serious burn	groin	1	Serious burn in right groin	serious burn in right groin	右腹股沟的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right groin (bleeding)	右腹股沟的严重烧伤（流血）
+14	Serious burn	groin	其他	Serious burn in groin	serious burn in groin	腹股沟的严重烧伤	人物非 -1 且出血字段非零	Serious burn in groin (bleeding)	腹股沟的严重烧伤（流血）
+14	Serious burn	thigh	0 或 2	Serious burn in left thigh	serious burn in left thigh	左大腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left thigh (bleeding)	左大腿的严重烧伤（流血）
+14	Serious burn	thigh	1	Serious burn in right thigh	serious burn in right thigh	右大腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right thigh (bleeding)	右大腿的严重烧伤（流血）
+14	Serious burn	thigh	其他	Serious burn in thigh	serious burn in thigh	大腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in thigh (bleeding)	大腿的严重烧伤（流血）
+14	Serious burn	knee	0 或 2	Serious burn in left knee	serious burn in left knee	左膝部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left knee (bleeding)	左膝部的严重烧伤（流血）
+14	Serious burn	knee	1	Serious burn in right knee	serious burn in right knee	右膝部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right knee (bleeding)	右膝部的严重烧伤（流血）
+14	Serious burn	knee	其他	Serious burn in knee	serious burn in knee	膝部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in knee (bleeding)	膝部的严重烧伤（流血）
+14	Serious burn	calf	0 或 2	Serious burn in left calf	serious burn in left calf	左小腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left calf (bleeding)	左小腿的严重烧伤（流血）
+14	Serious burn	calf	1	Serious burn in right calf	serious burn in right calf	右小腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right calf (bleeding)	右小腿的严重烧伤（流血）
+14	Serious burn	calf	其他	Serious burn in calf	serious burn in calf	小腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in calf (bleeding)	小腿的严重烧伤（流血）
+14	Serious burn	shank	0 或 2	Serious burn in left shank	serious burn in left shank	左胫部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left shank (bleeding)	左胫部的严重烧伤（流血）
+14	Serious burn	shank	1	Serious burn in right shank	serious burn in right shank	右胫部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right shank (bleeding)	右胫部的严重烧伤（流血）
+14	Serious burn	shank	其他	Serious burn in shank	serious burn in shank	胫部的严重烧伤	人物非 -1 且出血字段非零	Serious burn in shank (bleeding)	胫部的严重烧伤（流血）
+14	Serious burn	foot	0 或 2	Serious burn in left foot	serious burn in left foot	左脚的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left foot (bleeding)	左脚的严重烧伤（流血）
+14	Serious burn	foot	1	Serious burn in right foot	serious burn in right foot	右脚的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right foot (bleeding)	右脚的严重烧伤（流血）
+14	Serious burn	foot	其他	Serious burn in foot	serious burn in foot	脚的严重烧伤	人物非 -1 且出血字段非零	Serious burn in foot (bleeding)	脚的严重烧伤（流血）
+14	Serious burn	hindleg	0 或 2	Serious burn in left hindleg	serious burn in left hindleg	左后腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left hindleg (bleeding)	左后腿的严重烧伤（流血）
+14	Serious burn	hindleg	1	Serious burn in right hindleg	serious burn in right hindleg	右后腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right hindleg (bleeding)	右后腿的严重烧伤（流血）
+14	Serious burn	hindleg	其他	Serious burn in hindleg	serious burn in hindleg	后腿的严重烧伤	人物非 -1 且出血字段非零	Serious burn in hindleg (bleeding)	后腿的严重烧伤（流血）
+14	Serious burn	hoof	0 或 2	Serious burn in left hoof	serious burn in left hoof	左蹄子的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left hoof (bleeding)	左蹄子的严重烧伤（流血）
+14	Serious burn	hoof	1	Serious burn in right hoof	serious burn in right hoof	右蹄子的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right hoof (bleeding)	右蹄子的严重烧伤（流血）
+14	Serious burn	hoof	其他	Serious burn in hoof	serious burn in hoof	蹄子的严重烧伤	人物非 -1 且出血字段非零	Serious burn in hoof (bleeding)	蹄子的严重烧伤（流血）
+14	Serious burn	tail	0 或 2	Serious burn in left tail	serious burn in left tail	左尾巴的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left tail (bleeding)	左尾巴的严重烧伤（流血）
+14	Serious burn	tail	1	Serious burn in right tail	serious burn in right tail	右尾巴的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right tail (bleeding)	右尾巴的严重烧伤（流血）
+14	Serious burn	tail	其他	Serious burn in tail	serious burn in tail	尾巴的严重烧伤	人物非 -1 且出血字段非零	Serious burn in tail (bleeding)	尾巴的严重烧伤（流血）
+14	Serious burn	wing	0 或 2	Serious burn in left wing	serious burn in left wing	左翅膀的严重烧伤	人物非 -1 且出血字段非零	Serious burn in left wing (bleeding)	左翅膀的严重烧伤（流血）
+14	Serious burn	wing	1	Serious burn in right wing	serious burn in right wing	右翅膀的严重烧伤	人物非 -1 且出血字段非零	Serious burn in right wing (bleeding)	右翅膀的严重烧伤（流血）
+14	Serious burn	wing	其他	Serious burn in wing	serious burn in wing	翅膀的严重烧伤	人物非 -1 且出血字段非零	Serious burn in wing (bleeding)	翅膀的严重烧伤（流血）
+15	Grievous burn	skull	0 或 2	Grievous burn in left skull	grievous burn in left skull	左头颅的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left skull (bleeding)	左头颅的重度烧伤（流血）
+15	Grievous burn	skull	1	Grievous burn in right skull	grievous burn in right skull	右头颅的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right skull (bleeding)	右头颅的重度烧伤（流血）
+15	Grievous burn	skull	其他	Grievous burn in skull	grievous burn in skull	头颅的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in skull (bleeding)	头颅的重度烧伤（流血）
+15	Grievous burn	eye	0 或 2	Grievous burn in left eye	grievous burn in left eye	左眼的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left eye (bleeding)	左眼的重度烧伤（流血）
+15	Grievous burn	eye	1	Grievous burn in right eye	grievous burn in right eye	右眼的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right eye (bleeding)	右眼的重度烧伤（流血）
+15	Grievous burn	eye	其他	Grievous burn in eye	grievous burn in eye	眼睛的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in eye (bleeding)	眼睛的重度烧伤（流血）
+15	Grievous burn	face	0 或 2	Grievous burn in left face	grievous burn in left face	左面部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left face (bleeding)	左面部的重度烧伤（流血）
+15	Grievous burn	face	1	Grievous burn in right face	grievous burn in right face	右面部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right face (bleeding)	右面部的重度烧伤（流血）
+15	Grievous burn	face	其他	Grievous burn in face	grievous burn in face	面部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in face (bleeding)	面部的重度烧伤（流血）
+15	Grievous burn	neck	0 或 2	Grievous burn in left neck	grievous burn in left neck	左颈部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left neck (bleeding)	左颈部的重度烧伤（流血）
+15	Grievous burn	neck	1	Grievous burn in right neck	grievous burn in right neck	右颈部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right neck (bleeding)	右颈部的重度烧伤（流血）
+15	Grievous burn	neck	其他	Grievous burn in neck	grievous burn in neck	颈部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in neck (bleeding)	颈部的重度烧伤（流血）
+15	Grievous burn	shoulder	0 或 2	Grievous burn in left shoulder	grievous burn in left shoulder	左肩部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left shoulder (bleeding)	左肩部的重度烧伤（流血）
+15	Grievous burn	shoulder	1	Grievous burn in right shoulder	grievous burn in right shoulder	右肩部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right shoulder (bleeding)	右肩部的重度烧伤（流血）
+15	Grievous burn	shoulder	其他	Grievous burn in shoulder	grievous burn in shoulder	肩部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in shoulder (bleeding)	肩部的重度烧伤（流血）
+15	Grievous burn	upper arm	0 或 2	Grievous burn in left upper arm	grievous burn in left upper arm	左上臂的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left upper arm (bleeding)	左上臂的重度烧伤（流血）
+15	Grievous burn	upper arm	1	Grievous burn in right upper arm	grievous burn in right upper arm	右上臂的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right upper arm (bleeding)	右上臂的重度烧伤（流血）
+15	Grievous burn	upper arm	其他	Grievous burn in upper arm	grievous burn in upper arm	上臂的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in upper arm (bleeding)	上臂的重度烧伤（流血）
+15	Grievous burn	elbow	0 或 2	Grievous burn in left elbow	grievous burn in left elbow	左肘部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left elbow (bleeding)	左肘部的重度烧伤（流血）
+15	Grievous burn	elbow	1	Grievous burn in right elbow	grievous burn in right elbow	右肘部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right elbow (bleeding)	右肘部的重度烧伤（流血）
+15	Grievous burn	elbow	其他	Grievous burn in elbow	grievous burn in elbow	肘部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in elbow (bleeding)	肘部的重度烧伤（流血）
+15	Grievous burn	forearm	0 或 2	Grievous burn in left forearm	grievous burn in left forearm	左前臂的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left forearm (bleeding)	左前臂的重度烧伤（流血）
+15	Grievous burn	forearm	1	Grievous burn in right forearm	grievous burn in right forearm	右前臂的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right forearm (bleeding)	右前臂的重度烧伤（流血）
+15	Grievous burn	forearm	其他	Grievous burn in forearm	grievous burn in forearm	前臂的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in forearm (bleeding)	前臂的重度烧伤（流血）
+15	Grievous burn	foreleg	0 或 2	Grievous burn in left foreleg	grievous burn in left foreleg	左前腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left foreleg (bleeding)	左前腿的重度烧伤（流血）
+15	Grievous burn	foreleg	1	Grievous burn in right foreleg	grievous burn in right foreleg	右前腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right foreleg (bleeding)	右前腿的重度烧伤（流血）
+15	Grievous burn	foreleg	其他	Grievous burn in foreleg	grievous burn in foreleg	前腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in foreleg (bleeding)	前腿的重度烧伤（流血）
+15	Grievous burn	hand	0 或 2	Grievous burn in left hand	grievous burn in left hand	左手的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left hand (bleeding)	左手的重度烧伤（流血）
+15	Grievous burn	hand	1	Grievous burn in right hand	grievous burn in right hand	右手的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right hand (bleeding)	右手的重度烧伤（流血）
+15	Grievous burn	hand	其他	Grievous burn in hand	grievous burn in hand	手的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in hand (bleeding)	手的重度烧伤（流血）
+15	Grievous burn	paw	0 或 2	Grievous burn in left paw	grievous burn in left paw	左爪掌的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left paw (bleeding)	左爪掌的重度烧伤（流血）
+15	Grievous burn	paw	1	Grievous burn in right paw	grievous burn in right paw	右爪掌的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right paw (bleeding)	右爪掌的重度烧伤（流血）
+15	Grievous burn	paw	其他	Grievous burn in paw	grievous burn in paw	爪掌的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in paw (bleeding)	爪掌的重度烧伤（流血）
+15	Grievous burn	thorax	0 或 2	Grievous burn in left thorax	grievous burn in left thorax	左胸部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left thorax (bleeding)	左胸部的重度烧伤（流血）
+15	Grievous burn	thorax	1	Grievous burn in right thorax	grievous burn in right thorax	右胸部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right thorax (bleeding)	右胸部的重度烧伤（流血）
+15	Grievous burn	thorax	其他	Grievous burn in thorax	grievous burn in thorax	胸部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in thorax (bleeding)	胸部的重度烧伤（流血）
+15	Grievous burn	abdomen	0 或 2	Grievous burn in left abdomen	grievous burn in left abdomen	左腹部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left abdomen (bleeding)	左腹部的重度烧伤（流血）
+15	Grievous burn	abdomen	1	Grievous burn in right abdomen	grievous burn in right abdomen	右腹部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right abdomen (bleeding)	右腹部的重度烧伤（流血）
+15	Grievous burn	abdomen	其他	Grievous burn in abdomen	grievous burn in abdomen	腹部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in abdomen (bleeding)	腹部的重度烧伤（流血）
+15	Grievous burn	hip	0 或 2	Grievous burn in left hip	grievous burn in left hip	左髋部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left hip (bleeding)	左髋部的重度烧伤（流血）
+15	Grievous burn	hip	1	Grievous burn in right hip	grievous burn in right hip	右髋部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right hip (bleeding)	右髋部的重度烧伤（流血）
+15	Grievous burn	hip	其他	Grievous burn in hip	grievous burn in hip	髋部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in hip (bleeding)	髋部的重度烧伤（流血）
+15	Grievous burn	groin	0 或 2	Grievous burn in left groin	grievous burn in left groin	左腹股沟的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left groin (bleeding)	左腹股沟的重度烧伤（流血）
+15	Grievous burn	groin	1	Grievous burn in right groin	grievous burn in right groin	右腹股沟的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right groin (bleeding)	右腹股沟的重度烧伤（流血）
+15	Grievous burn	groin	其他	Grievous burn in groin	grievous burn in groin	腹股沟的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in groin (bleeding)	腹股沟的重度烧伤（流血）
+15	Grievous burn	thigh	0 或 2	Grievous burn in left thigh	grievous burn in left thigh	左大腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left thigh (bleeding)	左大腿的重度烧伤（流血）
+15	Grievous burn	thigh	1	Grievous burn in right thigh	grievous burn in right thigh	右大腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right thigh (bleeding)	右大腿的重度烧伤（流血）
+15	Grievous burn	thigh	其他	Grievous burn in thigh	grievous burn in thigh	大腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in thigh (bleeding)	大腿的重度烧伤（流血）
+15	Grievous burn	knee	0 或 2	Grievous burn in left knee	grievous burn in left knee	左膝部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left knee (bleeding)	左膝部的重度烧伤（流血）
+15	Grievous burn	knee	1	Grievous burn in right knee	grievous burn in right knee	右膝部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right knee (bleeding)	右膝部的重度烧伤（流血）
+15	Grievous burn	knee	其他	Grievous burn in knee	grievous burn in knee	膝部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in knee (bleeding)	膝部的重度烧伤（流血）
+15	Grievous burn	calf	0 或 2	Grievous burn in left calf	grievous burn in left calf	左小腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left calf (bleeding)	左小腿的重度烧伤（流血）
+15	Grievous burn	calf	1	Grievous burn in right calf	grievous burn in right calf	右小腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right calf (bleeding)	右小腿的重度烧伤（流血）
+15	Grievous burn	calf	其他	Grievous burn in calf	grievous burn in calf	小腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in calf (bleeding)	小腿的重度烧伤（流血）
+15	Grievous burn	shank	0 或 2	Grievous burn in left shank	grievous burn in left shank	左胫部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left shank (bleeding)	左胫部的重度烧伤（流血）
+15	Grievous burn	shank	1	Grievous burn in right shank	grievous burn in right shank	右胫部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right shank (bleeding)	右胫部的重度烧伤（流血）
+15	Grievous burn	shank	其他	Grievous burn in shank	grievous burn in shank	胫部的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in shank (bleeding)	胫部的重度烧伤（流血）
+15	Grievous burn	foot	0 或 2	Grievous burn in left foot	grievous burn in left foot	左脚的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left foot (bleeding)	左脚的重度烧伤（流血）
+15	Grievous burn	foot	1	Grievous burn in right foot	grievous burn in right foot	右脚的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right foot (bleeding)	右脚的重度烧伤（流血）
+15	Grievous burn	foot	其他	Grievous burn in foot	grievous burn in foot	脚的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in foot (bleeding)	脚的重度烧伤（流血）
+15	Grievous burn	hindleg	0 或 2	Grievous burn in left hindleg	grievous burn in left hindleg	左后腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left hindleg (bleeding)	左后腿的重度烧伤（流血）
+15	Grievous burn	hindleg	1	Grievous burn in right hindleg	grievous burn in right hindleg	右后腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right hindleg (bleeding)	右后腿的重度烧伤（流血）
+15	Grievous burn	hindleg	其他	Grievous burn in hindleg	grievous burn in hindleg	后腿的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in hindleg (bleeding)	后腿的重度烧伤（流血）
+15	Grievous burn	hoof	0 或 2	Grievous burn in left hoof	grievous burn in left hoof	左蹄子的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left hoof (bleeding)	左蹄子的重度烧伤（流血）
+15	Grievous burn	hoof	1	Grievous burn in right hoof	grievous burn in right hoof	右蹄子的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right hoof (bleeding)	右蹄子的重度烧伤（流血）
+15	Grievous burn	hoof	其他	Grievous burn in hoof	grievous burn in hoof	蹄子的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in hoof (bleeding)	蹄子的重度烧伤（流血）
+15	Grievous burn	tail	0 或 2	Grievous burn in left tail	grievous burn in left tail	左尾巴的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left tail (bleeding)	左尾巴的重度烧伤（流血）
+15	Grievous burn	tail	1	Grievous burn in right tail	grievous burn in right tail	右尾巴的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right tail (bleeding)	右尾巴的重度烧伤（流血）
+15	Grievous burn	tail	其他	Grievous burn in tail	grievous burn in tail	尾巴的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in tail (bleeding)	尾巴的重度烧伤（流血）
+15	Grievous burn	wing	0 或 2	Grievous burn in left wing	grievous burn in left wing	左翅膀的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in left wing (bleeding)	左翅膀的重度烧伤（流血）
+15	Grievous burn	wing	1	Grievous burn in right wing	grievous burn in right wing	右翅膀的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in right wing (bleeding)	右翅膀的重度烧伤（流血）
+15	Grievous burn	wing	其他	Grievous burn in wing	grievous burn in wing	翅膀的重度烧伤	人物非 -1 且出血字段非零	Grievous burn in wing (bleeding)	翅膀的重度烧伤（流血）
+16	Minor frost	skull	0 或 2	Minor frost in left skull	minor frost in left skull	左头颅的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left skull (bleeding)	左头颅的轻微冻伤（流血）
+16	Minor frost	skull	1	Minor frost in right skull	minor frost in right skull	右头颅的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right skull (bleeding)	右头颅的轻微冻伤（流血）
+16	Minor frost	skull	其他	Minor frost in skull	minor frost in skull	头颅的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in skull (bleeding)	头颅的轻微冻伤（流血）
+16	Minor frost	eye	0 或 2	Minor frost in left eye	minor frost in left eye	左眼的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left eye (bleeding)	左眼的轻微冻伤（流血）
+16	Minor frost	eye	1	Minor frost in right eye	minor frost in right eye	右眼的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right eye (bleeding)	右眼的轻微冻伤（流血）
+16	Minor frost	eye	其他	Minor frost in eye	minor frost in eye	眼睛的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in eye (bleeding)	眼睛的轻微冻伤（流血）
+16	Minor frost	face	0 或 2	Minor frost in left face	minor frost in left face	左面部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left face (bleeding)	左面部的轻微冻伤（流血）
+16	Minor frost	face	1	Minor frost in right face	minor frost in right face	右面部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right face (bleeding)	右面部的轻微冻伤（流血）
+16	Minor frost	face	其他	Minor frost in face	minor frost in face	面部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in face (bleeding)	面部的轻微冻伤（流血）
+16	Minor frost	neck	0 或 2	Minor frost in left neck	minor frost in left neck	左颈部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left neck (bleeding)	左颈部的轻微冻伤（流血）
+16	Minor frost	neck	1	Minor frost in right neck	minor frost in right neck	右颈部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right neck (bleeding)	右颈部的轻微冻伤（流血）
+16	Minor frost	neck	其他	Minor frost in neck	minor frost in neck	颈部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in neck (bleeding)	颈部的轻微冻伤（流血）
+16	Minor frost	shoulder	0 或 2	Minor frost in left shoulder	minor frost in left shoulder	左肩部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left shoulder (bleeding)	左肩部的轻微冻伤（流血）
+16	Minor frost	shoulder	1	Minor frost in right shoulder	minor frost in right shoulder	右肩部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right shoulder (bleeding)	右肩部的轻微冻伤（流血）
+16	Minor frost	shoulder	其他	Minor frost in shoulder	minor frost in shoulder	肩部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in shoulder (bleeding)	肩部的轻微冻伤（流血）
+16	Minor frost	upper arm	0 或 2	Minor frost in left upper arm	minor frost in left upper arm	左上臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left upper arm (bleeding)	左上臂的轻微冻伤（流血）
+16	Minor frost	upper arm	1	Minor frost in right upper arm	minor frost in right upper arm	右上臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right upper arm (bleeding)	右上臂的轻微冻伤（流血）
+16	Minor frost	upper arm	其他	Minor frost in upper arm	minor frost in upper arm	上臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in upper arm (bleeding)	上臂的轻微冻伤（流血）
+16	Minor frost	elbow	0 或 2	Minor frost in left elbow	minor frost in left elbow	左肘部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left elbow (bleeding)	左肘部的轻微冻伤（流血）
+16	Minor frost	elbow	1	Minor frost in right elbow	minor frost in right elbow	右肘部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right elbow (bleeding)	右肘部的轻微冻伤（流血）
+16	Minor frost	elbow	其他	Minor frost in elbow	minor frost in elbow	肘部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in elbow (bleeding)	肘部的轻微冻伤（流血）
+16	Minor frost	forearm	0 或 2	Minor frost in left forearm	minor frost in left forearm	左前臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left forearm (bleeding)	左前臂的轻微冻伤（流血）
+16	Minor frost	forearm	1	Minor frost in right forearm	minor frost in right forearm	右前臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right forearm (bleeding)	右前臂的轻微冻伤（流血）
+16	Minor frost	forearm	其他	Minor frost in forearm	minor frost in forearm	前臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in forearm (bleeding)	前臂的轻微冻伤（流血）
+16	Minor frost	foreleg	0 或 2	Minor frost in left foreleg	minor frost in left foreleg	左前腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left foreleg (bleeding)	左前腿的轻微冻伤（流血）
+16	Minor frost	foreleg	1	Minor frost in right foreleg	minor frost in right foreleg	右前腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right foreleg (bleeding)	右前腿的轻微冻伤（流血）
+16	Minor frost	foreleg	其他	Minor frost in foreleg	minor frost in foreleg	前腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in foreleg (bleeding)	前腿的轻微冻伤（流血）
+16	Minor frost	hand	0 或 2	Minor frost in left hand	minor frost in left hand	左手的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left hand (bleeding)	左手的轻微冻伤（流血）
+16	Minor frost	hand	1	Minor frost in right hand	minor frost in right hand	右手的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right hand (bleeding)	右手的轻微冻伤（流血）
+16	Minor frost	hand	其他	Minor frost in hand	minor frost in hand	手的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in hand (bleeding)	手的轻微冻伤（流血）
+16	Minor frost	paw	0 或 2	Minor frost in left paw	minor frost in left paw	左爪掌的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left paw (bleeding)	左爪掌的轻微冻伤（流血）
+16	Minor frost	paw	1	Minor frost in right paw	minor frost in right paw	右爪掌的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right paw (bleeding)	右爪掌的轻微冻伤（流血）
+16	Minor frost	paw	其他	Minor frost in paw	minor frost in paw	爪掌的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in paw (bleeding)	爪掌的轻微冻伤（流血）
+16	Minor frost	thorax	0 或 2	Minor frost in left thorax	minor frost in left thorax	左胸部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left thorax (bleeding)	左胸部的轻微冻伤（流血）
+16	Minor frost	thorax	1	Minor frost in right thorax	minor frost in right thorax	右胸部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right thorax (bleeding)	右胸部的轻微冻伤（流血）
+16	Minor frost	thorax	其他	Minor frost in thorax	minor frost in thorax	胸部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in thorax (bleeding)	胸部的轻微冻伤（流血）
+16	Minor frost	abdomen	0 或 2	Minor frost in left abdomen	minor frost in left abdomen	左腹部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left abdomen (bleeding)	左腹部的轻微冻伤（流血）
+16	Minor frost	abdomen	1	Minor frost in right abdomen	minor frost in right abdomen	右腹部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right abdomen (bleeding)	右腹部的轻微冻伤（流血）
+16	Minor frost	abdomen	其他	Minor frost in abdomen	minor frost in abdomen	腹部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in abdomen (bleeding)	腹部的轻微冻伤（流血）
+16	Minor frost	hip	0 或 2	Minor frost in left hip	minor frost in left hip	左髋部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left hip (bleeding)	左髋部的轻微冻伤（流血）
+16	Minor frost	hip	1	Minor frost in right hip	minor frost in right hip	右髋部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right hip (bleeding)	右髋部的轻微冻伤（流血）
+16	Minor frost	hip	其他	Minor frost in hip	minor frost in hip	髋部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in hip (bleeding)	髋部的轻微冻伤（流血）
+16	Minor frost	groin	0 或 2	Minor frost in left groin	minor frost in left groin	左腹股沟的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left groin (bleeding)	左腹股沟的轻微冻伤（流血）
+16	Minor frost	groin	1	Minor frost in right groin	minor frost in right groin	右腹股沟的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right groin (bleeding)	右腹股沟的轻微冻伤（流血）
+16	Minor frost	groin	其他	Minor frost in groin	minor frost in groin	腹股沟的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in groin (bleeding)	腹股沟的轻微冻伤（流血）
+16	Minor frost	thigh	0 或 2	Minor frost in left thigh	minor frost in left thigh	左大腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left thigh (bleeding)	左大腿的轻微冻伤（流血）
+16	Minor frost	thigh	1	Minor frost in right thigh	minor frost in right thigh	右大腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right thigh (bleeding)	右大腿的轻微冻伤（流血）
+16	Minor frost	thigh	其他	Minor frost in thigh	minor frost in thigh	大腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in thigh (bleeding)	大腿的轻微冻伤（流血）
+16	Minor frost	knee	0 或 2	Minor frost in left knee	minor frost in left knee	左膝部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left knee (bleeding)	左膝部的轻微冻伤（流血）
+16	Minor frost	knee	1	Minor frost in right knee	minor frost in right knee	右膝部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right knee (bleeding)	右膝部的轻微冻伤（流血）
+16	Minor frost	knee	其他	Minor frost in knee	minor frost in knee	膝部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in knee (bleeding)	膝部的轻微冻伤（流血）
+16	Minor frost	calf	0 或 2	Minor frost in left calf	minor frost in left calf	左小腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left calf (bleeding)	左小腿的轻微冻伤（流血）
+16	Minor frost	calf	1	Minor frost in right calf	minor frost in right calf	右小腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right calf (bleeding)	右小腿的轻微冻伤（流血）
+16	Minor frost	calf	其他	Minor frost in calf	minor frost in calf	小腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in calf (bleeding)	小腿的轻微冻伤（流血）
+16	Minor frost	shank	0 或 2	Minor frost in left shank	minor frost in left shank	左胫部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left shank (bleeding)	左胫部的轻微冻伤（流血）
+16	Minor frost	shank	1	Minor frost in right shank	minor frost in right shank	右胫部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right shank (bleeding)	右胫部的轻微冻伤（流血）
+16	Minor frost	shank	其他	Minor frost in shank	minor frost in shank	胫部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in shank (bleeding)	胫部的轻微冻伤（流血）
+16	Minor frost	foot	0 或 2	Minor frost in left foot	minor frost in left foot	左脚的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left foot (bleeding)	左脚的轻微冻伤（流血）
+16	Minor frost	foot	1	Minor frost in right foot	minor frost in right foot	右脚的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right foot (bleeding)	右脚的轻微冻伤（流血）
+16	Minor frost	foot	其他	Minor frost in foot	minor frost in foot	脚的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in foot (bleeding)	脚的轻微冻伤（流血）
+16	Minor frost	hindleg	0 或 2	Minor frost in left hindleg	minor frost in left hindleg	左后腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left hindleg (bleeding)	左后腿的轻微冻伤（流血）
+16	Minor frost	hindleg	1	Minor frost in right hindleg	minor frost in right hindleg	右后腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right hindleg (bleeding)	右后腿的轻微冻伤（流血）
+16	Minor frost	hindleg	其他	Minor frost in hindleg	minor frost in hindleg	后腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in hindleg (bleeding)	后腿的轻微冻伤（流血）
+16	Minor frost	hoof	0 或 2	Minor frost in left hoof	minor frost in left hoof	左蹄子的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left hoof (bleeding)	左蹄子的轻微冻伤（流血）
+16	Minor frost	hoof	1	Minor frost in right hoof	minor frost in right hoof	右蹄子的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right hoof (bleeding)	右蹄子的轻微冻伤（流血）
+16	Minor frost	hoof	其他	Minor frost in hoof	minor frost in hoof	蹄子的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in hoof (bleeding)	蹄子的轻微冻伤（流血）
+16	Minor frost	tail	0 或 2	Minor frost in left tail	minor frost in left tail	左尾巴的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left tail (bleeding)	左尾巴的轻微冻伤（流血）
+16	Minor frost	tail	1	Minor frost in right tail	minor frost in right tail	右尾巴的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right tail (bleeding)	右尾巴的轻微冻伤（流血）
+16	Minor frost	tail	其他	Minor frost in tail	minor frost in tail	尾巴的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in tail (bleeding)	尾巴的轻微冻伤（流血）
+16	Minor frost	wing	0 或 2	Minor frost in left wing	minor frost in left wing	左翅膀的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left wing (bleeding)	左翅膀的轻微冻伤（流血）
+16	Minor frost	wing	1	Minor frost in right wing	minor frost in right wing	右翅膀的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right wing (bleeding)	右翅膀的轻微冻伤（流血）
+16	Minor frost	wing	其他	Minor frost in wing	minor frost in wing	翅膀的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in wing (bleeding)	翅膀的轻微冻伤（流血）
+17	Frostbite	skull	0 或 2	Frostbite in left skull	frostbite in left skull	左头颅的冻伤	人物非 -1 且出血字段非零	Frostbite in left skull (bleeding)	左头颅的冻伤（流血）
+17	Frostbite	skull	1	Frostbite in right skull	frostbite in right skull	右头颅的冻伤	人物非 -1 且出血字段非零	Frostbite in right skull (bleeding)	右头颅的冻伤（流血）
+17	Frostbite	skull	其他	Frostbite in skull	frostbite in skull	头颅的冻伤	人物非 -1 且出血字段非零	Frostbite in skull (bleeding)	头颅的冻伤（流血）
+17	Frostbite	eye	0 或 2	Frostbite in left eye	frostbite in left eye	左眼的冻伤	人物非 -1 且出血字段非零	Frostbite in left eye (bleeding)	左眼的冻伤（流血）
+17	Frostbite	eye	1	Frostbite in right eye	frostbite in right eye	右眼的冻伤	人物非 -1 且出血字段非零	Frostbite in right eye (bleeding)	右眼的冻伤（流血）
+17	Frostbite	eye	其他	Frostbite in eye	frostbite in eye	眼睛的冻伤	人物非 -1 且出血字段非零	Frostbite in eye (bleeding)	眼睛的冻伤（流血）
+17	Frostbite	face	0 或 2	Frostbite in left face	frostbite in left face	左面部的冻伤	人物非 -1 且出血字段非零	Frostbite in left face (bleeding)	左面部的冻伤（流血）
+17	Frostbite	face	1	Frostbite in right face	frostbite in right face	右面部的冻伤	人物非 -1 且出血字段非零	Frostbite in right face (bleeding)	右面部的冻伤（流血）
+17	Frostbite	face	其他	Frostbite in face	frostbite in face	面部的冻伤	人物非 -1 且出血字段非零	Frostbite in face (bleeding)	面部的冻伤（流血）
+17	Frostbite	neck	0 或 2	Frostbite in left neck	frostbite in left neck	左颈部的冻伤	人物非 -1 且出血字段非零	Frostbite in left neck (bleeding)	左颈部的冻伤（流血）
+17	Frostbite	neck	1	Frostbite in right neck	frostbite in right neck	右颈部的冻伤	人物非 -1 且出血字段非零	Frostbite in right neck (bleeding)	右颈部的冻伤（流血）
+17	Frostbite	neck	其他	Frostbite in neck	frostbite in neck	颈部的冻伤	人物非 -1 且出血字段非零	Frostbite in neck (bleeding)	颈部的冻伤（流血）
+17	Frostbite	shoulder	0 或 2	Frostbite in left shoulder	frostbite in left shoulder	左肩部的冻伤	人物非 -1 且出血字段非零	Frostbite in left shoulder (bleeding)	左肩部的冻伤（流血）
+17	Frostbite	shoulder	1	Frostbite in right shoulder	frostbite in right shoulder	右肩部的冻伤	人物非 -1 且出血字段非零	Frostbite in right shoulder (bleeding)	右肩部的冻伤（流血）
+17	Frostbite	shoulder	其他	Frostbite in shoulder	frostbite in shoulder	肩部的冻伤	人物非 -1 且出血字段非零	Frostbite in shoulder (bleeding)	肩部的冻伤（流血）
+17	Frostbite	upper arm	0 或 2	Frostbite in left upper arm	frostbite in left upper arm	左上臂的冻伤	人物非 -1 且出血字段非零	Frostbite in left upper arm (bleeding)	左上臂的冻伤（流血）
+17	Frostbite	upper arm	1	Frostbite in right upper arm	frostbite in right upper arm	右上臂的冻伤	人物非 -1 且出血字段非零	Frostbite in right upper arm (bleeding)	右上臂的冻伤（流血）
+17	Frostbite	upper arm	其他	Frostbite in upper arm	frostbite in upper arm	上臂的冻伤	人物非 -1 且出血字段非零	Frostbite in upper arm (bleeding)	上臂的冻伤（流血）
+17	Frostbite	elbow	0 或 2	Frostbite in left elbow	frostbite in left elbow	左肘部的冻伤	人物非 -1 且出血字段非零	Frostbite in left elbow (bleeding)	左肘部的冻伤（流血）
+17	Frostbite	elbow	1	Frostbite in right elbow	frostbite in right elbow	右肘部的冻伤	人物非 -1 且出血字段非零	Frostbite in right elbow (bleeding)	右肘部的冻伤（流血）
+17	Frostbite	elbow	其他	Frostbite in elbow	frostbite in elbow	肘部的冻伤	人物非 -1 且出血字段非零	Frostbite in elbow (bleeding)	肘部的冻伤（流血）
+17	Frostbite	forearm	0 或 2	Frostbite in left forearm	frostbite in left forearm	左前臂的冻伤	人物非 -1 且出血字段非零	Frostbite in left forearm (bleeding)	左前臂的冻伤（流血）
+17	Frostbite	forearm	1	Frostbite in right forearm	frostbite in right forearm	右前臂的冻伤	人物非 -1 且出血字段非零	Frostbite in right forearm (bleeding)	右前臂的冻伤（流血）
+17	Frostbite	forearm	其他	Frostbite in forearm	frostbite in forearm	前臂的冻伤	人物非 -1 且出血字段非零	Frostbite in forearm (bleeding)	前臂的冻伤（流血）
+17	Frostbite	foreleg	0 或 2	Frostbite in left foreleg	frostbite in left foreleg	左前腿的冻伤	人物非 -1 且出血字段非零	Frostbite in left foreleg (bleeding)	左前腿的冻伤（流血）
+17	Frostbite	foreleg	1	Frostbite in right foreleg	frostbite in right foreleg	右前腿的冻伤	人物非 -1 且出血字段非零	Frostbite in right foreleg (bleeding)	右前腿的冻伤（流血）
+17	Frostbite	foreleg	其他	Frostbite in foreleg	frostbite in foreleg	前腿的冻伤	人物非 -1 且出血字段非零	Frostbite in foreleg (bleeding)	前腿的冻伤（流血）
+17	Frostbite	hand	0 或 2	Frostbite in left hand	frostbite in left hand	左手的冻伤	人物非 -1 且出血字段非零	Frostbite in left hand (bleeding)	左手的冻伤（流血）
+17	Frostbite	hand	1	Frostbite in right hand	frostbite in right hand	右手的冻伤	人物非 -1 且出血字段非零	Frostbite in right hand (bleeding)	右手的冻伤（流血）
+17	Frostbite	hand	其他	Frostbite in hand	frostbite in hand	手的冻伤	人物非 -1 且出血字段非零	Frostbite in hand (bleeding)	手的冻伤（流血）
+17	Frostbite	paw	0 或 2	Frostbite in left paw	frostbite in left paw	左爪掌的冻伤	人物非 -1 且出血字段非零	Frostbite in left paw (bleeding)	左爪掌的冻伤（流血）
+17	Frostbite	paw	1	Frostbite in right paw	frostbite in right paw	右爪掌的冻伤	人物非 -1 且出血字段非零	Frostbite in right paw (bleeding)	右爪掌的冻伤（流血）
+17	Frostbite	paw	其他	Frostbite in paw	frostbite in paw	爪掌的冻伤	人物非 -1 且出血字段非零	Frostbite in paw (bleeding)	爪掌的冻伤（流血）
+17	Frostbite	thorax	0 或 2	Frostbite in left thorax	frostbite in left thorax	左胸部的冻伤	人物非 -1 且出血字段非零	Frostbite in left thorax (bleeding)	左胸部的冻伤（流血）
+17	Frostbite	thorax	1	Frostbite in right thorax	frostbite in right thorax	右胸部的冻伤	人物非 -1 且出血字段非零	Frostbite in right thorax (bleeding)	右胸部的冻伤（流血）
+17	Frostbite	thorax	其他	Frostbite in thorax	frostbite in thorax	胸部的冻伤	人物非 -1 且出血字段非零	Frostbite in thorax (bleeding)	胸部的冻伤（流血）
+17	Frostbite	abdomen	0 或 2	Frostbite in left abdomen	frostbite in left abdomen	左腹部的冻伤	人物非 -1 且出血字段非零	Frostbite in left abdomen (bleeding)	左腹部的冻伤（流血）
+17	Frostbite	abdomen	1	Frostbite in right abdomen	frostbite in right abdomen	右腹部的冻伤	人物非 -1 且出血字段非零	Frostbite in right abdomen (bleeding)	右腹部的冻伤（流血）
+17	Frostbite	abdomen	其他	Frostbite in abdomen	frostbite in abdomen	腹部的冻伤	人物非 -1 且出血字段非零	Frostbite in abdomen (bleeding)	腹部的冻伤（流血）
+17	Frostbite	hip	0 或 2	Frostbite in left hip	frostbite in left hip	左髋部的冻伤	人物非 -1 且出血字段非零	Frostbite in left hip (bleeding)	左髋部的冻伤（流血）
+17	Frostbite	hip	1	Frostbite in right hip	frostbite in right hip	右髋部的冻伤	人物非 -1 且出血字段非零	Frostbite in right hip (bleeding)	右髋部的冻伤（流血）
+17	Frostbite	hip	其他	Frostbite in hip	frostbite in hip	髋部的冻伤	人物非 -1 且出血字段非零	Frostbite in hip (bleeding)	髋部的冻伤（流血）
+17	Frostbite	groin	0 或 2	Frostbite in left groin	frostbite in left groin	左腹股沟的冻伤	人物非 -1 且出血字段非零	Frostbite in left groin (bleeding)	左腹股沟的冻伤（流血）
+17	Frostbite	groin	1	Frostbite in right groin	frostbite in right groin	右腹股沟的冻伤	人物非 -1 且出血字段非零	Frostbite in right groin (bleeding)	右腹股沟的冻伤（流血）
+17	Frostbite	groin	其他	Frostbite in groin	frostbite in groin	腹股沟的冻伤	人物非 -1 且出血字段非零	Frostbite in groin (bleeding)	腹股沟的冻伤（流血）
+17	Frostbite	thigh	0 或 2	Frostbite in left thigh	frostbite in left thigh	左大腿的冻伤	人物非 -1 且出血字段非零	Frostbite in left thigh (bleeding)	左大腿的冻伤（流血）
+17	Frostbite	thigh	1	Frostbite in right thigh	frostbite in right thigh	右大腿的冻伤	人物非 -1 且出血字段非零	Frostbite in right thigh (bleeding)	右大腿的冻伤（流血）
+17	Frostbite	thigh	其他	Frostbite in thigh	frostbite in thigh	大腿的冻伤	人物非 -1 且出血字段非零	Frostbite in thigh (bleeding)	大腿的冻伤（流血）
+17	Frostbite	knee	0 或 2	Frostbite in left knee	frostbite in left knee	左膝部的冻伤	人物非 -1 且出血字段非零	Frostbite in left knee (bleeding)	左膝部的冻伤（流血）
+17	Frostbite	knee	1	Frostbite in right knee	frostbite in right knee	右膝部的冻伤	人物非 -1 且出血字段非零	Frostbite in right knee (bleeding)	右膝部的冻伤（流血）
+17	Frostbite	knee	其他	Frostbite in knee	frostbite in knee	膝部的冻伤	人物非 -1 且出血字段非零	Frostbite in knee (bleeding)	膝部的冻伤（流血）
+17	Frostbite	calf	0 或 2	Frostbite in left calf	frostbite in left calf	左小腿的冻伤	人物非 -1 且出血字段非零	Frostbite in left calf (bleeding)	左小腿的冻伤（流血）
+17	Frostbite	calf	1	Frostbite in right calf	frostbite in right calf	右小腿的冻伤	人物非 -1 且出血字段非零	Frostbite in right calf (bleeding)	右小腿的冻伤（流血）
+17	Frostbite	calf	其他	Frostbite in calf	frostbite in calf	小腿的冻伤	人物非 -1 且出血字段非零	Frostbite in calf (bleeding)	小腿的冻伤（流血）
+17	Frostbite	shank	0 或 2	Frostbite in left shank	frostbite in left shank	左胫部的冻伤	人物非 -1 且出血字段非零	Frostbite in left shank (bleeding)	左胫部的冻伤（流血）
+17	Frostbite	shank	1	Frostbite in right shank	frostbite in right shank	右胫部的冻伤	人物非 -1 且出血字段非零	Frostbite in right shank (bleeding)	右胫部的冻伤（流血）
+17	Frostbite	shank	其他	Frostbite in shank	frostbite in shank	胫部的冻伤	人物非 -1 且出血字段非零	Frostbite in shank (bleeding)	胫部的冻伤（流血）
+17	Frostbite	foot	0 或 2	Frostbite in left foot	frostbite in left foot	左脚的冻伤	人物非 -1 且出血字段非零	Frostbite in left foot (bleeding)	左脚的冻伤（流血）
+17	Frostbite	foot	1	Frostbite in right foot	frostbite in right foot	右脚的冻伤	人物非 -1 且出血字段非零	Frostbite in right foot (bleeding)	右脚的冻伤（流血）
+17	Frostbite	foot	其他	Frostbite in foot	frostbite in foot	脚的冻伤	人物非 -1 且出血字段非零	Frostbite in foot (bleeding)	脚的冻伤（流血）
+17	Frostbite	hindleg	0 或 2	Frostbite in left hindleg	frostbite in left hindleg	左后腿的冻伤	人物非 -1 且出血字段非零	Frostbite in left hindleg (bleeding)	左后腿的冻伤（流血）
+17	Frostbite	hindleg	1	Frostbite in right hindleg	frostbite in right hindleg	右后腿的冻伤	人物非 -1 且出血字段非零	Frostbite in right hindleg (bleeding)	右后腿的冻伤（流血）
+17	Frostbite	hindleg	其他	Frostbite in hindleg	frostbite in hindleg	后腿的冻伤	人物非 -1 且出血字段非零	Frostbite in hindleg (bleeding)	后腿的冻伤（流血）
+17	Frostbite	hoof	0 或 2	Frostbite in left hoof	frostbite in left hoof	左蹄子的冻伤	人物非 -1 且出血字段非零	Frostbite in left hoof (bleeding)	左蹄子的冻伤（流血）
+17	Frostbite	hoof	1	Frostbite in right hoof	frostbite in right hoof	右蹄子的冻伤	人物非 -1 且出血字段非零	Frostbite in right hoof (bleeding)	右蹄子的冻伤（流血）
+17	Frostbite	hoof	其他	Frostbite in hoof	frostbite in hoof	蹄子的冻伤	人物非 -1 且出血字段非零	Frostbite in hoof (bleeding)	蹄子的冻伤（流血）
+17	Frostbite	tail	0 或 2	Frostbite in left tail	frostbite in left tail	左尾巴的冻伤	人物非 -1 且出血字段非零	Frostbite in left tail (bleeding)	左尾巴的冻伤（流血）
+17	Frostbite	tail	1	Frostbite in right tail	frostbite in right tail	右尾巴的冻伤	人物非 -1 且出血字段非零	Frostbite in right tail (bleeding)	右尾巴的冻伤（流血）
+17	Frostbite	tail	其他	Frostbite in tail	frostbite in tail	尾巴的冻伤	人物非 -1 且出血字段非零	Frostbite in tail (bleeding)	尾巴的冻伤（流血）
+17	Frostbite	wing	0 或 2	Frostbite in left wing	frostbite in left wing	左翅膀的冻伤	人物非 -1 且出血字段非零	Frostbite in left wing (bleeding)	左翅膀的冻伤（流血）
+17	Frostbite	wing	1	Frostbite in right wing	frostbite in right wing	右翅膀的冻伤	人物非 -1 且出血字段非零	Frostbite in right wing (bleeding)	右翅膀的冻伤（流血）
+17	Frostbite	wing	其他	Frostbite in wing	frostbite in wing	翅膀的冻伤	人物非 -1 且出血字段非零	Frostbite in wing (bleeding)	翅膀的冻伤（流血）
+18	Severe frostbite	skull	0 或 2	Severe frostbite in left skull	severe frostbite in left skull	左头颅的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left skull (bleeding)	左头颅的重度冻伤（流血）
+18	Severe frostbite	skull	1	Severe frostbite in right skull	severe frostbite in right skull	右头颅的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right skull (bleeding)	右头颅的重度冻伤（流血）
+18	Severe frostbite	skull	其他	Severe frostbite in skull	severe frostbite in skull	头颅的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in skull (bleeding)	头颅的重度冻伤（流血）
+18	Severe frostbite	eye	0 或 2	Severe frostbite in left eye	severe frostbite in left eye	左眼的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left eye (bleeding)	左眼的重度冻伤（流血）
+18	Severe frostbite	eye	1	Severe frostbite in right eye	severe frostbite in right eye	右眼的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right eye (bleeding)	右眼的重度冻伤（流血）
+18	Severe frostbite	eye	其他	Severe frostbite in eye	severe frostbite in eye	眼睛的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in eye (bleeding)	眼睛的重度冻伤（流血）
+18	Severe frostbite	face	0 或 2	Severe frostbite in left face	severe frostbite in left face	左面部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left face (bleeding)	左面部的重度冻伤（流血）
+18	Severe frostbite	face	1	Severe frostbite in right face	severe frostbite in right face	右面部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right face (bleeding)	右面部的重度冻伤（流血）
+18	Severe frostbite	face	其他	Severe frostbite in face	severe frostbite in face	面部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in face (bleeding)	面部的重度冻伤（流血）
+18	Severe frostbite	neck	0 或 2	Severe frostbite in left neck	severe frostbite in left neck	左颈部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left neck (bleeding)	左颈部的重度冻伤（流血）
+18	Severe frostbite	neck	1	Severe frostbite in right neck	severe frostbite in right neck	右颈部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right neck (bleeding)	右颈部的重度冻伤（流血）
+18	Severe frostbite	neck	其他	Severe frostbite in neck	severe frostbite in neck	颈部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in neck (bleeding)	颈部的重度冻伤（流血）
+18	Severe frostbite	shoulder	0 或 2	Severe frostbite in left shoulder	severe frostbite in left shoulder	左肩部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left shoulder (bleeding)	左肩部的重度冻伤（流血）
+18	Severe frostbite	shoulder	1	Severe frostbite in right shoulder	severe frostbite in right shoulder	右肩部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right shoulder (bleeding)	右肩部的重度冻伤（流血）
+18	Severe frostbite	shoulder	其他	Severe frostbite in shoulder	severe frostbite in shoulder	肩部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in shoulder (bleeding)	肩部的重度冻伤（流血）
+18	Severe frostbite	upper arm	0 或 2	Severe frostbite in left upper arm	severe frostbite in left upper arm	左上臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left upper arm (bleeding)	左上臂的重度冻伤（流血）
+18	Severe frostbite	upper arm	1	Severe frostbite in right upper arm	severe frostbite in right upper arm	右上臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right upper arm (bleeding)	右上臂的重度冻伤（流血）
+18	Severe frostbite	upper arm	其他	Severe frostbite in upper arm	severe frostbite in upper arm	上臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in upper arm (bleeding)	上臂的重度冻伤（流血）
+18	Severe frostbite	elbow	0 或 2	Severe frostbite in left elbow	severe frostbite in left elbow	左肘部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left elbow (bleeding)	左肘部的重度冻伤（流血）
+18	Severe frostbite	elbow	1	Severe frostbite in right elbow	severe frostbite in right elbow	右肘部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right elbow (bleeding)	右肘部的重度冻伤（流血）
+18	Severe frostbite	elbow	其他	Severe frostbite in elbow	severe frostbite in elbow	肘部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in elbow (bleeding)	肘部的重度冻伤（流血）
+18	Severe frostbite	forearm	0 或 2	Severe frostbite in left forearm	severe frostbite in left forearm	左前臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left forearm (bleeding)	左前臂的重度冻伤（流血）
+18	Severe frostbite	forearm	1	Severe frostbite in right forearm	severe frostbite in right forearm	右前臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right forearm (bleeding)	右前臂的重度冻伤（流血）
+18	Severe frostbite	forearm	其他	Severe frostbite in forearm	severe frostbite in forearm	前臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in forearm (bleeding)	前臂的重度冻伤（流血）
+18	Severe frostbite	foreleg	0 或 2	Severe frostbite in left foreleg	severe frostbite in left foreleg	左前腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left foreleg (bleeding)	左前腿的重度冻伤（流血）
+18	Severe frostbite	foreleg	1	Severe frostbite in right foreleg	severe frostbite in right foreleg	右前腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right foreleg (bleeding)	右前腿的重度冻伤（流血）
+18	Severe frostbite	foreleg	其他	Severe frostbite in foreleg	severe frostbite in foreleg	前腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in foreleg (bleeding)	前腿的重度冻伤（流血）
+18	Severe frostbite	hand	0 或 2	Severe frostbite in left hand	severe frostbite in left hand	左手的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left hand (bleeding)	左手的重度冻伤（流血）
+18	Severe frostbite	hand	1	Severe frostbite in right hand	severe frostbite in right hand	右手的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right hand (bleeding)	右手的重度冻伤（流血）
+18	Severe frostbite	hand	其他	Severe frostbite in hand	severe frostbite in hand	手的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in hand (bleeding)	手的重度冻伤（流血）
+18	Severe frostbite	paw	0 或 2	Severe frostbite in left paw	severe frostbite in left paw	左爪掌的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left paw (bleeding)	左爪掌的重度冻伤（流血）
+18	Severe frostbite	paw	1	Severe frostbite in right paw	severe frostbite in right paw	右爪掌的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right paw (bleeding)	右爪掌的重度冻伤（流血）
+18	Severe frostbite	paw	其他	Severe frostbite in paw	severe frostbite in paw	爪掌的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in paw (bleeding)	爪掌的重度冻伤（流血）
+18	Severe frostbite	thorax	0 或 2	Severe frostbite in left thorax	severe frostbite in left thorax	左胸部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left thorax (bleeding)	左胸部的重度冻伤（流血）
+18	Severe frostbite	thorax	1	Severe frostbite in right thorax	severe frostbite in right thorax	右胸部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right thorax (bleeding)	右胸部的重度冻伤（流血）
+18	Severe frostbite	thorax	其他	Severe frostbite in thorax	severe frostbite in thorax	胸部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in thorax (bleeding)	胸部的重度冻伤（流血）
+18	Severe frostbite	abdomen	0 或 2	Severe frostbite in left abdomen	severe frostbite in left abdomen	左腹部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left abdomen (bleeding)	左腹部的重度冻伤（流血）
+18	Severe frostbite	abdomen	1	Severe frostbite in right abdomen	severe frostbite in right abdomen	右腹部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right abdomen (bleeding)	右腹部的重度冻伤（流血）
+18	Severe frostbite	abdomen	其他	Severe frostbite in abdomen	severe frostbite in abdomen	腹部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in abdomen (bleeding)	腹部的重度冻伤（流血）
+18	Severe frostbite	hip	0 或 2	Severe frostbite in left hip	severe frostbite in left hip	左髋部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left hip (bleeding)	左髋部的重度冻伤（流血）
+18	Severe frostbite	hip	1	Severe frostbite in right hip	severe frostbite in right hip	右髋部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right hip (bleeding)	右髋部的重度冻伤（流血）
+18	Severe frostbite	hip	其他	Severe frostbite in hip	severe frostbite in hip	髋部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in hip (bleeding)	髋部的重度冻伤（流血）
+18	Severe frostbite	groin	0 或 2	Severe frostbite in left groin	severe frostbite in left groin	左腹股沟的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left groin (bleeding)	左腹股沟的重度冻伤（流血）
+18	Severe frostbite	groin	1	Severe frostbite in right groin	severe frostbite in right groin	右腹股沟的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right groin (bleeding)	右腹股沟的重度冻伤（流血）
+18	Severe frostbite	groin	其他	Severe frostbite in groin	severe frostbite in groin	腹股沟的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in groin (bleeding)	腹股沟的重度冻伤（流血）
+18	Severe frostbite	thigh	0 或 2	Severe frostbite in left thigh	severe frostbite in left thigh	左大腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left thigh (bleeding)	左大腿的重度冻伤（流血）
+18	Severe frostbite	thigh	1	Severe frostbite in right thigh	severe frostbite in right thigh	右大腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right thigh (bleeding)	右大腿的重度冻伤（流血）
+18	Severe frostbite	thigh	其他	Severe frostbite in thigh	severe frostbite in thigh	大腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in thigh (bleeding)	大腿的重度冻伤（流血）
+18	Severe frostbite	knee	0 或 2	Severe frostbite in left knee	severe frostbite in left knee	左膝部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left knee (bleeding)	左膝部的重度冻伤（流血）
+18	Severe frostbite	knee	1	Severe frostbite in right knee	severe frostbite in right knee	右膝部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right knee (bleeding)	右膝部的重度冻伤（流血）
+18	Severe frostbite	knee	其他	Severe frostbite in knee	severe frostbite in knee	膝部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in knee (bleeding)	膝部的重度冻伤（流血）
+18	Severe frostbite	calf	0 或 2	Severe frostbite in left calf	severe frostbite in left calf	左小腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left calf (bleeding)	左小腿的重度冻伤（流血）
+18	Severe frostbite	calf	1	Severe frostbite in right calf	severe frostbite in right calf	右小腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right calf (bleeding)	右小腿的重度冻伤（流血）
+18	Severe frostbite	calf	其他	Severe frostbite in calf	severe frostbite in calf	小腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in calf (bleeding)	小腿的重度冻伤（流血）
+18	Severe frostbite	shank	0 或 2	Severe frostbite in left shank	severe frostbite in left shank	左胫部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left shank (bleeding)	左胫部的重度冻伤（流血）
+18	Severe frostbite	shank	1	Severe frostbite in right shank	severe frostbite in right shank	右胫部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right shank (bleeding)	右胫部的重度冻伤（流血）
+18	Severe frostbite	shank	其他	Severe frostbite in shank	severe frostbite in shank	胫部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in shank (bleeding)	胫部的重度冻伤（流血）
+18	Severe frostbite	foot	0 或 2	Severe frostbite in left foot	severe frostbite in left foot	左脚的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left foot (bleeding)	左脚的重度冻伤（流血）
+18	Severe frostbite	foot	1	Severe frostbite in right foot	severe frostbite in right foot	右脚的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right foot (bleeding)	右脚的重度冻伤（流血）
+18	Severe frostbite	foot	其他	Severe frostbite in foot	severe frostbite in foot	脚的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in foot (bleeding)	脚的重度冻伤（流血）
+18	Severe frostbite	hindleg	0 或 2	Severe frostbite in left hindleg	severe frostbite in left hindleg	左后腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left hindleg (bleeding)	左后腿的重度冻伤（流血）
+18	Severe frostbite	hindleg	1	Severe frostbite in right hindleg	severe frostbite in right hindleg	右后腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right hindleg (bleeding)	右后腿的重度冻伤（流血）
+18	Severe frostbite	hindleg	其他	Severe frostbite in hindleg	severe frostbite in hindleg	后腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in hindleg (bleeding)	后腿的重度冻伤（流血）
+18	Severe frostbite	hoof	0 或 2	Severe frostbite in left hoof	severe frostbite in left hoof	左蹄子的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left hoof (bleeding)	左蹄子的重度冻伤（流血）
+18	Severe frostbite	hoof	1	Severe frostbite in right hoof	severe frostbite in right hoof	右蹄子的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right hoof (bleeding)	右蹄子的重度冻伤（流血）
+18	Severe frostbite	hoof	其他	Severe frostbite in hoof	severe frostbite in hoof	蹄子的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in hoof (bleeding)	蹄子的重度冻伤（流血）
+18	Severe frostbite	tail	0 或 2	Severe frostbite in left tail	severe frostbite in left tail	左尾巴的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left tail (bleeding)	左尾巴的重度冻伤（流血）
+18	Severe frostbite	tail	1	Severe frostbite in right tail	severe frostbite in right tail	右尾巴的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right tail (bleeding)	右尾巴的重度冻伤（流血）
+18	Severe frostbite	tail	其他	Severe frostbite in tail	severe frostbite in tail	尾巴的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in tail (bleeding)	尾巴的重度冻伤（流血）
+18	Severe frostbite	wing	0 或 2	Severe frostbite in left wing	severe frostbite in left wing	左翅膀的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left wing (bleeding)	左翅膀的重度冻伤（流血）
+18	Severe frostbite	wing	1	Severe frostbite in right wing	severe frostbite in right wing	右翅膀的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right wing (bleeding)	右翅膀的重度冻伤（流血）
+18	Severe frostbite	wing	其他	Severe frostbite in wing	severe frostbite in wing	翅膀的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in wing (bleeding)	翅膀的重度冻伤（流血）
+19	Shallow tear	skull	0 或 2	Shallow tear in left skull	shallow tear in left skull	左头颅的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left skull (bleeding)	左头颅的浅撕裂伤（流血）
+19	Shallow tear	skull	1	Shallow tear in right skull	shallow tear in right skull	右头颅的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right skull (bleeding)	右头颅的浅撕裂伤（流血）
+19	Shallow tear	skull	其他	Shallow tear in skull	shallow tear in skull	头颅的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in skull (bleeding)	头颅的浅撕裂伤（流血）
+19	Shallow tear	eye	0 或 2	Shallow tear in left eye	shallow tear in left eye	左眼的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left eye (bleeding)	左眼的浅撕裂伤（流血）
+19	Shallow tear	eye	1	Shallow tear in right eye	shallow tear in right eye	右眼的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right eye (bleeding)	右眼的浅撕裂伤（流血）
+19	Shallow tear	eye	其他	Shallow tear in eye	shallow tear in eye	眼睛的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in eye (bleeding)	眼睛的浅撕裂伤（流血）
+19	Shallow tear	face	0 或 2	Shallow tear in left face	shallow tear in left face	左面部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left face (bleeding)	左面部的浅撕裂伤（流血）
+19	Shallow tear	face	1	Shallow tear in right face	shallow tear in right face	右面部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right face (bleeding)	右面部的浅撕裂伤（流血）
+19	Shallow tear	face	其他	Shallow tear in face	shallow tear in face	面部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in face (bleeding)	面部的浅撕裂伤（流血）
+19	Shallow tear	neck	0 或 2	Shallow tear in left neck	shallow tear in left neck	左颈部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left neck (bleeding)	左颈部的浅撕裂伤（流血）
+19	Shallow tear	neck	1	Shallow tear in right neck	shallow tear in right neck	右颈部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right neck (bleeding)	右颈部的浅撕裂伤（流血）
+19	Shallow tear	neck	其他	Shallow tear in neck	shallow tear in neck	颈部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in neck (bleeding)	颈部的浅撕裂伤（流血）
+19	Shallow tear	shoulder	0 或 2	Shallow tear in left shoulder	shallow tear in left shoulder	左肩部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left shoulder (bleeding)	左肩部的浅撕裂伤（流血）
+19	Shallow tear	shoulder	1	Shallow tear in right shoulder	shallow tear in right shoulder	右肩部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right shoulder (bleeding)	右肩部的浅撕裂伤（流血）
+19	Shallow tear	shoulder	其他	Shallow tear in shoulder	shallow tear in shoulder	肩部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in shoulder (bleeding)	肩部的浅撕裂伤（流血）
+19	Shallow tear	upper arm	0 或 2	Shallow tear in left upper arm	shallow tear in left upper arm	左上臂的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left upper arm (bleeding)	左上臂的浅撕裂伤（流血）
+19	Shallow tear	upper arm	1	Shallow tear in right upper arm	shallow tear in right upper arm	右上臂的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right upper arm (bleeding)	右上臂的浅撕裂伤（流血）
+19	Shallow tear	upper arm	其他	Shallow tear in upper arm	shallow tear in upper arm	上臂的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in upper arm (bleeding)	上臂的浅撕裂伤（流血）
+19	Shallow tear	elbow	0 或 2	Shallow tear in left elbow	shallow tear in left elbow	左肘部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left elbow (bleeding)	左肘部的浅撕裂伤（流血）
+19	Shallow tear	elbow	1	Shallow tear in right elbow	shallow tear in right elbow	右肘部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right elbow (bleeding)	右肘部的浅撕裂伤（流血）
+19	Shallow tear	elbow	其他	Shallow tear in elbow	shallow tear in elbow	肘部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in elbow (bleeding)	肘部的浅撕裂伤（流血）
+19	Shallow tear	forearm	0 或 2	Shallow tear in left forearm	shallow tear in left forearm	左前臂的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left forearm (bleeding)	左前臂的浅撕裂伤（流血）
+19	Shallow tear	forearm	1	Shallow tear in right forearm	shallow tear in right forearm	右前臂的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right forearm (bleeding)	右前臂的浅撕裂伤（流血）
+19	Shallow tear	forearm	其他	Shallow tear in forearm	shallow tear in forearm	前臂的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in forearm (bleeding)	前臂的浅撕裂伤（流血）
+19	Shallow tear	foreleg	0 或 2	Shallow tear in left foreleg	shallow tear in left foreleg	左前腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left foreleg (bleeding)	左前腿的浅撕裂伤（流血）
+19	Shallow tear	foreleg	1	Shallow tear in right foreleg	shallow tear in right foreleg	右前腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right foreleg (bleeding)	右前腿的浅撕裂伤（流血）
+19	Shallow tear	foreleg	其他	Shallow tear in foreleg	shallow tear in foreleg	前腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in foreleg (bleeding)	前腿的浅撕裂伤（流血）
+19	Shallow tear	hand	0 或 2	Shallow tear in left hand	shallow tear in left hand	左手的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left hand (bleeding)	左手的浅撕裂伤（流血）
+19	Shallow tear	hand	1	Shallow tear in right hand	shallow tear in right hand	右手的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right hand (bleeding)	右手的浅撕裂伤（流血）
+19	Shallow tear	hand	其他	Shallow tear in hand	shallow tear in hand	手的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in hand (bleeding)	手的浅撕裂伤（流血）
+19	Shallow tear	paw	0 或 2	Shallow tear in left paw	shallow tear in left paw	左爪掌的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left paw (bleeding)	左爪掌的浅撕裂伤（流血）
+19	Shallow tear	paw	1	Shallow tear in right paw	shallow tear in right paw	右爪掌的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right paw (bleeding)	右爪掌的浅撕裂伤（流血）
+19	Shallow tear	paw	其他	Shallow tear in paw	shallow tear in paw	爪掌的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in paw (bleeding)	爪掌的浅撕裂伤（流血）
+19	Shallow tear	thorax	0 或 2	Shallow tear in left thorax	shallow tear in left thorax	左胸部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left thorax (bleeding)	左胸部的浅撕裂伤（流血）
+19	Shallow tear	thorax	1	Shallow tear in right thorax	shallow tear in right thorax	右胸部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right thorax (bleeding)	右胸部的浅撕裂伤（流血）
+19	Shallow tear	thorax	其他	Shallow tear in thorax	shallow tear in thorax	胸部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in thorax (bleeding)	胸部的浅撕裂伤（流血）
+19	Shallow tear	abdomen	0 或 2	Shallow tear in left abdomen	shallow tear in left abdomen	左腹部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left abdomen (bleeding)	左腹部的浅撕裂伤（流血）
+19	Shallow tear	abdomen	1	Shallow tear in right abdomen	shallow tear in right abdomen	右腹部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right abdomen (bleeding)	右腹部的浅撕裂伤（流血）
+19	Shallow tear	abdomen	其他	Shallow tear in abdomen	shallow tear in abdomen	腹部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in abdomen (bleeding)	腹部的浅撕裂伤（流血）
+19	Shallow tear	hip	0 或 2	Shallow tear in left hip	shallow tear in left hip	左髋部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left hip (bleeding)	左髋部的浅撕裂伤（流血）
+19	Shallow tear	hip	1	Shallow tear in right hip	shallow tear in right hip	右髋部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right hip (bleeding)	右髋部的浅撕裂伤（流血）
+19	Shallow tear	hip	其他	Shallow tear in hip	shallow tear in hip	髋部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in hip (bleeding)	髋部的浅撕裂伤（流血）
+19	Shallow tear	groin	0 或 2	Shallow tear in left groin	shallow tear in left groin	左腹股沟的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left groin (bleeding)	左腹股沟的浅撕裂伤（流血）
+19	Shallow tear	groin	1	Shallow tear in right groin	shallow tear in right groin	右腹股沟的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right groin (bleeding)	右腹股沟的浅撕裂伤（流血）
+19	Shallow tear	groin	其他	Shallow tear in groin	shallow tear in groin	腹股沟的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in groin (bleeding)	腹股沟的浅撕裂伤（流血）
+19	Shallow tear	thigh	0 或 2	Shallow tear in left thigh	shallow tear in left thigh	左大腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left thigh (bleeding)	左大腿的浅撕裂伤（流血）
+19	Shallow tear	thigh	1	Shallow tear in right thigh	shallow tear in right thigh	右大腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right thigh (bleeding)	右大腿的浅撕裂伤（流血）
+19	Shallow tear	thigh	其他	Shallow tear in thigh	shallow tear in thigh	大腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in thigh (bleeding)	大腿的浅撕裂伤（流血）
+19	Shallow tear	knee	0 或 2	Shallow tear in left knee	shallow tear in left knee	左膝部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left knee (bleeding)	左膝部的浅撕裂伤（流血）
+19	Shallow tear	knee	1	Shallow tear in right knee	shallow tear in right knee	右膝部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right knee (bleeding)	右膝部的浅撕裂伤（流血）
+19	Shallow tear	knee	其他	Shallow tear in knee	shallow tear in knee	膝部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in knee (bleeding)	膝部的浅撕裂伤（流血）
+19	Shallow tear	calf	0 或 2	Shallow tear in left calf	shallow tear in left calf	左小腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left calf (bleeding)	左小腿的浅撕裂伤（流血）
+19	Shallow tear	calf	1	Shallow tear in right calf	shallow tear in right calf	右小腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right calf (bleeding)	右小腿的浅撕裂伤（流血）
+19	Shallow tear	calf	其他	Shallow tear in calf	shallow tear in calf	小腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in calf (bleeding)	小腿的浅撕裂伤（流血）
+19	Shallow tear	shank	0 或 2	Shallow tear in left shank	shallow tear in left shank	左胫部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left shank (bleeding)	左胫部的浅撕裂伤（流血）
+19	Shallow tear	shank	1	Shallow tear in right shank	shallow tear in right shank	右胫部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right shank (bleeding)	右胫部的浅撕裂伤（流血）
+19	Shallow tear	shank	其他	Shallow tear in shank	shallow tear in shank	胫部的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in shank (bleeding)	胫部的浅撕裂伤（流血）
+19	Shallow tear	foot	0 或 2	Shallow tear in left foot	shallow tear in left foot	左脚的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left foot (bleeding)	左脚的浅撕裂伤（流血）
+19	Shallow tear	foot	1	Shallow tear in right foot	shallow tear in right foot	右脚的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right foot (bleeding)	右脚的浅撕裂伤（流血）
+19	Shallow tear	foot	其他	Shallow tear in foot	shallow tear in foot	脚的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in foot (bleeding)	脚的浅撕裂伤（流血）
+19	Shallow tear	hindleg	0 或 2	Shallow tear in left hindleg	shallow tear in left hindleg	左后腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left hindleg (bleeding)	左后腿的浅撕裂伤（流血）
+19	Shallow tear	hindleg	1	Shallow tear in right hindleg	shallow tear in right hindleg	右后腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right hindleg (bleeding)	右后腿的浅撕裂伤（流血）
+19	Shallow tear	hindleg	其他	Shallow tear in hindleg	shallow tear in hindleg	后腿的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in hindleg (bleeding)	后腿的浅撕裂伤（流血）
+19	Shallow tear	hoof	0 或 2	Shallow tear in left hoof	shallow tear in left hoof	左蹄子的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left hoof (bleeding)	左蹄子的浅撕裂伤（流血）
+19	Shallow tear	hoof	1	Shallow tear in right hoof	shallow tear in right hoof	右蹄子的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right hoof (bleeding)	右蹄子的浅撕裂伤（流血）
+19	Shallow tear	hoof	其他	Shallow tear in hoof	shallow tear in hoof	蹄子的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in hoof (bleeding)	蹄子的浅撕裂伤（流血）
+19	Shallow tear	tail	0 或 2	Shallow tear in left tail	shallow tear in left tail	左尾巴的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left tail (bleeding)	左尾巴的浅撕裂伤（流血）
+19	Shallow tear	tail	1	Shallow tear in right tail	shallow tear in right tail	右尾巴的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right tail (bleeding)	右尾巴的浅撕裂伤（流血）
+19	Shallow tear	tail	其他	Shallow tear in tail	shallow tear in tail	尾巴的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in tail (bleeding)	尾巴的浅撕裂伤（流血）
+19	Shallow tear	wing	0 或 2	Shallow tear in left wing	shallow tear in left wing	左翅膀的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in left wing (bleeding)	左翅膀的浅撕裂伤（流血）
+19	Shallow tear	wing	1	Shallow tear in right wing	shallow tear in right wing	右翅膀的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in right wing (bleeding)	右翅膀的浅撕裂伤（流血）
+19	Shallow tear	wing	其他	Shallow tear in wing	shallow tear in wing	翅膀的浅撕裂伤	人物非 -1 且出血字段非零	Shallow tear in wing (bleeding)	翅膀的浅撕裂伤（流血）
+20	Serious bite	skull	0 或 2	Serious bite in left skull	serious bite in left skull	左头颅的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left skull (bleeding)	左头颅的严重咬伤（流血）
+20	Serious bite	skull	1	Serious bite in right skull	serious bite in right skull	右头颅的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right skull (bleeding)	右头颅的严重咬伤（流血）
+20	Serious bite	skull	其他	Serious bite in skull	serious bite in skull	头颅的严重咬伤	人物非 -1 且出血字段非零	Serious bite in skull (bleeding)	头颅的严重咬伤（流血）
+20	Serious bite	eye	0 或 2	Serious bite in left eye	serious bite in left eye	左眼的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left eye (bleeding)	左眼的严重咬伤（流血）
+20	Serious bite	eye	1	Serious bite in right eye	serious bite in right eye	右眼的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right eye (bleeding)	右眼的严重咬伤（流血）
+20	Serious bite	eye	其他	Serious bite in eye	serious bite in eye	眼睛的严重咬伤	人物非 -1 且出血字段非零	Serious bite in eye (bleeding)	眼睛的严重咬伤（流血）
+20	Serious bite	face	0 或 2	Serious bite in left face	serious bite in left face	左面部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left face (bleeding)	左面部的严重咬伤（流血）
+20	Serious bite	face	1	Serious bite in right face	serious bite in right face	右面部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right face (bleeding)	右面部的严重咬伤（流血）
+20	Serious bite	face	其他	Serious bite in face	serious bite in face	面部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in face (bleeding)	面部的严重咬伤（流血）
+20	Serious bite	neck	0 或 2	Serious bite in left neck	serious bite in left neck	左颈部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left neck (bleeding)	左颈部的严重咬伤（流血）
+20	Serious bite	neck	1	Serious bite in right neck	serious bite in right neck	右颈部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right neck (bleeding)	右颈部的严重咬伤（流血）
+20	Serious bite	neck	其他	Serious bite in neck	serious bite in neck	颈部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in neck (bleeding)	颈部的严重咬伤（流血）
+20	Serious bite	shoulder	0 或 2	Serious bite in left shoulder	serious bite in left shoulder	左肩部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left shoulder (bleeding)	左肩部的严重咬伤（流血）
+20	Serious bite	shoulder	1	Serious bite in right shoulder	serious bite in right shoulder	右肩部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right shoulder (bleeding)	右肩部的严重咬伤（流血）
+20	Serious bite	shoulder	其他	Serious bite in shoulder	serious bite in shoulder	肩部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in shoulder (bleeding)	肩部的严重咬伤（流血）
+20	Serious bite	upper arm	0 或 2	Serious bite in left upper arm	serious bite in left upper arm	左上臂的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left upper arm (bleeding)	左上臂的严重咬伤（流血）
+20	Serious bite	upper arm	1	Serious bite in right upper arm	serious bite in right upper arm	右上臂的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right upper arm (bleeding)	右上臂的严重咬伤（流血）
+20	Serious bite	upper arm	其他	Serious bite in upper arm	serious bite in upper arm	上臂的严重咬伤	人物非 -1 且出血字段非零	Serious bite in upper arm (bleeding)	上臂的严重咬伤（流血）
+20	Serious bite	elbow	0 或 2	Serious bite in left elbow	serious bite in left elbow	左肘部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left elbow (bleeding)	左肘部的严重咬伤（流血）
+20	Serious bite	elbow	1	Serious bite in right elbow	serious bite in right elbow	右肘部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right elbow (bleeding)	右肘部的严重咬伤（流血）
+20	Serious bite	elbow	其他	Serious bite in elbow	serious bite in elbow	肘部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in elbow (bleeding)	肘部的严重咬伤（流血）
+20	Serious bite	forearm	0 或 2	Serious bite in left forearm	serious bite in left forearm	左前臂的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left forearm (bleeding)	左前臂的严重咬伤（流血）
+20	Serious bite	forearm	1	Serious bite in right forearm	serious bite in right forearm	右前臂的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right forearm (bleeding)	右前臂的严重咬伤（流血）
+20	Serious bite	forearm	其他	Serious bite in forearm	serious bite in forearm	前臂的严重咬伤	人物非 -1 且出血字段非零	Serious bite in forearm (bleeding)	前臂的严重咬伤（流血）
+20	Serious bite	foreleg	0 或 2	Serious bite in left foreleg	serious bite in left foreleg	左前腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left foreleg (bleeding)	左前腿的严重咬伤（流血）
+20	Serious bite	foreleg	1	Serious bite in right foreleg	serious bite in right foreleg	右前腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right foreleg (bleeding)	右前腿的严重咬伤（流血）
+20	Serious bite	foreleg	其他	Serious bite in foreleg	serious bite in foreleg	前腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in foreleg (bleeding)	前腿的严重咬伤（流血）
+20	Serious bite	hand	0 或 2	Serious bite in left hand	serious bite in left hand	左手的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left hand (bleeding)	左手的严重咬伤（流血）
+20	Serious bite	hand	1	Serious bite in right hand	serious bite in right hand	右手的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right hand (bleeding)	右手的严重咬伤（流血）
+20	Serious bite	hand	其他	Serious bite in hand	serious bite in hand	手的严重咬伤	人物非 -1 且出血字段非零	Serious bite in hand (bleeding)	手的严重咬伤（流血）
+20	Serious bite	paw	0 或 2	Serious bite in left paw	serious bite in left paw	左爪掌的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left paw (bleeding)	左爪掌的严重咬伤（流血）
+20	Serious bite	paw	1	Serious bite in right paw	serious bite in right paw	右爪掌的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right paw (bleeding)	右爪掌的严重咬伤（流血）
+20	Serious bite	paw	其他	Serious bite in paw	serious bite in paw	爪掌的严重咬伤	人物非 -1 且出血字段非零	Serious bite in paw (bleeding)	爪掌的严重咬伤（流血）
+20	Serious bite	thorax	0 或 2	Serious bite in left thorax	serious bite in left thorax	左胸部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left thorax (bleeding)	左胸部的严重咬伤（流血）
+20	Serious bite	thorax	1	Serious bite in right thorax	serious bite in right thorax	右胸部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right thorax (bleeding)	右胸部的严重咬伤（流血）
+20	Serious bite	thorax	其他	Serious bite in thorax	serious bite in thorax	胸部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in thorax (bleeding)	胸部的严重咬伤（流血）
+20	Serious bite	abdomen	0 或 2	Serious bite in left abdomen	serious bite in left abdomen	左腹部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left abdomen (bleeding)	左腹部的严重咬伤（流血）
+20	Serious bite	abdomen	1	Serious bite in right abdomen	serious bite in right abdomen	右腹部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right abdomen (bleeding)	右腹部的严重咬伤（流血）
+20	Serious bite	abdomen	其他	Serious bite in abdomen	serious bite in abdomen	腹部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in abdomen (bleeding)	腹部的严重咬伤（流血）
+20	Serious bite	hip	0 或 2	Serious bite in left hip	serious bite in left hip	左髋部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left hip (bleeding)	左髋部的严重咬伤（流血）
+20	Serious bite	hip	1	Serious bite in right hip	serious bite in right hip	右髋部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right hip (bleeding)	右髋部的严重咬伤（流血）
+20	Serious bite	hip	其他	Serious bite in hip	serious bite in hip	髋部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in hip (bleeding)	髋部的严重咬伤（流血）
+20	Serious bite	groin	0 或 2	Serious bite in left groin	serious bite in left groin	左腹股沟的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left groin (bleeding)	左腹股沟的严重咬伤（流血）
+20	Serious bite	groin	1	Serious bite in right groin	serious bite in right groin	右腹股沟的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right groin (bleeding)	右腹股沟的严重咬伤（流血）
+20	Serious bite	groin	其他	Serious bite in groin	serious bite in groin	腹股沟的严重咬伤	人物非 -1 且出血字段非零	Serious bite in groin (bleeding)	腹股沟的严重咬伤（流血）
+20	Serious bite	thigh	0 或 2	Serious bite in left thigh	serious bite in left thigh	左大腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left thigh (bleeding)	左大腿的严重咬伤（流血）
+20	Serious bite	thigh	1	Serious bite in right thigh	serious bite in right thigh	右大腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right thigh (bleeding)	右大腿的严重咬伤（流血）
+20	Serious bite	thigh	其他	Serious bite in thigh	serious bite in thigh	大腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in thigh (bleeding)	大腿的严重咬伤（流血）
+20	Serious bite	knee	0 或 2	Serious bite in left knee	serious bite in left knee	左膝部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left knee (bleeding)	左膝部的严重咬伤（流血）
+20	Serious bite	knee	1	Serious bite in right knee	serious bite in right knee	右膝部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right knee (bleeding)	右膝部的严重咬伤（流血）
+20	Serious bite	knee	其他	Serious bite in knee	serious bite in knee	膝部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in knee (bleeding)	膝部的严重咬伤（流血）
+20	Serious bite	calf	0 或 2	Serious bite in left calf	serious bite in left calf	左小腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left calf (bleeding)	左小腿的严重咬伤（流血）
+20	Serious bite	calf	1	Serious bite in right calf	serious bite in right calf	右小腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right calf (bleeding)	右小腿的严重咬伤（流血）
+20	Serious bite	calf	其他	Serious bite in calf	serious bite in calf	小腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in calf (bleeding)	小腿的严重咬伤（流血）
+20	Serious bite	shank	0 或 2	Serious bite in left shank	serious bite in left shank	左胫部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left shank (bleeding)	左胫部的严重咬伤（流血）
+20	Serious bite	shank	1	Serious bite in right shank	serious bite in right shank	右胫部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right shank (bleeding)	右胫部的严重咬伤（流血）
+20	Serious bite	shank	其他	Serious bite in shank	serious bite in shank	胫部的严重咬伤	人物非 -1 且出血字段非零	Serious bite in shank (bleeding)	胫部的严重咬伤（流血）
+20	Serious bite	foot	0 或 2	Serious bite in left foot	serious bite in left foot	左脚的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left foot (bleeding)	左脚的严重咬伤（流血）
+20	Serious bite	foot	1	Serious bite in right foot	serious bite in right foot	右脚的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right foot (bleeding)	右脚的严重咬伤（流血）
+20	Serious bite	foot	其他	Serious bite in foot	serious bite in foot	脚的严重咬伤	人物非 -1 且出血字段非零	Serious bite in foot (bleeding)	脚的严重咬伤（流血）
+20	Serious bite	hindleg	0 或 2	Serious bite in left hindleg	serious bite in left hindleg	左后腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left hindleg (bleeding)	左后腿的严重咬伤（流血）
+20	Serious bite	hindleg	1	Serious bite in right hindleg	serious bite in right hindleg	右后腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right hindleg (bleeding)	右后腿的严重咬伤（流血）
+20	Serious bite	hindleg	其他	Serious bite in hindleg	serious bite in hindleg	后腿的严重咬伤	人物非 -1 且出血字段非零	Serious bite in hindleg (bleeding)	后腿的严重咬伤（流血）
+20	Serious bite	hoof	0 或 2	Serious bite in left hoof	serious bite in left hoof	左蹄子的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left hoof (bleeding)	左蹄子的严重咬伤（流血）
+20	Serious bite	hoof	1	Serious bite in right hoof	serious bite in right hoof	右蹄子的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right hoof (bleeding)	右蹄子的严重咬伤（流血）
+20	Serious bite	hoof	其他	Serious bite in hoof	serious bite in hoof	蹄子的严重咬伤	人物非 -1 且出血字段非零	Serious bite in hoof (bleeding)	蹄子的严重咬伤（流血）
+20	Serious bite	tail	0 或 2	Serious bite in left tail	serious bite in left tail	左尾巴的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left tail (bleeding)	左尾巴的严重咬伤（流血）
+20	Serious bite	tail	1	Serious bite in right tail	serious bite in right tail	右尾巴的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right tail (bleeding)	右尾巴的严重咬伤（流血）
+20	Serious bite	tail	其他	Serious bite in tail	serious bite in tail	尾巴的严重咬伤	人物非 -1 且出血字段非零	Serious bite in tail (bleeding)	尾巴的严重咬伤（流血）
+20	Serious bite	wing	0 或 2	Serious bite in left wing	serious bite in left wing	左翅膀的严重咬伤	人物非 -1 且出血字段非零	Serious bite in left wing (bleeding)	左翅膀的严重咬伤（流血）
+20	Serious bite	wing	1	Serious bite in right wing	serious bite in right wing	右翅膀的严重咬伤	人物非 -1 且出血字段非零	Serious bite in right wing (bleeding)	右翅膀的严重咬伤（流血）
+20	Serious bite	wing	其他	Serious bite in wing	serious bite in wing	翅膀的严重咬伤	人物非 -1 且出血字段非零	Serious bite in wing (bleeding)	翅膀的严重咬伤（流血）
+21	Grievous bite	skull	0 或 2	Grievous bite in left skull	grievous bite in left skull	左头颅的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left skull (bleeding)	左头颅的重度咬伤（流血）
+21	Grievous bite	skull	1	Grievous bite in right skull	grievous bite in right skull	右头颅的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right skull (bleeding)	右头颅的重度咬伤（流血）
+21	Grievous bite	skull	其他	Grievous bite in skull	grievous bite in skull	头颅的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in skull (bleeding)	头颅的重度咬伤（流血）
+21	Grievous bite	eye	0 或 2	Grievous bite in left eye	grievous bite in left eye	左眼的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left eye (bleeding)	左眼的重度咬伤（流血）
+21	Grievous bite	eye	1	Grievous bite in right eye	grievous bite in right eye	右眼的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right eye (bleeding)	右眼的重度咬伤（流血）
+21	Grievous bite	eye	其他	Grievous bite in eye	grievous bite in eye	眼睛的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in eye (bleeding)	眼睛的重度咬伤（流血）
+21	Grievous bite	face	0 或 2	Grievous bite in left face	grievous bite in left face	左面部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left face (bleeding)	左面部的重度咬伤（流血）
+21	Grievous bite	face	1	Grievous bite in right face	grievous bite in right face	右面部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right face (bleeding)	右面部的重度咬伤（流血）
+21	Grievous bite	face	其他	Grievous bite in face	grievous bite in face	面部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in face (bleeding)	面部的重度咬伤（流血）
+21	Grievous bite	neck	0 或 2	Grievous bite in left neck	grievous bite in left neck	左颈部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left neck (bleeding)	左颈部的重度咬伤（流血）
+21	Grievous bite	neck	1	Grievous bite in right neck	grievous bite in right neck	右颈部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right neck (bleeding)	右颈部的重度咬伤（流血）
+21	Grievous bite	neck	其他	Grievous bite in neck	grievous bite in neck	颈部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in neck (bleeding)	颈部的重度咬伤（流血）
+21	Grievous bite	shoulder	0 或 2	Grievous bite in left shoulder	grievous bite in left shoulder	左肩部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left shoulder (bleeding)	左肩部的重度咬伤（流血）
+21	Grievous bite	shoulder	1	Grievous bite in right shoulder	grievous bite in right shoulder	右肩部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right shoulder (bleeding)	右肩部的重度咬伤（流血）
+21	Grievous bite	shoulder	其他	Grievous bite in shoulder	grievous bite in shoulder	肩部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in shoulder (bleeding)	肩部的重度咬伤（流血）
+21	Grievous bite	upper arm	0 或 2	Grievous bite in left upper arm	grievous bite in left upper arm	左上臂的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left upper arm (bleeding)	左上臂的重度咬伤（流血）
+21	Grievous bite	upper arm	1	Grievous bite in right upper arm	grievous bite in right upper arm	右上臂的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right upper arm (bleeding)	右上臂的重度咬伤（流血）
+21	Grievous bite	upper arm	其他	Grievous bite in upper arm	grievous bite in upper arm	上臂的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in upper arm (bleeding)	上臂的重度咬伤（流血）
+21	Grievous bite	elbow	0 或 2	Grievous bite in left elbow	grievous bite in left elbow	左肘部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left elbow (bleeding)	左肘部的重度咬伤（流血）
+21	Grievous bite	elbow	1	Grievous bite in right elbow	grievous bite in right elbow	右肘部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right elbow (bleeding)	右肘部的重度咬伤（流血）
+21	Grievous bite	elbow	其他	Grievous bite in elbow	grievous bite in elbow	肘部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in elbow (bleeding)	肘部的重度咬伤（流血）
+21	Grievous bite	forearm	0 或 2	Grievous bite in left forearm	grievous bite in left forearm	左前臂的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left forearm (bleeding)	左前臂的重度咬伤（流血）
+21	Grievous bite	forearm	1	Grievous bite in right forearm	grievous bite in right forearm	右前臂的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right forearm (bleeding)	右前臂的重度咬伤（流血）
+21	Grievous bite	forearm	其他	Grievous bite in forearm	grievous bite in forearm	前臂的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in forearm (bleeding)	前臂的重度咬伤（流血）
+21	Grievous bite	foreleg	0 或 2	Grievous bite in left foreleg	grievous bite in left foreleg	左前腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left foreleg (bleeding)	左前腿的重度咬伤（流血）
+21	Grievous bite	foreleg	1	Grievous bite in right foreleg	grievous bite in right foreleg	右前腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right foreleg (bleeding)	右前腿的重度咬伤（流血）
+21	Grievous bite	foreleg	其他	Grievous bite in foreleg	grievous bite in foreleg	前腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in foreleg (bleeding)	前腿的重度咬伤（流血）
+21	Grievous bite	hand	0 或 2	Grievous bite in left hand	grievous bite in left hand	左手的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left hand (bleeding)	左手的重度咬伤（流血）
+21	Grievous bite	hand	1	Grievous bite in right hand	grievous bite in right hand	右手的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right hand (bleeding)	右手的重度咬伤（流血）
+21	Grievous bite	hand	其他	Grievous bite in hand	grievous bite in hand	手的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in hand (bleeding)	手的重度咬伤（流血）
+21	Grievous bite	paw	0 或 2	Grievous bite in left paw	grievous bite in left paw	左爪掌的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left paw (bleeding)	左爪掌的重度咬伤（流血）
+21	Grievous bite	paw	1	Grievous bite in right paw	grievous bite in right paw	右爪掌的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right paw (bleeding)	右爪掌的重度咬伤（流血）
+21	Grievous bite	paw	其他	Grievous bite in paw	grievous bite in paw	爪掌的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in paw (bleeding)	爪掌的重度咬伤（流血）
+21	Grievous bite	thorax	0 或 2	Grievous bite in left thorax	grievous bite in left thorax	左胸部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left thorax (bleeding)	左胸部的重度咬伤（流血）
+21	Grievous bite	thorax	1	Grievous bite in right thorax	grievous bite in right thorax	右胸部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right thorax (bleeding)	右胸部的重度咬伤（流血）
+21	Grievous bite	thorax	其他	Grievous bite in thorax	grievous bite in thorax	胸部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in thorax (bleeding)	胸部的重度咬伤（流血）
+21	Grievous bite	abdomen	0 或 2	Grievous bite in left abdomen	grievous bite in left abdomen	左腹部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left abdomen (bleeding)	左腹部的重度咬伤（流血）
+21	Grievous bite	abdomen	1	Grievous bite in right abdomen	grievous bite in right abdomen	右腹部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right abdomen (bleeding)	右腹部的重度咬伤（流血）
+21	Grievous bite	abdomen	其他	Grievous bite in abdomen	grievous bite in abdomen	腹部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in abdomen (bleeding)	腹部的重度咬伤（流血）
+21	Grievous bite	hip	0 或 2	Grievous bite in left hip	grievous bite in left hip	左髋部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left hip (bleeding)	左髋部的重度咬伤（流血）
+21	Grievous bite	hip	1	Grievous bite in right hip	grievous bite in right hip	右髋部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right hip (bleeding)	右髋部的重度咬伤（流血）
+21	Grievous bite	hip	其他	Grievous bite in hip	grievous bite in hip	髋部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in hip (bleeding)	髋部的重度咬伤（流血）
+21	Grievous bite	groin	0 或 2	Grievous bite in left groin	grievous bite in left groin	左腹股沟的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left groin (bleeding)	左腹股沟的重度咬伤（流血）
+21	Grievous bite	groin	1	Grievous bite in right groin	grievous bite in right groin	右腹股沟的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right groin (bleeding)	右腹股沟的重度咬伤（流血）
+21	Grievous bite	groin	其他	Grievous bite in groin	grievous bite in groin	腹股沟的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in groin (bleeding)	腹股沟的重度咬伤（流血）
+21	Grievous bite	thigh	0 或 2	Grievous bite in left thigh	grievous bite in left thigh	左大腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left thigh (bleeding)	左大腿的重度咬伤（流血）
+21	Grievous bite	thigh	1	Grievous bite in right thigh	grievous bite in right thigh	右大腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right thigh (bleeding)	右大腿的重度咬伤（流血）
+21	Grievous bite	thigh	其他	Grievous bite in thigh	grievous bite in thigh	大腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in thigh (bleeding)	大腿的重度咬伤（流血）
+21	Grievous bite	knee	0 或 2	Grievous bite in left knee	grievous bite in left knee	左膝部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left knee (bleeding)	左膝部的重度咬伤（流血）
+21	Grievous bite	knee	1	Grievous bite in right knee	grievous bite in right knee	右膝部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right knee (bleeding)	右膝部的重度咬伤（流血）
+21	Grievous bite	knee	其他	Grievous bite in knee	grievous bite in knee	膝部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in knee (bleeding)	膝部的重度咬伤（流血）
+21	Grievous bite	calf	0 或 2	Grievous bite in left calf	grievous bite in left calf	左小腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left calf (bleeding)	左小腿的重度咬伤（流血）
+21	Grievous bite	calf	1	Grievous bite in right calf	grievous bite in right calf	右小腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right calf (bleeding)	右小腿的重度咬伤（流血）
+21	Grievous bite	calf	其他	Grievous bite in calf	grievous bite in calf	小腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in calf (bleeding)	小腿的重度咬伤（流血）
+21	Grievous bite	shank	0 或 2	Grievous bite in left shank	grievous bite in left shank	左胫部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left shank (bleeding)	左胫部的重度咬伤（流血）
+21	Grievous bite	shank	1	Grievous bite in right shank	grievous bite in right shank	右胫部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right shank (bleeding)	右胫部的重度咬伤（流血）
+21	Grievous bite	shank	其他	Grievous bite in shank	grievous bite in shank	胫部的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in shank (bleeding)	胫部的重度咬伤（流血）
+21	Grievous bite	foot	0 或 2	Grievous bite in left foot	grievous bite in left foot	左脚的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left foot (bleeding)	左脚的重度咬伤（流血）
+21	Grievous bite	foot	1	Grievous bite in right foot	grievous bite in right foot	右脚的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right foot (bleeding)	右脚的重度咬伤（流血）
+21	Grievous bite	foot	其他	Grievous bite in foot	grievous bite in foot	脚的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in foot (bleeding)	脚的重度咬伤（流血）
+21	Grievous bite	hindleg	0 或 2	Grievous bite in left hindleg	grievous bite in left hindleg	左后腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left hindleg (bleeding)	左后腿的重度咬伤（流血）
+21	Grievous bite	hindleg	1	Grievous bite in right hindleg	grievous bite in right hindleg	右后腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right hindleg (bleeding)	右后腿的重度咬伤（流血）
+21	Grievous bite	hindleg	其他	Grievous bite in hindleg	grievous bite in hindleg	后腿的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in hindleg (bleeding)	后腿的重度咬伤（流血）
+21	Grievous bite	hoof	0 或 2	Grievous bite in left hoof	grievous bite in left hoof	左蹄子的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left hoof (bleeding)	左蹄子的重度咬伤（流血）
+21	Grievous bite	hoof	1	Grievous bite in right hoof	grievous bite in right hoof	右蹄子的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right hoof (bleeding)	右蹄子的重度咬伤（流血）
+21	Grievous bite	hoof	其他	Grievous bite in hoof	grievous bite in hoof	蹄子的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in hoof (bleeding)	蹄子的重度咬伤（流血）
+21	Grievous bite	tail	0 或 2	Grievous bite in left tail	grievous bite in left tail	左尾巴的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left tail (bleeding)	左尾巴的重度咬伤（流血）
+21	Grievous bite	tail	1	Grievous bite in right tail	grievous bite in right tail	右尾巴的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right tail (bleeding)	右尾巴的重度咬伤（流血）
+21	Grievous bite	tail	其他	Grievous bite in tail	grievous bite in tail	尾巴的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in tail (bleeding)	尾巴的重度咬伤（流血）
+21	Grievous bite	wing	0 或 2	Grievous bite in left wing	grievous bite in left wing	左翅膀的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in left wing (bleeding)	左翅膀的重度咬伤（流血）
+21	Grievous bite	wing	1	Grievous bite in right wing	grievous bite in right wing	右翅膀的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in right wing (bleeding)	右翅膀的重度咬伤（流血）
+21	Grievous bite	wing	其他	Grievous bite in wing	grievous bite in wing	翅膀的重度咬伤	人物非 -1 且出血字段非零	Grievous bite in wing (bleeding)	翅膀的重度咬伤（流血）

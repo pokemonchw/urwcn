@@ -146,12 +146,9 @@ Handle upsert_world_map_controls(SourceKey,const WorldMapControlsInputs&);
 Handle upsert_hud_status_cell(SourceKey,const HudStatusCellInputs&,const TextSource& label);
 Handle update_hud_status_text(SourceKey,const TextSource&,u32 color);
 Handle update_hud_status_bar(SourceKey,std::int32_t amount,std::int32_t maximum);
-Handle upsert_hud_status_summary(SourceKey,const HudStatusSummaryInputs&);
 Handle upsert_skill_info(SourceKey,const SkillInfoInputs&);
 Handle upsert_skill_options(SourceKey,const SkillOptionsInputs&);
 Handle upsert_skill_help(SourceKey,const SkillHelpInputs&,const ParagraphSource&);
-bool painting_skill_help();
-const HudStatusSummaryInputs* painting_hud_status_summary();
 // A native cache snapshots its Menu and passes the matching new owner here.
 // The detached component owns one reference, adopted by that cache container.
 // It is not installed into the live source map or the active native menu.
@@ -182,7 +179,6 @@ struct PaintServices {
 };
 struct PreparedText { std::vector<std::vector<char>> fragments; };
 Status prepare(Handle,const PaintServices&,PreparedText&);
-Status paint(Handle,const PaintServices&);
 std::vector<std::uint8_t> save();
 // Reference counts include the current-source map and native scene/cache
 // owners. Their restored handle fields do not acquire those references twice.

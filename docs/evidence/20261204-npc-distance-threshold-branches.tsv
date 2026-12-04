@@ -1,0 +1,9 @@
+native_call	unit	native_value	native_condition	native_result	chinese_result
+53C3C4/53C658	公里	x	0 ≤ x < 0.5	half a kilometer away	相距半公里
+53C3C4/53C658	公里	x	0.5 ≤ x < 1	less than a kilometer away	相距不到一公里
+53C3C4/53C658	公里	x	1 ≤ x < 3	just a couple of kilometers away	相距仅两三公里
+53C3C4/53C658	公里	x	x ≥ 3	about ceil(x) kilometers away	相距约ceil(x)公里
+53C3C4/53C658	英里	y	0 ≤ y < 0.5	half a mile away	相距半英里
+53C3C4/53C658	英里	y	0.5 ≤ y < 1	less than a mile away	相距不到一英里
+53C3C4/53C658	英里	y	1 ≤ y < 3	just a couple of miles away	相距仅两三英里
+53C3C4/53C658	英里	y	y ≥ 3	about ceil(y) miles away	相距约ceil(y)英里

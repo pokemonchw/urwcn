@@ -1,0 +1,14 @@
+branch	native_text	chinese_text	native_operand
+制作中，不能给出完成时间	Just fine. Rushing doesn't help, though.	挺好的。不过催也没用。	无
+制作中，给出完成时间	It will be ready %s.	{0}就能做好。	419810实际完成时间
+制作中，要求再来询问	I'm working on it. Come ask again %s.	我正在做。{0}再来问吧。	4199B0实际再次询问时间
+完成，物品可在附近找到	It's ready and you can go get it. I trust you can find it around here by yourself.	做好了，你可以去取。我相信你能自己在附近找到。	无
+完成，附近未找到物品	It's ready. I left it around, and if you haven't found it then I can't help you.	做好了，我就放在附近。你要是还没找到，我也帮不了你。	无
+完成，铁匠手中有单件	It's ready and I have it right here, so let's start trading.	做好了，就在我这里。我们开始交易吧。	无；游戏进入原交易路径
+完成，铁匠手中有多件	They are ready and I got them right here, so let's start trading.	都做好了，就在我这里。我们开始交易吧。	无；游戏进入原交易路径
+无法完成	I'm really sorry. Something came up and I couldn't make it this time.	实在抱歉，出了点事，这次没能做出来。	无
+逾期未领取，负面态度	You dare to ask, <reptitle_trading>! You didn't come to claim it in time, so I don't have it for you anymore.	你这个<reptitle_trading>，还敢来问！你没按时来取，我已经不给你留着了。	原聊天资源BLACKSMITH_UNCLAIMED_ORDER的:(选择器
+逾期未领取，中性态度	Phew, it is too late to ask now! You <plr_bad_name> didn't come to claim it in time, so I gave it to somebody else.	唉，现在问太迟了！你这个<plr_bad_name>没按时来取，我就给别人了。	原聊天资源BLACKSMITH_UNCLAIMED_ORDER的:|选择器
+逾期未领取，正面态度	I'm sorry, <plr_identity>, but as you didn't come to claim it in time I gave it to somebody else.	抱歉，<plr_identity>，你没按时来取，我就给别人了。	原聊天资源BLACKSMITH_UNCLAIMED_ORDER的:)选择器
+逾期后的选项	"I'm very sorry, but I still need some metalworks."	"非常抱歉，不过我仍想订做一些金属器物。"	53E770 原命令[ASK BLACKSMITH SERVICES]
+物品在铁匠手中的交易选项	"Let's trade then."	"那就交易吧。"	53E770 原命令[EXECUTE TRADE]

@@ -1,0 +1,8 @@
+native_fatigue_condition	native_prefix	native_fatigue	native_live	chinese_live	native_history	chinese_history
+<500	You are	vigorous	:You are vigorous.	:你现在精力充沛。	You are vigorous.	你现在精力充沛。
+500–999	You feel	lively	:You feel lively.	:你感到精神饱满。	You feel lively.	你感到精神饱满。
+1000–1299	You feel	a bit tired	:You feel a bit tired.	:你感到有点疲倦。	You feel a bit tired.	你感到有点疲倦。
+1300–1599	You are getting	tired	:You are getting tired.	:你开始感到疲倦。	You are getting tired.	你开始感到疲倦。
+1600–1799	You feel	weary	:You feel weary.	:你感到疲惫。	You feel weary.	你感到疲惫。
+1800–1999	You are sleepy and	extremely tired	:You are sleepy and extremely tired.	:你困倦而且极度疲惫。	You are sleepy and extremely tired.	你困倦而且极度疲惫。
+≥2000	You are very sleepy and	ready to drop	:You are very sleepy and ready to drop.	:你非常困倦而且累得快倒下。	You are very sleepy and ready to drop.	你非常困倦而且累得快倒下。

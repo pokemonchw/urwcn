@@ -13,24 +13,6 @@
 #include <optional>
 #include <utility>
 
-// Exact replacements for the native UI operand instructions below. These
-// synchronous scalar loans do not name or modify a player's original fields.
-extern "C" {
-urwcn::u32 urwcn_summary_operand_resume{},urwcn_summary_layout{},urwcn_summary_thirst{},urwcn_summary_warmth{};
-__attribute__((naked)) void URWCN_CALL urwcn_summary_compare_zero() {
-    __asm__ __volatile__("cmpl $0,_urwcn_summary_layout\n\tjmp *_urwcn_summary_operand_resume\n\t");
-}
-__attribute__((naked)) void URWCN_CALL urwcn_summary_compare_ebx() {
-    __asm__ __volatile__("cmpl %ebx,_urwcn_summary_layout\n\tjmp *_urwcn_summary_operand_resume\n\t");
-}
-__attribute__((naked)) void URWCN_CALL urwcn_summary_multiply_thirst() {
-    __asm__ __volatile__("imull _urwcn_summary_thirst\n\tjmp *_urwcn_summary_operand_resume\n\t");
-}
-__attribute__((naked)) void URWCN_CALL urwcn_summary_load_warmth() {
-    __asm__ __volatile__("movss _urwcn_summary_warmth,%xmm2\n\tjmp *_urwcn_summary_operand_resume\n\t");
-}
-}
-
 namespace urwcn::adapter::native_component_binding {
 namespace {
 using namespace native_component_model;
@@ -44,6 +26,7 @@ bool restoring_builder{};
 bool builder_exists{};
 u32 parser_owner_depth{};
 u32 native_owner_depth{};
+u32 native_parser_without_recording_depth{};
 u32 source_resolution_depth{};
 ParagraphSource builder;
 // The native parser is a source-language builder as well as a UI scratch
@@ -62,6 +45,7 @@ enum Hook:u32 {
     parser_count_zero_first,parser_count_zero_second,parser_help_clear,
     world_map_first,world_map_second,world_map_third,world_map_marker,world_map_controls,
     hud_status_first,hud_status_bar_first=hud_status_first+10,
+    // Keep the retired summary hook IDs reserved so later IDs stay stable.
     hud_status_weight=hud_status_bar_first+10,hud_summary_first,
     hud_summary_operand_first=hud_summary_first+5,
     parser_count_capture_first=hud_summary_operand_first+17
@@ -78,19 +62,6 @@ std::map<u32,u32> grammar_starts_at;
 // the resident After bridge. Carry the admitted call site through that exact
 // return slot until After; 161E90 has no input wait or recursive grammar call.
 std::map<u32,u32> grammar_call_sites;
-enum class SummaryOperand {layout_zero,layout_ebx,nutrition_esi,nutrition_ecx,hunger_ecx,thirst_multiply,thirst_eax,vigour_edx,warmth_xmm};
-struct SummaryRead {u32 site,field;SummaryOperand operand;};
-constexpr SummaryRead summary_reads[]{
-    {0xF9941,0x1E6EC4,SummaryOperand::layout_zero},{0xF9CDE,0x1E6EC4,SummaryOperand::layout_zero},
-    {0xF9D6D,0x1E6EC4,SummaryOperand::layout_ebx},{0xF9E1E,0x1E6EC4,SummaryOperand::layout_zero},
-    {0xF9EA4,0x1E6EC4,SummaryOperand::layout_ebx},{0xF9EE2,0x1E6EC4,SummaryOperand::layout_zero},
-    {0xF9F9D,0x1E6EC4,SummaryOperand::layout_zero},{0xFA081,0x1E6EC4,SummaryOperand::layout_zero},
-    {0xF9BF6,0xA32B17C,SummaryOperand::nutrition_esi},{0xF9EEB,0xA32B17C,SummaryOperand::nutrition_ecx},
-    {0xF9F27,0xA32B17C,SummaryOperand::nutrition_ecx},{0xF9C0D,0xA32BCE8,SummaryOperand::hunger_ecx},
-    {0xF9DC3,0xA32B0D4,SummaryOperand::thirst_multiply},{0xF9E06,0xA32B0D4,SummaryOperand::thirst_eax},
-    {0xFA0A2,0xA32B0D8,SummaryOperand::vigour_edx},{0xFA190,0xA32B0D8,SummaryOperand::vigour_edx},
-    {0x15F486,0xA32BD14,SummaryOperand::warmth_xmm}
-};
 // Each operand is the real native record Y field loaded by that exact caller.
 // This is source identity metadata; no rectangle or row layout is specified.
 struct HudValueCall {u32 site,target,record_field;};
@@ -120,16 +91,6 @@ struct CallText { PreparedText text;u32 menu{};Handle component{};bool entered{}
 std::map<u64,CallText> calls;
 struct ParserBinding { u64 token;TextSource source; };
 std::vector<ParserBinding> parser_bindings;
-
-const HudStatusSummaryInputs* summary_source() {
-    if(const auto* source=painting_hud_status_summary()) return source;
-    for(const auto& [token,call]:calls) {
-        (void)token;
-        if(call.component && get(call.component).kind==Kind::hud_status_summary)
-            return &std::get<HudStatusSummaryInputs>(get(call.component).inputs);
-    }
-    return nullptr;
-}
 
 template<class T> T* pointer(u32 value) {
     return reinterpret_cast<T*>(static_cast<std::uintptr_t>(value));
@@ -176,7 +137,7 @@ Status parse_prepared(const PreparedText& prepared) {
     restoring_builder=false;return Status::ok;
 }
 Status observe_parser(const NativeEvent& event) {
-    if(restoring_builder || parser_owner_depth || native_ui_scene::materializing()) return Status::ok;
+    if(restoring_builder || parser_owner_depth || native_parser_without_recording_depth || native_ui_scene::materializing()) return Status::ok;
     TextSource source;
     if(parser_bindings.empty()) {
         std::string original;
@@ -200,7 +161,7 @@ Status observe_parser(const NativeEvent& event) {
     return Status::ok;
 }
 bool observing_builder() {
-    return !restoring_builder && !parser_owner_depth && !native_ui_scene::materializing();
+    return !restoring_builder && !parser_owner_depth && !native_parser_without_recording_depth && !native_ui_scene::materializing();
 }
 Status restore_native_builder() {
     using Reset=void (URWCN_CALL *)();using Parse=void (__fastcall *)(u32,const char*);
@@ -312,13 +273,6 @@ Status construct(const NativeEvent& event,const HookSpec& hook,const EventInputs
             } else source=*input.text;
             handle=update_hud_status_text(source_key,source,args[1]);
         }
-    } else if(target==0xF9910) {
-        const HudStatusSummaryInputs inputs{*reinterpret_cast<const u32*>(base+0x1E6EC4),
-            *reinterpret_cast<const u32*>(base+0xA32B17C),*reinterpret_cast<const std::uint8_t*>(base+0xA32BCE8),
-            *reinterpret_cast<const u32*>(base+0xA32B0D4),*reinterpret_cast<const u32*>(base+0xA32B0D8),
-            *reinterpret_cast<const u32*>(base+0xA32BD14),*reinterpret_cast<const u32*>(base+0x61BBCEC),
-            *reinterpret_cast<const u32*>(base+0xA1C0EBC),native_component_style::capture_panel()};
-        handle=upsert_hud_status_summary({native_root_component::current(),0xF9910,0},inputs);
     } else {
         if(!input.text) return Status::ok;
         const auto source_key=key(hook,input,input.text->component);
@@ -407,7 +361,7 @@ Status construct(const NativeEvent& event,const HookSpec& hook,const EventInputs
         event.arguments[1]=address(prepared.fragments[1].data());
     } else if(target==0xFEE50) {
         event.arguments[0]=address(prepared.fragments[2].data());
-    } else if(target==0xFEF00 || target==0xF9910 || target==0xE03D0 || target==0x11D20) {
+    } else if(target==0xFEF00 || target==0xE03D0 || target==0x11D20) {
         // The accepted amount/maximum remain the original native integers.
     } else if(target==0x605B0 || target==0x60360 || target==0x60450) {
         // These complete native map components have no text argument.
@@ -457,7 +411,7 @@ struct Reader {
 
 void configure(std::uintptr_t image_base,const PaintServices& paint_services) {
     base=image_base;services=paint_services;preparing=false;restoring_builder=false;
-    parser_owner_depth=0;native_owner_depth=0;source_resolution_depth=0;
+    parser_owner_depth=0;native_owner_depth=0;native_parser_without_recording_depth=0;source_resolution_depth=0;
     builder_exists=false;builder={};builder_nodes.clear();fields.clear();metadata.clear();
     calls.clear();parser_bindings.clear();event_inputs.clear();grammar_starts_at.clear();grammar_call_sites.clear();
 }
@@ -490,27 +444,6 @@ void register_hooks(std::vector<HookSpec>& hooks) {
     for(u32 index=0;index<10;++index)
         hooks.push_back(call(hud_status_bar_first+index,hud_value_calls[index].site,0xFEF00,2));
     hooks.push_back(call(hud_status_weight,0x102DCD,0xFEE50,2));
-    constexpr u32 summary_calls[]{0x58C77,0x89804,0xFA744,0x1035CC,0x1845F6};
-    for(u32 index=0;index<std::size(summary_calls);++index)
-        hooks.push_back(call(hud_summary_first+index,summary_calls[index],0xF9910,0));
-    for(u32 index=0;index<std::size(summary_reads);++index) {
-        const auto& read=summary_reads[index];
-        HookSpec hook{hud_summary_operand_first+index,HookKind::inline_code,read.site,0,0,0,{}};
-        u32 operand=2;
-        switch(read.operand) {
-        case SummaryOperand::layout_zero:hook.byte_count=7;hook.expected[0]=0x83;hook.expected[1]=0x3D;break;
-        case SummaryOperand::layout_ebx:hook.byte_count=6;hook.expected[0]=0x39;hook.expected[1]=0x1D;break;
-        case SummaryOperand::nutrition_esi:hook.byte_count=6;hook.expected[0]=0x8B;hook.expected[1]=0x35;break;
-        case SummaryOperand::nutrition_ecx:hook.byte_count=6;hook.expected[0]=0x8B;hook.expected[1]=0x0D;break;
-        case SummaryOperand::hunger_ecx:hook.byte_count=7;hook.expected[0]=0x0F;hook.expected[1]=0xB6;hook.expected[2]=0x0D;operand=3;break;
-        case SummaryOperand::thirst_multiply:hook.byte_count=6;hook.expected[0]=0xF7;hook.expected[1]=0x2D;break;
-        case SummaryOperand::thirst_eax:hook.byte_count=5;hook.expected[0]=0xA1;operand=1;break;
-        case SummaryOperand::vigour_edx:hook.byte_count=6;hook.expected[0]=0x8B;hook.expected[1]=0x15;break;
-        case SummaryOperand::warmth_xmm:hook.byte_count=8;hook.expected[0]=0xF3;hook.expected[1]=0x0F;hook.expected[2]=0x10;hook.expected[3]=0x15;operand=4;break;
-        }
-        const auto field=static_cast<u32>(base+read.field);std::memcpy(hook.expected+operand,&field,4);
-        hooks.push_back(hook);
-    }
     for(u32 index=0;index<8;++index) {
         HookSpec capture{parser_count_capture_first+index,HookKind::inline_code,
             grammar_starts[index].capture,0,0,5,{0xA1}};
@@ -570,6 +503,11 @@ void note_source_for_consumer(const NativeEvent&,TextComponent component) {
 void note_original_for_consumer(const NativeEvent&,const char* original) {
     event_inputs.back().text=original_text(original);
     event_inputs.back().explicit_source=true;
+}
+void note_original_field(const NativeEvent& event,TextComponent component,const char* original) {
+    auto source=original_text(original);
+    fields.insert_or_assign({native_root_component::current(),component},source);
+    bind_source(event,source);
 }
 void note_prefix(const NativeEvent&,const char* prefix) {
     auto& source=*event_inputs.back().text;source.prefix=prefix;
@@ -632,38 +570,13 @@ void begin_parser_owner() { ++parser_owner_depth; }
 void end_parser_owner() { --parser_owner_depth; }
 void begin_native_owner() { ++native_owner_depth; }
 void end_native_owner() { --native_owner_depth; }
-Status finish_event(const NativeEvent& event,DispatchResult& result,Status native_dispatch_status) {
+void begin_native_parser_without_recording() { ++native_parser_without_recording_depth; }
+void end_native_parser_without_recording() { --native_parser_without_recording_depth; }
+Status finish_event(const NativeEvent& event,DispatchResult&,Status native_dispatch_status) {
     const auto input=std::move(event_inputs.back());event_inputs.pop_back();
     if(native_dispatch_status!=Status::ok) {
         leave_call(event.token);calls.erase(event.token);unbind_parser_source(event.token);
         native_menu_component::unbind_constructor_source(event.token);return native_dispatch_status;
-    }
-    if(event.id>=hud_summary_operand_first &&
-        event.id<hud_summary_operand_first+std::size(summary_reads)) {
-        if(const auto* source=summary_source()) {
-            const auto& read=summary_reads[event.id-hud_summary_operand_first];
-            const auto next=read.site+metadata.at(event.id).byte_count;
-            urwcn_summary_operand_resume=static_cast<u32>(base+next);
-            const auto branch=[&](auto function) {
-                result.resume_rva=static_cast<u32>(reinterpret_cast<std::uintptr_t>(function)-base);
-            };
-            switch(read.operand) {
-            case SummaryOperand::layout_zero:
-                urwcn_summary_layout=source->layout;branch(urwcn_summary_compare_zero);break;
-            case SummaryOperand::layout_ebx:
-                urwcn_summary_layout=source->layout;branch(urwcn_summary_compare_ebx);break;
-            case SummaryOperand::nutrition_esi:event.frame->esi=source->nutrition;result.resume_rva=next;break;
-            case SummaryOperand::nutrition_ecx:event.frame->ecx=source->nutrition;result.resume_rva=next;break;
-            case SummaryOperand::hunger_ecx:event.frame->ecx=source->hunger;result.resume_rva=next;break;
-            case SummaryOperand::thirst_multiply:
-                urwcn_summary_thirst=source->thirst;branch(urwcn_summary_multiply_thirst);break;
-            case SummaryOperand::thirst_eax:event.frame->eax=source->thirst;result.resume_rva=next;break;
-            case SummaryOperand::vigour_edx:event.frame->edx=source->vigour;result.resume_rva=next;break;
-            case SummaryOperand::warmth_xmm:
-                urwcn_summary_warmth=source->warmth_bits;branch(urwcn_summary_load_warmth);break;
-            }
-        }
-        return Status::ok;
     }
     if(event.phase==NativePhase::after) {
         if(event.id>=parser_clear_first && event.id<=parser_clear_fourth &&
@@ -851,11 +764,11 @@ void restore(const void* payload) {
         const auto owner=input.scalar<u64>();const auto component=static_cast<TextComponent>(input.scalar<u32>());
         fields.emplace(std::make_pair(owner,component),input.text());
     }
-    calls.clear();parser_bindings.clear();event_inputs.clear();grammar_call_sites.clear();preparing=false;restoring_builder=false;parser_owner_depth=0;native_owner_depth=0;source_resolution_depth=0;
+    calls.clear();parser_bindings.clear();event_inputs.clear();grammar_call_sites.clear();preparing=false;restoring_builder=false;parser_owner_depth=0;native_owner_depth=0;native_parser_without_recording_depth=0;source_resolution_depth=0;
 }
 void shutdown() {
     base=0;services={};decode_parser_source=nullptr;encode_parser_source=nullptr;fields.clear();metadata.clear();builder={};builder_nodes.clear();
-    builder_exists=false;calls.clear();parser_bindings.clear();event_inputs.clear();preparing=false;restoring_builder=false;parser_owner_depth=0;native_owner_depth=0;source_resolution_depth=0;
+    builder_exists=false;calls.clear();parser_bindings.clear();event_inputs.clear();preparing=false;restoring_builder=false;parser_owner_depth=0;native_owner_depth=0;native_parser_without_recording_depth=0;source_resolution_depth=0;
     grammar_starts_at.clear();grammar_call_sites.clear();
 }
 }

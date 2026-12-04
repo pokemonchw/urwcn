@@ -1,5 +1,4 @@
 #include "native_renderer_component_model.h"
-#include "native_renderer_component_calls.h"
 #include "native_menu_component.h"
 #include <cstring>
 #include <map>
@@ -12,11 +11,8 @@ Handle next_handle=1;
 struct Version { u32 references;Component component; };
 std::map<Handle,Version> models;
 std::map<SourceKey,Handle> current_sources;
-constexpr u32 marked_update_hook=0x7D80;
 constexpr u32 native_count=0x5F54A34;
 constexpr u32 native_action=0x5F4EFD8;
-struct MarkedUpdate { u32 index,total; };
-std::vector<MarkedUpdate> marked_updates;
 
 template<class T> T& global(u32 rva) { return *reinterpret_cast<T*>(base+rva); }
 void acquire(const Component& component) {
@@ -44,23 +40,6 @@ Handle upsert(Component component) {
     models.emplace(handle,Version{1,std::move(component)});current_sources.emplace(key,handle);
     return handle;
 }
-bool measured(const LayoutValue& value) {
-    using native_component_model::LayoutSource;
-    return value.source==LayoutSource::center_input || value.source==LayoutSource::center_native_i32 ||
-        value.source==LayoutSource::right_input || value.source==LayoutSource::right_native_i32;
-}
-std::int32_t evaluate(const LayoutValue& value,std::int32_t width=0) {
-    using Evaluate=std::int32_t (*)(const LayoutValue&,std::int32_t);
-    static const Evaluate expressions[]{
-        [](const LayoutValue& v,std::int32_t){return v.input;},
-        [](const LayoutValue& v,std::int32_t){return global<std::int32_t>(v.rva);},
-        [](const LayoutValue& v,std::int32_t w){return v.input-w/2;},
-        [](const LayoutValue& v,std::int32_t w){return global<std::int32_t>(v.rva)-w/2;},
-        [](const LayoutValue& v,std::int32_t w){return v.input-w;},
-        [](const LayoutValue& v,std::int32_t w){return global<std::int32_t>(v.rva)-w;}
-    };
-    return expressions[static_cast<u32>(value.source)](value,width);
-}
 u32 text_style(const Component& component) {
     using Read=u32 (*)(const Component&);
     static const Read readers[]{
@@ -76,47 +55,6 @@ u32 text_style(const Component& component) {
 Status resolve_text(const TextSource& text,const PaintServices& services,std::vector<char>& encoded) {
     return native_text_resource::resolve_source(text,services.resolve,services.encode_original,encoded);
 }
-
-// These calls go through the game's currently installed IAT gateways. The
-// native target density extension consequently sees the real target selection.
-struct TargetScope {
-    using Get=u32 (__cdecl *)(u32);
-    using Set=int (__cdecl *)(u32,u32);
-    u32 renderer,previous;
-    Set set;
-    explicit TargetScope(NativeTarget target):renderer(target.renderer),previous(0),set(nullptr) {
-        if(target.kind==TargetKind::texture) {
-            set=global<Set>(0x18C288);previous=global<Get>(0x18C26C)(renderer);
-            set(renderer,target.texture);
-        }
-    }
-    ~TargetScope() {if(set) set(renderer,previous);}
-};
-struct MenuScope {
-    native_menu_model::Handle owner,previous;
-    explicit MenuScope(native_menu_model::Handle target):owner(target),previous(native_menu_model::active()) {
-        if(previous) native_menu_model::retain(previous);
-        native_menu_model::activate(owner);
-    }
-    ~MenuScope() {
-        native_menu_model::capture_into(owner);
-        if(previous) {
-            native_menu_model::activate(previous);native_menu_model::release(previous);
-        } else native_menu_model::deactivate();
-    }
-};
-struct MarkedLayoutScope {
-    explicit MarkedLayoutScope(u32 action) {
-        const auto count=global<u32>(native_count);
-        std::map<u32,u32> rows;
-        for(u32 index=0;index<count;++index)
-            rows.emplace(global<u32>(native_action+index*native_menu_model::row_stride),index);
-        marked_updates.push_back({rows.at(action),count});
-    }
-    ~MarkedLayoutScope() {
-        global<u32>(native_count)=marked_updates.back().total;marked_updates.pop_back();
-    }
-};
 
 struct Writer {
     std::vector<std::uint8_t> bytes;
@@ -204,7 +142,7 @@ struct Reader {
 }
 
 void initialize(std::uintptr_t image_base) {
-    base=image_base;next_handle=1;models.clear();current_sources.clear();marked_updates.clear();
+    base=image_base;next_handle=1;models.clear();current_sources.clear();
     native_component_style::initialize(image_base);
 }
 Handle upsert_panel(SourceKey key,TargetSource target,const PanelInputs& inputs,const TextSource& text) {
@@ -234,10 +172,6 @@ void commit_native_row(Handle handle) {
     for(;index<count;++index)
         if(global<u32>(native_action+index*native_menu_model::row_stride)==input.row.action) break;
     native_menu_component::commit_row(input.row.owner,index,component.text);
-}
-NativeTarget resolve_target(TargetSource target) {
-    return {global<u32>(target.renderer_owner_rva),
-        target.kind==TargetKind::texture ? global<u32>(target.texture_owner_rva) : 0,target.kind};
 }
 void retain(Handle handle) { ++models.find(handle)->second.references; }
 void release(Handle handle) {
@@ -275,75 +209,6 @@ Status prepare(Handle handle,const PaintServices& services,PreparedText& prepare
     }
     return Status::ok;
 }
-Status paint(Handle handle,const PaintServices& services) {
-    PreparedText prepared;auto status=prepare(handle,services,prepared);if(status!=Status::ok) return status;
-    const auto& component=get(handle);const auto target=resolve_target(component.target);
-    const TargetScope target_scope(target);
-    using namespace native_renderer_component_calls;
-    if(component.kind==Kind::marked_button) {
-        const auto& input=std::get<MarkedButtonInputs>(component.inputs);
-        const MenuScope menu(input.row.owner);const MarkedLayoutScope layout(input.row.action);
-        services.enter(handle,component.kind,text_style(component));
-        const MarkedButtonCall call{static_cast<u32>(base+0xCFD10),target.texture,input.row.action,
-            evaluate(input.origin.x),evaluate(input.origin.y),prepared.fragments.front().data()};
-        urwcn_renderer_marked_button(&call);commit_native_row(handle);
-        services.leave(handle,component.kind);return Status::ok;
-    }
-    services.enter(handle,component.kind,text_style(component));
-    switch(component.kind) {
-    case Kind::panel: {
-        const auto& input=std::get<PanelInputs>(component.inputs);
-        const native_component_style::PanelScope style(input.style);
-        const PanelCall call{static_cast<u32>(base+0x1166C0),target.renderer,
-            evaluate(input.origin.x),evaluate(input.origin.y),evaluate(input.width),evaluate(input.height),
-            prepared.fragments.front().data(),input.flags,input.color};
-        urwcn_renderer_panel(&call);break;
-    }
-    case Kind::paragraph: {
-        native_component_model::parse_prepared_paragraph(component.paragraph,prepared.fragments);
-        const auto& input=std::get<ParagraphInputs>(component.inputs);
-        const ParagraphCall call{static_cast<u32>(base+0x10EFD0),target.renderer,
-            evaluate(input.origin.x),evaluate(input.origin.y),evaluate(input.width),evaluate(input.height),input.color,input.style};
-        urwcn_renderer_paragraph(&call);break;
-    }
-    case Kind::text_block: {
-        const auto& input=std::get<TextBlockInputs>(component.inputs);std::int32_t width{};
-        if(measured(input.anchor.x)) {
-            status=services.measure(prepared.fragments.front().data(),width);
-            if(status!=Status::ok) {services.leave(handle,component.kind);return status;}
-        }
-        const TextBlockCall call{static_cast<u32>(base+0x10E260),target.renderer,
-            evaluate(input.anchor.x,width),evaluate(input.anchor.y),prepared.fragments.front().data(),input.color,input.style};
-        urwcn_renderer_text_block(&call);break;
-    }
-    case Kind::heading: {
-        const HeadingCall call{static_cast<u32>(base+0x113430),target.texture,prepared.fragments.front().data()};
-        urwcn_renderer_heading(&call);break;
-    }
-    case Kind::label_box: {
-        const auto& input=std::get<LabelBoxInputs>(component.inputs);
-        const LabelBoxCall call{static_cast<u32>(base+0x111560),target.renderer,
-            evaluate(input.origin.x),evaluate(input.origin.y),evaluate(input.width),prepared.fragments.front().data(),input.color};
-        urwcn_renderer_label_box(&call);break;
-    }
-    case Kind::marked_button: break;
-    }
-    services.leave(handle,component.kind);return Status::ok;
-}
-void append_hooks(std::vector<HookSpec>& hooks) {
-    // MOV [61BBAC4],0 is replayable and preserves flags. It precedes the
-    // native TEST ESI/JNE; the branch itself remains completely unmodified.
-    HookSpec hook{marked_update_hook,HookKind::inline_code,0xCFE08,0,0,10,{0xC7,0x05}};
-    const auto destination=static_cast<u32>(base+0x61BBAC4);
-    std::memcpy(hook.expected+2,&destination,sizeof(destination));hooks.push_back(hook);
-}
-Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
-    handled=event.id==marked_update_hook;
-    if(handled && !marked_updates.empty()) {
-        global<u32>(native_count)=marked_updates.back().index;event.frame->esi=0;
-    }
-    return Status::ok;
-}
 std::vector<std::uint8_t> save() {
     Writer output;output.scalar(next_handle);output.scalar(static_cast<u32>(models.size()));
     output.scalar(static_cast<u32>(current_sources.size()));
@@ -364,7 +229,7 @@ std::vector<std::uint8_t> save() {
 }
 void restore(const void* payload) {
     Reader input{static_cast<const std::uint8_t*>(payload)};next_handle=input.scalar<u32>();
-    const auto count=input.scalar<u32>(),sources=input.scalar<u32>();models.clear();current_sources.clear();marked_updates.clear();
+    const auto count=input.scalar<u32>(),sources=input.scalar<u32>();models.clear();current_sources.clear();
     for(u32 index=0;index<count;++index) {
         const auto handle=input.scalar<u32>(),references=input.scalar<u32>();const auto key=input.key();const auto target=input.target();
         const auto kind=static_cast<Kind>(input.scalar<u32>());auto inputs=input.inputs(kind);auto text=input.text();ParagraphSource paragraph;
@@ -382,6 +247,6 @@ void restore(const void* payload) {
 }
 void shutdown() {
     for(const auto& [handle,version]:models) { (void)handle;dispose(version.component); }
-    models.clear();current_sources.clear();marked_updates.clear();
+    models.clear();current_sources.clear();
 }
 }

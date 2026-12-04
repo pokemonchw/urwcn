@@ -16,14 +16,14 @@ hud.label.Repeat:	重复：
 hud.label.Help and game options	帮助与游戏选项
 hud.label.Wielded weapons/tools	手持武器／工具
 hud.none	无
-hud.condition.Abundant	营养充足
+hud.condition.Abundant	营养充裕
 hud.condition.Starving	饥饿难耐
 hud.condition.Malnourished	营养不良
 hud.condition.Insufficient	营养不足
 hud.condition.Scarce	营养匮乏
 hud.condition.Temperate	营养适中
 hud.condition.Good	营养良好
-hud.condition.Nourished	营养良好
+hud.condition.Nourished	营养充足
 hud.condition.Well-fed	饮食充足
 hud.condition.Freezing to death	濒临冻死
 hud.condition.Freezing	冻僵

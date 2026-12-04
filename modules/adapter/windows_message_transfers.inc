@@ -15,7 +15,19 @@ enum Hook:u32 {literal_copy=0xec00,literal_without_marker,
     healing_name,healing_eases,healing_complete,projectile_period_visible,projectile_period_deflected,
     fish_default,fish_hear_copy,bodypart_copy,work_item_copy_one,work_item_copy_many,
     movedodge_moving,movedodge_still,
-    tanning_start,tanning_done,rinse_start,rinse_done,soften_start,hidework_done_copy};
+    tanning_start,tanning_done,rinse_start,rinse_done,soften_start,hidework_done_copy,
+    requirement_clean_activity,requirement_plant_activity,requirement_sinew_activity,
+    requirement_recipe_copy,requirement_recipe_format,requirement_handcraft_copy,soften_done,
+    encounter_lowercase,
+    harvested_copy=0xec50,crafting_unfinished_copy,creature_state_list_copy,creature_looks_uppercase,
+    creature_wield_source_first,creature_wield_source_second,creature_wield_upper_first,creature_wield_upper_second,
+    creature_injury_resource_copy,creature_injury_uppercase,
+    creature_leg_copy_first,creature_leg_copy_second,creature_leg_copy_third,creature_leg_copy_fourth,
+    creature_leg_result_copy,creature_pronoun_copy,creature_pronoun_uppercase,
+    creature_heading_source_first,creature_heading_source_second,
+    creature_heading_parser_first,creature_heading_parser_second,
+    creature_profile_copy,creature_profile_uppercase,
+    creature_panel_title,creature_preview_summary,hud_place_gloss_copy};
 struct SelectedCopy {u32 id,site,offset;};
 const SelectedCopy selected_copies[]={
     {row_copy,0x1bf14,0x40c},
@@ -30,6 +42,7 @@ const SelectedCopy selected_copies[]={
 };
 void append_hooks(std::vector<HookSpec>& hooks) {
     using native_name_input::instruction;
+    using native_name_input::native_call;
     for(const auto pair:{std::pair<u32,u32>{literal_copy,0x56881},
                          {literal_without_marker,0x568b0}}) {
         auto hook=instruction(pair.first,pair.second,{0x8a,0x81,0,0,0,0});
@@ -84,9 +97,13 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(instruction(fish_hear_copy,0x3288e,{0x8d,0x95,0x90,0xfb,0xff,0xff}));
     // 4D4774 copies the selected BODYPART resource to 635B330, the actual
     // 4D4600 return buffer used by cold, frostbite and injury formatters.
-    auto bodypart=instruction(bodypart_copy,0xd4774,{0xba,0,0,0,0});
-    const auto bodypart_destination=address(at<char>(0x235b330));
-    std::memcpy(bodypart.expected+1,&bodypart_destination,4);hooks.push_back(bodypart);
+    if(windows_build::is_3891()) {
+        auto bodypart=instruction(bodypart_copy,0xd4774,{0xba,0,0,0,0});
+        const auto bodypart_destination=address(at<char>(0x5f5b330));
+        std::memcpy(bodypart.expected+1,&bodypart_destination,4);hooks.push_back(bodypart);
+        // 490190 starts the original 48E3D0 gloss copy to EBP-1A8.
+        hooks.push_back(instruction(hud_place_gloss_copy,0x90190,{0x8d,0x95,0x58,0xfe,0xff,0xff}));
+    }
     // 5070F0 returns a ring buffer after copying either 452640 result.
     hooks.push_back(instruction(work_item_copy_one,0x1072a7,{0x8b,0xb5,0xf0,0xf7,0xff,0xff}));
     hooks.push_back(instruction(work_item_copy_many,0x1072e0,{0x8b,0xb5,0xf0,0xf7,0xff,0xff}));
@@ -106,17 +123,210 @@ void append_hooks(std::vector<HookSpec>& hooks) {
         std::memcpy(hook.expected+3,&offset,4);hooks.push_back(hook);
     }
     hooks.push_back(instruction(hidework_done_copy,0x11f6e0,{0x8a,0x84,0x0c,0x48,0x0d,0,0}));
+    // Softening selects HIDEWORK_SOFTEN_DONE into the same completion buffer.
+    hooks.push_back(instruction(soften_done,0x11f3e6,{0x8d,0x94,0x24,0x48,0x0d,0,0}));
+    // These three callers copy the actual 563190 activity into their local
+    // requirement title before 46B760 later displays that title.
+    for(const auto pair:{std::pair<u32,u32>{requirement_clean_activity,0x11e5d7},
+                         {requirement_plant_activity,0x120e67},
+                         {requirement_sinew_activity,0x121440}}) {
+        auto hook=instruction(pair.first,pair.second,{0x8d,0x94,0x24,0,0,0,0});
+        const u32 offset=pair.first==requirement_clean_activity ? 0xb88 : 0xb90;
+        std::memcpy(hook.expected+3,&offset,4);hooks.push_back(hook);
+    }
+    // 43846C copies 4D3DB0's uppercase recipe title; 438495 supplies that
+    // same native result to the optional " - %d PORTIONS" formatter.
+    hooks.push_back(instruction(requirement_recipe_copy,0x3846c,{0x8d,0x95,0x28,0xff,0xff,0xff}));
+    hooks.push_back(instruction(requirement_recipe_format,0x38495,{0x50,0x8d,0x85,0x28,0xff,0xff,0xff}));
+    // 4418B6 copies the selected 440000 recipe title into the 46B760 title.
+    hooks.push_back(instruction(requirement_handcraft_copy,0x418b6,{0x8a,0x84,0x0d,0xc0,0xfe,0xff,0xff}));
+    // 42C8B0 lowercases the same buffer returned and bound by 55EE90.
+    hooks.push_back(instruction(encounter_lowercase,0x2c8b6,
+        {0x83,0xc4,0x0c,0x50,0x8d,0x84,0x24,0x9c,0,0,0}));
+    // 44C9B0 copies these two selected resources to the same EBP-408h
+    // message buffer; the alternative withered branch writes a literal.
+    if(windows_build::is_3891()) {
+        hooks.push_back(instruction(harvested_copy,0x4cabe,{0x8d,0x95,0xf8,0xfb,0xff,0xff}));
+        hooks.push_back(instruction(crafting_unfinished_copy,0x4cb4d,{0x8d,0x95,0xf8,0xfb,0xff,0xff}));
+        hooks.push_back(instruction(creature_state_list_copy,0xaf07a,{0x8d,0x94,0x24,0x08,0x03,0,0}));
+        hooks.push_back(instruction(creature_looks_uppercase,0xaf0e6,{0x8d,0x94,0x24,0xb8,0xff,0,0}));
+        hooks.push_back(instruction(creature_wield_source_first,0xaf139,{0x8b,0xf0,0x0f,0xb6,0x0e}));
+        hooks.push_back(instruction(creature_wield_source_second,0xaf187,{0x8b,0xf0,0x0f,0xb6,0x0e}));
+        hooks.push_back(instruction(creature_wield_upper_first,0xaf146,{0x8d,0x84,0x24,0xb8,0xff,0,0}));
+        hooks.push_back(instruction(creature_wield_upper_second,0xaf194,{0x8d,0x84,0x24,0xb8,0xff,0,0}));
+        hooks.push_back(instruction(creature_injury_resource_copy,0xaf2b7,{0x8d,0x94,0x24,0xb8,0x03,0x01,0}));
+        hooks.push_back(instruction(creature_injury_uppercase,0xaf2e6,{0x8d,0x84,0x24,0xb8,0x03,0x01,0}));
+        const auto leg_owner=address(at<char>(0x5f5af30));
+        constexpr u32 leg_copies[]{0xdc511,0xdc545,0xdc575,0xdc5a5};
+        for(u32 i=0;i<std::size(leg_copies);++i) {
+            auto copy=instruction(creature_leg_copy_first+i,leg_copies[i],{0xba,0,0,0,0});
+            std::memcpy(copy.expected+1,&leg_owner,4);hooks.push_back(copy);
+        }
+        hooks.push_back(instruction(creature_leg_result_copy,0xaf3a8,{0x8d,0x94,0x24,0xb8,0xff,0,0}));
+        hooks.push_back(instruction(creature_pronoun_copy,0xaf3dd,{0x8d,0x94,0x24,0xb8,0x03,0x01,0}));
+        hooks.push_back(instruction(creature_pronoun_uppercase,0xaf40c,{0x8d,0x94,0x24,0xb8,0x03,0x01,0}));
+        hooks.push_back(instruction(creature_heading_source_first,0xaf48b,{0x8b,0xf0,0x0f,0xb6,0x0e}));
+        hooks.push_back(instruction(creature_heading_source_second,0xaf694,{0x8b,0xf0,0x0f,0xb6,0x0e}));
+        hooks.push_back(native_call(creature_heading_parser_first,0xaf4a0,0x162300,0));
+        hooks.push_back(native_call(creature_heading_parser_second,0xaf6a9,0x162300,0));
+        hooks.push_back(instruction(creature_profile_copy,0xaed1a,{0x8d,0x94,0x24,0xb8,0xff,0,0}));
+        hooks.push_back(instruction(creature_profile_uppercase,0xaed4e,{0x8d,0x94,0x24,0xb8,0xff,0,0}));
+        auto title=instruction(creature_panel_title,0xb055b,{0x8d,0xb1,0,0,0,0});
+        const auto description=address(at<char>(0x5d51408));
+        std::memcpy(title.expected+2,&description,4);hooks.push_back(title);
+        hooks.push_back(instruction(creature_preview_summary,0x3cbcb,{0x8d,0x95,0x2c,0xff,0xff,0xff}));
+    }
 }
 void append(char* destination,const char* input,MessageText tail) {
     const auto previous=message_source_bound(destination);
     const std::string english=std::string(destination)+input;
     message_bind_copy(destination,english.c_str(),native_message_source::concat({previous,std::move(tail)}));
 }
+bool profile_initial_uppercase(MessageText& source,const std::string& before,const std::string& after) {
+    if(source.original.compare(0,before.size(),before)!=0) return false;
+    using native_message_source::Kind;
+    switch(source.kind) {
+    case Kind::original:
+        source.original.replace(0,before.size(),after);return true;
+    case Kind::lookup:
+        // Preserve the original lookup key; its Chinese value has no case.
+        return true;
+    case Kind::concat:
+        for(auto& child:source.children) if(!child.original.empty()) {
+            if(!profile_initial_uppercase(child,before,after)) return false;
+            source.original.replace(0,before.size(),after);return true;
+        }
+        return false;
+    case Kind::format:
+        if(source.children[0].original.compare(0,source.syntax[0].size(),source.syntax[0])==0 &&
+           !profile_initial_uppercase(source.children[1],before,after)) return false;
+        source.original.replace(0,before.size(),after);return true;
+    case Kind::unavailable:return false;
+    default:return false;
+    }
+}
 Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     handled=(event.id>=literal_copy && event.id<=resource_without_marker_third) ||
         (event.id>=row_copy && event.id<=fell_small_branch) ||
-        (event.id>=plant_first && event.id<=hidework_done_copy);
-    if(!handled || event.phase!=NativePhase::inline_before)return Status::ok;
+        (event.id>=plant_first && event.id<=encounter_lowercase) ||
+        event.id==harvested_copy || event.id==crafting_unfinished_copy ||
+        event.id==creature_state_list_copy || event.id==creature_looks_uppercase ||
+        (event.id>=creature_wield_source_first && event.id<=hud_place_gloss_copy);
+    if(!handled)return Status::ok;
+    if(event.id==creature_heading_parser_first || event.id==creature_heading_parser_second) {
+        if(event.phase==NativePhase::before) {
+            const auto* input=ptr<char>(event.frame->edx);
+            auto source=windows_messages::values.at(address(input)).text;
+            message_bind_source(input,native_message_source::concat({std::move(source)}));
+        }
+        return Status::ok;
+    }
+    if(event.phase!=NativePhase::inline_before)return Status::ok;
+    if(event.id==hud_place_gloss_copy) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(ptr<char>(event.frame->ebp-0x1a8),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==creature_panel_title) {
+        const auto* input=ptr<char>(address(at<char>(0x5d51408))+event.frame->ecx);
+        message_bind_source(input,message_source_lookup("npc",input));
+        return Status::ok;
+    }
+    if(event.id==creature_preview_summary) {
+        const auto caller=*ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base);
+        if(caller==0xb06a8 || caller==0xfcae5) {
+            const auto* input=ptr<char>(event.frame->ecx);
+            message_bind_copy(ptr<char>(event.frame->ebp-0xd4),input,
+                message_source_lookup(caller==0xb06a8 ? "creature.profile.ui" :
+                    "encyclopedia.preview.input",input));
+        }
+        return Status::ok;
+    }
+    if(event.id==creature_heading_source_first || event.id==creature_heading_source_second) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_source(input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==creature_profile_copy) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(ptr<char>(event.frame->esp+0xffb8),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==creature_profile_uppercase) {
+        const auto* input=ptr<char>(event.frame->esp+0xffb8);
+        auto source=windows_messages::values.at(address(input)).text;
+        const auto actual=message_source_utf8(input);
+        if(source.original!=actual) {
+            auto before_end=source.original.size(),after_end=actual.size();
+            while(before_end && after_end && source.original[before_end-1]==actual[after_end-1]) {
+                --before_end;--after_end;
+            }
+            const auto before=source.original.substr(0,before_end),after=actual.substr(0,after_end);
+            if(!profile_initial_uppercase(source,before,after))
+                source=native_message_source::unavailable(actual);
+        }
+        message_bind_source(input,native_message_source::concat({std::move(source)}));
+        return Status::ok;
+    }
+    if(event.id==creature_state_list_copy) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(ptr<char>(event.frame->esp+0x308),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==creature_looks_uppercase) {
+        // 4AF0C3 bound this exact buffer; the intervening native toupper
+        // changed its first byte before the page adds the phrase to its words.
+        const auto* input=ptr<char>(event.frame->esp+0xffb8);
+        auto source=windows_messages::values.at(address(input)).text;
+        message_bind_source(input,std::move(source));
+        return Status::ok;
+    }
+    if(event.id==creature_wield_source_first || event.id==creature_wield_source_second) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_source(input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==creature_wield_upper_first || event.id==creature_wield_upper_second) {
+        const auto* input=ptr<char>(event.frame->esi);
+        auto source=windows_messages::values.at(address(input)).text;
+        message_bind_source(input,native_message_source::concat({std::move(source)}));
+        return Status::ok;
+    }
+    if(event.id==creature_injury_resource_copy) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(ptr<char>(event.frame->esp+0x103b8),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==creature_injury_uppercase) {
+        const auto* input=ptr<char>(event.frame->esp+0x103b8);
+        auto source=windows_messages::values.at(address(input)).text;
+        message_bind_source(input,native_message_source::concat({std::move(source)}));
+        return Status::ok;
+    }
+    if(event.id>=creature_leg_copy_first && event.id<=creature_leg_copy_fourth) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(at<char>(0x5f5af30),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==creature_leg_result_copy || event.id==creature_pronoun_copy) {
+        const auto* input=ptr<char>(event.frame->eax);
+        const auto offset=event.id==creature_leg_result_copy ? 0xffb8u : 0x103b8u;
+        auto source=event.id==creature_pronoun_copy ?
+            message_source_lookup("creature.leg-subject",input) : message_source_bound(input);
+        message_bind_copy(ptr<char>(event.frame->esp+offset),input,std::move(source));
+        return Status::ok;
+    }
+    if(event.id==creature_pronoun_uppercase) {
+        const auto* input=ptr<char>(event.frame->esp+0x103b8);
+        auto source=windows_messages::values.at(address(input)).text;
+        message_bind_source(input,native_message_source::concat({std::move(source)}));
+        return Status::ok;
+    }
+    if(event.id==harvested_copy || event.id==crafting_unfinished_copy) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(ptr<char>(event.frame->ebp-0x408),input,message_source_bound(input));
+        return Status::ok;
+    }
     if(event.id==fish_default) {
         message_bind_copy(ptr<char>(event.frame->ebp-0x70),"fish",
             message_source_lookup("material.word","fish"));
@@ -129,7 +339,7 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     }
     if(event.id==bodypart_copy) {
         const auto* input=ptr<char>(event.frame->eax);
-        message_bind_copy(at<char>(0x235b330),input,message_source_bound(input));
+        message_bind_copy(at<char>(0x5f5b330),input,message_source_bound(input));
         return Status::ok;
     }
     if(event.id==work_item_copy_one || event.id==work_item_copy_many) {
@@ -148,10 +358,42 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
         message_bind_copy(ptr<char>(event.frame->esp+offset),input,message_source_bound(input));
         return Status::ok;
     }
+    if(event.id==soften_done) {
+        const auto* input=ptr<char>(event.frame->eax);
+        message_bind_copy(ptr<char>(event.frame->esp+0xd48),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==encounter_lowercase) {
+        auto* input=ptr<char>(event.frame->eax);
+        auto source=windows_messages::values.at(event.frame->eax).text;
+        message_bind_source(input,std::move(source));
+        return Status::ok;
+    }
     if(event.id==hidework_done_copy) {
         if(event.frame->ecx==0) {
             const auto* input=ptr<char>(event.frame->esp+0xd48);
             message_bind_copy(ptr<char>(event.frame->esp+0x35c),input,message_source_bound(input));
+        }
+        return Status::ok;
+    }
+    if(event.id>=requirement_clean_activity && event.id<=requirement_sinew_activity) {
+        const auto* input=ptr<char>(event.frame->eax);
+        const u32 offset=event.id==requirement_clean_activity ? 0xb88 : 0xb90;
+        message_bind_copy(ptr<char>(event.frame->esp+offset),input,message_source_bound(input));
+        return Status::ok;
+    }
+    if(event.id==requirement_recipe_copy || event.id==requirement_recipe_format) {
+        const auto* input=ptr<char>(event.frame->eax);
+        auto title=message_source_lookup("handcraft.work.activity",input);
+        if(event.id==requirement_recipe_copy)
+            message_bind_copy(ptr<char>(event.frame->ebp-0xd8),input,std::move(title));
+        else message_bind_source(input,std::move(title));
+        return Status::ok;
+    }
+    if(event.id==requirement_handcraft_copy) {
+        if(event.frame->ecx==0) {
+            const auto* input=ptr<char>(event.frame->ebp-0x140);
+            message_bind_copy(ptr<char>(event.frame->ebp-0xd8),input,message_source_lookup("menu.recipe",input));
         }
         return Status::ok;
     }

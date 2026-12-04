@@ -1,5 +1,13 @@
 # Windows 咒语页底部百科提示补接
 
+**2026-12-04 审查更正，待整改：**下文将 `MagicpageMainTex` 称为已确认的原生真实物理密度并不成立。当前 `modules/adapter/native_targets.cpp::create_texture/make_component_texture` 在 `DF995` 调用处拦截游戏的纹理创建，并把原宽高改为 Mod 计算的物理尺寸；这影响法术页纹理及其底部预览的原生资源尺寸和缓存生命周期，不能据此证明已确认符合当前要求的原生高清目标。该创建路径与下文高清结论均待整改，编译及发布不能证明合规；本记录未将该渲染器目标外推到软件预览。
+
+对当前 3.89.1 PE 复核：`4DF978/4DF97D` 分别压入高度 600、宽度 800，`4DF98F` 调用 `SDL_CreateTexture`；`4DF995` 是该调用的返回地址，也是上述拦截器用于识别目标的地址。原程序确实有法术页 renderer 目标，但这些固定尺寸不是原生高清目标的证据，也不能据此推断对话、人物查看页或 `43CA90` 的软件目标具有相同接口。未运行游戏或测试。
+
+2026-12-04 补充：当前 PE 的 `43CE5F → 43C970` 使用原 `SPELLS` 主题取实际摘要，`43CE98..43CEE8` 按原规则截取并决定两点尾缀，`43CF2F → 50E260` 消费该结果。旧 `wm_footer_summary` 不读取显示输入，固定借用 `spells.footer.summary`，会把原截断后的未完句补成完整句，也可能忽略用户修改后的摘要。现让该已有绘制调用使用当次实际输入及 `encyclopedia.preview.encyclopedia_953` 词域；翻译不可用时按明确授权显示同一原文。原主题、renderer 调用、目标和 F1 输入不变，不新增页面快照或自行截断。此修正不解除上面记录的既有纹理尺寸与高清目标待整改问题；未运行游戏或测试，编译发布另记。
+
+源码保存后，统一队列请求 `c605ea855705487dbc710c26d6b37ac1`、批次 `12d350ea4822495195f6124a49ee90ab` 编译 Adapter 成功，并以事务 `287fffd4984d4330a44274ecdee60102` 正式发布；旧件在 `回收/20261204-081539-287fffd4984d4330a44274ecdee60102/`。结果、完整日志和回执已读取，正式及构建 Adapter SHA-256 均为 `b113f0de813db199910baae324d250b77f10cb8d935f1fdd4d26695cd421e132`；编译有既存警告，未请求 Reload，没有运行游戏或测试。
+
 用户截图中的底部三行仍为英文：`SPELLS`、法术概述、F1百科提示。静态审查确认，既有 `windows_skills_spells.inc` 仅接入页面主体；`windows_encyclopedia.inc` 的 `F7BA/E0ECA → 3CA90` 是软件版百科提示，未覆盖本页纹理版。Linux 的 `src/linux/spells.inc` 已有对应三处接线，本次只修正 Windows 漏项。
 
 目标为 Windows x86《不真实的世界》3.89 / Steam Build 25939378，PE SHA-256 为 `e0b15bbbe16ffcd95d4ab61f08fe95dea4b95ebe1b3de428dae1d9477a9710d9`，首选基址 `0x400000`。下表地址为 RVA。原始指令来自既有只读静态材料 `build/windows-sync-pe.asm`，本次摘录保存在本地 `docs/evidence/20261019-windows-spells-footer-disassembly.txt`；原始游戏提取材料按仓库规则不提交，本文保留调用地址、参数和处理说明。

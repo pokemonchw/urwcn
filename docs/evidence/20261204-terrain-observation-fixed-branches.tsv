@@ -1,0 +1,43 @@
+native_parameter	case_mode	native_history	chinese_history
+2	无追加	You have come at your settlement and enter the familiar and cosy courtyard.	你回到了自己的聚落，走进熟悉而舒适的院子。
+2	无追加	You enter into a camp with few quickly built settlements.	你走进一处营地，里面有几间仓促搭起的住所。
+2	无追加	Branches bend and curve above your head here in the majestic temple of the ageless forest as 	在这座古老森林的雄伟殿堂里，枝条在你头顶弯曲交错，
+2	无追加	Here, by the mountains, where the bones of the earth rise high towards the sky 	这里依山而立，大地的脊骨高高耸向天空，
+2	无追加	The mountainside here reveals an entrance to cave.	这里的山坡上露出了一个洞穴入口。
+2	无追加	The lake here is resting under a thick ice cover 	这里的湖面覆盖着一层厚冰，
+2	无追加	By this lake, where the surface of the water reflects images of both you and the skies above, 	在这片湖畔，水面映出你和头顶天空的影像，
+2	无追加	You hear the river flowing peacefully ahead as 	你听见前方河水平静流淌的声音，
+2	无追加	By the sea ahead 	前方就是海滨，
+2	无追加	By the ford ahead 	前方就是浅滩，
+2	无追加	The sound of the surging rapids ahead fills your ears as 	前方汹涌急流的声响灌满了你的双耳，
+2	无追加	By the mountains ahead 	前方就是山地，
+0	保留原大小写	You have come at your settlement and enter the familiar and cosy courtyard.you take a closer look at this area.	你回到了自己的聚落，走进熟悉而舒适的院子。你仔细察看这片区域。
+0	原句首转换	You have come at your settlement and enter the familiar and cosy courtyard.You take a closer look at this area.	你回到了自己的聚落，走进熟悉而舒适的院子。你仔细察看这片区域。
+1	保留原大小写	You have come at your settlement and enter the familiar and cosy courtyard.you encounter something.	你回到了自己的聚落，走进熟悉而舒适的院子。你遇见了什么。
+1	原句首转换	You have come at your settlement and enter the familiar and cosy courtyard.You encounter something.	你回到了自己的聚落，走进熟悉而舒适的院子。你遇见了什么。
+0	保留原大小写	You enter into a camp with few quickly built settlements.you take a closer look at this area.	你走进一处营地，里面有几间仓促搭起的住所。你仔细察看这片区域。
+0	原句首转换	You enter into a camp with few quickly built settlements.You take a closer look at this area.	你走进一处营地，里面有几间仓促搭起的住所。你仔细察看这片区域。
+1	保留原大小写	You enter into a camp with few quickly built settlements.you encounter something.	你走进一处营地，里面有几间仓促搭起的住所。你遇见了什么。
+1	原句首转换	You enter into a camp with few quickly built settlements.You encounter something.	你走进一处营地，里面有几间仓促搭起的住所。你遇见了什么。
+0	保留原大小写	Branches bend and curve above your head here in the majestic temple of the ageless forest as you take a closer look at this area.	在这座古老森林的雄伟殿堂里，枝条在你头顶弯曲交错，你仔细察看这片区域。
+1	保留原大小写	Branches bend and curve above your head here in the majestic temple of the ageless forest as you encounter something.	在这座古老森林的雄伟殿堂里，枝条在你头顶弯曲交错，你遇见了什么。
+0	保留原大小写	Here, by the mountains, where the bones of the earth rise high towards the sky you take a closer look at this area.	这里依山而立，大地的脊骨高高耸向天空，你仔细察看这片区域。
+1	保留原大小写	Here, by the mountains, where the bones of the earth rise high towards the sky you encounter something.	这里依山而立，大地的脊骨高高耸向天空，你遇见了什么。
+0	保留原大小写	The mountainside here reveals an entrance to cave.you take a closer look at this area.	这里的山坡上露出了一个洞穴入口。你仔细察看这片区域。
+0	原句首转换	The mountainside here reveals an entrance to cave.You take a closer look at this area.	这里的山坡上露出了一个洞穴入口。你仔细察看这片区域。
+1	保留原大小写	The mountainside here reveals an entrance to cave.you encounter something.	这里的山坡上露出了一个洞穴入口。你遇见了什么。
+1	原句首转换	The mountainside here reveals an entrance to cave.You encounter something.	这里的山坡上露出了一个洞穴入口。你遇见了什么。
+0	保留原大小写	The lake here is resting under a thick ice cover you take a closer look at this area.	这里的湖面覆盖着一层厚冰，你仔细察看这片区域。
+1	保留原大小写	The lake here is resting under a thick ice cover you encounter something.	这里的湖面覆盖着一层厚冰，你遇见了什么。
+0	保留原大小写	By this lake, where the surface of the water reflects images of both you and the skies above, you take a closer look at this area.	在这片湖畔，水面映出你和头顶天空的影像，你仔细察看这片区域。
+1	保留原大小写	By this lake, where the surface of the water reflects images of both you and the skies above, you encounter something.	在这片湖畔，水面映出你和头顶天空的影像，你遇见了什么。
+0	保留原大小写	You hear the river flowing peacefully ahead as you take a closer look at this area.	你听见前方河水平静流淌的声音，你仔细察看这片区域。
+1	保留原大小写	You hear the river flowing peacefully ahead as you encounter something.	你听见前方河水平静流淌的声音，你遇见了什么。
+0	保留原大小写	By the sea ahead you take a closer look at this area.	前方就是海滨，你仔细察看这片区域。
+1	保留原大小写	By the sea ahead you encounter something.	前方就是海滨，你遇见了什么。
+0	保留原大小写	By the ford ahead you take a closer look at this area.	前方就是浅滩，你仔细察看这片区域。
+1	保留原大小写	By the ford ahead you encounter something.	前方就是浅滩，你遇见了什么。
+0	保留原大小写	The sound of the surging rapids ahead fills your ears as you take a closer look at this area.	前方汹涌急流的声响灌满了你的双耳，你仔细察看这片区域。
+1	保留原大小写	The sound of the surging rapids ahead fills your ears as you encounter something.	前方汹涌急流的声响灌满了你的双耳，你遇见了什么。
+0	保留原大小写	By the mountains ahead you take a closer look at this area.	前方就是山地，你仔细察看这片区域。
+1	保留原大小写	By the mountains ahead you encounter something.	前方就是山地，你遇见了什么。

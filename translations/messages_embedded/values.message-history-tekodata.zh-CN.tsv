@@ -1,0 +1,412 @@
+# 43FACA concatenates its literal percent conversions with a recipe and its matching uppercase file title.
+message.history	Tekodata for %s - do %sAPRONAPRON	配方数据：%s；执行 %s围裙围裙
+message.history	Tekodata for %s - do %sARROW SHAFTARROW SHAFT	配方数据：%s；执行 %s箭杆箭杆
+message.history	Tekodata for %s - do %sAXE HAFTAXE HAFT	配方数据：%s；执行 %s斧柄斧柄
+message.history	Tekodata for %s - do %sApronAPRON	配方数据：%s；执行 %s围裙围裙
+message.history	Tekodata for %s - do %sArrow shaftARROW SHAFT	配方数据：%s；执行 %s箭杆箭杆
+message.history	Tekodata for %s - do %sAxe haftAXE HAFT	配方数据：%s；执行 %s斧柄斧柄
+message.history	Tekodata for %s - do %sBANDAGEBANDAGE	配方数据：%s；执行 %s绷带绷带
+message.history	Tekodata for %s - do %sBENCHBENCH	配方数据：%s；执行 %s长凳长凳
+message.history	Tekodata for %s - do %sBERRY PORRIDGEBERRY PORRIDGE	配方数据：%s；执行 %s浆果粥浆果粥
+message.history	Tekodata for %s - do %sBIRCH WITHEBIRCH WITHE	配方数据：%s；执行 %s桦树柔枝绑条桦树柔枝绑条
+message.history	Tekodata for %s - do %sBIRCH-BARK BASKETBIRCH-BARK BASKET	配方数据：%s；执行 %s桦皮篮桦皮篮
+message.history	Tekodata for %s - do %sBIRCH-BARK BOXBIRCH-BARK BOX	配方数据：%s；执行 %s桦皮盒桦皮盒
+message.history	Tekodata for %s - do %sBIRCH-BARK CAPBIRCH-BARK CAP	配方数据：%s；执行 %s桦皮帽桦皮帽
+message.history	Tekodata for %s - do %sBIRCH-BARK POTBIRCH-BARK POT	配方数据：%s；执行 %s桦皮锅桦皮锅
+message.history	Tekodata for %s - do %sBIRCH-BARK ROPEBIRCH-BARK ROPE	配方数据：%s；执行 %s桦皮绳桦皮绳
+message.history	Tekodata for %s - do %sBIRCH-BARK SHOESBIRCH-BARK SHOES	配方数据：%s；执行 %s桦皮鞋桦皮鞋
+message.history	Tekodata for %s - do %sBLUNT ARROWBLUNT ARROW	配方数据：%s；执行 %s钝头箭钝头箭
+message.history	Tekodata for %s - do %sBONE ARROWHEADBONE ARROWHEAD	配方数据：%s；执行 %s骨箭头骨箭头
+message.history	Tekodata for %s - do %sBONE FISHHOOKBONE FISHHOOK	配方数据：%s；执行 %s骨鱼钩骨鱼钩
+message.history	Tekodata for %s - do %sBONE SEWING NEEDLEBONE SEWING NEEDLE	配方数据：%s；执行 %s骨缝衣针骨缝衣针
+message.history	Tekodata for %s - do %sBandageBANDAGE	配方数据：%s；执行 %s绷带绷带
+message.history	Tekodata for %s - do %sBenchBENCH	配方数据：%s；执行 %s长凳长凳
+message.history	Tekodata for %s - do %sBerry porridgeBERRY PORRIDGE	配方数据：%s；执行 %s浆果粥浆果粥
+message.history	Tekodata for %s - do %sBirch witheBIRCH WITHE	配方数据：%s；执行 %s桦树柔枝绑条桦树柔枝绑条
+message.history	Tekodata for %s - do %sBirch-bark basketBIRCH-BARK BASKET	配方数据：%s；执行 %s桦皮篮桦皮篮
+message.history	Tekodata for %s - do %sBirch-bark boxBIRCH-BARK BOX	配方数据：%s；执行 %s桦皮盒桦皮盒
+message.history	Tekodata for %s - do %sBirch-bark capBIRCH-BARK CAP	配方数据：%s；执行 %s桦皮帽桦皮帽
+message.history	Tekodata for %s - do %sBirch-bark potBIRCH-BARK POT	配方数据：%s；执行 %s桦皮锅桦皮锅
+message.history	Tekodata for %s - do %sBirch-bark ropeBIRCH-BARK ROPE	配方数据：%s；执行 %s桦皮绳桦皮绳
+message.history	Tekodata for %s - do %sBirch-bark shoesBIRCH-BARK SHOES	配方数据：%s；执行 %s桦皮鞋桦皮鞋
+message.history	Tekodata for %s - do %sBlunt arrowBLUNT ARROW	配方数据：%s；执行 %s钝头箭钝头箭
+message.history	Tekodata for %s - do %sBone arrowheadBONE ARROWHEAD	配方数据：%s；执行 %s骨箭头骨箭头
+message.history	Tekodata for %s - do %sBone fishhookBONE FISHHOOK	配方数据：%s；执行 %s骨鱼钩骨鱼钩
+message.history	Tekodata for %s - do %sBone sewing needleBONE SEWING NEEDLE	配方数据：%s；执行 %s骨缝衣针骨缝衣针
+message.history	Tekodata for %s - do %sCELLARCELLAR	配方数据：%s；执行 %s地窖地窖
+message.history	Tekodata for %s - do %sCLOAKCLOAK	配方数据：%s；执行 %s斗篷斗篷
+message.history	Tekodata for %s - do %sCLOTH CORDCLOTH CORD	配方数据：%s；执行 %s布绳布绳
+message.history	Tekodata for %s - do %sCLUBCLUB	配方数据：%s；执行 %s棍棒棍棒
+message.history	Tekodata for %s - do %sCORDCORD	配方数据：%s；执行 %s细绳细绳
+message.history	Tekodata for %s - do %sCOWLCOWL	配方数据：%s；执行 %s头颈罩头颈罩
+message.history	Tekodata for %s - do %sCellarCELLAR	配方数据：%s；执行 %s地窖地窖
+message.history	Tekodata for %s - do %sCloakCLOAK	配方数据：%s；执行 %s斗篷斗篷
+message.history	Tekodata for %s - do %sCloth cordCLOTH CORD	配方数据：%s；执行 %s布绳布绳
+message.history	Tekodata for %s - do %sClubCLUB	配方数据：%s；执行 %s棍棒棍棒
+message.history	Tekodata for %s - do %sCordCORD	配方数据：%s；执行 %s细绳细绳
+message.history	Tekodata for %s - do %sCowlCOWL	配方数据：%s；执行 %s头颈罩头颈罩
+message.history	Tekodata for %s - do %sDOORDOOR	配方数据：%s；执行 %s门门
+message.history	Tekodata for %s - do %sDRESSDRESS	配方数据：%s；执行 %s长裙长裙
+message.history	Tekodata for %s - do %sDRIED FISH SOUPDRIED FISH SOUP	配方数据：%s；执行 %s鱼干汤鱼干汤
+message.history	Tekodata for %s - do %sDRIED MEAT SOUPDRIED MEAT SOUP	配方数据：%s；执行 %s肉干汤肉干汤
+message.history	Tekodata for %s - do %sDoorDOOR	配方数据：%s；执行 %s门门
+message.history	Tekodata for %s - do %sDressDRESS	配方数据：%s；执行 %s长裙长裙
+message.history	Tekodata for %s - do %sDried fish soupDRIED FISH SOUP	配方数据：%s；执行 %s鱼干汤鱼干汤
+message.history	Tekodata for %s - do %sDried meat soupDRIED MEAT SOUP	配方数据：%s；执行 %s肉干汤肉干汤
+message.history	Tekodata for %s - do %sEASTERN WALL OF A KOTAEASTERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷东壁科塔帐篷东壁
+message.history	Tekodata for %s - do %sEASTERN WALLEASTERN WALL	配方数据：%s；执行 %s东墙东墙
+message.history	Tekodata for %s - do %sEastern wall of a kotaEASTERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷东壁科塔帐篷东壁
+message.history	Tekodata for %s - do %sEastern wallEASTERN WALL	配方数据：%s；执行 %s东墙东墙
+message.history	Tekodata for %s - do %sFENCE GATEFENCE GATE	配方数据：%s；执行 %s围栏门围栏门
+message.history	Tekodata for %s - do %sFENCEFENCE	配方数据：%s；执行 %s围栏围栏
+message.history	Tekodata for %s - do %sFIREPLACEFIREPLACE	配方数据：%s；执行 %s火塘火塘
+message.history	Tekodata for %s - do %sFISH SOUPFISH SOUP	配方数据：%s；执行 %s鱼汤鱼汤
+message.history	Tekodata for %s - do %sFISHING RODFISHING ROD	配方数据：%s；执行 %s钓竿钓竿
+message.history	Tekodata for %s - do %sFLATBREADFLATBREAD	配方数据：%s；执行 %s薄饼薄饼
+message.history	Tekodata for %s - do %sFOOTRAGSFOOTRAGS	配方数据：%s；执行 %s裹脚布裹脚布
+message.history	Tekodata for %s - do %sFRAMEWORKFRAMEWORK	配方数据：%s；执行 %s建筑框架建筑框架
+message.history	Tekodata for %s - do %sFUR BOOTSFUR BOOTS	配方数据：%s；执行 %s毛皮靴毛皮靴
+message.history	Tekodata for %s - do %sFUR CAPFUR CAP	配方数据：%s；执行 %s毛皮帽毛皮帽
+message.history	Tekodata for %s - do %sFUR CLOAKFUR CLOAK	配方数据：%s；执行 %s毛皮斗篷毛皮斗篷
+message.history	Tekodata for %s - do %sFUR HOODFUR HOOD	配方数据：%s；执行 %s毛皮兜帽毛皮兜帽
+message.history	Tekodata for %s - do %sFUR LEGGINGSFUR LEGGINGS	配方数据：%s；执行 %s毛皮护腿毛皮护腿
+message.history	Tekodata for %s - do %sFUR MITTENSFUR MITTENS	配方数据：%s；执行 %s毛皮连指手套毛皮连指手套
+message.history	Tekodata for %s - do %sFUR OVERCOATFUR OVERCOAT	配方数据：%s；执行 %s毛皮大衣毛皮大衣
+message.history	Tekodata for %s - do %sFUR SHIRTFUR SHIRT	配方数据：%s；执行 %s毛皮衬衫毛皮衬衫
+message.history	Tekodata for %s - do %sFence gateFENCE GATE	配方数据：%s；执行 %s围栏门围栏门
+message.history	Tekodata for %s - do %sFenceFENCE	配方数据：%s；执行 %s围栏围栏
+message.history	Tekodata for %s - do %sFireplaceFIREPLACE	配方数据：%s；执行 %s火塘火塘
+message.history	Tekodata for %s - do %sFish soupFISH SOUP	配方数据：%s；执行 %s鱼汤鱼汤
+message.history	Tekodata for %s - do %sFishing rodFISHING ROD	配方数据：%s；执行 %s钓竿钓竿
+message.history	Tekodata for %s - do %sFlatbreadFLATBREAD	配方数据：%s；执行 %s薄饼薄饼
+message.history	Tekodata for %s - do %sFootragsFOOTRAGS	配方数据：%s；执行 %s裹脚布裹脚布
+message.history	Tekodata for %s - do %sFrameworkFRAMEWORK	配方数据：%s；执行 %s建筑框架建筑框架
+message.history	Tekodata for %s - do %sFur bootsFUR BOOTS	配方数据：%s；执行 %s毛皮靴毛皮靴
+message.history	Tekodata for %s - do %sFur capFUR CAP	配方数据：%s；执行 %s毛皮帽毛皮帽
+message.history	Tekodata for %s - do %sFur cloakFUR CLOAK	配方数据：%s；执行 %s毛皮斗篷毛皮斗篷
+message.history	Tekodata for %s - do %sFur hoodFUR HOOD	配方数据：%s；执行 %s毛皮兜帽毛皮兜帽
+message.history	Tekodata for %s - do %sFur leggingsFUR LEGGINGS	配方数据：%s；执行 %s毛皮护腿毛皮护腿
+message.history	Tekodata for %s - do %sFur mittensFUR MITTENS	配方数据：%s；执行 %s毛皮连指手套毛皮连指手套
+message.history	Tekodata for %s - do %sFur overcoatFUR OVERCOAT	配方数据：%s；执行 %s毛皮大衣毛皮大衣
+message.history	Tekodata for %s - do %sFur shirtFUR SHIRT	配方数据：%s；执行 %s毛皮衬衫毛皮衬衫
+message.history	Tekodata for %s - do %sGRAINFLAILGRAINFLAIL	配方数据：%s；执行 %s连枷连枷
+message.history	Tekodata for %s - do %sGREEN SOUPGREEN SOUP	配方数据：%s；执行 %s青菜汤青菜汤
+message.history	Tekodata for %s - do %sGrainflailGRAINFLAIL	配方数据：%s；执行 %s连枷连枷
+message.history	Tekodata for %s - do %sGreen soupGREEN SOUP	配方数据：%s；执行 %s青菜汤青菜汤
+message.history	Tekodata for %s - do %sINSIDE OF A BUILDINGINSIDE OF A BUILDING	配方数据：%s；执行 %s建筑内部建筑内部
+message.history	Tekodata for %s - do %sINSIDE OF A KOTAINSIDE OF A KOTA	配方数据：%s；执行 %s科塔帐篷内部科塔帐篷内部
+message.history	Tekodata for %s - do %sInside of a buildingINSIDE OF A BUILDING	配方数据：%s；执行 %s建筑内部建筑内部
+message.history	Tekodata for %s - do %sInside of a kotaINSIDE OF A KOTA	配方数据：%s；执行 %s科塔帐篷内部科塔帐篷内部
+message.history	Tekodata for %s - do %sJAVELINJAVELIN	配方数据：%s；执行 %s标枪标枪
+message.history	Tekodata for %s - do %sJavelinJAVELIN	配方数据：%s；执行 %s标枪标枪
+message.history	Tekodata for %s - do %sKOTA DOORWAYKOTA DOORWAY	配方数据：%s；执行 %s科塔帐篷入口科塔帐篷入口
+message.history	Tekodata for %s - do %sKota doorwayKOTA DOORWAY	配方数据：%s；执行 %s科塔帐篷入口科塔帐篷入口
+message.history	Tekodata for %s - do %sLEATHER BELTLEATHER BELT	配方数据：%s；执行 %s皮腰带皮腰带
+message.history	Tekodata for %s - do %sLEATHER BOOTSLEATHER BOOTS	配方数据：%s；执行 %s皮靴皮靴
+message.history	Tekodata for %s - do %sLEATHER CAPLEATHER CAP	配方数据：%s；执行 %s皮帽皮帽
+message.history	Tekodata for %s - do %sLEATHER CORDLEATHER CORD	配方数据：%s；执行 %s皮细绳皮细绳
+message.history	Tekodata for %s - do %sLEATHER CUIRASSLEATHER CUIRASS	配方数据：%s；执行 %s皮胸甲皮胸甲
+message.history	Tekodata for %s - do %sLEATHER FOREARM GUARDSLEATHER FOREARM GUARDS	配方数据：%s；执行 %s皮前臂护甲皮前臂护甲
+message.history	Tekodata for %s - do %sLEATHER LEGGINGSLEATHER LEGGINGS	配方数据：%s；执行 %s皮护腿皮护腿
+message.history	Tekodata for %s - do %sLEATHER ROPELEATHER ROPE	配方数据：%s；执行 %s皮粗绳皮粗绳
+message.history	Tekodata for %s - do %sLEATHER SHIN GUARDSLEATHER SHIN GUARDS	配方数据：%s；执行 %s皮护胫皮护胫
+message.history	Tekodata for %s - do %sLEATHER SHIRTLEATHER SHIRT	配方数据：%s；执行 %s皮衬衫皮衬衫
+message.history	Tekodata for %s - do %sLEATHER SHOESLEATHER SHOES	配方数据：%s；执行 %s皮鞋皮鞋
+message.history	Tekodata for %s - do %sLEATHER TROUSERSLEATHER TROUSERS	配方数据：%s；执行 %s皮裤皮裤
+message.history	Tekodata for %s - do %sLEGGINGSLEGGINGS	配方数据：%s；执行 %s护腿护腿
+message.history	Tekodata for %s - do %sLIPPOLIPPO	配方数据：%s；执行 %s抄网抄网
+message.history	Tekodata for %s - do %sLONGBOWLONGBOW	配方数据：%s；执行 %s长弓长弓
+message.history	Tekodata for %s - do %sLOOP SNARELOOP SNARE	配方数据：%s；执行 %s绳套陷阱绳套陷阱
+message.history	Tekodata for %s - do %sLeather beltLEATHER BELT	配方数据：%s；执行 %s皮腰带皮腰带
+message.history	Tekodata for %s - do %sLeather bootsLEATHER BOOTS	配方数据：%s；执行 %s皮靴皮靴
+message.history	Tekodata for %s - do %sLeather capLEATHER CAP	配方数据：%s；执行 %s皮帽皮帽
+message.history	Tekodata for %s - do %sLeather cordLEATHER CORD	配方数据：%s；执行 %s皮细绳皮细绳
+message.history	Tekodata for %s - do %sLeather cuirassLEATHER CUIRASS	配方数据：%s；执行 %s皮胸甲皮胸甲
+message.history	Tekodata for %s - do %sLeather forearm guardsLEATHER FOREARM GUARDS	配方数据：%s；执行 %s皮前臂护甲皮前臂护甲
+message.history	Tekodata for %s - do %sLeather leggingsLEATHER LEGGINGS	配方数据：%s；执行 %s皮护腿皮护腿
+message.history	Tekodata for %s - do %sLeather ropeLEATHER ROPE	配方数据：%s；执行 %s皮粗绳皮粗绳
+message.history	Tekodata for %s - do %sLeather shin guardsLEATHER SHIN GUARDS	配方数据：%s；执行 %s皮护胫皮护胫
+message.history	Tekodata for %s - do %sLeather shirtLEATHER SHIRT	配方数据：%s；执行 %s皮衬衫皮衬衫
+message.history	Tekodata for %s - do %sLeather shoesLEATHER SHOES	配方数据：%s；执行 %s皮鞋皮鞋
+message.history	Tekodata for %s - do %sLeather trousersLEATHER TROUSERS	配方数据：%s；执行 %s皮裤皮裤
+message.history	Tekodata for %s - do %sLeggingsLEGGINGS	配方数据：%s；执行 %s护腿护腿
+message.history	Tekodata for %s - do %sLippoLIPPO	配方数据：%s；执行 %s抄网抄网
+message.history	Tekodata for %s - do %sLongbowLONGBOW	配方数据：%s；执行 %s长弓长弓
+message.history	Tekodata for %s - do %sLoop snareLOOP SNARE	配方数据：%s；执行 %s绳套陷阱绳套陷阱
+message.history	Tekodata for %s - do %sMEAT SOUPMEAT SOUP	配方数据：%s；执行 %s肉汤肉汤
+message.history	Tekodata for %s - do %sMEAT STEWMEAT STEW	配方数据：%s；执行 %s炖肉炖肉
+message.history	Tekodata for %s - do %sMUSHROOM SOUPMUSHROOM SOUP	配方数据：%s；执行 %s蘑菇汤蘑菇汤
+message.history	Tekodata for %s - do %sMeat soupMEAT SOUP	配方数据：%s；执行 %s肉汤肉汤
+message.history	Tekodata for %s - do %sMeat stewMEAT STEW	配方数据：%s；执行 %s炖肉炖肉
+message.history	Tekodata for %s - do %sMushroom soupMUSHROOM SOUP	配方数据：%s；执行 %s蘑菇汤蘑菇汤
+message.history	Tekodata for %s - do %sNETTING NEEDLENETTING NEEDLE	配方数据：%s；执行 %s织网梭织网梭
+message.history	Tekodata for %s - do %sNORTH-EAST CORNER OF A KOTANORTH-EAST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷东北角科塔帐篷东北角
+message.history	Tekodata for %s - do %sNORTH-EAST CORNERNORTH-EAST CORNER	配方数据：%s；执行 %s东北墙角东北墙角
+message.history	Tekodata for %s - do %sNORTH-WEST CORNER OF A KOTANORTH-WEST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷西北角科塔帐篷西北角
+message.history	Tekodata for %s - do %sNORTH-WEST CORNERNORTH-WEST CORNER	配方数据：%s；执行 %s西北墙角西北墙角
+message.history	Tekodata for %s - do %sNORTHERN WALL OF A KOTANORTHERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷北壁科塔帐篷北壁
+message.history	Tekodata for %s - do %sNORTHERN WALLNORTHERN WALL	配方数据：%s；执行 %s北墙北墙
+message.history	Tekodata for %s - do %sNetting needleNETTING NEEDLE	配方数据：%s；执行 %s织网梭织网梭
+message.history	Tekodata for %s - do %sNorth-east corner of a kotaNORTH-EAST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷东北角科塔帐篷东北角
+message.history	Tekodata for %s - do %sNorth-east cornerNORTH-EAST CORNER	配方数据：%s；执行 %s东北墙角东北墙角
+message.history	Tekodata for %s - do %sNorth-west corner of a kotaNORTH-WEST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷西北角科塔帐篷西北角
+message.history	Tekodata for %s - do %sNorth-west cornerNORTH-WEST CORNER	配方数据：%s；执行 %s西北墙角西北墙角
+message.history	Tekodata for %s - do %sNorthern wall of a kotaNORTHERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷北壁科塔帐篷北壁
+message.history	Tekodata for %s - do %sNorthern wallNORTHERN WALL	配方数据：%s；执行 %s北墙北墙
+message.history	Tekodata for %s - do %sOVEN PORRIDGEOVEN PORRIDGE	配方数据：%s；执行 %s烤粥烤粥
+message.history	Tekodata for %s - do %sOVERCOATOVERCOAT	配方数据：%s；执行 %s大衣大衣
+message.history	Tekodata for %s - do %sOven porridgeOVEN PORRIDGE	配方数据：%s；执行 %s烤粥烤粥
+message.history	Tekodata for %s - do %sOvercoatOVERCOAT	配方数据：%s；执行 %s大衣大衣
+message.history	Tekodata for %s - do %sPADDLEPADDLE	配方数据：%s；执行 %s桨桨
+message.history	Tekodata for %s - do %sPAW-BOARD FOX TRAPPAW-BOARD FOX TRAP	配方数据：%s；执行 %s夹爪板捕狐陷阱夹爪板捕狐陷阱
+message.history	Tekodata for %s - do %sPEA SOUPPEA SOUP	配方数据：%s；执行 %s豌豆汤豌豆汤
+message.history	Tekodata for %s - do %sPORRIDGEPORRIDGE	配方数据：%s；执行 %s粥粥
+message.history	Tekodata for %s - do %sPaddlePADDLE	配方数据：%s；执行 %s桨桨
+message.history	Tekodata for %s - do %sPaw-board fox trapPAW-BOARD FOX TRAP	配方数据：%s；执行 %s夹爪板捕狐陷阱夹爪板捕狐陷阱
+message.history	Tekodata for %s - do %sPea soupPEA SOUP	配方数据：%s；执行 %s豌豆汤豌豆汤
+message.history	Tekodata for %s - do %sPorridgePORRIDGE	配方数据：%s；执行 %s粥粥
+message.history	Tekodata for %s - do %sRAFTRAFT	配方数据：%s；执行 %s木筏木筏
+message.history	Tekodata for %s - do %sROPEROPE	配方数据：%s；执行 %s粗绳粗绳
+message.history	Tekodata for %s - do %sRaftRAFT	配方数据：%s；执行 %s木筏木筏
+message.history	Tekodata for %s - do %sRopeROPE	配方数据：%s；执行 %s粗绳粗绳
+message.history	Tekodata for %s - do %sSAUNA STOVESAUNA STOVE	配方数据：%s；执行 %s桑拿炉桑拿炉
+message.history	Tekodata for %s - do %sSEED PORRIDGESEED PORRIDGE	配方数据：%s；执行 %s籽粥籽粥
+message.history	Tekodata for %s - do %sSESTASESTA	配方数据：%s；执行 %s撑篙撑篙
+message.history	Tekodata for %s - do %sSHELTERSHELTER	配方数据：%s；执行 %s庇护所庇护所
+message.history	Tekodata for %s - do %sSHINGLE BASKETSHINGLE BASKET	配方数据：%s；执行 %s木片篮木片篮
+message.history	Tekodata for %s - do %sSHINGLESHINGLE	配方数据：%s；执行 %s木瓦木瓦
+message.history	Tekodata for %s - do %sSHIRTSHIRT	配方数据：%s；执行 %s衬衫衬衫
+message.history	Tekodata for %s - do %sSHORTBOWSHORTBOW	配方数据：%s；执行 %s短弓短弓
+message.history	Tekodata for %s - do %sSHOVEL HAFTSHOVEL HAFT	配方数据：%s；执行 %s铲柄铲柄
+message.history	Tekodata for %s - do %sSHUTTERSHUTTER	配方数据：%s；执行 %s窗板窗板
+message.history	Tekodata for %s - do %sSKI POLESKI POLE	配方数据：%s；执行 %s滑雪杖滑雪杖
+message.history	Tekodata for %s - do %sSKISSKIS	配方数据：%s；执行 %s滑雪板滑雪板
+message.history	Tekodata for %s - do %sSLEEPING BUNKSLEEPING BUNK	配方数据：%s；执行 %s卧铺卧铺
+message.history	Tekodata for %s - do %sSMOKED FISH SOUPSMOKED FISH SOUP	配方数据：%s；执行 %s熏鱼汤熏鱼汤
+message.history	Tekodata for %s - do %sSMOKED MEAT SOUPSMOKED MEAT SOUP	配方数据：%s；执行 %s熏肉汤熏肉汤
+message.history	Tekodata for %s - do %sSOUTH-EAST CORNER OF A KOTASOUTH-EAST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷东南角科塔帐篷东南角
+message.history	Tekodata for %s - do %sSOUTH-EAST CORNERSOUTH-EAST CORNER	配方数据：%s；执行 %s东南墙角东南墙角
+message.history	Tekodata for %s - do %sSOUTH-WEST CORNER OF A KOTASOUTH-WEST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷西南角科塔帐篷西南角
+message.history	Tekodata for %s - do %sSOUTH-WEST CORNERSOUTH-WEST CORNER	配方数据：%s；执行 %s西南墙角西南墙角
+message.history	Tekodata for %s - do %sSOUTHERN WALL OF A KOTASOUTHERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷南壁科塔帐篷南壁
+message.history	Tekodata for %s - do %sSOUTHERN WALLSOUTHERN WALL	配方数据：%s；执行 %s南墙南墙
+message.history	Tekodata for %s - do %sSPEAR HAFTSPEAR HAFT	配方数据：%s；执行 %s矛杆矛杆
+message.history	Tekodata for %s - do %sSPINDLESPINDLE	配方数据：%s；执行 %s纺锤纺锤
+message.history	Tekodata for %s - do %sSPRUCE QUICK-BOWSPRUCE QUICK-BOW	配方数据：%s；执行 %s云杉速制弓云杉速制弓
+message.history	Tekodata for %s - do %sSPRUCE WITHESPRUCE WITHE	配方数据：%s；执行 %s云杉柔枝绑条云杉柔枝绑条
+message.history	Tekodata for %s - do %sSTAFFSTAFF	配方数据：%s；执行 %s木杆木杆
+message.history	Tekodata for %s - do %sSTONE ARROWHEADSTONE ARROWHEAD	配方数据：%s；执行 %s石箭头石箭头
+message.history	Tekodata for %s - do %sSTONE KNIFESTONE KNIFE	配方数据：%s；执行 %s石刀石刀
+message.history	Tekodata for %s - do %sSTONE-AXESTONE-AXE	配方数据：%s；执行 %s石斧石斧
+message.history	Tekodata for %s - do %sSauna stoveSAUNA STOVE	配方数据：%s；执行 %s桑拿炉桑拿炉
+message.history	Tekodata for %s - do %sSeed porridgeSEED PORRIDGE	配方数据：%s；执行 %s籽粥籽粥
+message.history	Tekodata for %s - do %sSestaSESTA	配方数据：%s；执行 %s撑篙撑篙
+message.history	Tekodata for %s - do %sShelterSHELTER	配方数据：%s；执行 %s庇护所庇护所
+message.history	Tekodata for %s - do %sShingle basketSHINGLE BASKET	配方数据：%s；执行 %s木片篮木片篮
+message.history	Tekodata for %s - do %sShingleSHINGLE	配方数据：%s；执行 %s木瓦木瓦
+message.history	Tekodata for %s - do %sShirtSHIRT	配方数据：%s；执行 %s衬衫衬衫
+message.history	Tekodata for %s - do %sShortbowSHORTBOW	配方数据：%s；执行 %s短弓短弓
+message.history	Tekodata for %s - do %sShovel haftSHOVEL HAFT	配方数据：%s；执行 %s铲柄铲柄
+message.history	Tekodata for %s - do %sShutterSHUTTER	配方数据：%s；执行 %s窗板窗板
+message.history	Tekodata for %s - do %sSki poleSKI POLE	配方数据：%s；执行 %s滑雪杖滑雪杖
+message.history	Tekodata for %s - do %sSkisSKIS	配方数据：%s；执行 %s滑雪板滑雪板
+message.history	Tekodata for %s - do %sSleeping bunkSLEEPING BUNK	配方数据：%s；执行 %s卧铺卧铺
+message.history	Tekodata for %s - do %sSmoked fish soupSMOKED FISH SOUP	配方数据：%s；执行 %s熏鱼汤熏鱼汤
+message.history	Tekodata for %s - do %sSmoked meat soupSMOKED MEAT SOUP	配方数据：%s；执行 %s熏肉汤熏肉汤
+message.history	Tekodata for %s - do %sSouth-east corner of a kotaSOUTH-EAST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷东南角科塔帐篷东南角
+message.history	Tekodata for %s - do %sSouth-east cornerSOUTH-EAST CORNER	配方数据：%s；执行 %s东南墙角东南墙角
+message.history	Tekodata for %s - do %sSouth-west corner of a kotaSOUTH-WEST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷西南角科塔帐篷西南角
+message.history	Tekodata for %s - do %sSouth-west cornerSOUTH-WEST CORNER	配方数据：%s；执行 %s西南墙角西南墙角
+message.history	Tekodata for %s - do %sSouthern wall of a kotaSOUTHERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷南壁科塔帐篷南壁
+message.history	Tekodata for %s - do %sSouthern wallSOUTHERN WALL	配方数据：%s；执行 %s南墙南墙
+message.history	Tekodata for %s - do %sSpear haftSPEAR HAFT	配方数据：%s；执行 %s矛杆矛杆
+message.history	Tekodata for %s - do %sSpindleSPINDLE	配方数据：%s；执行 %s纺锤纺锤
+message.history	Tekodata for %s - do %sSpruce quick-bowSPRUCE QUICK-BOW	配方数据：%s；执行 %s云杉速制弓云杉速制弓
+message.history	Tekodata for %s - do %sSpruce witheSPRUCE WITHE	配方数据：%s；执行 %s云杉柔枝绑条云杉柔枝绑条
+message.history	Tekodata for %s - do %sStaffSTAFF	配方数据：%s；执行 %s木杆木杆
+message.history	Tekodata for %s - do %sStone arrowheadSTONE ARROWHEAD	配方数据：%s；执行 %s石箭头石箭头
+message.history	Tekodata for %s - do %sStone knifeSTONE KNIFE	配方数据：%s；执行 %s石刀石刀
+message.history	Tekodata for %s - do %sStone-axeSTONE-AXE	配方数据：%s；执行 %s石斧石斧
+message.history	Tekodata for %s - do %sTABLETABLE	配方数据：%s；执行 %s桌子桌子
+message.history	Tekodata for %s - do %sTORCHTORCH	配方数据：%s；执行 %s火把火把
+message.history	Tekodata for %s - do %sTROUSERSTROUSERS	配方数据：%s；执行 %s裤子裤子
+message.history	Tekodata for %s - do %sTUNICTUNIC	配方数据：%s；执行 %s束腰外衣束腰外衣
+message.history	Tekodata for %s - do %sTableTABLE	配方数据：%s；执行 %s桌子桌子
+message.history	Tekodata for %s - do %sTorchTORCH	配方数据：%s；执行 %s火把火把
+message.history	Tekodata for %s - do %sTrousersTROUSERS	配方数据：%s；执行 %s裤子裤子
+message.history	Tekodata for %s - do %sTunicTUNIC	配方数据：%s；执行 %s束腰外衣束腰外衣
+message.history	Tekodata for %s - do %sUNDERGARMENTUNDERGARMENT	配方数据：%s；执行 %s贴身长衣贴身长衣
+message.history	Tekodata for %s - do %sUNDERSHIRTUNDERSHIRT	配方数据：%s；执行 %s贴身衬衣贴身衬衣
+message.history	Tekodata for %s - do %sUndergarmentUNDERGARMENT	配方数据：%s；执行 %s贴身长衣贴身长衣
+message.history	Tekodata for %s - do %sUndershirtUNDERSHIRT	配方数据：%s；执行 %s贴身衬衣贴身衬衣
+message.history	Tekodata for %s - do %sVASTAVASTA	配方数据：%s；执行 %s桑拿桦枝束桑拿桦枝束
+message.history	Tekodata for %s - do %sVEGETABLE SOUPVEGETABLE SOUP	配方数据：%s；执行 %s蔬菜汤蔬菜汤
+message.history	Tekodata for %s - do %sVEGETABLE STEWVEGETABLE STEW	配方数据：%s；执行 %s炖蔬菜炖蔬菜
+message.history	Tekodata for %s - do %sVEILVEIL	配方数据：%s；执行 %s头巾头巾
+message.history	Tekodata for %s - do %sVastaVASTA	配方数据：%s；执行 %s桑拿桦枝束桑拿桦枝束
+message.history	Tekodata for %s - do %sVegetable soupVEGETABLE SOUP	配方数据：%s；执行 %s蔬菜汤蔬菜汤
+message.history	Tekodata for %s - do %sVegetable stewVEGETABLE STEW	配方数据：%s；执行 %s炖蔬菜炖蔬菜
+message.history	Tekodata for %s - do %sVeilVEIL	配方数据：%s；执行 %s头巾头巾
+message.history	Tekodata for %s - do %sWESTERN WALL OF A KOTAWESTERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷西壁科塔帐篷西壁
+message.history	Tekodata for %s - do %sWESTERN WALLWESTERN WALL	配方数据：%s；执行 %s西墙西墙
+message.history	Tekodata for %s - do %sWOOD SLATWOOD SLAT	配方数据：%s；执行 %s木条木条
+message.history	Tekodata for %s - do %sWOODEN BOWLWOODEN BOWL	配方数据：%s；执行 %s木碗木碗
+message.history	Tekodata for %s - do %sWOODEN CUPWOODEN CUP	配方数据：%s；执行 %s木杯木杯
+message.history	Tekodata for %s - do %sWOODEN FISHHOOKWOODEN FISHHOOK	配方数据：%s；执行 %s木鱼钩木鱼钩
+message.history	Tekodata for %s - do %sWOODEN SHOVELWOODEN SHOVEL	配方数据：%s；执行 %s木铲木铲
+message.history	Tekodata for %s - do %sWOODEN STAKEWOODEN STAKE	配方数据：%s；执行 %s木桩木桩
+message.history	Tekodata for %s - do %sWOOLLEN NALBOUND CAPWOOLLEN NALBOUND CAP	配方数据：%s；执行 %s羊毛单针编织帽羊毛单针编织帽
+message.history	Tekodata for %s - do %sWOOLLEN NALBOUND COWLWOOLLEN NALBOUND COWL	配方数据：%s；执行 %s羊毛单针编织头颈罩羊毛单针编织头颈罩
+message.history	Tekodata for %s - do %sWOOLLEN NALBOUND KNEE SOCKSWOOLLEN NALBOUND KNEE SOCKS	配方数据：%s；执行 %s羊毛单针编织长袜羊毛单针编织长袜
+message.history	Tekodata for %s - do %sWOOLLEN NALBOUND MITTENSWOOLLEN NALBOUND MITTENS	配方数据：%s；执行 %s羊毛单针编织连指手套羊毛单针编织连指手套
+message.history	Tekodata for %s - do %sWOOLLEN NALBOUND SOCKSWOOLLEN NALBOUND SOCKS	配方数据：%s；执行 %s羊毛单针编织短袜羊毛单针编织短袜
+message.history	Tekodata for %s - do %sWestern wall of a kotaWESTERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷西壁科塔帐篷西壁
+message.history	Tekodata for %s - do %sWestern wallWESTERN WALL	配方数据：%s；执行 %s西墙西墙
+message.history	Tekodata for %s - do %sWood slatWOOD SLAT	配方数据：%s；执行 %s木条木条
+message.history	Tekodata for %s - do %sWooden bowlWOODEN BOWL	配方数据：%s；执行 %s木碗木碗
+message.history	Tekodata for %s - do %sWooden cupWOODEN CUP	配方数据：%s；执行 %s木杯木杯
+message.history	Tekodata for %s - do %sWooden fishhookWOODEN FISHHOOK	配方数据：%s；执行 %s木鱼钩木鱼钩
+message.history	Tekodata for %s - do %sWooden shovelWOODEN SHOVEL	配方数据：%s；执行 %s木铲木铲
+message.history	Tekodata for %s - do %sWooden stakeWOODEN STAKE	配方数据：%s；执行 %s木桩木桩
+message.history	Tekodata for %s - do %sWoollen nalbound capWOOLLEN NALBOUND CAP	配方数据：%s；执行 %s羊毛单针编织帽羊毛单针编织帽
+message.history	Tekodata for %s - do %sWoollen nalbound cowlWOOLLEN NALBOUND COWL	配方数据：%s；执行 %s羊毛单针编织头颈罩羊毛单针编织头颈罩
+message.history	Tekodata for %s - do %sWoollen nalbound knee socksWOOLLEN NALBOUND KNEE SOCKS	配方数据：%s；执行 %s羊毛单针编织长袜羊毛单针编织长袜
+message.history	Tekodata for %s - do %sWoollen nalbound mittensWOOLLEN NALBOUND MITTENS	配方数据：%s；执行 %s羊毛单针编织连指手套羊毛单针编织连指手套
+message.history	Tekodata for %s - do %sWoollen nalbound socksWOOLLEN NALBOUND SOCKS	配方数据：%s；执行 %s羊毛单针编织短袜羊毛单针编织短袜
+message.history	Tekodata for %s - do %sapronAPRON	配方数据：%s；执行 %s围裙围裙
+message.history	Tekodata for %s - do %sarrow shaftARROW SHAFT	配方数据：%s；执行 %s箭杆箭杆
+message.history	Tekodata for %s - do %saxe haftAXE HAFT	配方数据：%s；执行 %s斧柄斧柄
+message.history	Tekodata for %s - do %sbandageBANDAGE	配方数据：%s；执行 %s绷带绷带
+message.history	Tekodata for %s - do %sbenchBENCH	配方数据：%s；执行 %s长凳长凳
+message.history	Tekodata for %s - do %sberry porridgeBERRY PORRIDGE	配方数据：%s；执行 %s浆果粥浆果粥
+message.history	Tekodata for %s - do %sbirch witheBIRCH WITHE	配方数据：%s；执行 %s桦树柔枝绑条桦树柔枝绑条
+message.history	Tekodata for %s - do %sbirch-bark basketBIRCH-BARK BASKET	配方数据：%s；执行 %s桦皮篮桦皮篮
+message.history	Tekodata for %s - do %sbirch-bark boxBIRCH-BARK BOX	配方数据：%s；执行 %s桦皮盒桦皮盒
+message.history	Tekodata for %s - do %sbirch-bark capBIRCH-BARK CAP	配方数据：%s；执行 %s桦皮帽桦皮帽
+message.history	Tekodata for %s - do %sbirch-bark potBIRCH-BARK POT	配方数据：%s；执行 %s桦皮锅桦皮锅
+message.history	Tekodata for %s - do %sbirch-bark ropeBIRCH-BARK ROPE	配方数据：%s；执行 %s桦皮绳桦皮绳
+message.history	Tekodata for %s - do %sbirch-bark shoesBIRCH-BARK SHOES	配方数据：%s；执行 %s桦皮鞋桦皮鞋
+message.history	Tekodata for %s - do %sblunt arrowBLUNT ARROW	配方数据：%s；执行 %s钝头箭钝头箭
+message.history	Tekodata for %s - do %sbone arrowheadBONE ARROWHEAD	配方数据：%s；执行 %s骨箭头骨箭头
+message.history	Tekodata for %s - do %sbone fishhookBONE FISHHOOK	配方数据：%s；执行 %s骨鱼钩骨鱼钩
+message.history	Tekodata for %s - do %sbone sewing needleBONE SEWING NEEDLE	配方数据：%s；执行 %s骨缝衣针骨缝衣针
+message.history	Tekodata for %s - do %scellarCELLAR	配方数据：%s；执行 %s地窖地窖
+message.history	Tekodata for %s - do %scloakCLOAK	配方数据：%s；执行 %s斗篷斗篷
+message.history	Tekodata for %s - do %scloth cordCLOTH CORD	配方数据：%s；执行 %s布绳布绳
+message.history	Tekodata for %s - do %sclubCLUB	配方数据：%s；执行 %s棍棒棍棒
+message.history	Tekodata for %s - do %scordCORD	配方数据：%s；执行 %s细绳细绳
+message.history	Tekodata for %s - do %scowlCOWL	配方数据：%s；执行 %s头颈罩头颈罩
+message.history	Tekodata for %s - do %sdoorDOOR	配方数据：%s；执行 %s门门
+message.history	Tekodata for %s - do %sdressDRESS	配方数据：%s；执行 %s长裙长裙
+message.history	Tekodata for %s - do %sdried fish soupDRIED FISH SOUP	配方数据：%s；执行 %s鱼干汤鱼干汤
+message.history	Tekodata for %s - do %sdried meat soupDRIED MEAT SOUP	配方数据：%s；执行 %s肉干汤肉干汤
+message.history	Tekodata for %s - do %seastern wall of a kotaEASTERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷东壁科塔帐篷东壁
+message.history	Tekodata for %s - do %seastern wallEASTERN WALL	配方数据：%s；执行 %s东墙东墙
+message.history	Tekodata for %s - do %sfence gateFENCE GATE	配方数据：%s；执行 %s围栏门围栏门
+message.history	Tekodata for %s - do %sfenceFENCE	配方数据：%s；执行 %s围栏围栏
+message.history	Tekodata for %s - do %sfireplaceFIREPLACE	配方数据：%s；执行 %s火塘火塘
+message.history	Tekodata for %s - do %sfish soupFISH SOUP	配方数据：%s；执行 %s鱼汤鱼汤
+message.history	Tekodata for %s - do %sfishing rodFISHING ROD	配方数据：%s；执行 %s钓竿钓竿
+message.history	Tekodata for %s - do %sflatbreadFLATBREAD	配方数据：%s；执行 %s薄饼薄饼
+message.history	Tekodata for %s - do %sfootragsFOOTRAGS	配方数据：%s；执行 %s裹脚布裹脚布
+message.history	Tekodata for %s - do %sframeworkFRAMEWORK	配方数据：%s；执行 %s建筑框架建筑框架
+message.history	Tekodata for %s - do %sfur bootsFUR BOOTS	配方数据：%s；执行 %s毛皮靴毛皮靴
+message.history	Tekodata for %s - do %sfur capFUR CAP	配方数据：%s；执行 %s毛皮帽毛皮帽
+message.history	Tekodata for %s - do %sfur cloakFUR CLOAK	配方数据：%s；执行 %s毛皮斗篷毛皮斗篷
+message.history	Tekodata for %s - do %sfur hoodFUR HOOD	配方数据：%s；执行 %s毛皮兜帽毛皮兜帽
+message.history	Tekodata for %s - do %sfur leggingsFUR LEGGINGS	配方数据：%s；执行 %s毛皮护腿毛皮护腿
+message.history	Tekodata for %s - do %sfur mittensFUR MITTENS	配方数据：%s；执行 %s毛皮连指手套毛皮连指手套
+message.history	Tekodata for %s - do %sfur overcoatFUR OVERCOAT	配方数据：%s；执行 %s毛皮大衣毛皮大衣
+message.history	Tekodata for %s - do %sfur shirtFUR SHIRT	配方数据：%s；执行 %s毛皮衬衫毛皮衬衫
+message.history	Tekodata for %s - do %sgrainflailGRAINFLAIL	配方数据：%s；执行 %s连枷连枷
+message.history	Tekodata for %s - do %sgreen soupGREEN SOUP	配方数据：%s；执行 %s青菜汤青菜汤
+message.history	Tekodata for %s - do %sinside of a buildingINSIDE OF A BUILDING	配方数据：%s；执行 %s建筑内部建筑内部
+message.history	Tekodata for %s - do %sinside of a kotaINSIDE OF A KOTA	配方数据：%s；执行 %s科塔帐篷内部科塔帐篷内部
+message.history	Tekodata for %s - do %sjavelinJAVELIN	配方数据：%s；执行 %s标枪标枪
+message.history	Tekodata for %s - do %skota doorwayKOTA DOORWAY	配方数据：%s；执行 %s科塔帐篷入口科塔帐篷入口
+message.history	Tekodata for %s - do %sleather beltLEATHER BELT	配方数据：%s；执行 %s皮腰带皮腰带
+message.history	Tekodata for %s - do %sleather bootsLEATHER BOOTS	配方数据：%s；执行 %s皮靴皮靴
+message.history	Tekodata for %s - do %sleather capLEATHER CAP	配方数据：%s；执行 %s皮帽皮帽
+message.history	Tekodata for %s - do %sleather cordLEATHER CORD	配方数据：%s；执行 %s皮细绳皮细绳
+message.history	Tekodata for %s - do %sleather cuirassLEATHER CUIRASS	配方数据：%s；执行 %s皮胸甲皮胸甲
+message.history	Tekodata for %s - do %sleather forearm guardsLEATHER FOREARM GUARDS	配方数据：%s；执行 %s皮前臂护甲皮前臂护甲
+message.history	Tekodata for %s - do %sleather leggingsLEATHER LEGGINGS	配方数据：%s；执行 %s皮护腿皮护腿
+message.history	Tekodata for %s - do %sleather ropeLEATHER ROPE	配方数据：%s；执行 %s皮粗绳皮粗绳
+message.history	Tekodata for %s - do %sleather shin guardsLEATHER SHIN GUARDS	配方数据：%s；执行 %s皮护胫皮护胫
+message.history	Tekodata for %s - do %sleather shirtLEATHER SHIRT	配方数据：%s；执行 %s皮衬衫皮衬衫
+message.history	Tekodata for %s - do %sleather shoesLEATHER SHOES	配方数据：%s；执行 %s皮鞋皮鞋
+message.history	Tekodata for %s - do %sleather trousersLEATHER TROUSERS	配方数据：%s；执行 %s皮裤皮裤
+message.history	Tekodata for %s - do %sleggingsLEGGINGS	配方数据：%s；执行 %s护腿护腿
+message.history	Tekodata for %s - do %slippoLIPPO	配方数据：%s；执行 %s抄网抄网
+message.history	Tekodata for %s - do %slongbowLONGBOW	配方数据：%s；执行 %s长弓长弓
+message.history	Tekodata for %s - do %sloop snareLOOP SNARE	配方数据：%s；执行 %s绳套陷阱绳套陷阱
+message.history	Tekodata for %s - do %smeat soupMEAT SOUP	配方数据：%s；执行 %s肉汤肉汤
+message.history	Tekodata for %s - do %smeat stewMEAT STEW	配方数据：%s；执行 %s炖肉炖肉
+message.history	Tekodata for %s - do %smushroom soupMUSHROOM SOUP	配方数据：%s；执行 %s蘑菇汤蘑菇汤
+message.history	Tekodata for %s - do %snetting needleNETTING NEEDLE	配方数据：%s；执行 %s织网梭织网梭
+message.history	Tekodata for %s - do %snorth-east corner of a kotaNORTH-EAST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷东北角科塔帐篷东北角
+message.history	Tekodata for %s - do %snorth-east cornerNORTH-EAST CORNER	配方数据：%s；执行 %s东北墙角东北墙角
+message.history	Tekodata for %s - do %snorth-west corner of a kotaNORTH-WEST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷西北角科塔帐篷西北角
+message.history	Tekodata for %s - do %snorth-west cornerNORTH-WEST CORNER	配方数据：%s；执行 %s西北墙角西北墙角
+message.history	Tekodata for %s - do %snorthern wall of a kotaNORTHERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷北壁科塔帐篷北壁
+message.history	Tekodata for %s - do %snorthern wallNORTHERN WALL	配方数据：%s；执行 %s北墙北墙
+message.history	Tekodata for %s - do %soven porridgeOVEN PORRIDGE	配方数据：%s；执行 %s烤粥烤粥
+message.history	Tekodata for %s - do %sovercoatOVERCOAT	配方数据：%s；执行 %s大衣大衣
+message.history	Tekodata for %s - do %spaddlePADDLE	配方数据：%s；执行 %s桨桨
+message.history	Tekodata for %s - do %spaw-board fox trapPAW-BOARD FOX TRAP	配方数据：%s；执行 %s夹爪板捕狐陷阱夹爪板捕狐陷阱
+message.history	Tekodata for %s - do %spea soupPEA SOUP	配方数据：%s；执行 %s豌豆汤豌豆汤
+message.history	Tekodata for %s - do %sporridgePORRIDGE	配方数据：%s；执行 %s粥粥
+message.history	Tekodata for %s - do %sraftRAFT	配方数据：%s；执行 %s木筏木筏
+message.history	Tekodata for %s - do %sropeROPE	配方数据：%s；执行 %s粗绳粗绳
+message.history	Tekodata for %s - do %ssauna stoveSAUNA STOVE	配方数据：%s；执行 %s桑拿炉桑拿炉
+message.history	Tekodata for %s - do %sseed porridgeSEED PORRIDGE	配方数据：%s；执行 %s籽粥籽粥
+message.history	Tekodata for %s - do %ssestaSESTA	配方数据：%s；执行 %s撑篙撑篙
+message.history	Tekodata for %s - do %sshelterSHELTER	配方数据：%s；执行 %s庇护所庇护所
+message.history	Tekodata for %s - do %sshingle basketSHINGLE BASKET	配方数据：%s；执行 %s木片篮木片篮
+message.history	Tekodata for %s - do %sshingleSHINGLE	配方数据：%s；执行 %s木瓦木瓦
+message.history	Tekodata for %s - do %sshirtSHIRT	配方数据：%s；执行 %s衬衫衬衫
+message.history	Tekodata for %s - do %sshortbowSHORTBOW	配方数据：%s；执行 %s短弓短弓
+message.history	Tekodata for %s - do %sshovel haftSHOVEL HAFT	配方数据：%s；执行 %s铲柄铲柄
+message.history	Tekodata for %s - do %sshutterSHUTTER	配方数据：%s；执行 %s窗板窗板
+message.history	Tekodata for %s - do %sski poleSKI POLE	配方数据：%s；执行 %s滑雪杖滑雪杖
+message.history	Tekodata for %s - do %sskisSKIS	配方数据：%s；执行 %s滑雪板滑雪板
+message.history	Tekodata for %s - do %ssleeping bunkSLEEPING BUNK	配方数据：%s；执行 %s卧铺卧铺
+message.history	Tekodata for %s - do %ssmoked fish soupSMOKED FISH SOUP	配方数据：%s；执行 %s熏鱼汤熏鱼汤
+message.history	Tekodata for %s - do %ssmoked meat soupSMOKED MEAT SOUP	配方数据：%s；执行 %s熏肉汤熏肉汤
+message.history	Tekodata for %s - do %ssouth-east corner of a kotaSOUTH-EAST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷东南角科塔帐篷东南角
+message.history	Tekodata for %s - do %ssouth-east cornerSOUTH-EAST CORNER	配方数据：%s；执行 %s东南墙角东南墙角
+message.history	Tekodata for %s - do %ssouth-west corner of a kotaSOUTH-WEST CORNER OF A KOTA	配方数据：%s；执行 %s科塔帐篷西南角科塔帐篷西南角
+message.history	Tekodata for %s - do %ssouth-west cornerSOUTH-WEST CORNER	配方数据：%s；执行 %s西南墙角西南墙角
+message.history	Tekodata for %s - do %ssouthern wall of a kotaSOUTHERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷南壁科塔帐篷南壁
+message.history	Tekodata for %s - do %ssouthern wallSOUTHERN WALL	配方数据：%s；执行 %s南墙南墙
+message.history	Tekodata for %s - do %sspear haftSPEAR HAFT	配方数据：%s；执行 %s矛杆矛杆
+message.history	Tekodata for %s - do %sspindleSPINDLE	配方数据：%s；执行 %s纺锤纺锤
+message.history	Tekodata for %s - do %sspruce quick-bowSPRUCE QUICK-BOW	配方数据：%s；执行 %s云杉速制弓云杉速制弓
+message.history	Tekodata for %s - do %sspruce witheSPRUCE WITHE	配方数据：%s；执行 %s云杉柔枝绑条云杉柔枝绑条
+message.history	Tekodata for %s - do %sstaffSTAFF	配方数据：%s；执行 %s木杆木杆
+message.history	Tekodata for %s - do %sstone arrowheadSTONE ARROWHEAD	配方数据：%s；执行 %s石箭头石箭头
+message.history	Tekodata for %s - do %sstone knifeSTONE KNIFE	配方数据：%s；执行 %s石刀石刀
+message.history	Tekodata for %s - do %sstone-axeSTONE-AXE	配方数据：%s；执行 %s石斧石斧
+message.history	Tekodata for %s - do %stableTABLE	配方数据：%s；执行 %s桌子桌子
+message.history	Tekodata for %s - do %storchTORCH	配方数据：%s；执行 %s火把火把
+message.history	Tekodata for %s - do %strousersTROUSERS	配方数据：%s；执行 %s裤子裤子
+message.history	Tekodata for %s - do %stunicTUNIC	配方数据：%s；执行 %s束腰外衣束腰外衣
+message.history	Tekodata for %s - do %sundergarmentUNDERGARMENT	配方数据：%s；执行 %s贴身长衣贴身长衣
+message.history	Tekodata for %s - do %sundershirtUNDERSHIRT	配方数据：%s；执行 %s贴身衬衣贴身衬衣
+message.history	Tekodata for %s - do %svastaVASTA	配方数据：%s；执行 %s桑拿桦枝束桑拿桦枝束
+message.history	Tekodata for %s - do %svegetable soupVEGETABLE SOUP	配方数据：%s；执行 %s蔬菜汤蔬菜汤
+message.history	Tekodata for %s - do %svegetable stewVEGETABLE STEW	配方数据：%s；执行 %s炖蔬菜炖蔬菜
+message.history	Tekodata for %s - do %sveilVEIL	配方数据：%s；执行 %s头巾头巾
+message.history	Tekodata for %s - do %swestern wall of a kotaWESTERN WALL OF A KOTA	配方数据：%s；执行 %s科塔帐篷西壁科塔帐篷西壁
+message.history	Tekodata for %s - do %swestern wallWESTERN WALL	配方数据：%s；执行 %s西墙西墙
+message.history	Tekodata for %s - do %swood slatWOOD SLAT	配方数据：%s；执行 %s木条木条
+message.history	Tekodata for %s - do %swooden bowlWOODEN BOWL	配方数据：%s；执行 %s木碗木碗
+message.history	Tekodata for %s - do %swooden cupWOODEN CUP	配方数据：%s；执行 %s木杯木杯
+message.history	Tekodata for %s - do %swooden fishhookWOODEN FISHHOOK	配方数据：%s；执行 %s木鱼钩木鱼钩
+message.history	Tekodata for %s - do %swooden shovelWOODEN SHOVEL	配方数据：%s；执行 %s木铲木铲
+message.history	Tekodata for %s - do %swooden stakeWOODEN STAKE	配方数据：%s；执行 %s木桩木桩
+message.history	Tekodata for %s - do %swoollen nalbound capWOOLLEN NALBOUND CAP	配方数据：%s；执行 %s羊毛单针编织帽羊毛单针编织帽
+message.history	Tekodata for %s - do %swoollen nalbound cowlWOOLLEN NALBOUND COWL	配方数据：%s；执行 %s羊毛单针编织头颈罩羊毛单针编织头颈罩
+message.history	Tekodata for %s - do %swoollen nalbound knee socksWOOLLEN NALBOUND KNEE SOCKS	配方数据：%s；执行 %s羊毛单针编织长袜羊毛单针编织长袜
+message.history	Tekodata for %s - do %swoollen nalbound mittensWOOLLEN NALBOUND MITTENS	配方数据：%s；执行 %s羊毛单针编织连指手套羊毛单针编织连指手套
+message.history	Tekodata for %s - do %swoollen nalbound socksWOOLLEN NALBOUND SOCKS	配方数据：%s；执行 %s羊毛单针编织短袜羊毛单针编织短袜

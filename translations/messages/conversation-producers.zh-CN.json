@@ -2,6 +2,15 @@
   "format": 1,
   "forms": [
     {
+      "source": "animal",
+      "slots": "",
+      "kind": "c",
+      "target": "动物",
+      "origins": [
+        "413CF7 native animal selection branch"
+      ]
+    },
+    {
       "source": "I don't think so.",
       "slots": "",
       "kind": "t",
@@ -89,6 +98,33 @@
       "origins": [
         "00549330",
         "0x5b7f08"
+      ]
+    },
+    {
+      "source": "Some spells",
+      "slots": "",
+      "kind": "t",
+      "target": "一些咒语",
+      "origins": [
+        "00549b40 reward description initial uppercase"
+      ]
+    },
+    {
+      "source": "Some old woodsman spells",
+      "slots": "",
+      "kind": "t",
+      "target": "一些古老的林人咒语",
+      "origins": [
+        "00549b40 reward description initial uppercase"
+      ]
+    },
+    {
+      "source": "Some fishing spells",
+      "slots": "",
+      "kind": "t",
+      "target": "一些捕鱼咒语",
+      "origins": [
+        "00549b40 reward description initial uppercase"
       ]
     },
     {
@@ -233,9 +269,9 @@
     },
     {
       "source": "I reckon your {0} skills are of {1} level so I could surely ",
-      "slots": "tt",
+      "slots": "jt",
       "kind": "t",
-      "target": "我看你的{0}技艺处在{1}水平，所以我一定能",
+      "target": "我看你在{0}方面的技艺等级是{1}，所以我一定能",
       "origins": [
         "00549640",
         "C"
@@ -243,9 +279,9 @@
     },
     {
       "source": "I trust you are {0} already, but with my {1} experience I could ",
-      "slots": "tt",
+      "slots": "tj",
       "kind": "t",
-      "target": "我知道你已经达到{0}水平，不过凭我的{1}经验，我还是能",
+      "target": "我知道你在这方面已经达到{0}水平，不过凭我在{1}方面的经验，我还是能",
       "origins": [
         "00549640",
         "C"
@@ -273,7 +309,7 @@
     },
     {
       "source": "It's some {0} instructions for you then.",
-      "slots": "t",
+      "slots": "j",
       "kind": "t",
       "target": "那我就给你讲一些{0}的技巧。",
       "origins": [
@@ -293,7 +329,7 @@
     },
     {
       "source": "Now I'm eager to have that {0} lesson.",
-      "slots": "t",
+      "slots": "j",
       "kind": "t",
       "target": "现在我很想听听那堂{0}课。",
       "origins": [
@@ -313,9 +349,9 @@
     },
     {
       "source": "There's a treasure {0} {1}.",
-      "slots": "tt",
+      "slots": "tg",
       "kind": "t",
-      "target": "有一处宝藏{0}{1}。",
+      "target": "{1}，{0}有一处宝藏。",
       "origins": [
         "00549000",
         "C"
@@ -323,7 +359,7 @@
     },
     {
       "source": "You could teach me some {0} skills?",
-      "slots": "t",
+      "slots": "j",
       "kind": "t",
       "target": "你能教我一些{0}技艺吗？",
       "origins": [
@@ -333,7 +369,7 @@
     },
     {
       "source": "a {0} lesson",
-      "slots": "t",
+      "slots": "j",
       "kind": "t",
       "target": "一堂{0}课",
       "origins": [
@@ -355,10 +391,19 @@
       "source": "knowledge about treasure {0}",
       "slots": "g",
       "kind": "t",
-      "target": "关于{0}宝藏的消息",
+      "target": "关于{0}的一处宝藏的消息",
       "origins": [
         "00549000",
         "C"
+      ]
+    },
+    {
+      "source": "Knowledge about treasure {0}",
+      "slots": "g",
+      "kind": "t",
+      "target": "关于{0}的一处宝藏的消息",
+      "origins": [
+        "00549b40 reward description initial uppercase"
       ]
     },
     {
@@ -683,7 +728,7 @@
     },
     {
       "source": "on a small {0} island",
-      "slots": "g",
+      "slots": "H",
       "kind": "t",
       "target": "在一座小小的{0}岛上",
       "origins": [
@@ -693,7 +738,7 @@
     },
     {
       "source": "treasure of {0} {1}",
-      "slots": "gt",
+      "slots": "gR",
       "kind": "t",
       "target": "{0}{1}的宝藏",
       "origins": [
@@ -703,7 +748,7 @@
     },
     {
       "source": "within a deep chasm in the {0}",
-      "slots": "g",
+      "slots": "H",
       "kind": "t",
       "target": "在{0}的一道深沟里",
       "origins": [
@@ -713,18 +758,18 @@
     },
     {
       "source": "I reckon your {0} skills are of {1} level so I could surely teach you to improve with that a bit more.",
-      "slots": "tt",
+      "slots": "jt",
       "kind": "t",
-      "target": "我看你的{0}技艺处在{1}水平，所以我一定能教你进一步提高这些本领。",
+      "target": "我看你在{0}方面的技艺等级是{1}，所以我一定能教你进一步提高这些本领。",
       "origins": [
         "549640 complete native append"
       ]
     },
     {
       "source": "I trust you are {0} already, but with my {1} experience I could teach you to improve with that a bit more.",
-      "slots": "tt",
+      "slots": "tj",
       "kind": "t",
-      "target": "我知道你已经达到{0}水平，不过凭我的{1}经验，我还是能教你进一步提高这些本领。",
+      "target": "我知道你在这方面已经达到{0}水平，不过凭我在{1}方面的经验，我还是能教你进一步提高这些本领。",
       "origins": [
         "549640 complete native append"
       ]
@@ -733,7 +778,7 @@
       "source": "There's a treasure {0} {1}. It is {2}, {3}. They say there is {4} to be found. I wish you all the luck finding it!",
       "slots": "tgttt",
       "kind": "t",
-      "target": "有一处宝藏{0}{1}。它{2}，{3}。据说那里能找到{4}。祝你顺利找到它！",
+      "target": "{1}，{0}有一处宝藏。它{2}，{3}。据说那里能找到{4}。祝你顺利找到它！",
       "origins": [
         "549000 four native paragraph appends"
       ]
@@ -1038,7 +1083,7 @@
     {
       "source": "flails",
       "slots": "",
-      "kind": "t",
+      "kind": "j",
       "target": "连枷",
       "origins": [
         "40FC30 accepted FLAIL weapon-skill spelling; 51B450 field and 535490 plural operation"
@@ -1047,10 +1092,28 @@
     {
       "source": "Flails",
       "slots": "",
-      "kind": "t",
+      "kind": "j",
       "target": "连枷",
       "origins": [
         "40FC30 accepted FLAIL weapon-skill spelling; 51B450 field and 535490 plural operation"
+      ]
+    },
+    {
+      "source": "flails",
+      "slots": "",
+      "kind": "t",
+      "target": "连枷",
+      "origins": [
+        "40FC30 accepted FLAIL weapon-skill spelling; original generic conversation spelling"
+      ]
+    },
+    {
+      "source": "Flails",
+      "slots": "",
+      "kind": "t",
+      "target": "连枷",
+      "origins": [
+        "40FC30 accepted FLAIL weapon-skill spelling; original generic conversation spelling"
       ]
     },
     {
@@ -1060,6 +1123,132 @@
       "target": "你已经选中了一些物品。",
       "origins": [
         "455060 ESC confirmation -> 006F2C30; native marker removed"
+      ]
+    },
+    {
+      "source": "tools",
+      "slots": "",
+      "kind": "i",
+      "target": "工具",
+      "origins": [
+        "53D2D0 native category list"
+      ]
+    },
+    {
+      "source": "knives",
+      "slots": "",
+      "kind": "i",
+      "target": "刀",
+      "origins": [
+        "53D2D0 native category list"
+      ]
+    },
+    {
+      "source": "axes",
+      "slots": "",
+      "kind": "i",
+      "target": "斧",
+      "origins": [
+        "53D2D0 native category list"
+      ]
+    },
+    {
+      "source": "spears",
+      "slots": "",
+      "kind": "i",
+      "target": "矛",
+      "origins": [
+        "53D2D0 native category list"
+      ]
+    },
+    {
+      "source": "arrowheads",
+      "slots": "",
+      "kind": "i",
+      "target": "箭头",
+      "origins": [
+        "53D2D0 native category list"
+      ]
+    },
+    {
+      "source": "swords",
+      "slots": "",
+      "kind": "i",
+      "target": "剑",
+      "origins": [
+        "53D2D0 native category list"
+      ]
+    },
+    {
+      "source": "a helmet",
+      "slots": "",
+      "kind": "i",
+      "target": "头盔",
+      "origins": [
+        "53D2D0 native category list"
+      ]
+    },
+    {
+      "source": "a shield",
+      "slots": "",
+      "kind": "i",
+      "target": "盾牌",
+      "origins": [
+        "53D2D0 native category list"
+      ]
+    },
+    {
+      "source": "text buffer overflow",
+      "slots": "",
+      "kind": "l",
+      "target": "文本缓冲区溢出",
+      "origins": [
+        "53D2D0 original category list; 5627A0 overflow"
+      ]
+    },
+    {
+      "source": "after a while",
+      "slots": "",
+      "kind": "h",
+      "target": "过一会儿",
+      "origins": [
+        "4199B0 native time phrase"
+      ]
+    },
+    {
+      "source": "just around the corner",
+      "slots": "",
+      "kind": "g",
+      "target": "就在拐角附近",
+      "origins": [
+        "539A89..539A98 native location append without direction"
+      ]
+    },
+    {
+      "source": "spoiled {0}",
+      "slots": "i",
+      "kind": "i",
+      "target": "变质的{0}",
+      "origins": [
+        "451A4F spoiled item prefix; 452586 native lowercase"
+      ]
+    },
+    {
+      "source": "It appears you've got nice knives and that's just what I happen to need. Say, would it be possible for you to give me one {0}, huh?",
+      "slots": "i",
+      "kind": "t",
+      "target": "看来你带着好刀，恰好就是我需要的。你能给我{0}吗？我只要一个。",
+      "origins": [
+        "549DCE..549E44 knife selection and single quantity; 54A117..54A165 quest reply"
+      ]
+    },
+    {
+      "source": "I appreciate your kindness, {0}. So, one {1} is what I'm asking.",
+      "slots": "pi",
+      "kind": "t",
+      "target": "谢谢你的好意，{0}。我需要{1}，只要一个。",
+      "origins": [
+        "549DCE..549E44 knife selection and single quantity; 54A2EF..54A309 quest reply"
       ]
     }
   ]

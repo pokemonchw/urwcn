@@ -1,0 +1,33 @@
+native_index	native_name_address	native_literal_address	native_name	chinese_name
+0	0067d5f9	00594578	psychoactive	致幻
+1	0067e2c4	005933dc	nausea	恶心
+2	0067ef8f	005946f4	stimulant	兴奋
+3	0067fc5a	00594694	appetizing	开胃
+4	00680925	00594744	deadly_poisonous	剧毒
+5	006815f0	0059479c	poisonous	有毒
+6	006822bb	005947e0	gut_irritating	刺激肠胃
+7	00682f86	0059487c	antiemetic	止吐
+8	00683c51	00594958	analgesic	镇痛
+9	0068491c	00594a48	refrigerant	清凉
+10	006855e7	00594ab0	diaphoretic	发汗
+11	006862b2	00594b60	astringent	收敛止血
+12	00686f7d	00594bf0	anti-inflammatory	抗炎
+13	00687c48	00594c6c	vulnerary	促进伤口愈合
+14	00688913	00594cac	tonic	滋补
+15	006895de	00594d34	alterative	调养
+16	0068a2a9	00594d88	pectoral	润肺
+17	0068af74	005949a0	anti-catarrhall	缓解卡他症状
+18	0068bc3f	00594df0	sedative	镇静
+19	0068c90a	00594efc	depurative	清热解毒
+20	0068d5d5	00594e74	anti-microbial	抗菌
+21	0068e2a0	005948e8	antiseptic	消毒
+22	0068ef6b		（初始化为空）	（无文本）
+23	0068fc36		（初始化为空）	（无文本）
+24	00690901		（初始化为空）	（无文本）
+25	006915cc		（初始化为空）	（无文本）
+26	00692297		（初始化为空）	（无文本）
+27	00692f62		（初始化为空）	（无文本）
+28	00693c2d		（初始化为空）	（无文本）
+29	006948f8		（初始化为空）	（无文本）
+30	006955c3		（初始化为空）	（无文本）
+31	0069628e		（初始化为空）	（无文本）

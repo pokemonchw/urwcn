@@ -410,6 +410,8 @@ Status visible_prefix(const MessageText& source,std::size_t visible,MessageText&
     switch(source.kind) {
     case Kind::original:
         result=native_message_source::original(source.original.substr(0,visible));return Status::ok;
+    case Kind::unavailable:
+        result=native_message_source::unavailable(source.original.substr(0,visible));return Status::ok;
     case Kind::lookup: {
         const auto domain="menu.prefix."+source.key+"/"+source.original;
         const auto prefix=source.original.substr(0,visible);

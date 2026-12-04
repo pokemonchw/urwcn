@@ -16,8 +16,6 @@ enum Hook:u32 {query_finished=0x51E0,query_second_finished,history_entry,
     query_panel,query_second_panel,field_input,
     field_text=0x5265,field_cursor_width,field_detail_finished,
     query_input,query_second_input,history_input};
-extern "C" std::uintptr_t urwcn_generic_history_capacity_target{};
-extern "C" std::uintptr_t urwcn_generic_history_body_target{};
 extern "C" std::uintptr_t urwcn_generic_history_eof{};
 extern "C" std::uintptr_t urwcn_generic_history_eof_return{};
 extern "C" {
@@ -51,14 +49,6 @@ extern "C" __attribute__((naked)) void URWCN_CALL urwcn_generic_query_second_inp
 }
 extern "C" __attribute__((naked)) void URWCN_CALL urwcn_generic_history_input() {
     __asm__ __volatile__("pushl _urwcn_generic_history_input_return\n\tjmp *_urwcn_generic_query_input_target\n\t");
-}
-extern "C" __attribute__((naked)) void URWCN_CALL urwcn_generic_history_capacity() {
-    // FE3C7's original capacity calculation begins with the three pending
-    // memset arguments; FE3DF owns their ADD ESP,0Ch cleanup.
-    __asm__ __volatile__("subl $12,%esp\n\tjmp *_urwcn_generic_history_capacity_target\n\t");
-}
-extern "C" __attribute__((naked)) void URWCN_CALL urwcn_generic_history_body() {
-    __asm__ __volatile__("addl $36,%esp\n\tjmp *_urwcn_generic_history_body_target\n\t");
 }
 extern "C" __attribute__((naked)) void URWCN_CALL urwcn_generic_history_file() {
     // The ordinary native path still runs its exact pending argument cleanup
@@ -108,8 +98,6 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(call(field_text,0x10FA4D,0x10E260,4));
     hooks.push_back(inline_hook(field_cursor_width,0x10FA77,{0x8D,0x14,0xD5,2,0,0,0}));
     hooks.push_back(inline_hook(field_detail_finished,0xE4673,{0x80,0xFB,2,0x75,0x2F}));
-    urwcn_generic_history_capacity_target=host->image_base+0xFE3C7;
-    urwcn_generic_history_body_target=host->image_base+0xFE673;
     urwcn_generic_history_eof=*at<u32>(0x18C4E0);
     urwcn_generic_history_eof_return=host->image_base+0xFE487;
     urwcn_generic_query_input_target=host->image_base+0xD1120;
@@ -145,8 +133,8 @@ Status query(const NativeEvent& event,bool second) {
 Status history(const NativeEvent& event) {
     const auto owner=*ptr<const u32>(event.frame->ebp);
     // FE2B0 is the original AND ESP,-8 / SUB D4Ch / three-saved-register frame.
-    // Borrow only the existing logical file window; original tables remain
-    // the game's seventy accepted English message records.
+    // FE320 reopens the native log at the suspended page's own index and
+    // rebuilds the game's records and line flags in the active language.
     history_body=(owner&~u32{7})-0xD58;
     const auto fade=*at<u32>(0x61BBCD8);
     constructing=Construction::history;
@@ -362,22 +350,16 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         return Status::ok;
     }
     if(event.id==history_body_entry) {
-        if(constructing==Construction::history) {
-            event.frame->eax=*ptr<const u32>(history_body+0x20);
-            event.frame->ebx=*ptr<const u32>(history_body+0x18);
-            event.frame->ecx=event.frame->ebx;
-            // Panel arguments are still pending at this original boundary.
-            event.frame->edi=*ptr<const u32>(event.frame->esp+36+0x28);
-            result.resume_rva=continuation(reinterpret_cast<const void*>(urwcn_generic_history_body));
-        } else result.resume_rva=continuation(reinterpret_cast<const void*>(urwcn_generic_history_file));
+        result.resume_rva=continuation(reinterpret_cast<const void*>(urwcn_generic_history_file));
         return Status::ok;
     }
     if(constructing!=Construction::history) return Status::ok;
     if(event.id==history_entry) {
-        for(const auto field:{0x14u,0x18u,0x20u})
+        // Preserve the original page endpoint, selected button and total;
+        // FE320 itself reinitializes the count and fills all record tables.
+        for(const auto field:{0x10u,0x1cu,0x20u})
             *ptr<u32>(event.frame->esp+field)=*ptr<const u32>(history_body+field);
-        event.frame->esi=0;
-        result.resume_rva=continuation(reinterpret_cast<const void*>(urwcn_generic_history_capacity));
+        result.resume_rva=0xFE320;
     } else if(event.id==history_cache) result.resume_rva=0xFE442;
     else if(event.id==history_finished) {
         // The original constructor supplies the line capacity used by its

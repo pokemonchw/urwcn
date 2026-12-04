@@ -3,6 +3,8 @@ message.history.form	You fall {0} meters and get your {1} knocked on the way dow
 message.history.form	{0} needed, but only your {1} is in usable condition.	需要{0}，但你只有{1}还能正常使用。
 message.history.bodypart	skull	头颅
 message.history.bodypart	eye	眼睛
+injury.side-body	left eye	左眼
+injury.side-body	right eye	右眼
 message.history.bodypart	face	面部
 message.history.bodypart	neck	颈部
 message.history.bodypart	shoulder	肩部

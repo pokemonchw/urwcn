@@ -100,9 +100,9 @@ Windows 2026-10-20 的启动修正已正式发布：消息 Hook `C70C` 改到完
 
 社区官网：[byayoi.org](https://byayoi.org/)
 
-项目仓库：[pokemonchw/urwcn](https://github.com/pokemonchw/urwcn)。Windows x86 适配目标为 **不真实的世界 3.89 / Steam Build 25939378** 和 **3.89.1 / Steam Build 26139145**；Linux x86-64 分支仍对应旧版 3.89。新版的固定调用点及只读数据引用按静态证据分别适配，详见 [3.89.1 适配记录](docs/evidence/20261110-windows-3891-delivery.md)。Linux 的接入范围及尚待确认的高清边界见 [Linux 移植记录](docs/evidence/20261019-linux-native-port.md)，下文既有热发布回执属于 Windows。中文在已确认的原生文本构建、格式化和显示边界生成，游戏继续管理布局、控件、输入和缓存，Mod 负责字形绘制；游戏业务、内部英文数据和设置动作保持原有语义。
+项目仓库：[pokemonchw/urwcn](https://github.com/pokemonchw/urwcn)。Windows x86 适配目标为 **不真实的世界 3.89 / Steam Build 25939378** 和 **3.89.1 / Steam Build 26139145**；Linux x86-64 分支仍对应旧版 3.89。新版的固定调用点及只读数据引用按静态证据分别适配，详见 [3.89.1 适配记录](docs/evidence/20261110-windows-3891-delivery.md)。Linux 的接入范围及尚待确认的高清边界见 [Linux 移植记录](docs/evidence/20261019-linux-native-port.md)，下文既有热发布回执属于 Windows。项目要求中文在已确认的原生文本边界生成，布局、控件、输入和缓存由游戏管理，Mod 负责字形绘制；游戏业务、内部英文数据和设置动作保持原有语义。现有对话整段重建、消息页面快照和父缓存重建仍不符合这一要求，原生高清文字目标也尚未确认，具体文件、影响及待整改状态见 [原生 UI 审查](docs/evidence/20261111-conversation-all-text.md) 和 [缓存复查](docs/evidence/20261203-trade-suggestion-native.md)。
 
-共用消息区已接入中性文本来源与原生分页，当前 Windows 源码、业务库及生成词库已编译和正式发布。动态来源及已知历史数据边界见 [消息区交付记录](docs/evidence/20261020-shared-message-delivery.md)；词库项数不代表所有任意历史消息都可恢复其语义来源。
+共用消息区已接入中性文本来源，当前 Windows 源码、业务库及生成词库已编译和正式发布；现有 `native_message_flow.cpp` 仍保存页面文字及分页状态并重放，分页与重绘所有权待整改。动态来源及已知历史数据边界见 [消息区交付记录](docs/evidence/20261020-shared-message-delivery.md)；词库项数不代表所有任意历史消息都可恢复其语义来源。
 
 Windows 2026-11-10 日志旧行变成棕色碎块已修正：原生淡化循环按真实画布密度处理已有像素，移除会抹掉中文笔画的逻辑格采样和整格填充。源码、统一队列编译、正式文件发布及兼容热交接均已完成，当前进程 Adapter 第2代返回 Applied；旧 DLL 与清单先移入 `回收/`。没有操作游戏或运行测试，Applied 不代表画面验收，详见 [日志淡化密度修正](docs/evidence/20261110-message-gradient-density.md)。
 
@@ -220,7 +220,7 @@ Linux 开局情境选择页已完成源码汉化、统一队列编译及正式�
 
 Linux 随机世界生成页已完成源码汉化、统一队列编译及正式热发布：标题、放大／缩小、文化区域与图例、文化内开局、重新选择起点、重新生成世界、进入游戏及动态缩放／比例尺，共12项。批次 `feb3cf65bbe14ffbac4d6ec568f86a6b`，事务 `32199d2897d343e4b5a5416f6a32fb2f`；PID `3968932` 返回三模块第2代 Applied，旧五件已移入 `回收/`。原生文字、按钮、选择与命中区域沿原生构建同步更新；热加载或切换语言后，旧页在下一次正常交互进入原生控件构建时刷新，保留世界、起点、图例状态和当前选择。未运行游戏或测试；静态依据、既有边界与交付回执见 [随机世界生成页记录](docs/evidence/20261019-world-generation-native.md)。
 
-字体被 Windows 150% 位图放大的启动边界修正已完成源码、统一队列编译和正式发布：根 `urwcn_launcher.exe` 在游戏创建前传入 `SDL_WINDOWS_DPI_AWARENESS=permonitorv2`，由原生 SDL 初始化消费，使字形使用真实输出密度。批次 `704b7920c5824cb7b67fe95500ea9d99`，事务 `41070669c7054afab6885f04174d1757`；旧启动器与发布清单已移入 `回收/`。下次正常启动生效，不追溯改变已有窗口；未自行运行或测试。原图证据、先前100%结论的更正、窗口大小影响及交付回执见 [DPI 启动修正记录](docs/evidence/20261019-font-dpi-startup.md)。
+字体被 Windows 150% 位图放大的启动边界修正已完成源码、统一队列编译和正式发布：根 `urwcn_launcher.exe` 在游戏创建前传入 `SDL_WINDOWS_DPI_AWARENESS=permonitorv2`，由原生 SDL 初始化消费；这项设置不能证明文字已经绘入真实输出密度的原生目标。批次 `704b7920c5824cb7b67fe95500ea9d99`，事务 `41070669c7054afab6885f04174d1757`；旧启动器与发布清单已移入 `回收/`。下次正常启动生效，不追溯改变已有窗口；未自行运行或测试。原图证据、先前100%结论的更正、窗口大小影响及交付回执见 [DPI 启动修正记录](docs/evidence/20261019-font-dpi-startup.md)。
 
 主游戏截图界面已完成源码汉化、统一队列编译和正式发布：状态栏、行动与方位、速度、日历、地域、地名释义、日期、比例尺和底部提示采用中文；人物姓名、原地名、数值和动作保持。对应原生 surface 与头像 renderer 使用真实输出密度字形，布局、控件和缓存由游戏管理。最终批次 `bb31dbf3f3894011a0ee0da1e1ee6620`、事务 `c2785e5465ef495ca21aaa2c03d123f8`；本批次旧四件先移入对应 `回收/`，正式清单十二项哈希一致。当时无运行中的游戏进程，未请求运行时热加载，未自行运行或测试。正式交付状态及旧缓存刷新边界见 [主游戏界面记录](docs/evidence/20261019-main-game-hud-native.md)。
 
@@ -236,7 +236,7 @@ Linux 随机世界生成页已完成源码汉化、统一队列编译及正式�
 
 游戏内全局 `Shift+F10` 中英文显示开关已完成源码修改、统一队列编译及正式热发布，PID `65412` 返回 Applied（Adapter 第 5 代）。左右 Shift 均可，长按只切换一次，语言选择随业务热更新保留。主菜单、关于（含后方菜单）和设置沿原生路径重建；开场当前整段保持进入时语言，选择在后续页面生效。语言切换初版批次 `7c017d006dec426f82e3fdaf46c3ac29`、事务 `ce5e595dfecb4c8abbb5950d8b005e73`，旧正式三件已移入对应 `回收/`。静态依据及回执见 [语言切换交付记录](docs/evidence/20261019-language-toggle.md)；未自行运行或测试，不以 Applied 代替视觉验收。
 
-当前源码已移除全局像素跟踪与文字记录重放，改为在原生组件文字调用中立即绘入实际高清目标；原生 UI 继续管理布局、命中、选择和背景缓存。源码、编译、正式发布及运行时回执分别见 [原生高清交付记录](docs/evidence/20261019-native-hd-delivery.md)。没有自行运行游戏或测量响应时间，不以静态审查代替用户的运行反馈。
+当前源码已移除全局像素跟踪与文字记录重放；但 `native_targets.cpp::promote/replace_surface` 仍替换并放大原生目标，且部分页面仍由 Mod 保存内容并重建，原生高清文字目标尚未确认。这些行为和影响仍待整改，详见[原生 UI 审查](docs/evidence/20261111-conversation-all-text.md)及[缓存和渲染复查](docs/evidence/20261203-trade-suggestion-native.md)。[原生高清交付记录](docs/evidence/20261019-native-hd-delivery.md)保留当时源码、编译、正式发布及运行时回执，不能作为上述问题已解决的依据。没有自行运行游戏或测试。
 
 此前开场闪退已用现有转储定位，空源 Blit 被提前解引用的修复已正式发布；修复后未自行运行。见 [闪退修复记录](docs/evidence/20261019-startup-crash-fix.md) 和 [初版交付回执](docs/evidence/rebuild-delivery.md)。这些回执不构成合规或运行效果结论。
 

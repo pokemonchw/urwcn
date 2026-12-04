@@ -1,0 +1,5 @@
+native_call	native_branch	native_text	chinese_text
+004da44b	天气与场所检查通过；原状态值至少2000，降水类型1	&Tired as you are, you don't mind sleeping in the rain.	&你累得不介意在雨中睡觉了。
+004da44b	天气与场所检查通过；原状态值至少2000，降水类型非1	&Tired as you are, you don't mind sleeping in the snowfall.	&你累得不介意在雪中睡觉了。
+004dabbf	天气与场所检查通过；500≤原状态值<2000，降水类型1	!You can't sleep outside in the rain!	!下雨时不能睡在户外!
+004dabbf	天气与场所检查通过；500≤原状态值<2000，降水类型非1且降水强度大于1	!You can't sleep outside when it's snowing this much!	!雪下得这么大，不能睡在户外!

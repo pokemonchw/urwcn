@@ -6,7 +6,7 @@ conversation.form	 I can reveal it to you as a favour in return, if that pleases
 conversation.form	 I wish you all the luck finding it!	祝你顺利找到它！
 conversation.form	 Mmm. Now you are off to live and learn. Remember what you've heard and seen, and respect the beings who watch over the waters.	嗯，如今就要靠你自己去经历和学习了。记住听过、见过的一切，也要尊重守护水域的生灵。
 conversation.form	 Not only what the spirit might tell you, but also how he looks like, are both important messages from the forest you need to observe.	不光是精灵说的话，它的模样也很重要。这些都是森林传来的讯息，你必须留心。
-conversation.form	 Press [SPACE] or click mouse to continue. 	 按 [SPACE] 或单击鼠标继续。 
+conversation.form	 Press [SPACE] or click mouse to continue. 	 按空格键或单击鼠标继续。 
 conversation.form	 Seeing them is one thing, manners to notice their messages is another, more important thing.	能看见它们是一回事，懂得体察它们的讯息，则是另一件更重要的事。
 conversation.form	 Then it's my binds together with beating with force of the fire, and the forest can nothing but release it.	加上我施下的束缚，再借火的力量击打，森林就只能释放它。
 conversation.form	 With all this knowledge you are now on a solid path. Remember that the spirits of the forest are always watching you.	懂得这些以后，你已经走在稳妥的路上了。记住，森林精灵始终在注视着你。
@@ -298,7 +298,7 @@ conversation.form	Firstly, how does this spirit look like, if he arrives?	首先
 conversation.form	Firstly, what do they look like?	首先，它们长什么样？
 conversation.form	Flails	连枷
 conversation.form	Follow	跟随
-conversation.form	For all I know it is one of their things.	据我所知，那是它们拥有的东西之一。
+conversation.form	For all I know it is one of their things.	据我所知，这是她们的习性之一。
 conversation.form	For the time being we keep our goods to ourselves and do not trade with anyone.	眼下我们要留着这些东西，谁来也不换。
 conversation.form	Foreign	异乡
 conversation.form	Forest Force herbal blend	森林之力草药配方
@@ -579,7 +579,7 @@ conversation.form	I'm not too eager to run after stray animals.	我不太想去�
 conversation.form	I'm ready. Let us go now.	我准备好了。现在就走吧。
 conversation.form	I'm really sorry. Something came up and I couldn't make it this time.	实在抱歉，出了点事，这次没能做出来。
 conversation.form	I'm soothsayer old as time. I know more than I can even remember.	我是个年深日久的预言者，知道的事多得连自己都未必记得。
-conversation.form	I'm sorry but I can't take that. It's too much for me to carry.	抱歉，我收不了。我已经拿不动那么多东西了。
+conversation.form	I'm sorry but I can't take that. It's too much for me to carry.	抱歉，我收不了。我已经拿不动了。
 conversation.form	I'm sorry, but I can't do it.	对不起，我做不了。
 conversation.form	I'm sorry, but I have to give up on this.	对不起，我只能放弃了。
 conversation.form	I'm sorry, but I just don't know the area that well.	对不起，我对这一带实在不熟。
@@ -634,6 +634,7 @@ conversation.form	It must have been one painful travel!	那一路一定很痛苦
 conversation.form	It served you right, thief.	活该，贼！
 conversation.form	It takes more than this but at this point, how about your	这些还不够，不过先给我你的
 conversation.form	It was a blessing in disguise that I met them. See, I was on a hunting trip but got a bit lost. 	遇上他们，倒也算因祸得福。事情是这样，我出去打猎，结果有些迷路了。
+conversation.form	It was a blessing in disguise that I met them. See, I was on a hunting trip but got a bit lost. The day went by as I circled around trying to relocate myself and in the late evening I picked up a smell of smoke. Figuring it might be a camp of local woodsman I headed towards the smoke hoping to find someone to ask directions from. But instead of good people I found those robbers sitting by a campfire!	遇上他们，倒也算因祸得福。事情是这样，我出去打猎，结果有些迷路了。我绕来绕去，试图辨清方向，一整天就这么过去了。到了晚间，我闻到一股烟味。我以为那可能是本地林人的营地，就循着烟走过去，盼着能找个人问路。可营火旁坐着的不是好人，而是那群强盗！
 conversation.form	It was all strange.	一切都很古怪。
 conversation.form	It was nice to know you.	很高兴认识你。
 conversation.form	It was so very strange.	真是太古怪了。
@@ -796,7 +797,7 @@ conversation.form	Oh how will this end...	唉，这可怎么收场……
 conversation.form	Oh my, I hope to never meet them.	天哪，希望我永远也碰不上他们。
 conversation.form	Oh my.	天哪。
 conversation.form	Oh my. Who did I get to escort me?	天哪，我究竟找了个什么人来护送自己？
-conversation.form	Oh no. They are not people at all.	哦，不。他们根本不是人。
+conversation.form	Oh no. They are not people at all.	哦，不。她们根本不是人。
 conversation.form	Oh well, no problem. I will deliver the message.	好吧，没问题。我会把话带到。
 conversation.form	Oh yes.	哦，是的。
 conversation.form	Oh you babbling oldsters!	唉，你们这些唠叨的老人！
@@ -877,7 +878,7 @@ conversation.form	QUEST INI	任务起始
 conversation.form	Quest accepted.	已接受任务。
 conversation.form	Quite alright.	相当不错。
 conversation.form	Quite an incident! Just tell me where to take you now?	真是一场遭遇！现在，你只要告诉我该把你带到哪里？
-conversation.form	Rarely does the spirit of the forest appear spontaneously before one's eyes. Should that happen it is usually a display of great satisfaction, or fury. It has to be important matters for the spirit of the forest to address people. But there are means to summon the spirit of the forest for an audience - a way for a hunter to seek advice as well to maintain good terms with the forest. You might dare to learn and make use of these ways.	森林之灵很少自行现身。若真如此，通常意味着他十分满意，或极其愤怒。只有重要的事情，才值得他亲自对人说话。不过，也有办法召请森林之灵，与他会面；猎人既能借此寻求指点，也能与森林维持良好的关系。你或许可以鼓起勇气，学会并使用这些方法。
+conversation.form	Rarely does the spirit of the forest appear spontaneously before one's eyes. Should that happen it is usually a display of great satisfaction, or fury. It has to be important matters for the spirit of the forest to address people. But there are means to summon the spirit of the forest for an audience - a way for a hunter to seek advice as well to maintain good terms with the forest. You might dare to learn and make use of these ways.	森林之灵很少自行现身。若真如此，通常意味着它十分满意，或极其愤怒。只有重要的事情，才值得它亲自对人说话。不过，也有办法召请森林之灵，与它会面；猎人既能借此寻求指点，也能与森林维持良好的关系。你或许可以鼓起勇气，学会并使用这些方法。
 conversation.form	Reemiläis	雷埃米
 conversation.form	Rest assured, nothing bad will happen to you.	放心，你不会有事的。
 conversation.form	Right, but they are not womenfolk of your kind.	没错，不过她们可不是与你同类的女人。
@@ -916,6 +917,9 @@ conversation.form	So, just tell me if you want me to do something right now.	所
 conversation.form	So, tell me all about it?	那就把经过都告诉我吧？
 conversation.form	So, what did you do?	那么，你做了什么？
 conversation.form	So... 	那么……
+conversation.form	Some fishing spells	一些捕鱼咒语
+conversation.form	Some old woodsman spells	一些古老的林人咒语
+conversation.form	Some spells	一些咒语
 conversation.form	Some time ago an adventurer came to our village. The weather had been terrible for a while. The wild animals were coming closer to the settlements hunting for food so it was a dangerous time in the wilderness. The stranger came to us looking for a warm bed for the night and a chance to replenish his supplies.	前些时候，一位冒险者来到我们村。那阵子的天气一直很糟，野兽为寻找食物，越发靠近聚落，荒野中很危险。那个陌生人来到这里，想找张暖和的床过夜，也想补充些物资。
 conversation.form	Some weather we've had.	最近这天气啊。
 conversation.form	Somebody indeed made a spell. It was me.	确实有人施了咒。那个人就是我。
@@ -1030,7 +1034,7 @@ conversation.form	The aspen tree for a punt should be felled when it's raining. 
 conversation.form	The beard doesn't grow in a day.	胡须不是一天长成的。
 conversation.form	The beast managed to hit me hard couple of times until I landed a fierce counter-strike which made it to retreat into the woods. 	那头野兽狠狠伤了我几次，后来我奋力反击了一下，才让它退回树林。
 conversation.form	The custom is to let the spirit do the talking. Don't fear, let the spirit approach, and listen to how the forest feels about you. A pleased spirit examines you with gentle big brown eyes, but an upset one faces you with a gloomy expression. His appearance speaks for itself, and if he decides to speak the words may lash, advice or praise you. The favoured hunters may be told where the game roams, or made aware of other important matters.	按惯例，该让精灵先开口。不要害怕，让他走近，听听森林如何看待你。满意的精灵会用温和的棕色大眼睛打量你；不悦的则会神色阴沉。他的模样本身就说明了一切。如果他决定说话，可能是斥责、指点，也可能是赞许。受眷顾的猎人，可能获知野兽游荡之处，或其他重要的事情。
-conversation.form	The day went by as I circled around trying to relocate myself and in the late evening I picked up a smell of smoke. 	我绕来绕去，试图辨清方向，一整天就这么过去了。到了深夜，我闻到一股烟味。
+conversation.form	The day went by as I circled around trying to relocate myself and in the late evening I picked up a smell of smoke. 	我绕来绕去，试图辨清方向，一整天就这么过去了。到了晚间，我闻到一股烟味。
 conversation.form	The forest can be persuaded to not to hide its thingies when going hunting. It is done by carrying a bread with you which is dropped and left at a spruce on a hill or cliff, and then this specific incantation is cast.	出猎时，可以劝说森林不要藏起它的生灵。随身带一块面包，把它放在山丘或峭壁上的一棵云杉旁，然后念诵这道特定的咒语。
 conversation.form	The forest maid was gone, yes, but my troubles continued.	森林少女是走了，可我的麻烦还没完。
 conversation.form	The kind who is in favour with the forest and its spirits.	受到森林及其中精灵眷顾的那种人。
@@ -1074,7 +1078,7 @@ conversation.form	They call me	大家叫我
 conversation.form	They can run off you know. For sure we've been searching but the forest has hid it good.	你知道，它们会自己跑掉。我们当然找过，可森林把它藏得太好了。
 conversation.form	They can tease and seduce, but also to favour and reward. There are rumors of their most dearest being rewarded with clothes that never wear out, but I wouldn't know about that. Should you ever meet a forest maid my advise is to stay put, wait for her initiative and see where it goes.	她们会逗弄、诱惑人，也会眷顾、奖赏人。传闻她们会给最钟爱的人永不磨损的衣服，不过我不知道真假。如果你遇见森林少女，我劝你留在原地，等她主动，顺其自然。
 conversation.form	They dwell in distant forests of spruce and moss. This transition from summer to winter, the fall and dirt months, it is their time. Spend the night alone at spruce mire, sleeping on moss by the campfire, and you might meet them. That is, if they find you appealing, or you follow the means to attract them.	她们住在偏远、满是云杉与苔藓的森林。夏冬交替之际，也就是秋月和泥月，正是她们的时节。独自在云杉泥沼过夜，伴着篝火睡在苔藓上，你或许就能遇见她们——只要她们觉得你有吸引力，或者你依照方法去吸引她们。
-conversation.form	They haven't come into villages, and I doubt they ever will.	她们没进过村子，我想以后也不会。
+conversation.form	They haven't come into villages, and I doubt they ever will.	他们没进过村子，我想以后也不会。
 conversation.form	They say that if bewitched wolf gets to eat bread the cursed person is released back into people's world in his human form. 	据说，如果中了巫术的狼吃到了面包，那个受诅咒的人就会恢复人形，回到人世。
 conversation.form	Thinking again, I have to leave you to manage on your own.	我又想了想，还是只能让你自己应付。
 conversation.form	This bargain is fruitless. There's too many items in your pile. Start over, and give me new a offer.	这样谈下去没结果。你那堆东西太多了，重新来，给我一个新的出价。
@@ -1149,7 +1153,7 @@ conversation.form	We are still not even.	我们还没有两清。
 conversation.form	We are talking about a beast in the wilderness. Even approaching it can be dangerous, not to mention tossing a bread at it. 	那可是荒野中的野兽。光是靠近就可能有危险，更别说朝它扔面包了。
 conversation.form	We decide what is built in our village. Stop your construction at once!	村里建什么，由我们决定。马上停止施工！
 conversation.form	We don't have animals to sell here.	这里没有可以出售的动物。
-conversation.form	We don't really have a water supply here within the village.	我们村里确实没有专门的水源。
+conversation.form	We don't really have a water supply here within the village.	我们村里其实没有水源。
 conversation.form	We had good times. And were given good catches too.	我们有过美好的时光，也得到了丰厚的猎获。
 conversation.form	We have to come to an agreement over this trade.	这笔交易总得谈妥才行。
 conversation.form	We live the transition period now. Summer season is passing and the winter is coming. The spirits, the dead and the forest folk move about more actively and freely these days. As the nights grow darker also the forest maids are more keen to find their way at lone campfires.	如今正是季节交替之时，夏日将尽，冬天将至。这些日子，精灵、亡者和森林中的生灵都活动得更频繁、更自由。夜色渐深，森林少女也越发喜欢寻到独人的篝火旁。
@@ -1179,7 +1183,7 @@ conversation.form	Well, it depends.	这得看情况。
 conversation.form	Well, it was actually I who revealed you.	其实，是我让你现了原形。
 conversation.form	Well, it's about birds..and thieves...in general.	是关于鸟……还有贼……大致是这些。
 conversation.form	Well, it's nothing out of the ordinary.	这没什么不寻常的。
-conversation.form	Well, not everyone does but I'm hoping you would.	不是人人都愿意，不过我希望你会。
+conversation.form	Well, not everyone does but I'm hoping you would.	不是人人都能见到，不过我希望你能。
 conversation.form	Well, okay. I must say I'm partially responsible for this misfortune.	好吧。我得承认，这场不幸我也有一份责任。
 conversation.form	Well, thank you for trying.	谢谢你愿意尝试。
 conversation.form	Well, that's how it goes. Take care.	事情就是这样。保重。
@@ -1187,7 +1191,7 @@ conversation.form	Well, that's what you say, but I don't know.	你是这么说�
 conversation.form	Well, we sort of borrow a bit from those who can afford it. Actually, this is a robbery!	唉，我们不过向富裕的人借点东西。说白了，这就是抢劫！
 conversation.form	Well, you are pretty too, but I have also met forest maids during my younger years.	你也很漂亮，不过年轻时，我确实见过森林少女。
 conversation.form	Well...	这个嘛……
-conversation.form	What I have now is	我现在拿到的东西
+conversation.form	What I have now is	我现在拿到的东西：
 conversation.form	What are they like?	她们是什么样的？
 conversation.form	What can I do for you?	有什么可以帮你的吗？
 conversation.form	What did the locals say when you crawled here?	你爬到这里时，当地人怎么说？
@@ -1349,9 +1353,11 @@ conversation.form	_Press [F2] to view quest journal.	_按[F2]查看任务日志�
 conversation.form	a day	一天
 conversation.form	a dozen	一打
 conversation.form	a few	几个
+conversation.form	a helmet	头盔
 conversation.form	a helmet, 	一顶头盔、
 conversation.form	a month	一个月
 conversation.form	a murderer	杀人犯
+conversation.form	a shield	盾牌
 conversation.form	a shield, 	一面盾牌、
 conversation.form	a week	一周
 conversation.form	a year	一年
@@ -1362,10 +1368,13 @@ conversation.form	after a while	过一会儿
 conversation.form	almost all	几乎全部
 conversation.form	amateur	业余
 conversation.form	and are willing to trade your	并愿意用你的
+conversation.form	animal	动物
 conversation.form	animals.	动物。
 conversation.form	annoying stranger	讨厌的陌生人
+conversation.form	arrowheads	箭头
 conversation.form	arrowheads, 	箭头、
 conversation.form	axe	斧头
+conversation.form	axes	斧
 conversation.form	axes, 	斧头、
 conversation.form	but that's about it.	不过也就仅此而已了。
 conversation.form	carefully examines your condition and starts treating your wounds and ailments.	仔细检查你的身体状况，开始医治你的伤口和病痛。
@@ -1432,6 +1441,7 @@ conversation.form	just around the corner	就在拐角附近
 conversation.form	kaumolais	考莫
 conversation.form	kiesseläis	基耶塞
 conversation.form	knife	刀
+conversation.form	knives	刀
 conversation.form	knives, 	刀、
 conversation.form	koivulais	科伊武
 conversation.form	kuikka-tribe	潜鸟部落
@@ -1485,15 +1495,18 @@ conversation.form	some spells	一些咒语
 conversation.form	some wolf he wants hunted down	他想让人猎杀的一只狼
 conversation.form	somekind of reward	某种报酬
 conversation.form	spear	长矛
+conversation.form	spears	矛
 conversation.form	spears, 	长矛、
 conversation.form	squirrel hides	松鼠皮
 conversation.form	start trading about	购买
 conversation.form	stranger	陌生人
 conversation.form	sword	剑
+conversation.form	swords	剑
 conversation.form	swords, 	剑、
 conversation.form	talented	出众
 conversation.form	talkative about the certain creatures again	又在谈论那些生灵
 conversation.form	teach you to improve with that a bit more.	教你进一步提高这些本领。
+conversation.form	text buffer overflow	文本缓冲区溢出
 conversation.form	that	那个
 conversation.form	the crow will come	乌鸦会来
 conversation.form	the forest is humming	森林正在低吟
@@ -1509,7 +1522,8 @@ conversation.form	there were two sons in a dream	梦里有两个儿子
 conversation.form	timbercraft	木工
 conversation.form	to get this settled.	才能把这事了结。
 conversation.form	to get those goods for yourself.	才能换走那些货物。
-conversation.form	to make me happy.	才能让我满意。
+conversation.form	to make me happy.	，这还不能让我满意。
+conversation.form	tools	工具
 conversation.form	tools, 	工具、
 conversation.form	trade	交易
 conversation.form	traveller	旅人
@@ -1524,7 +1538,7 @@ conversation.form	unknown time	未知时长
 conversation.form	unskilled	毫无技艺
 conversation.form	untrained	未经训练
 conversation.form	vagabond	流浪者
-conversation.form	very, very little	少得可怜
+conversation.form	very, very little	极少一部分
 conversation.form	walks away mumbling about waste of time.	嘟囔着浪费时间，走开了。
 conversation.form	wandering around with you	和你四处游历
 conversation.form	waves at you to go away.	挥手示意你走开。
@@ -1532,6 +1546,7 @@ conversation.form	we've got one wounded adventurer here	我们这里有个受伤
 conversation.form	who to talk to	选择交谈对象
 conversation.form	wistful for his old fishing days	怀念从前捕鱼的日子
 conversation.form	working for you	为你工作
+conversation.form.c.nC	{0}, the {1}	{0}，那个{1}
 conversation.form.g.g	inside {0}	在里面，{0}
 conversation.form.g.g	just around the corner {0}	就在拐角附近，{0}
 conversation.form.g.g	just nearby {0}	就在附近，{0}
@@ -1542,6 +1557,7 @@ conversation.form.g.gv	{0} or at least {1} kilometers	{0}，或至少{1}公里
 conversation.form.g.gv	{0} or at least {1} miles	{0}，或至少{1}英里
 conversation.form.g.n	{0} "{0}"	{0}“{0}”
 conversation.form.h.h	after {0}	{0}后
+conversation.form.i.i	spoiled {0}	变质的{0}
 conversation.form.i.i	{0} (partially skinned)	{0}（部分剥皮）
 conversation.form.i.i	{0} (skinned)	{0}（已剥皮）
 conversation.form.i.i	{0} with bone hook	{0}（装有骨鱼钩）
@@ -1581,41 +1597,129 @@ conversation.form.p.p	{0} man	{0}男子
 conversation.form.p.p	{0} nuisance	{0}讨厌鬼
 conversation.form.p.p	{0} traveller	{0}旅人
 conversation.form.p.p	{0} woman	{0}女子
+conversation.form.t..	Your bravery will appreciated by {0} people!	{0}会感激你的勇敢！
+conversation.form.t..nn	They are forest robbers and avoid settled areas knowing it's damn well safer for them! Of all the {0} people around here only our {1} has ever met them - and far from settlements. People of neighbouring villages haven't seen or barely even heard about them, but who knows if there are silent corpses in the woods already! After what {2} saw we know for sure how ruthless and pitiless bunch they are.	他们是森林强盗，知道避开聚落才更安全！附近所有的{0}中，只有我们的{1}遇见过他们，而且是在远离聚落的地方。邻村的人没见过他们，甚至很少听说，可谁知道树林里是否已经躺着无声的尸体！听过{2}的见闻，我们很清楚这帮人有多残忍无情。
+conversation.form.t./	They aren't our own people, that's for sure. It's most likely a band of {0} men. But little we know about them as they know how to keep hidden.	可以肯定，他们不是我们自己人，很可能是一帮{0}。不过他们善于隐藏，我们知道得很少。
+conversation.form.t./v	They are one filthy band of {0} men - I took a notice of that. And there were {1} of them, all armed and fit.	我留意到，他们是一帮肮脏的{0}。有{1}个人，个个身强力壮，带着武器。
+conversation.form.t.C	About that {0}...	说到那个{0}……
+conversation.form.t.C	Aren't there other means to get the {0} back?	难道没有别的办法把{0}找回来吗？
+conversation.form.t.C	Assumed whereabouts of the {0}	{0}可能所在的位置
+conversation.form.t.C	Could you refresh my memory about that {0}?	能再提醒我一下那个{0}的事吗？
+conversation.form.t.C	Creatures in the forest cover are not in our world, but in the world of spirits. Should you run into this {0} you wouldn't see it at all, or it might look like a sheer tree trunk to you. It is freed back to our world only when the forest gives in to my commands and releases it. You may help though, if you are the kind.	被森林隐去的生灵不在我们的世界，而在精灵的世界。即使你碰上这只{0}，也完全看不见它，或者在你眼里，它只是一截树干。只有森林服从我的命令、释放它时，它才会回到我们的世界。如果你愿意，也可以帮忙。
+conversation.form.t.C	Go where the {0} is, and there you can perform this spell. 	到那只{0}所在的地方，你就可以在那里施展这道咒语。
+conversation.form.t.C	How did you manage to lose a {0} just like that?	你怎么就这样弄丢了一只{0}？
+conversation.form.t.C	I heard there's a {0} in the forest cover.	我听说有一只{0}被森林隐去了。
+conversation.form.t.C	I might try to help you with that {0}.	我可以试着帮你找那只{0}。
+conversation.form.t.C	I was thinking if I could help to find this {0}.	我在想，能不能帮忙找到这只{0}。
+conversation.form.t.C	I went and bent three young birch trees upon a forest trail, tied the tops together with a rope and force. I spoke my commands, and thus the forest is bound. Not until the spirits release our {0} from the forest cover, shall I release those binds. The forest is upset with us, but I have the words and forces of mine to make it obey.	我在林中小径旁压弯了三棵小桦树，用绳索把树梢牢牢绑在一起。我说出命令，森林便受了束缚。精灵若不把我们的{0}从森林遮隐中释放出来，我就不解开这些束缚。森林对我们很不满，可我有言语和力量让它服从。
+conversation.form.t.C	I've heard that if you get frightened in the forest you may end up in the forest cover. The forest covers you, and you go missing as the forest folk takes you within the world of spirits. It's all different and backwards there, and that's how I felt. Well, a certain {0} had startled me earlier, but I wasn't frightened. However, something that I can't explain any better got upon me.	我听说在森林里受到惊吓，就可能被森林隐去。森林会遮住你，林中之民会把你带进精灵的世界，让你从世间消失。那里的一切都不同，甚至是颠倒的，我当时就是那种感觉。之前确实有只{0}惊动了我，但我并没害怕。总之，有种我说不清的力量缠上了我。
+conversation.form.t.C	If it's still alive and found by you I'm sure it won't hesitate to follow. Just stay safe from beasts of the forest, both of you. I'll put my hope in you and await to see you return back to me with the {0}.	只要它还活着，又被你找到，我相信它一定愿意跟你走。你们两个都要避开林中野兽，平平安安。我把希望寄托在你身上，等你带着那只{0}回来。
+conversation.form.t.C	If you can find the poor {0} and bring it back to me I will make sure that you will be rewarded up to one third of its value with any of our goods you desire. How's that?	如果你能找到那只可怜的{0}并把它带回来，我会从我们的货物中任你挑选，报酬最多可达它价值的三分之一。怎么样？
+conversation.form.t.C	No luck with finding the {0} yet, hmm?	还没找到那只{0}，是吗？
+conversation.form.t.C	Now look at that, you found and brought our runaway {0} back! Now it is our turn to take good care of it, and to settle your reward.	看哪！你找到了我们跑丢的{0}，还把它带了回来！现在轮到我们好好照顾它，并给你报酬了。
+conversation.form.t.C	That's true, but I have already bound the forest and my lock is strong. The forest ought to release our {0} soon enough and then it is to be found, unless the spirits are greatly angered with us.	没错，但我已经束缚了森林，而且束缚很牢固。只要精灵没有对我们极度愤怒，森林应该很快就会释放我们的{0}，到时就能找到它了。
+conversation.form.t.C	When the {0} gets freed it would help to have somebody around there to guide it back safely. Somebody who is on good terms with spirits of the forest, otherwise you may bring back nothing but misfortunes upon yourself. If you have the will and get along with the forest folk you may be of use here.	等那只{0}获释时，要是有人在那里把它安全领回来，就再好不过了。那个人得与森林精灵相处融洽，否则只会给自己招来不幸。如果你愿意，又懂得与林中之民相处，也许就能帮上忙。
+conversation.form.t.C	You're welcome. We are grateful for getting our {0} back.	不用谢，我们很感激你找回了我们的{0}。
+conversation.form.t.C	Your memory went missing? Well, so did our {0}.	你失忆了？好吧，我们的{0}也失踪了。
 conversation.form.t.C	we've got some {0} troubles	我们遇到了些{0}方面的麻烦
-conversation.form.t.CCt	I was careless and the {0} ran away from me right outside the village. For sure I went after it, searching and calling, and followed the trail until it went cold but I swear the {1} was nowhere to be found. It's been days without a trace or {2} of it and I'm starting to fear it really may have gotten in the forest cover.	我一不留神，那只{0}就在村外跑掉了。我当然追了上去，一边找一边呼唤，沿着足迹一直追到失去踪迹，可那只{1}真的不知去向。好几天了，既没有痕迹，也没有它的{2}，我开始担心它真的被森林隐去了。
+conversation.form.t.C	{0} in the forest cover	被森林隐去的{0}
+conversation.form.t.CCQ	I was careless and the {0} ran away from me right outside the village. For sure I went after it, searching and calling, and followed the trail until it went cold but I swear the {1} was nowhere to be found. It's been days without a trace or {2} of it and I'm starting to fear it really may have gotten in the forest cover.	我一不留神，那只{0}就在村外跑掉了。我当然追了上去，一边找一边呼唤，沿着足迹一直追到失去踪迹，可那只{1}真的不知去向。好几天了，既没有痕迹，也没有它的{2}，我开始担心它真的被森林隐去了。
+conversation.form.t.Cg	I have seen it in a dream that the {0} is {1}. In the forest cover the animal itself is invisible to us, but its tracks are not. And therein lies your chance to locate it, and to hasten the forest to release it with sage's advice. With a spell, if you can and dare.	我在梦里看见那只{0}，{1}。被森林隐去后，我们看不见动物本身，却还能看见它的足迹。你可以借此找到它，再依照智者的指点催促森林释放它。如果你有本事、有胆量，就施一道咒语。
+conversation.form.t.Cn	If the {0} is still alive it's to be found around there when the spirits release it from the forest cover. Keep it safe from the beasts and I trust it's eager to follow you. Guide it back to {1}. He must have promised you a reward.	如果那只{0}还活着，等精灵把它从森林遮隐中释放出来，就能在那一带找到它。别让野兽伤到它，我相信它会愿意跟着你。把它领回{1}那里，他应该答应过给你报酬。
+conversation.form.t.Cp	It is not your {0} being lost, {1}, but we would surely appreciate some help.	{1}，丢的虽不是你的{0}，但如果你愿意帮忙，我们一定很感激。
+conversation.form.t.Ct	Go where the {0} is, and there you can perform this spell. {1}	到那只{0}所在的地方，你就可以在那里施展这道咒语。{1}
+conversation.form.t.H	on a small {0} island	在一座小小的{0}岛上
+conversation.form.t.H	within a deep chasm in the {0}	在{0}的一道深沟里
+conversation.form.t.O	You are not allowed to {0} at our property!	不许你在我们的地盘上{0}！
+conversation.form.t.c	 I have vague recollection of the shelter location, and if you go quickly there still might be bloodscapes and {0} tracks to be found.	我还依稀记得庇护所的位置。如果你赶快过去，也许还能找到血迹和{0}的足迹。
 conversation.form.t.c	?What do you want to call {0}?	?你想给{0}取什么名字？
 conversation.form.t.c	ANIMAL COMMANDS: {0}	动物指令：{0}
 conversation.form.t.c	Chatting with {0}	正在与{0}交谈
 conversation.form.t.c	Disoriented {0}	迷失方向的{0}
 conversation.form.t.c	I don't think you'll find a companion here until our {0} gets payed.	我们那位{0}还没拿到报酬，在这之前你恐怕在这里找不到伙伴。
-conversation.form.t.c	No. Not until we see {0} who left with you again.	不行。和你一起离开的{0}还没回来，在见到他之前不行。
+conversation.form.t.c	I've heard about spells to make bird thieves confess. I just fear it would draw too much attention if I go asking instructions, or performing spells, on my own. This needs to be judged by a spell - if there only was a fair {0} to do it on my behalf.	我听说过让偷鸟贼认罪的咒语，只是担心自己去打听或施法会太引人注意。这事需要由咒语来裁断，要是有个公正的{0}肯替我做就好了。
+conversation.form.t.c	If you really are up to confronting them you should talk to {0} about it. These ruthless bandits need to be chased away from our lands - and soon!	如果你真打算去对付他们，就该先找{0}谈谈。这帮残暴的强盗必须尽快赶出我们的土地！
+conversation.form.t.c	It was last year that our {0} met a forest maid. I can speak of my encounters but I don't gossip, so if you are interested have a word with him yourself.	去年，我们的{0}遇到了一位森林少女。我可以谈自己的遭遇，但不爱议论别人。你要是感兴趣，就自己去找他聊聊。
+conversation.form.t.c	My equipment was at the shelter, but afraid of the {0} still around I didn't dare to go get them and left while still conscious. 	我的装备还留在庇护所，可我怕那只{0}仍在附近，不敢回去拿，便趁自己还清醒时离开了。
+conversation.form.t.c	No. Not until we see {0} who left with you again.	不行。除非我们再次见到和你一起离开的{0}。
+conversation.form.t.c	Our {0} might know spells for the purpose, but it may be a different story to get him to speak.	我们的{0}也许知道有关的咒语，不过能不能让他开口就是另一回事了。
 conversation.form.t.c	{0} is not carrying anything!	{0}身上什么也没带！
 conversation.form.t.cC	Our {0} says this {1} is in the forest cover, that is, hidden and covered by spirits of the forest. He claims that it can't be found by any of us, but I wouldn't want to give up the search.	我们的{0}说，这只{1}被森林隐去了，也就是被森林精灵藏了起来。他声称我们谁都找不到它，可我还是不想放弃寻找。
-conversation.form.t.cg	It was {0} from the village {1}. He confessed and apologized but didn't say much more and left hastily. Sweaty he was, and looked like not having slept for days.	是{1}村的{0}。他承认了，也道了歉，却没多说什么便匆匆走了。他满头大汗，看上去好几天没睡了。
+conversation.form.t.cc	Early in the morning, as I was gathering branches for a fire, I suddenly stumbled into an angry {0}. I tried to disengage, but the {1} kept following me, and eventually we fought. 	那天清晨，我正在收集生火用的树枝，突然撞见一只暴怒的{0}。我试着脱身，可那只{1}一直跟着我，最后我们打了起来。
+conversation.form.t.cct	Early in the morning, as I was gathering branches for a fire, I suddenly stumbled into an angry {0}. I tried to disengage, but the {1} kept following me, and eventually we fought. {2}	那天清晨，我正在收集生火用的树枝，突然撞见一只暴怒的{0}。我试着脱身，可那只{1}一直跟着我，最后我们打了起来。{2}
+conversation.form.t.cg	It was {0} from the village {1}. He confessed and apologized but didn't say much more and left hastily. Sweaty he was, and looked like not having slept for days.	是{0}，来自一个村庄，{1}。他承认了，也道了歉，却没多说什么便匆匆走了。他满头大汗，看上去好几天没睡了。
+conversation.form.t.cg	My uncle {0} lives in a village {1}. If forest maids still interest you just go find him.	我叔叔{0}住在一个村庄，{1}。你要是还对森林少女感兴趣，就去找他吧。
+conversation.form.t.cg	{0}. He lives nearby in a village {1}.	{0}。他住在附近的一个村庄，{1}。
+conversation.form.t.cgnh	To {0}, he lives in a village {1}. If you deliver my message to {2} and return a reply within {3}, you have earned a little reward.	送给{0}，他住在一个村庄，{1}。如果你能把口信送到{2}那里，并在{3}内带回答复，就能得到一点报酬。
+conversation.form.t.ct	My equipment was at the shelter, but afraid of the {0} still around I didn't dare to go get them and left while still conscious. {1}	我的装备还留在庇护所，可我怕那只{0}仍在附近，不敢回去拿，便趁自己还清醒时离开了。{1}
+conversation.form.t.ct	our {0} has been {1}	我们的{0}{1}
+conversation.form.t.ct	our {0} needs help with {1}	我们的{0}在{1}方面需要帮助
+conversation.form.t.ct	{0} just keeps talking about {1}	{0}一直在说{1}的事
+conversation.form.t.ct	{0} wants to have a word with you, about {1}	{0}想和你谈谈{1}的事
 conversation.form.t.ct	{0} {1}	{0}{1}
-conversation.form.t.g	But if I think about it, I guess it might have been {0}.	仔细想想，我猜可能是{0}。
-conversation.form.t.g	But {0} there is a village with a sage.	不过，{0}有个村庄，里面住着一位智者。
+conversation.form.t.g	But if I think about it, I guess it might have been {0}.	仔细想想，我猜可能是那一带，{0}。
+conversation.form.t.g	But {0} there is a village with a sage.	不过，有个村庄住着一位智者；{0}。
 conversation.form.t.g	I remember building my shelter at {0}.	我记得是在{0}搭起了庇护所。
 conversation.form.t.g	I sure did! And I was lucky it didn't end up to be the last time for me to roam in forests of {0}. Down with them pitiless bunch!	当然见过！幸运的是，那没有成为我最后一次走进{0}的森林。愿那帮无情的家伙遭殃！
 conversation.form.t.g	I'm sure they aren't stupid to have stayed there for a long time. Tresspassers have brought us rumors from every corner of {0} so they are on the move a lot.	他们应该不会蠢到一直待在那里。来往的人从{0}各处带来他们的传闻，可见他们经常转移。
-conversation.form.t.g	It is {0}.	它在{0}。
+conversation.form.t.g	It is {0}.	{0}。
 conversation.form.t.g	It was {0}. 	是{0}。
-conversation.form.t.g	It's {0}.	就在{0}。
+conversation.form.t.g	It's {0}.	{0}。
+conversation.form.t.g	Knowledge about treasure {0}	关于{0}的一处宝藏的消息
 conversation.form.t.g	One of them commanded me to hand over my belongings and others joked about robbing at {0} getting boringly easy.	其中一人命令我交出财物，其他人则笑着说，在{0}抢劫实在太容易，容易得都无聊了。
-conversation.form.t.g	Our water supply is {0}.	我们的水源在{0}。
-conversation.form.t.g	knowledge about treasure {0}	关于{0}宝藏的消息
-conversation.form.t.g	on a small {0} island	在一座小小的{0}岛上
-conversation.form.t.g	within a deep chasm in the {0}	在{0}的一道深沟里
-conversation.form.t.gg	My last trapping site lies {0} at {1}. 	我上次设陷阱的地方在{0}的{1}。
+conversation.form.t.g	Our water supply is {0}.	我们的水源位置：{0}。
+conversation.form.t.g	The morning I saw my beloved adventurer the last time he spoke about a place {0}. He was heading there to dwell for a while. 	最后一次见到我心爱的冒险者，是在那天早晨。他谈到一个地方，{0}，正准备去那里住一阵子。
+conversation.form.t.g	knowledge about treasure {0}	关于{0}的一处宝藏的消息
+conversation.form.t.gR	treasure of {0} {1}	{0}{1}的宝藏
+conversation.form.t.gg	My last trapping site lies {0} at {1}. 	我上次设陷阱的地方在{1}，{0}。
 conversation.form.t.ggC	I was able to follow it for {0} to the {1} from here, but then the trail went cold. That was some days ago and now the tracks have all faded, but the poor {2} is likely somewhere around there...in the forest cover.	我从这里往{1}追了{0}，后来就失去了踪迹。那已经是几天前的事了，如今足迹都消失了，可怜的{2}很可能还在那一带……被森林隐去了。
-conversation.form.t.ggg	There is a {0} in the {1} {2}.	在{1}的{2}有一处{0}。
-conversation.form.t.ggt	My last trapping site lies {0} at {1}. {2}	我上次设陷阱的地方在{0}的{1}。{2}
-conversation.form.t.gn	He lives nearby in a village {0}. {1} is his name.	他住在{0}的一个村庄，名字叫{1}。
+conversation.form.t.ggg	There is a {0} in the {1} {2}.	往{1}，{2}有一处{0}。
+conversation.form.t.ggt	My last trapping site lies {0} at {1}. {2}	我上次设陷阱的地方在{1}，{0}。{2}
+conversation.form.t.gn	He lives nearby in a village {0}. {1} is his name.	他住在附近的一个村庄，{0}。名字叫{1}。
 conversation.form.t.gn	They move around {0} and can be lurking anywhere out there now. Sneaky forest robbers! Every sighting of them seems to come from a bit different location. First it was trespassing wanderers who told us having been robbed on their way, but now our {1} has met them too!	他们在{0}一带活动，现在可能藏在任何地方。狡猾的林中强盗！每次目击传来的地点都不太一样。起初只是路过的旅人说途中遭了抢，如今连我们的{1}也碰见他们了！
-conversation.form.t.gpC	Extra eyes and ears are needed if you happen to roam {0} from here, {1}. We've got {2} missing in the forest there.	{1}，如果你正好会去这里{0}一带走动，请帮忙多留个心眼。我们有只{2}在那片森林里失踪了。
+conversation.form.t.gpC	Extra eyes and ears are needed if you happen to roam {0} from here, {1}. We've got {2} missing in the forest there.	{1}，如果你正好会从这里往{0}一带走动，请帮忙多留个心眼。我们有只{2}在那片森林里失踪了。
 conversation.form.t.gt	I have heard there's a treasure {0}. If you care to help me, I can tell you where it's said to be hidden. There is {1} to be found.	我听说{0}有一处宝藏。如果你愿意帮我，我可以告诉你传说中的藏匿地点。那里能找到{1}。
 conversation.form.t.gt	It was {0}. {1}	是{0}。{1}
-conversation.form.t.gt	treasure of {0} {1}	{0}{1}的宝藏
+conversation.form.t.gt	The morning I saw my beloved adventurer the last time he spoke about a place {0}. He was heading there to dwell for a while. {1}	最后一次见到我心爱的冒险者，是在那天早晨。他谈到一个地方，{0}，正准备去那里住一阵子。{1}
+conversation.form.t.h	I'm working on it. Come ask again {0}.	我正在做。{0}再来问吧。
+conversation.form.t.h	If we don't get where I wanted within {0} I think I have to continue on my own.	如果再过{0}还到不了我要去的地方，我想就只能独自继续走了。
+conversation.form.t.h	It will be ready {0}.	{0}就能做好。
+conversation.form.t.h	It will take me {0} to make it.	做这件东西需要{0}。
+conversation.form.t.h	It will take me {0} to make them.	做这些东西需要{0}。
+conversation.form.t.i	"Here, take these {0}."	"来，收下这些{0}。"
+conversation.form.t.i	"How are those {0} coming along?"	"那些{0}做得怎么样了？"
+conversation.form.t.i	"How's that {0} coming along?"	"那件{0}做得怎么样了？"
+conversation.form.t.i	"I want you to have this {0}."	"我想把这件{0}送给你。"
+conversation.form.t.i	"I'd like some {0}, please."	"请给我一些{0}。"
+conversation.form.t.i	"I'd like to have {0}, please."	"我想订做{0}，只要一件。"
+conversation.form.t.i	Adventurer's {0}	冒险者的{0}
+conversation.form.t.i	Could it be that the {0} I see over there is for me? If so, would you pick it up and deliver...	那边那件{0}难道是带给我的？如果是，能不能请你捡起来交给我……
+conversation.form.t.i	Hey, I can help you. I will seek that {0} of yours.	我可以帮你，我会去寻找你那只{0}。
+conversation.form.t.i	How is it going, have you found the {0} yet?	怎么样，找到那只{0}了吗？
+conversation.form.t.i	I don't care to get back anything else than the {0}. Rest of my equipment out there is yours to keep, if you find them useful.	除了那件{0}，其他东西我都不在意。留在那里的其余装备，你觉得有用就拿去吧。
+conversation.form.t.i	I have this lucky {0} which I now want to give you. 	我有这件能带来好运的{0}，现在想把它送给你。
+conversation.form.t.i	If you could bring me {0} I would be very grateful.	如果你能给我带来{0}，我会非常感激。
+conversation.form.t.i	It appears you've got nice knives and that's just what I happen to need. Say, would it be possible for you to give me one {0}, huh?	看来你带着好刀，恰好就是我需要的。你能给我{0}吗？我只要一个。
+conversation.form.t.i	My {0}! You really found it! I'm ever so thankful for your help.	我的{0}！你真的找到了！我实在太感谢你的帮助了。
+conversation.form.t.i	Oh! You've fetched me all the precious {0} I wanted! May the spirits smile on you, friend, thank you.	哦！我要的珍贵{0}，你已经全带来了！愿精灵眷顾你，朋友，谢谢你。
+conversation.form.t.i	The only precious item that was left there is my {0}. My father gave it to me when I was a kid, and it's the only thing left of my family.	留在那里唯一贵重的东西，就是我的{0}。那是小时候父亲给我的，也是我家人留下的唯一念想。
+conversation.form.t.i	Very well. You shall have {0}.	很好，我会为你准备{0}。
+conversation.form.t.i	gives you {0}.	给了你{0}。
+conversation.form.t.i	one {0}	一个{0}
+conversation.form.t.ih	I'll get started with those {0}, and expect to see you come claim them after {1}.	我会开始制作这些{0}，等{1}过后，你再来领取。
+conversation.form.t.ih	I'll get started with your {0}, and expect to see you come claim it after {1}.	我会开始制作你的{0}，等{1}过后，你再来领取。
+conversation.form.t.ii	I surely want my {0} back if you care to go look for it. If you find my shelter, the {1} should be lying right beside it. 	如果你愿意去找，我当然想拿回自己的{0}。只要找到我的庇护所，那件{1}应该就在旁边。
+conversation.form.t.iit	I surely want my {0} back if you care to go look for it. If you find my shelter, the {1} should be lying right beside it. {2}	如果你愿意去找，我当然想拿回自己的{0}。只要找到我的庇护所，那件{1}应该就在旁边。{2}
+conversation.form.t.it	I have this lucky {0} which I now want to give you. {1}	我有这件能带来好运的{0}，现在想把它送给你。{1}
+conversation.form.t.j	It's some {0} instructions for you then.	那我就给你讲一些{0}的技巧。
+conversation.form.t.j	Now I'm eager to have that {0} lesson.	现在我很想听听那堂{0}课。
+conversation.form.t.j	You could teach me some {0} skills?	你能教我一些{0}技艺吗？
+conversation.form.t.j	You will notice the value of my advices the next time your {0} skills are truly needed.	下次真正用到{0}技艺时，你就会明白我的指点有什么价值。
+conversation.form.t.j	a {0} lesson	一堂{0}课
+conversation.form.t.j	and {0}.	我的{0}技艺也一样。
+conversation.form.t.j	teaches you his knowledge of {0}.	把自己的{0}知识传授给你。
+conversation.form.t.jt	I reckon your {0} skills are of {1} level so I could surely 	我看你在{0}方面的技艺等级是{1}，所以我一定能
+conversation.form.t.jt	I reckon your {0} skills are of {1} level so I could surely teach you to improve with that a bit more.	我看你在{0}方面的技艺等级是{1}，所以我一定能教你进一步提高这些本领。
 conversation.form.t.k	Agreed. I will escort you to {0}.	说定了，我会护送你去{0}。
 conversation.form.t.k	I need to go to {0} and would rather travel in a company with somebody who knows the route. So, I was thinking maybe you could be of use to me.	我得去{0}，更愿意和熟悉路的人结伴走。所以，我在想，也许你能帮到我。
 conversation.form.t.k	It is {0} village.	那是个{0}村庄。
@@ -1624,6 +1728,8 @@ conversation.form.t.k	Would you be able and willing to escort me to {0}? After r
 conversation.form.t.kk	From {0} to {1}	从{0}到{1}
 conversation.form.t.kk	Tell me {0} fellow, would you possibly be travelling back at your homeland anytime soon? To {1}, I mean.	这位{0}朋友，你最近会回故乡一趟吗？我是说，去{1}。
 conversation.form.t.kt	Any {0} village with decent folk is where I want to get. And when we reach the destination, know that a reward awaits. See, to compensate your efforts, I offer {1}. I'd like to set forth as soon as you are ready, in few days anyway.	我想去任何一个住着正派人家的{0}村庄。到了目的地，你就能得到报酬。为了答谢你的辛劳，我愿意给你{1}。只要你准备好了，我就想尽快出发，总之最好这几天就走。
+conversation.form.t.l	I can make you {0}.	我可以给你制作{0}。
+conversation.form.t.l	We want your {0}.	我们要你的{0}。
 conversation.form.t.l	You want to return our {0} and so on.	你想归还我们的{0}等物品。
 conversation.form.t.l	You want to return our {0}.	你想归还我们的{0}。
 conversation.form.t.l	You've got {0} and so on.	你拿了{0}等物品。
@@ -1650,16 +1756,14 @@ conversation.form.t.n	He worked hard for the day and dreamed hard for the night,
 conversation.form.t.n	I am called {0}.	我叫{0}。
 conversation.form.t.n	I can't talk about {0}.	我无法谈论{0}。
 conversation.form.t.n	I haven't been taught to talk about {0}.	我还没学过如何谈论{0}。
-conversation.form.t.n	I think {0}, one of our village elders, might be able to help to turn back the curse. 	{0}是我们村的一位长者，我想他也许能帮忙解除诅咒。
+conversation.form.t.n	I think {0}, one of our village elders, might be able to help to turn back the curse. 	{0}是我们村的一位长者，我想这位长者也许能帮忙解除诅咒。
 conversation.form.t.n	I wonder if {0} really met one?	不知道{0}是不是真的遇见过？
 conversation.form.t.n	I'm known as {0}.	别人叫我{0}。
 conversation.form.t.n	I'm no villain. I did it only out of envy. I only stole from {0} who is all too fortunate with his snares, whereas mine can remain empty for weeks on end. 	我不是恶人，只是一时嫉妒才这么做。我只偷了{0}的东西，他的套索陷阱总有收获，我的却能接连几周空空如也。
 conversation.form.t.n	I'm pleased to meet you, {0}.	幸会，{0}。
 conversation.form.t.n	I'm {0}.	我是{0}。
 conversation.form.t.n	If a man has really been reduced to crawling on his belly because of a female something must be done for him, don't you think? Well, I know things can happen and hope this mess turns out good for {0} and her cherished one.	一个男人要是因为女人落得只能伏地爬行，总该有人帮帮他，你说呢？唉，我知道这种事并非不可能，只希望{0}和她心爱的人能有个好结果。
-conversation.form.t.n	If you really are up to confronting them you should talk to {0} about it. These ruthless bandits need to be chased away from our lands - and soon!	如果你真打算去对付他们，就该先找{0}谈谈。这帮残暴的强盗必须尽快赶出我们的土地！
 conversation.form.t.n	If you're not afraid of waking up with a tail of your own for your efforts I can tell you how the curse can be turned back. You do it, let {0} stay and wait here, alright?	如果你不怕费了一番力气，醒来时自己也长了条尾巴，我可以告诉你解除诅咒的方法。由你去做，让{0}留在这里等，好吗？
-conversation.form.t.n	It was last year that our {0} met a forest maid. I can speak of my encounters but I don't gossip, so if you are interested have a word with him yourself.	去年，我们的{0}遇到了一位森林少女。我可以谈自己的遭遇，但不爱议论别人。你要是感兴趣，就自己去找他聊聊。
 conversation.form.t.n	It was {0} who told me.	是{0}告诉我的。
 conversation.form.t.n	Just how does this have anything to do with the wolf {0} wants hunted down?	这究竟和{0}想猎杀的那头狼有什么关系？
 conversation.form.t.n	Let us speak of wolf and {0}.	我们来谈谈狼和{0}吧。
@@ -1678,10 +1782,11 @@ conversation.form.t.n	They tend to come at nighttime campfires of those who they
 conversation.form.t.n	Umm, what {0} speaks of confuses me.	嗯，{0}说的事让我有些糊涂。
 conversation.form.t.n	Well, {0} did warn me about a troublesome wolf.	嗯，{0}确实提醒过我，说有头惹麻烦的狼。
 conversation.form.t.n	Well, {0} just spoke about a wolf that needs to be hunted down.	嗯，{0}刚才谈起一头需要猎杀的狼。
+conversation.form.t.n	Where would I find this {0}?	我在哪里能找到这个{0}？
 conversation.form.t.n	Who is this {0}?	这个{0}是谁？
 conversation.form.t.n	Yes, I've heard about a certain wolf from {0}.	是的，我从{0}那里听说过一头狼。
 conversation.form.t.n	Yes, that's me. So {0} has told you about his encounter. Mmm. Forest maids, always so unpredictable.	对，就是我。那么{0}已经告诉你他的遭遇了。嗯，森林少女总是这样捉摸不透。
-conversation.form.t.n	Yes. We have our {0}.	有，我们的{0}就在这里。
+conversation.form.t.n	Yes. We have our {0}.	有，我们村有{0}。
 conversation.form.t.n	You don't need to know what it means, and I won't explain. {0} will understand, that is enough, and I need to hear his reply. So, can you deliver this message?	你不必知道那是什么意思，我也不会解释。{0}会懂，这就够了，我需要听到他的答复。那么，你能送这个口信吗？
 conversation.form.t.n	You have talked to {0}, right? You should not take his words for granted...	你和{0}谈过，对吧？别把他的话全当真……
 conversation.form.t.n	You know about {0} and the forest maid?	你知道{0}和森林少女的事？
@@ -1696,30 +1801,22 @@ conversation.form.t.n	{0} saw them? What? Where?	{0}看见他们了？什么？�
 conversation.form.t.n	{0} told me all about this wolf you seem to know.	{0}把那头狼的事都告诉我了，你似乎知道它。
 conversation.form.t.n	{0}'s uncle, right? And you know about forest maids?	你是说{0}的叔叔？你也知道森林少女的事？
 conversation.form.t.n	{0}, it was about time to hear your name at last.	{0}，总算听到你的名字了。
-conversation.form.t.ng	My uncle {0} lives in a village {1}. If forest maids still interest you just go find him.	我叔叔{0}住在{1}的一个村庄。你要是还对森林少女感兴趣，就去找他吧。
-conversation.form.t.ng	{0}. He lives nearby in a village {1}.	{0}。他住在{1}的一个村庄。
-conversation.form.t.ngnt	To {0}, he lives in a village {1}. If you deliver my message to {2} and return a reply within {3}, you have earned a little reward.	送给{0}，他住在{1}的一个村庄。如果你能把口信送到{2}那里，并在{3}内带回答复，就能得到一点报酬。
-conversation.form.t.nn	That is my new punt! Thanks to you, {0} and {1} I'll be out at the lake again.	那就是我的新平底小舟！多亏了你、{0}和{1}，我又能到湖上去了。
+conversation.form.t.nC	It was {0} who let the {1} loose, but the forest wouldn't have taken it for no reason. Maybe the hunters have misbehaved, been shouting and cursing, or slept where they shouldn't have. I have done what is in my power, now we just wait and see if it is enough.	是{0}把那只{1}放跑的，但森林不会无缘无故把它带走。也许猎人们做错了事，乱喊乱骂，或是睡在了不该睡的地方。我已经尽了力，如今只能等着看这些是否足够。
+conversation.form.t.nCC	{0} already did bind the forest in order to free the {1} and make it return, but it hasn't. Hunters have tried to pay attention out in the forest, but the {2} has been missing for days already and the hope grows thinner by the day.	{0}已经施法束缚森林，想让森林放出那只{1}，让它回来，可惜至今没有成功。猎人们一直留意森林里的动静，但{2}已经失踪好几天了，大家的希望一天比一天渺茫。
+conversation.form.t.nc	{0} was out in the woods and stumbled into them by accident. He was lucky to get away alive as they didn't hesitate to attack. You really should go talk to {1} and ask him the whole story.	{0}在树林里偶然撞见了他们。他能活着逃回来真是幸运，因为那帮人毫不犹豫就动了手。你应该去找{1}，问清整件事。
 conversation.form.t.nn	There are old spells that can curse a man to take the form of a wolf, and I'm very afraid {0} knows how it is done. I believe in his jealousy {1} turned to evil ways and cursed that poor adventurer. 	有些古老的咒语能让人受诅咒、变成狼。我很担心{0}知道施咒的方法。我相信，{1}因嫉妒走上邪路，诅咒了那个可怜的冒险者。
 conversation.form.t.nn	{0} saw the stranger come from my door that morning and head off whistling and guessed what had happened. {1} has been obsessed with me for ages, even though there has never been anything more than friendship between us. He saw the adventurer as a rival for my affections, and must have decided to do something about it.	那天早晨，{0}看见那个陌生人从我家出来，吹着口哨离开，便猜到了发生的事。{1}已经迷恋我很久了，尽管我们一直只是朋友。他把那个冒险者当成了情敌，想必决定要做些什么。
-conversation.form.t.nn	{0} was out in the woods and stumbled into them by accident. He was lucky to get away alive as they didn't hesitate to attack. You really should go talk to {1} and ask him the whole story.	{0}在树林里偶然撞见了他们。他能活着逃回来真是幸运，因为那帮人毫不犹豫就动了手。你应该去找{1}，问清整件事。
 conversation.form.t.nnt	There are old spells that can curse a man to take the form of a wolf, and I'm very afraid {0} knows how it is done. I believe in his jealousy {1} turned to evil ways and cursed that poor adventurer. {2}	有些古老的咒语能让人受诅咒、变成狼。我很担心{0}知道施咒的方法。我相信，{1}因嫉妒走上邪路，诅咒了那个可怜的冒险者。{2}
 conversation.form.t.np	Got the reply from {0} yet, {1}, huh?	{1}，拿到{0}的答复了吗？
 conversation.form.t.np	They talk and imagine this and that of us next door maids as well. Things that never happened. Meh! And now {0} and the forest maid is in turn a famous tale among us real maids. Hehe. It's like that, {1}, and that's it.	他们也会议论我们这些邻家姑娘，想象出各种根本没发生过的事情。哼！现在，{0}和森林少女的故事，也成了我们这些真正姑娘之间的笑谈。呵呵。{1}，事情就是这样，没别的。
 conversation.form.t.np	{0} is telling you women's tales. I'm not going to speak more about this with you, {1}. Why don't you just leave.	{0}告诉你的都是女人编的故事。{1}，我不想再和你谈这个。你走吧。
 conversation.form.t.nt	Go tell to {0} that {1}. Then, get his reply back to me as soon as possible.	去告诉{0}，{1}。然后尽快把他的答复带回来给我。
-conversation.form.t.nt	I think {0}, one of our village elders, might be able to help to turn back the curse. {1}	{0}是我们村的一位长者，我想他也许能帮忙解除诅咒。{1}
+conversation.form.t.nt	I think {0}, one of our village elders, might be able to help to turn back the curse. {1}	{0}是我们村的一位长者，我想这位长者也许能帮忙解除诅咒。{1}
 conversation.form.t.nt	I'm no villain. I did it only out of envy. I only stole from {0} who is all too fortunate with his snares, whereas mine can remain empty for weeks on end. {1}	我不是恶人，只是一时嫉妒才这么做。我只偷了{0}的东西，他的套索陷阱总有收获，我的却能接连几周空空如也。{1}
-conversation.form.t.nt	It was {0} who let the {1} loose, but the forest wouldn't have taken it for no reason. Maybe the hunters have misbehaved, been shouting and cursing, or slept where they shouldn't have. I have done what is in my power, now we just wait and see if it is enough.	是{0}把那只{1}放跑的，但森林不会无缘无故把它带走。也许猎人们做错了事，乱喊乱骂，或是睡在了不该睡的地方。我已经尽了力，如今只能等着看这些是否足够。
+conversation.form.t.nt	That is my new punt! Thanks to you, {0} and {1} I'll be out at the lake again.	那就是我的新平底小舟！多亏了你、{0}和{1}，我又能到湖上去了。
 conversation.form.t.nt	The log you should bring to {0} needs to be carved out of not just any tree. {1}	你要送去给{0}的原木，可不能随便找棵树来做。{1}
-conversation.form.t.nt	our {0} has been {1}	我们的{0}一直在{1}
-conversation.form.t.nt	our {0} needs help with {1}	我们的{0}需要有人帮忙处理{1}
-conversation.form.t.nt	{0} just keeps talking about {1}	{0}一直在说{1}的事
 conversation.form.t.nt	{0} must have told you what kind of log it should be, right? {1}	{0}应该告诉过你需要什么样的原木吧？{1}
-conversation.form.t.nt	{0} wants to have a word with you, about {1}	{0}想和你谈谈{1}的事
-conversation.form.t.nt	{0}, the {1}	{0}，那个{1}
-conversation.form.t.ntt	Aha! {0}, that {1}. {2}. Thanks for telling me.	啊哈！{0}，那个{1}。{2}。谢谢你告诉我。
-conversation.form.t.ntt	{0} already did bind the forest in order to free the {1} and make it return, but it hasn't. Hunters have tried to pay attention out in the forest, but the {2} has been missing for days already and the hope grows thinner by the day.	{0}已经施法束缚森林，想让森林放出那只{1}，让它回来，可惜至今没有成功。猎人们一直留意森林里的动静，但{2}已经失踪好几天了，大家的希望一天比一天渺茫。
+conversation.form.t.ntt	Aha! {0}, that {1}. {2}. Thanks for telling me.	啊哈！{0}，原来是{1}。{2}谢谢你告诉我。
 conversation.form.t.p	"I am {0}."	"我是{0}。"
 conversation.form.t.p	Aha. So you have heard, {0}. From who?	啊哈，你听说了，{0}。听谁说的？
 conversation.form.t.p	As you roam the woods, {0}, remember what I've told you about the spirit of the forest.	{0}，在森林里行走时，要记住我告诉你的那些关于森林精灵的事。
@@ -1748,7 +1845,7 @@ conversation.form.t.p	Maybe I just might accept this offer. Do we have a deal no
 conversation.form.t.p	My humble thanks, {0}. Your favours will be remembered.	衷心感谢，{0}。你的恩情我们会记住。
 conversation.form.t.p	No, {0}. We are not talking. Go.	不，{0}。我们没什么好谈的，走吧。
 conversation.form.t.p	Now may I ask you, {0}, have you tried trapping birds around here lately?	{0}，我能问问，你最近有没有在这一带设陷阱捕鸟？
-conversation.form.t.p	Oh how I long to see my beloved adventurer again - alive. {0}, I seek help from you...	我多么盼望再见到心爱的冒险者——活生生的他。{0}，我想请你帮忙……
+conversation.form.t.p	Oh how I long to see my beloved adventurer again - alive. {0}, I seek help from you...	我多么盼望心爱的冒险者能活着回来，让我再次相见。{0}，我想请你帮忙……
 conversation.form.t.p	Oh, {0}, I'm so relieved. My dear adventurer is alive and a man again! While you were away he returned to me and we met briefly outside the village away from people's eyes. He is quite well, the curse is broken and I believe you are to thank for that!	哦，{0}，我总算放心了。我亲爱的冒险者还活着，而且重新变回了人！你离开时，他回来找我，我们避开众人的目光，在村外短暂见了一面。他很好，诅咒已经解除了。我想，这都是你的功劳！
 conversation.form.t.p	Phew, it is too late to ask now! You {0} didn't come to claim it in time, so I gave it to somebody else.	唉，现在问太迟了！你这个{0}没按时来取，我就给别人了。
 conversation.form.t.p	So be it, {0}.	就这样吧，{0}。
@@ -1784,200 +1881,119 @@ conversation.form.t.p	You know what, {0}, I've been thinking it is the time you 
 conversation.form.t.p	You know what, {0}, it did happen! The thief came to visit me and confessed it all. Whatever you did, it worked!	{0}，你知道吗，真的应验了！那个贼来找我，把一切都坦白了。不管你做了什么，确实奏效了！
 conversation.form.t.p	You may have come to the right man. Speak up, {0}, what is it?	你可能找对人了。{0}，说吧，什么事？
 conversation.form.t.p	You seem to be one shameless thief, {0}!	你看来就是个无耻的小偷，{0}！
+conversation.form.t.pi	I appreciate your kindness, {0}. So, one {1} is what I'm asking.	谢谢你的好意，{0}。我需要{1}，只要一个。
 conversation.form.t.pt	I appreciate your kindness, {0}. So, {1} is what I'm asking.	谢谢你的好意，{0}。我需要的就是{1}。
 conversation.form.t.pt	I need all my gear, {0}, and if you do also then so be it. {1} is all I can trade away, if you care.	{0}，我自己的装备也都得留着用。既然你也一样，那就算了。如果你还有兴趣，我能拿出来交易的只有{1}。
 conversation.form.t.pt	Many thanks, {0}! You are not only {1}, but generous too.	非常感谢，{0}！你不但是{1}，而且很慷慨。
 conversation.form.t.pt	You have earned a reward, {0}. {1}	{0}，你赢得了报酬。{1}
-conversation.form.t.t	 I have vague recollection of the shelter location, and if you go quickly there still might be bloodscapes and {0} tracks to be found.	我还依稀记得庇护所的位置。如果你赶快过去，也许还能找到血迹和{0}的足迹。
 conversation.form.t.t	 They say there is {0} to be found.	据说那里能找到{0}。
-conversation.form.t.t	"Here, take these {0}."	"来，收下这些{0}。"
-conversation.form.t.t	"How are those {0} coming along?"	"那些{0}做得怎么样了？"
-conversation.form.t.t	"How's that {0} coming along?"	"那件{0}做得怎么样了？"
-conversation.form.t.t	"I want you to have this {0}."	"我想把这件{0}送给你。"
-conversation.form.t.t	"I'd like some {0}, please."	"请给我一些{0}。"
-conversation.form.t.t	"I'd like to have {0}, please."	"我想要一件{0}。"
 conversation.form.t.t	"{0}"	"{0}"
 conversation.form.t.t	*{0}	*{0}
 conversation.form.t.t	A while ago {0} was inside 	不久前，{0}还在
-conversation.form.t.t	About that {0}...	说到那个{0}……
 conversation.form.t.t	Actually, {0}.	其实，{0}。
-conversation.form.t.t	Adventurer's {0}	冒险者的{0}
 conversation.form.t.t	Ah, yes. Tell him that {0}.	啊，对。告诉他，{0}。
 conversation.form.t.t	And as usual lately, {0}.	最近还是老样子，{0}。
 conversation.form.t.t	And just what did you {0} think of offering?	你这个{0}，到底打算拿什么来换？
 conversation.form.t.t	And there's one more spell you ought to know. {0}	还有一道咒语你应该知道。{0}
-conversation.form.t.t	Aren't there other means to get the {0} back?	难道没有别的办法把{0}找回来吗？
-conversation.form.t.t	Assumed whereabouts of the {0}	{0}可能所在的位置
 conversation.form.t.t	At least a moment ago {0} was wandering around here 	至少刚才，{0}还在这附近走动
 conversation.form.t.t	But it's more interesting that {0}.	不过更有意思的是，{0}。
 conversation.form.t.t	But {0}.	不过，{0}。
-conversation.form.t.t	Could it be that the {0} I see over there is for me? If so, would you pick it up and deliver...	那边那件{0}难道是带给我的？如果是，能不能请你捡起来交给我……
-conversation.form.t.t	Could you refresh my memory about that {0}?	能再提醒我一下那个{0}的事吗？
-conversation.form.t.t	Creatures in the forest cover are not in our world, but in the world of spirits. Should you run into this {0} you wouldn't see it at all, or it might look like a sheer tree trunk to you. It is freed back to our world only when the forest gives in to my commands and releases it. You may help though, if you are the kind.	被森林隐去的生灵不在我们的世界，而在精灵的世界。即使你碰上这只{0}，也完全看不见它，或者在你眼里，它只是一截树干。只有森林服从我的命令、释放它时，它才会回到我们的世界。如果你愿意，也可以帮忙。
 conversation.form.t.t	Disturbing rumor about {0} has been spreading around here lately.	最近这里一直流传着有关{0}的令人不安的传言。
 conversation.form.t.t	Don't you worry about that. It is a long story. Just go tell him that {0}.	别担心，说来话长。你只管去告诉他，{0}。
 conversation.form.t.t	Drop our goods right now, you {0}!	马上放下我们的东西，你这个{0}！
 conversation.form.t.t	Get the job done and {0}.	把事情办好，{0}。
 conversation.form.t.t	Give our {0} back! It's not for trade!	把我们的{0}还回来！那不是拿来交易的！
-conversation.form.t.t	Go where the {0} is, and there you can perform this spell. 	到那只{0}所在的地方，你就可以在那里施展这道咒语。
 conversation.form.t.t	Have that {0} tanned first then let's see about it.	先把那件{0}鞣制好，再来商量吧。
 conversation.form.t.t	He asked me to tell you that {0}.	他让我告诉你，{0}。
 conversation.form.t.t	Here's a fishing spell that might interest you. {0}	这里有一道捕鱼咒语，你也许会感兴趣。{0}
-conversation.form.t.t	Hey, I can help you. I will seek that {0} of yours.	我可以帮你，我会去寻找你那只{0}。
-conversation.form.t.t	How did you manage to lose a {0} just like that?	你怎么就这样弄丢了一只{0}？
-conversation.form.t.t	How is it going, have you found the {0} yet?	怎么样，找到那只{0}了吗？
 conversation.form.t.t	How many times does {0} like you need to be told off before you stop!	像你这样的{0}，到底要警告多少次才肯住手！
-conversation.form.t.t	I can make you {0}.	我可以给你制作{0}。
 conversation.form.t.t	I certainly don't want your unknown {0}.	我当然不想要你那来历不明的{0}。
-conversation.form.t.t	I don't care to get back anything else than the {0}. Rest of my equipment out there is yours to keep, if you find them useful.	除了那件{0}，其他东西我都不在意。留在那里的其余装备，你觉得有用就拿去吧。
 conversation.form.t.t	I don't need any more {0}.	我不需要更多{0}。
-conversation.form.t.t	I have this lucky {0} which I now want to give you. 	我有这件能带来好运的{0}，现在想把它送给你。
-conversation.form.t.t	I heard there's a {0} in the forest cover.	我听说有一只{0}被森林隐去了。
 conversation.form.t.t	I hope this spell finds you well. {0}	希望这道咒语能帮到你。{0}
 conversation.form.t.t	I hope this suits you on your future fishing days. {0}	希望这能帮到你今后的捕鱼。{0}
 conversation.form.t.t	I hope this will help you on your future hunting days. {0}	希望这能帮到你今后的狩猎。{0}
-conversation.form.t.t	I might try to help you with that {0}.	我可以试着帮你找那只{0}。
 conversation.form.t.t	I think {0} is around here, but I don't know where exactly.	我想{0}就在这附近，但我不知道具体在哪里。
-conversation.form.t.t	I was thinking if I could help to find this {0}.	我在想，能不能帮忙找到这只{0}。
-conversation.form.t.t	I went and bent three young birch trees upon a forest trail, tied the tops together with a rope and force. I spoke my commands, and thus the forest is bound. Not until the spirits release our {0} from the forest cover, shall I release those binds. The forest is upset with us, but I have the words and forces of mine to make it obey.	我在林中小径旁压弯了三棵小桦树，用绳索把树梢牢牢绑在一起。我说出命令，森林便受了束缚。精灵若不把我们的{0}从森林遮隐中释放出来，我就不解开这些束缚。森林对我们很不满，可我有言语和力量让它服从。
 conversation.form.t.t	I wouldn't want to reject those {0}, but I'm too burdened to carry them.	我并不是不想要那些{0}，只是负重太多，拿不动了。
 conversation.form.t.t	I'll get your {0} here and also give you a rope so you can leash it.	我会把你的{0}牵过来，再给你一根绳子，好让你拴住它。
-conversation.form.t.t	I'm afraid that {0} is too much for me to carry right now.	恐怕我现在拿不动那么多{0}。
+conversation.form.t.t	I'm afraid that {0} is too much for me to carry right now.	恐怕我现在拿不动{0}。
 conversation.form.t.t	I'm pleasantly surprised. Maybe you are not {0} after all.	真叫我意外。也许你并不是{0}。
 conversation.form.t.t	I'm sorry to disappoint {0}, but I don't have anything to trade.	抱歉让{0}失望了，我没什么可交易的。
-conversation.form.t.t	I'm working on it. Come ask again {0}.	我正在做。{0}再来问吧。
-conversation.form.t.t	I've heard about spells to make bird thieves confess. I just fear it would draw too much attention if I go asking instructions, or performing spells, on my own. This needs to be judged by a spell - if there only was a fair {0} to do it on my behalf.	我听说过让偷鸟贼认罪的咒语，只是担心自己去打听或施法会太引人注意。这事需要由咒语来裁断，要是有个公正的{0}肯替我做就好了。
-conversation.form.t.t	I've heard that if you get frightened in the forest you may end up in the forest cover. The forest covers you, and you go missing as the forest folk takes you within the world of spirits. It's all different and backwards there, and that's how I felt. Well, a certain {0} had startled me earlier, but I wasn't frightened. However, something that I can't explain any better got upon me.	我听说在森林里受到惊吓，就可能被森林隐去。森林会遮住你，林中之民会把你带进精灵的世界，让你从世间消失。那里的一切都不同，甚至是颠倒的，我当时就是那种感觉。之前确实有只{0}惊动了我，但我并没害怕。总之，有种我说不清的力量缠上了我。
 conversation.form.t.t	If I get it back, you'll get rewarded with {0}.	如果能找回来，我会给你{0}作为报酬。
-conversation.form.t.t	If it's still alive and found by you I'm sure it won't hesitate to follow. Just stay safe from beasts of the forest, both of you. I'll put my hope in you and await to see you return back to me with the {0}.	只要它还活着，又被你找到，我相信它一定愿意跟你走。你们两个都要避开林中野兽，平平安安。我把希望寄托在你身上，等你带着那只{0}回来。
-conversation.form.t.t	If we don't get where I wanted within {0} I think I have to continue on my own.	如果再过{0}还到不了我要去的地方，我想就只能独自继续走了。
-conversation.form.t.t	If you can find the poor {0} and bring it back to me I will make sure that you will be rewarded up to one third of its value with any of our goods you desire. How's that?	如果你能找到那只可怜的{0}并把它带回来，我会从我们的货物中任你挑选，报酬最多可达它价值的三分之一。怎么样？
-conversation.form.t.t	If you could bring me {0} I would be very grateful.	如果你能给我带来{0}，我会非常感激。
 conversation.form.t.t	If you know the route I will gladly follow you. Oh, and when we reach the village I would surely like to reward you, say with {0}.	只要你知道路，我很愿意跟着你走。到了村庄，我当然想答谢你，比如给你{0}。
 conversation.form.t.t	It appears you've got {0} and that's just what I happen to need. 	看来你带着{0}，恰好就是我需要的。
 conversation.form.t.t	It can be tricky and demanding, but try to stay in good terms with spirits of the water and you'll be favoured. I'm sure that over time you'll learn the many means to please and cope with the water folk, but there is one last spell I would like to tell you. I am talking about {0}, which is something to bear in mind if you are to live off the waters.	这事也许复杂费力，但只要尽量与水中精灵和睦相处，你就会得到眷顾。日子久了，你会学到许多取悦水中之民、与它们打交道的办法。不过还有最后一道咒语，我想告诉你。我说的是{0}，若你想靠水域谋生，就该记在心里。
 conversation.form.t.t	It had {0} in it like a proper punt ought to have. Water folk was pleased with us. Going out at the lake with just any punt is not for me.	它和一条像样的平底小舟一样，带着{0}。水中之民对我们很满意。随便弄条船就下湖，那可不适合我。
-conversation.form.t.t	It will be ready {0}.	{0}就能做好。
-conversation.form.t.t	It will take me {0} to make it.	做这件东西需要{0}。
-conversation.form.t.t	It will take me {0} to make them.	做这些东西需要{0}。
-conversation.form.t.t	It's all yours to keep, and makes up for {0} of your remaining reward.	这些都归你，抵作你剩余报酬的{0}。
+conversation.form.t.t	It's all yours to keep, and makes up for {0} of your remaining reward.	这些都归你；你剩余报酬中，{0}由此付清。
 conversation.form.t.t	It's an herbal cure I make with the most potent herbs around. I call it {0} and a dose of it is a handy thing to have on hand if you find yourself in a bad fix in the wilderness. I've never heard anyone complain about its effectiveness in wound treatment, and it makes a healthy herbal beverage too.	这是我用附近药效最强的草药配成的药，叫作{0}。如果你在荒野中陷入困境，手边有一剂会很管用。我从没听谁抱怨过它治伤的效果，而且泡成草药饮品也有益健康。
 conversation.form.t.t	It's just a spell a hunter might appreciate. About {0}.	这只是一道猎人可能用得上的咒语，讲的是{0}。
 conversation.form.t.t	It's just a spell for a fisherman who wants to learn about {0}.	这只是一道捕鱼人可能用得上的咒语，讲的是{0}。
-conversation.form.t.t	It's some {0} instructions for you then.	那我就给你讲一些{0}的技巧。
 conversation.form.t.t	It's spell about {0}.	这是一道关于{0}的咒语。
 conversation.form.t.t	It's you who wants {0}, not me.	想要{0}的是你，可不是我。
 conversation.form.t.t	Many unpleasant rumors about {0} have come to our attention.	我们听说了不少有关{0}的坏传闻。
 conversation.form.t.t	Mmm. And if it matters to you, {0}.	嗯。还有，如果你关心的话，{0}。
-conversation.form.t.t	My equipment was at the shelter, but afraid of the {0} still around I didn't dare to go get them and left while still conscious. 	我的装备还留在庇护所，可我怕那只{0}仍在附近，不敢回去拿，便趁自己还清醒时离开了。
 conversation.form.t.t	My pleasure to start trading with {0}.	很高兴和{0}做买卖。
-conversation.form.t.t	My {0}! You really found it! I'm ever so thankful for your help.	我的{0}！你真的找到了！我实在太感谢你的帮助了。
 conversation.form.t.t	Need for {0}	需要{0}
-conversation.form.t.t	No luck with finding the {0} yet, hmm?	还没找到那只{0}，是吗？
 conversation.form.t.t	No thanks, we have enough {0} already.	不，谢谢，我们已经有足够多的{0}了。
 conversation.form.t.t	No, we don't need more {0}. We have decent reserves already.	不，我们不需要更多{0}，储备已经够多了。
-conversation.form.t.t	Now I'm eager to have that {0} lesson.	现在我很想听听那堂{0}课。
 conversation.form.t.t	Now it's time for me to go back home. I won't be {0} any longer.	现在我该回家了，不会再{0}了。
-conversation.form.t.t	Now look at that, you found and brought our runaway {0} back! Now it is our turn to take good care of it, and to settle your reward.	看哪！你找到了我们跑丢的{0}，还把它带了回来！现在轮到我们好好照顾它，并给你报酬了。
-conversation.form.t.t	Oh! You've fetched me all the precious {0} I wanted! May the spirits smile on you, friend, thank you.	哦！我要的珍贵{0}，你已经全带来了！愿精灵眷顾你，朋友，谢谢你。
 conversation.form.t.t	Oh, and let me reward you with {0}.	哦，让我用{0}来答谢你。
 conversation.form.t.t	Oh, and {0}.	哦，还有，{0}。
 conversation.form.t.t	Otherwise, {0}.	其他方面，{0}。
 conversation.form.t.t	Our neighbours came to warn us about {0}.	邻居们来警告我们，要小心{0}。
-conversation.form.t.t	Our {0} might know spells for the purpose, but it may be a different story to get him to speak.	我们的{0}也许知道有关的咒语，不过能不能让他开口就是另一回事了。
 conversation.form.t.t	Say, would it be possible for you to give me {0}, huh?	那么，你能不能给我{0}呢？
-conversation.form.t.t	So far you have been given {0} of your whole reward. You can claim the rest whenever you please.	到目前为止，你已经领到全部报酬的{0}。剩下的，随时可以来领取。
+conversation.form.t.t	So far you have been given {0} of your whole reward. You can claim the rest whenever you please.	到目前为止，你的报酬中，{0}已经交给了你。剩下的，随时可以来领取。
 conversation.form.t.t	So, we talked about me {0}... Right?	那么，我们刚才谈到让我{0}……对吧？
 conversation.form.t.t	Some reward for the work. Sure. I can promise that {0}.	干活当然要有报酬。我可以答应你，{0}。
 conversation.form.t.t	Stay away from angering the spirit of the forest. Always be humble and modest, and you'll be favoured. Over time you'll learn more from your own experience. But now, there is this one spell I would like to teach you. It is {0}, which is something to bear in mind if you'd like to see your trapping and hunting prosperous.	别惹怒森林精灵。时刻保持谦逊，你就会得到眷顾。日子久了，你会从自己的经历中领悟更多。不过眼下，我想先教你一道咒语。它叫{0}，若想让设陷和狩猎有所收获，就该记在心里。
 conversation.form.t.t	That {0} is not of quality I expect.	这件{0}的品质不合我的要求。
 conversation.form.t.t	That {0} is not yours.	那件{0}不是你的。
 conversation.form.t.t	That {0} is unworthy in this barter.	这件{0}在这笔交易里不值什么。
-conversation.form.t.t	That's fine with me. I can come {0}. Just be prepared to reward my days of service afterwards.	我没问题，可以陪你{0}。不过结束后，你得按我出力的天数付报酬。
-conversation.form.t.t	That's true, but I have already bound the forest and my lock is strong. The forest ought to release our {0} soon enough and then it is to be found, unless the spirits are greatly angered with us.	没错，但我已经束缚了森林，而且束缚很牢固。只要精灵没有对我们极度愤怒，森林应该很快就会释放我们的{0}，到时就能找到它了。
-conversation.form.t.t	The morning I saw my beloved adventurer the last time he spoke about a place {0}. He was heading there to dwell for a while. 	最后一次见到我心爱的冒险者，是在那天早晨。他谈到{0}的一个地方，正准备去那里住一阵子。
-conversation.form.t.t	The only precious item that was left there is my {0}. My father gave it to me when I was a kid, and it's the only thing left of my family.	留在那里唯一贵重的东西，就是我的{0}。那是小时候父亲给我的，也是我家人留下的唯一念想。
-conversation.form.t.t	The rest is yours to keep, and makes up for {0} of your remaining reward.	剩下的都归你，抵作你剩余报酬的{0}。
-conversation.form.t.t	They aren't our own people, that's for sure. It's most likely a band of {0} men. But little we know about them as they know how to keep hidden.	可以肯定，他们不是我们自己人，很可能是一帮{0}人。不过他们善于隐藏，我们知道得很少。
+conversation.form.t.t	That's fine with me. I can come {0}. Just be prepared to reward my days of service afterwards.	我没问题，可以{0}。不过结束后，你得按我出力的天数付报酬。
+conversation.form.t.t	The rest is yours to keep, and makes up for {0} of your remaining reward.	剩下的都归你；你剩余报酬中，{0}由此付清。
 conversation.form.t.t	Unpleasant news about {0} have reached us.	有关{0}的坏消息已经传到我们这里。
-conversation.form.t.t	Very well. You shall have {0}.	很好，我会为你准备{0}。
 conversation.form.t.t	We don't need that many {0}.	我们不需要那么多{0}。
 conversation.form.t.t	We have received many news about {0}.	我们收到了不少有关{0}的消息。
 conversation.form.t.t	We might have {0} for sale, if you are interested.	如果你感兴趣，我们也许有{0}可以出售。
-conversation.form.t.t	We want your {0}.	我们要你的{0}。
 conversation.form.t.t	We've been warned about {0} at this area.	我们收到过警告，说这附近有{0}。
 conversation.form.t.t	Well, I think I have everything I need to start {0} now!	好了，我想现在已经备齐了{0}所需的一切！
 conversation.form.t.t	What!? You consider {0} valuable? Well, I do not.	什么！？你觉得{0}有价值？我可不这么想。
-conversation.form.t.t	When the {0} gets freed it would help to have somebody around there to guide it back safely. Somebody who is on good terms with spirits of the forest, otherwise you may bring back nothing but misfortunes upon yourself. If you have the will and get along with the forest folk you may be of use here.	等那只{0}获释时，要是有人在那里把它安全领回来，就再好不过了。那个人得与森林精灵相处融洽，否则只会给自己招来不幸。如果你愿意，又懂得与林中之民相处，也许就能帮上忙。
-conversation.form.t.t	Where would I find this {0}?	我在哪里能找到这个{0}？
 conversation.form.t.t	Would you help me then? If so, I can offer {0}.	那么，你愿意帮我吗？我可以给你{0}。
 conversation.form.t.t	Yes. He said that {0}.	对，他说，{0}。
-conversation.form.t.t	You are not allowed to {0} at our property!	不许你在我们的地盘上{0}！
-conversation.form.t.t	You could teach me some {0} skills?	你能教我一些{0}技艺吗？
 conversation.form.t.t	You dare to ask, {0}! You didn't come to claim it in time, so I don't have it for you anymore.	你这个{0}，还敢来问！你没按时来取，我已经不给你留着了。
 conversation.form.t.t	You try to trade with {0}? No thanks.	你想用{0}来交易？不，谢谢。
 conversation.form.t.t	You want that {0}? Very well. Now make a trade and we'll see about that.	你想要那只{0}？很好。你先出价，我们再来商量。
-conversation.form.t.t	You will notice the value of my advices the next time your {0} skills are truly needed.	下次真正用到{0}技艺时，你就会明白我的指点有什么价值。
 conversation.form.t.t	You {0} need to pay your debt right now!	你这个{0}，马上还清欠账！
-conversation.form.t.t	You're welcome. We are grateful for getting our {0} back.	不用谢，我们很感激你找回了我们的{0}。
 conversation.form.t.t	You're welcome. {0}	不用谢。{0}
-conversation.form.t.t	Your bravery will appreciated by {0} people!	{0}人会感激你的勇敢！
-conversation.form.t.t	Your memory went missing? Well, so did our {0}.	你失忆了？好吧，我们的{0}也失踪了。
-conversation.form.t.t	Your reward covers {0} of this. The rest of it you have to pay.	你的报酬可以抵掉其中的{0}，剩下的得由你支付。
+conversation.form.t.t	Your reward covers {0} of this. The rest of it you have to pay.	这其中，{0}可用你的报酬抵付，其余得由你支付。
 conversation.form.t.t	[info] {0}	[说明] {0}
-conversation.form.t.t	a {0} lesson	一堂{0}课
-conversation.form.t.t	and {0}.	还有{0}。
-conversation.form.t.t	gives you {0}.	给了你{0}。
-conversation.form.t.t	one {0}	一个{0}
-conversation.form.t.t	teaches you his knowledge of {0}.	把自己的{0}知识传授给你。
 conversation.form.t.t	{0} Thank you for your help. Well, let's settle that reward of yours now, shall we?	{0}谢谢你的帮助。好了，现在来商量给你的报酬吧？
-conversation.form.t.t	{0} in the forest cover	被森林隐去的{0}
 conversation.form.t.t	{0} is right over there, behind your back.	{0}就在那里，在你身后。
 conversation.form.t.t	{0} is right over there, you see.	你看，{0}就在那边。
 conversation.form.t.t	{0}..	{0}……
 conversation.form.t.t	{0}? No thank you.	{0}？不，谢谢。
 conversation.form.t.t	{0}? Those aren't needed.	{0}？我们不需要那些。
-conversation.form.t.tg	Not here, but you can find a {0} blacksmith in a village {1}.	这里没有，不过你可以在{1}的一个村庄找到一位{0}铁匠。
-conversation.form.t.tgttt	There's a treasure {0} {1}. It is {2}, {3}. They say there is {4} to be found. I wish you all the luck finding it!	有一处宝藏{0}{1}。它{2}，{3}。据说那里能找到{4}。祝你顺利找到它！
+conversation.form.t.tc	we're living {0} now, our {1} can explain	我们如今正经历{0}，{1}可以向你解释
+conversation.form.t.tc	{0}. {1} can tell you	{0}。{1}可以告诉你
+conversation.form.t.tg	A while ago {0} was inside {1}.	不久前，{0}还在室内，{1}。
+conversation.form.t.tg	At least a moment ago {0} was wandering around here {1}.	至少刚才，{0}还在附近走动，{1}。
+conversation.form.t.tg	Not here, but you can find a {0} blacksmith in a village {1}.	这里没有，不过有个村庄有一位铁匠，技艺等级为{0}；{1}。
+conversation.form.t.tg	There's a treasure {0} {1}.	{1}，{0}有一处宝藏。
+conversation.form.t.tgttt	There's a treasure {0} {1}. It is {2}, {3}. They say there is {4} to be found. I wish you all the luck finding it!	{1}，{0}有一处宝藏。它{2}，{3}。据说那里能找到{4}。祝你顺利找到它！
+conversation.form.t.th	I will be {0} {1} more. Then it's time for me to go back home.	我还会{0}{1}，然后就该回家了。
 conversation.form.t.ti	You cannot {0} {1} while it is being worn.	{1}正穿戴着，不能{0}它。
 conversation.form.t.ti	You cannot {0} {1} while it is in use.	{1}正在使用，不能{0}它。
 conversation.form.t.ti	You cannot {0} {1}!	你不能{0}{1}！
+conversation.form.t.tj	I trust you are {0} already, but with my {1} experience I could 	我知道你在这方面已经达到{0}水平，不过凭我在{1}方面的经验，我还是能
+conversation.form.t.tj	I trust you are {0} already, but with my {1} experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到{0}水平，不过凭我在{1}方面的经验，我还是能教你进一步提高这些本领。
+conversation.form.t.tj	I'm {0} in {1} 	我的{1}技艺等级为{0}，
+conversation.form.t.tj	I'm {0} with {1}	我使用{1}的技艺等级为{0}，
+conversation.form.t.tj	and {0} with {1}.	我的{1}技艺等级也为{0}。
 conversation.form.t.tk	{0} of {1} origin	{1}出产的{0}
-conversation.form.t.tn	If the {0} is still alive it's to be found around there when the spirits release it from the forest cover. Keep it safe from the beasts and I trust it's eager to follow you. Guide it back to {1}. He must have promised you a reward.	如果那只{0}还活着，等精灵把它从森林遮隐中释放出来，就能在那一带找到它。别让野兽伤到它，我相信它会愿意跟着你。把它领回{1}那里，他应该答应过给你报酬。
-conversation.form.t.tn	Yes. We are proud to have {0} {1} as our blacksmith.	是的，{0}{1}就是我们的铁匠，我们很为他骄傲。
-conversation.form.t.tn	we're living {0} now, our {1} can explain	我们如今正过着{0}的日子，{1}可以向你解释
-conversation.form.t.tn	{0}. {1} can tell you	{0}。{1}可以告诉你
-conversation.form.t.tnn	They are forest robbers and avoid settled areas knowing it's damn well safer for them! Of all the {0} people around here only our {1} has ever met them - and far from settlements. People of neighbouring villages haven't seen or barely even heard about them, but who knows if there are silent corpses in the woods already! After what {2} saw we know for sure how ruthless and pitiless bunch they are.	他们是森林强盗，知道避开聚落才更安全！附近所有的{0}人中，只有我们的{1}遇见过他们，而且是在远离聚落的地方。邻村的人没见过他们，甚至很少听说，可谁知道树林里是否已经躺着无声的尸体！听过{2}的见闻，我们很清楚这帮人有多残忍无情。
-conversation.form.t.tp	It is not your {0} being lost, {1}, but we would surely appreciate some help.	{1}，丢的虽不是你的{0}，但如果你愿意帮忙，我们一定很感激。
+conversation.form.t.tn	Yes. We are proud to have {0} {1} as our blacksmith.	是的，我们很自豪，{0}{1}正是我们的铁匠。
 conversation.form.t.tp	You are such {0}, {1}! I hope we can repay your favours one day.	你真是{0}，{1}！希望有一天能报答你的恩情。
 conversation.form.t.tt	 It is {0}, {1}.	它{0}，{1}。
-conversation.form.t.tt	A while ago {0} was inside {1}.	不久前，{0}还在{1}。
-conversation.form.t.tt	At least a moment ago {0} was wandering around here {1}.	至少刚才，{0}还在这附近的{1}走动。
-conversation.form.t.tt	Early in the morning, as I was gathering branches for a fire, I suddenly stumbled into an angry {0}. I tried to disengage, but the {1} kept following me, and eventually we fought. 	那天清晨，我正在收集生火用的树枝，突然撞见一只暴怒的{0}。我试着脱身，可那只{1}一直跟着我，最后我们打了起来。
-conversation.form.t.tt	Go where the {0} is, and there you can perform this spell. {1}	到那只{0}所在的地方，你就可以在那里施展这道咒语。{1}
-conversation.form.t.tt	I escaped. There were {0} of them and I couldn't have fought such a band of armed {1} men alone. 	我逃了出来。他们有{0}人，我不可能独自对抗这么一帮全副武装的{1}人。
-conversation.form.t.tt	I have seen it in a dream that the {0} is {1}. In the forest cover the animal itself is invisible to us, but its tracks are not. And therein lies your chance to locate it, and to hasten the forest to release it with sage's advice. With a spell, if you can and dare.	我在梦里看见，那只{0}正在{1}。被森林隐去后，我们看不见动物本身，却还能看见它的足迹。你可以借此找到它，再依照智者的指点催促森林释放它。如果你有本事、有胆量，就施一道咒语。
-conversation.form.t.tt	I have this lucky {0} which I now want to give you. {1}	我有这件能带来好运的{0}，现在想把它送给你。{1}
-conversation.form.t.tt	I reckon your {0} skills are of {1} level so I could surely 	我看你的{0}技艺处在{1}水平，所以我一定能
-conversation.form.t.tt	I reckon your {0} skills are of {1} level so I could surely teach you to improve with that a bit more.	我看你的{0}技艺处在{1}水平，所以我一定能教你进一步提高这些本领。
-conversation.form.t.tt	I surely want my {0} back if you care to go look for it. If you find my shelter, the {1} should be lying right beside it. 	如果你愿意去找，我当然想拿回自己的{0}。只要找到我的庇护所，那件{1}应该就在旁边。
-conversation.form.t.tt	I trust you are {0} already, but with my {1} experience I could 	我知道你已经达到{0}水平，不过凭我的{1}经验，我还是能
-conversation.form.t.tt	I trust you are {0} already, but with my {1} experience I could teach you to improve with that a bit more.	我知道你已经达到{0}水平，不过凭我的{1}经验，我还是能教你进一步提高这些本领。
-conversation.form.t.tt	I will be {0} {1} more. Then it's time for me to go back home.	我还会{0}{1}，然后就该回家了。
-conversation.form.t.tt	I'll get started with those {0}, and expect to see you come claim them after {1}.	我会开始制作这些{0}，等{1}过后，你再来领取。
-conversation.form.t.tt	I'll get started with your {0}, and expect to see you come claim it after {1}.	我会开始制作你的{0}，等{1}过后，你再来领取。
-conversation.form.t.tt	I'm {0} in what I do, and my goods are of {1} quality.	我的手艺达到{0}水平，做出的东西品质也有{1}。
-conversation.form.t.tt	I'm {0} in {1} 	我的{1}技艺达到{0}水平
-conversation.form.t.tt	I'm {0} with {1}	我使用{1}达到{0}水平
+conversation.form.t.tt	I'm {0} in what I do, and my goods are of {1} quality.	我的手艺等级为{0}，做出的东西具有{1}品质。
 conversation.form.t.tt	It appears you've got {0} and that's just what I happen to need. {1}	看来你带着{0}，恰好就是我需要的。{1}
-conversation.form.t.tt	My equipment was at the shelter, but afraid of the {0} still around I didn't dare to go get them and left while still conscious. {1}	我的装备还留在庇护所，可我怕那只{0}仍在附近，不敢回去拿，便趁自己还清醒时离开了。{1}
-conversation.form.t.tt	The morning I saw my beloved adventurer the last time he spoke about a place {0}. He was heading there to dwell for a while. {1}	最后一次见到我心爱的冒险者，是在那天早晨。他谈到{0}的一个地方，正准备去那里住一阵子。{1}
-conversation.form.t.tt	There's a treasure {0} {1}.	有一处宝藏{0}{1}。
-conversation.form.t.tt	They are one filthy band of {0} men - I took a notice of that. And there were {1} of them, all armed and fit.	我留意到，他们是一帮肮脏的{0}人。有{1}个人，个个身强力壮，带着武器。
-conversation.form.t.tt	and {0} with {1}.	使用{1}也达到{0}水平。
-conversation.form.t.ttt	Early in the morning, as I was gathering branches for a fire, I suddenly stumbled into an angry {0}. I tried to disengage, but the {1} kept following me, and eventually we fought. {2}	那天清晨，我正在收集生火用的树枝，突然撞见一只暴怒的{0}。我试着脱身，可那只{1}一直跟着我，最后我们打了起来。{2}
-conversation.form.t.ttt	I escaped. There were {0} of them and I couldn't have fought such a band of armed {1} men alone. {2}	我逃了出来。他们有{0}人，我不可能独自对抗这么一帮全副武装的{1}人。{2}
-conversation.form.t.ttt	I surely want my {0} back if you care to go look for it. If you find my shelter, the {1} should be lying right beside it. {2}	如果你愿意去找，我当然想拿回自己的{0}。只要找到我的庇护所，那件{1}应该就在旁边。{2}
 conversation.form.t.v	#{0}	#{0}
 conversation.form.t.v	Good! And then {0} more and it's all done...	好！再来{0}个就齐了……
 conversation.form.t.v	Just pile them up anywhere in the yard. If you get them here in {0} days, I'll reward you.	把它们堆在院子里就好。如果你能在{0}天内运来，我会给你报酬。
@@ -1989,7 +2005,9 @@ conversation.form.t.v	You are rewarded with {0} squirrel hides worth of goods of
 conversation.form.t.v	you will be given {0} squirrel hides worth of goods of your choice	你可以任意挑选价值{0}张松鼠皮的货物
 conversation.form.t.v	{0}	{0}
 conversation.form.t.v	{0}.2	{0}.2
-conversation.form.t.vt	{0} of those {1}	{1}中的{0}个
+conversation.form.t.v/	I escaped. There were {0} of them and I couldn't have fought such a band of armed {1} men alone. 	我逃了出来。他们有{0}人，我不可能独自对抗这么一帮全副武装的{1}。
+conversation.form.t.v/t	I escaped. There were {0} of them and I couldn't have fought such a band of armed {1} men alone. {2}	我逃了出来。他们有{0}人，我不可能独自对抗这么一帮全副武装的{1}。{2}
+conversation.form.t.vi	{0} of those {1}	{1}中的{0}个
 conversation.form.t.vvv	#{0} {1}*{2}	#{0} {1}*{2}
 conversation.form.t.vvvvv	do r_lair ({0} num) at {1},{2} / soc {3} cult {4}	生成强盗巢穴（{0}人），位置{1},{2}，社会{3}，文化{4}
 conversation.form.t.ww	During the day the temperature will be {0} During the night the temperature will be {1}	白天气温将{0} 夜间气温将{1}
@@ -2025,14 +2043,31 @@ conversation.lexical.corpse	{0},	{0},
 conversation.lexical.count	{0} {1}	{0}个{1}
 conversation.lexical.craft	{0} {1}	{0}{1}
 conversation.lexical.craft	{0} {1},	{0}个{1},
+conversation.lexical.crafted-animal-format	Cured de-haired {0}-skin	腌制的脱毛{0}生皮
+conversation.lexical.crafted-animal-format	Cured {0}-skin	腌制的{0}生皮
 conversation.lexical.crafted-animal-format	De-haired {0}-skin	脱毛的{0}生皮
 conversation.lexical.crafted-animal-format	Dried {0} tendon	干{0}肌腱
+conversation.lexical.crafted-animal-format	Rinsed {0}-skin	漂洗的{0}生皮
+conversation.lexical.crafted-animal-format	Soaked {0}-skin	浸泡的{0}生皮
+conversation.lexical.crafted-animal-format	Tanning {0}-skin	鞣制中的{0}生皮
 conversation.lexical.crafted-animal-format	clean {0}-skin	刮净的{0}生皮
+conversation.lexical.crafted-animal-format	cured de-haired {0}-skin	腌制的脱毛{0}生皮
+conversation.lexical.crafted-animal-format	cured {0}-skin	腌制的{0}生皮
 conversation.lexical.crafted-animal-format	de-haired {0}-skin	脱毛的{0}生皮
 conversation.lexical.crafted-animal-format	dried {0} tendon	干{0}肌腱
+conversation.lexical.crafted-animal-format	rinsed {0}-skin	漂洗的{0}生皮
+conversation.lexical.crafted-animal-format	soaked {0}-skin	浸泡的{0}生皮
+conversation.lexical.crafted-animal-format	tanning {0}-skin	鞣制中的{0}生皮
+conversation.lexical.crafted-animal-format	{0} bone	{0}骨头
 conversation.lexical.crafted-animal-format	{0} cut	{0}肉块
+conversation.lexical.crafted-animal-format	{0} droppings	{0}粪便
+conversation.lexical.crafted-animal-format	{0} fat	{0}脂肪
+conversation.lexical.crafted-animal-format	{0} feather	{0}羽毛
 conversation.lexical.crafted-animal-format	{0} fur	{0}毛皮
 conversation.lexical.crafted-animal-format	{0} leather	{0}皮革
+conversation.lexical.crafted-animal-format	{0} skull	{0}头骨
+conversation.lexical.crafted-animal-format	{0} tendon	{0}肌腱
+conversation.lexical.crafted-animal-format	{0} tooth	{0}牙齿
 conversation.lexical.crafted-animal-format	{0}-skin	{0}生皮
 conversation.lexical.crafted-name-format	Dried retted {0}	晾干的沤制{0}
 conversation.lexical.crafted-name-format	Retted {0}	沤制的{0}
@@ -2098,8 +2133,10 @@ conversation.lexical.crafted-name-format	{0} cellar	{0}地窖
 conversation.lexical.crafted-name-format	{0} cellars	{0}地窖
 conversation.lexical.crafted-name-format	{0} cloak	{0}斗篷
 conversation.lexical.crafted-name-format	{0} cloaks	{0}斗篷
+conversation.lexical.crafted-name-format	{0} cloth	{0}布
 conversation.lexical.crafted-name-format	{0} cloth cord	{0}布绳
 conversation.lexical.crafted-name-format	{0} cloth cords	{0}布绳
+conversation.lexical.crafted-name-format	{0} cloths	{0}布
 conversation.lexical.crafted-name-format	{0} club	{0}棍棒
 conversation.lexical.crafted-name-format	{0} clubs	{0}棍棒
 conversation.lexical.crafted-name-format	{0} cord	{0}细绳
@@ -2117,10 +2154,14 @@ conversation.lexical.crafted-name-format	{0} eastern wall	{0}东墙
 conversation.lexical.crafted-name-format	{0} eastern wall of a kota	{0}科塔帐篷东壁
 conversation.lexical.crafted-name-format	{0} eastern wall of a kotas	{0}科塔帐篷东壁
 conversation.lexical.crafted-name-format	{0} eastern walls	{0}东墙
+conversation.lexical.crafted-name-format	{0} egg	{0}蛋
+conversation.lexical.crafted-name-format	{0} eggs	{0}蛋
 conversation.lexical.crafted-name-format	{0} fence	{0}围栏
 conversation.lexical.crafted-name-format	{0} fence gate	{0}围栏门
 conversation.lexical.crafted-name-format	{0} fence gates	{0}围栏门
 conversation.lexical.crafted-name-format	{0} fences	{0}围栏
+conversation.lexical.crafted-name-format	{0} fibre	{0}纤维
+conversation.lexical.crafted-name-format	{0} fibres	{0}纤维
 conversation.lexical.crafted-name-format	{0} fireplace	{0}火塘
 conversation.lexical.crafted-name-format	{0} fireplaces	{0}火塘
 conversation.lexical.crafted-name-format	{0} fish soup	{0}鱼汤
@@ -2218,6 +2259,8 @@ conversation.lexical.crafted-name-format	{0} rafts	{0}木筏
 conversation.lexical.crafted-name-format	{0} rope	{0}绳索
 conversation.lexical.crafted-name-format	{0} ropes	{0}绳索
 conversation.lexical.crafted-name-format	{0} s	{0}
+conversation.lexical.crafted-name-format	{0} sapling	{0}树苗
+conversation.lexical.crafted-name-format	{0} saplings	{0}树苗
 conversation.lexical.crafted-name-format	{0} sauna stove	{0}桑拿炉
 conversation.lexical.crafted-name-format	{0} sauna stoves	{0}桑拿炉
 conversation.lexical.crafted-name-format	{0} seed porridge	{0}籽粥
@@ -2279,6 +2322,8 @@ conversation.lexical.crafted-name-format	{0} stone knife	{0}石刀
 conversation.lexical.crafted-name-format	{0} stone knives	{0}石刀
 conversation.lexical.crafted-name-format	{0} stone-axe	{0}石斧
 conversation.lexical.crafted-name-format	{0} stone-axes	{0}石斧
+conversation.lexical.crafted-name-format	{0} straw	{0}秸秆
+conversation.lexical.crafted-name-format	{0} straws	{0}秸秆
 conversation.lexical.crafted-name-format	{0} table	{0}桌子
 conversation.lexical.crafted-name-format	{0} tables	{0}桌子
 conversation.lexical.crafted-name-format	{0} torch	{0}火把
@@ -2323,6 +2368,10 @@ conversation.lexical.crafted-name-format	{0} woollen nalbound cowls	{0}羊毛单
 conversation.lexical.crafted-name-format	{0} woollen nalbound knee socks	{0}羊毛单针编织长袜
 conversation.lexical.crafted-name-format	{0} woollen nalbound mittens	{0}羊毛单针编织连指手套
 conversation.lexical.crafted-name-format	{0} woollen nalbound socks	{0}羊毛单针编织短袜
+conversation.lexical.crafted-name-format	{0} yarn	{0}纱线
+conversation.lexical.crafted-name-format	{0} yarns	{0}纱线
+conversation.lexical.crafted-name-format	{0}-flour	{0}粉
+conversation.lexical.crafted-name-format	{0}-flours	{0}粉
 conversation.lexical.crafted-wood-format	block of {0}	{0}木块
 conversation.lexical.crafted-wood-format	blocks of {0}	{0}木块
 conversation.lexical.crafted-wood-format	{0} bowl	{0}木碗
@@ -2352,7 +2401,7 @@ conversation.lexical.geography.format	about {0} miles	约{0}英里
 conversation.lexical.geography.format	about {0} yards away {1}	约{0}码外，{1}
 conversation.lexical.geography.format	at the region called {0}	在名为{0}的地区
 conversation.lexical.geography.format	border location of {0}{1} area right next to {2} in the {3}	{0}{1}区域的边缘，紧邻{2}，方向是{3}
-conversation.lexical.geography.format	here at {0}	就在这里的{0}
+conversation.lexical.geography.format	here at {0}	就在{0}
 conversation.lexical.geography.format	right over there {0}, you see	就在那边，{0}，你看
 conversation.lexical.geography.format	{0} "{1}"	{0}“{1}”
 conversation.lexical.geography.format	{0} {1}	{0}，{1}
@@ -2372,12 +2421,14 @@ conversation.lexical.identity	{0} my friend	{0}，我的朋友
 conversation.lexical.identity	{0} nuisance	{0}讨厌鬼
 conversation.lexical.identity	{0} traveller	{0}旅人
 conversation.lexical.injury	 ({0})	（{0}）
-conversation.lexical.injury	{0} in {1}	{0}，位于{1}
-conversation.lexical.injury	{0}in {1}	{0}，位于{1}
+conversation.lexical.injury	{0} in {1}	{0}（{1}）
+conversation.lexical.injury	{0}in {1}	{0}（{1}）
 conversation.lexical.item	 (#{0})	（#{0}）
+conversation.lexical.item	 (tied to {0}	（拴在{0}上
 conversation.lexical.item	 (tied to {0})	（拴在{0}上）
 conversation.lexical.item	 ({0} leash)	（{0}牵绳）
 conversation.lexical.item	 ({0})	（{0}）
+conversation.lexical.item	 ({0}leash)	（{0}牵绳）
 conversation.lexical.item	Block of {0} wood	{0}木块
 conversation.lexical.item	Burning {0}	燃烧的{0}
 conversation.lexical.item	Slender {0} trunk	细长的{0}树干
@@ -2410,6 +2461,7 @@ conversation.lexical.npc	{0} 	{0}
 conversation.lexical.npc	{0} called {1}	{0}，名叫{1}
 conversation.lexical.npc	{0} the {1}	{0}（{1}）
 conversation.lexical.npc	{0} {1}	{0}{1}
+conversation.lexical.npc	{0}the {1}	{0}{1}
 conversation.lexical.status	 ({0})	（{0}）
 conversation.lexical.time	After {0} days	{0}天后
 conversation.lexical.time	By {0}	到{0}时
@@ -4154,7 +4206,7 @@ conversation.place	Cliffen wild	岩崖荒野
 conversation.place	Cliffen wilds	岩崖荒境
 conversation.place	Cliffenbog	岩崖泥沼
 conversation.place	Cliffenbottom	岩崖底地
-conversation.place	Cliffencliff	岩崖崖
+conversation.place	Cliffencliff	岩崖
 conversation.place	Cliffenclimb	岩崖登坡
 conversation.place	Cliffencove	岩崖湾
 conversation.place	Cliffenfell	岩崖高地
@@ -6521,7 +6573,7 @@ conversation.place	Half lake	半湖
 conversation.place	Half mountain	半山
 conversation.place	Half mountains	半山脉
 conversation.place	Half passage	半通道
-conversation.place	Half peninsula	半半岛
+conversation.place	Half peninsula	半个半岛
 conversation.place	Half rapid	半急流
 conversation.place	Half rapids	半湍流
 conversation.place	Half sea	半海
@@ -10028,7 +10080,7 @@ conversation.place	Open tip	开阔尖端
 conversation.place	Open top	开阔顶
 conversation.place	Open trail	开阔小径
 conversation.place	Open water	开阔水
-conversation.place	Open wide	开阔阔地
+conversation.place	Open wide	开阔地
 conversation.place	Open wild	开阔荒野
 conversation.place	Open wilds	开阔荒境
 conversation.place	Open wood	开阔林
@@ -10836,7 +10888,7 @@ conversation.place	Pointnail	尖钉
 conversation.place	Pointneck	尖隘口
 conversation.place	Pointopen	尖旷野
 conversation.place	Pointpeat	尖泥炭地
-conversation.place	Pointpoint	尖尖角
+conversation.place	Pointpoint	尖角
 conversation.place	Pointrear	尖后地
 conversation.place	Pointshore	尖岸
 conversation.place	Pointslope	尖坡
@@ -10844,7 +10896,7 @@ conversation.place	Pointsteep	尖陡坡
 conversation.place	Pointstrait	尖水道
 conversation.place	Pointsummits	尖群峰
 conversation.place	Pointswamp	尖沼泽
-conversation.place	Pointtip	尖尖端
+conversation.place	Pointtip	尖端
 conversation.place	Pointtop	尖顶
 conversation.place	Pointwide	尖阔地
 conversation.place	Pointwood	尖林
@@ -11245,7 +11297,7 @@ conversation.place	Rearneck	后隘口
 conversation.place	Rearopen	后旷野
 conversation.place	Rearpeat	后泥炭地
 conversation.place	Rearpoint	后尖角
-conversation.place	Rearrear	后后地
+conversation.place	Rearrear	后地
 conversation.place	Rearshore	后岸
 conversation.place	Rearslope	后坡
 conversation.place	Rearsteep	后陡坡
@@ -12358,7 +12410,7 @@ conversation.place	Slopenhead	坡地山头
 conversation.place	Slopenhill	坡地丘
 conversation.place	Slopenhillock	坡地小丘
 conversation.place	Slopenislands	坡地群岛
-conversation.place	Slopenland	坡地地
+conversation.place	Slopenland	坡地
 conversation.place	Slopenmarsh	坡地湿地
 conversation.place	Slopenmire	坡地泥潭
 conversation.place	Slopenmound	坡地土丘
@@ -16562,7 +16614,7 @@ conversation.place	cliffen wild	岩崖荒野
 conversation.place	cliffen wilds	岩崖荒境
 conversation.place	cliffenbog	岩崖泥沼
 conversation.place	cliffenbottom	岩崖底地
-conversation.place	cliffencliff	岩崖崖
+conversation.place	cliffencliff	岩崖
 conversation.place	cliffenclimb	岩崖登坡
 conversation.place	cliffencove	岩崖湾
 conversation.place	cliffenfell	岩崖高地
@@ -18929,7 +18981,7 @@ conversation.place	half lake	半湖
 conversation.place	half mountain	半山
 conversation.place	half mountains	半山脉
 conversation.place	half passage	半通道
-conversation.place	half peninsula	半半岛
+conversation.place	half peninsula	半个半岛
 conversation.place	half rapid	半急流
 conversation.place	half rapids	半湍流
 conversation.place	half sea	半海
@@ -22436,7 +22488,7 @@ conversation.place	open tip	开阔尖端
 conversation.place	open top	开阔顶
 conversation.place	open trail	开阔小径
 conversation.place	open water	开阔水
-conversation.place	open wide	开阔阔地
+conversation.place	open wide	开阔地
 conversation.place	open wild	开阔荒野
 conversation.place	open wilds	开阔荒境
 conversation.place	open wood	开阔林
@@ -23244,7 +23296,7 @@ conversation.place	pointnail	尖钉
 conversation.place	pointneck	尖隘口
 conversation.place	pointopen	尖旷野
 conversation.place	pointpeat	尖泥炭地
-conversation.place	pointpoint	尖尖角
+conversation.place	pointpoint	尖角
 conversation.place	pointrear	尖后地
 conversation.place	pointshore	尖岸
 conversation.place	pointslope	尖坡
@@ -23252,7 +23304,7 @@ conversation.place	pointsteep	尖陡坡
 conversation.place	pointstrait	尖水道
 conversation.place	pointsummits	尖群峰
 conversation.place	pointswamp	尖沼泽
-conversation.place	pointtip	尖尖端
+conversation.place	pointtip	尖端
 conversation.place	pointtop	尖顶
 conversation.place	pointwide	尖阔地
 conversation.place	pointwood	尖林
@@ -23653,7 +23705,7 @@ conversation.place	rearneck	后隘口
 conversation.place	rearopen	后旷野
 conversation.place	rearpeat	后泥炭地
 conversation.place	rearpoint	后尖角
-conversation.place	rearrear	后后地
+conversation.place	rearrear	后地
 conversation.place	rearshore	后岸
 conversation.place	rearslope	后坡
 conversation.place	rearsteep	后陡坡
@@ -24766,7 +24818,7 @@ conversation.place	slopenhead	坡地山头
 conversation.place	slopenhill	坡地丘
 conversation.place	slopenhillock	坡地小丘
 conversation.place	slopenislands	坡地群岛
-conversation.place	slopenland	坡地地
+conversation.place	slopenland	坡地
 conversation.place	slopenmarsh	坡地湿地
 conversation.place	slopenmire	坡地泥潭
 conversation.place	slopenmound	坡地土丘

@@ -1,0 +1,175 @@
+# 57BABD complete native records: prototype creature and empty proper name.
+message.history.diagnostic	Arctic fox Arctic fox ({0}) ()	北极狐 北极狐（{0}）（）
+message.history.diagnostic	Arctic fox cub Arctic fox ({0}) ()	北极狐幼崽 北极狐（{0}）（）
+message.history.diagnostic	Badger Badger ({0}) ()	獾 獾（{0}）（）
+message.history.diagnostic	Badger cub Badger ({0}) ()	獾幼崽 獾（{0}）（）
+message.history.diagnostic	Bear Bear ({0}) ()	熊 熊（{0}）（）
+message.history.diagnostic	Bear cub Bear ({0}) ()	熊幼崽 熊（{0}）（）
+message.history.diagnostic	Beaver Beaver ({0}) ()	河狸 河狸（{0}）（）
+message.history.diagnostic	Beaver cub Beaver ({0}) ()	河狸幼崽 河狸（{0}）（）
+message.history.diagnostic	Black grouse Black grouse ({0}) ()	黑琴鸡 黑琴鸡（{0}）（）
+message.history.diagnostic	Black grouse cub Black grouse ({0}) ()	黑琴鸡幼崽 黑琴鸡（{0}）（）
+message.history.diagnostic	Boar pig ({0}) ()	公猪 猪（{0}）（）
+message.history.diagnostic	Bull bull ({0}) ()	公牛 公牛（{0}）（）
+message.history.diagnostic	Bull cub bull ({0}) ()	公牛幼崽 公牛（{0}）（）
+message.history.diagnostic	Bull elk elk ({0}) ()	雄性驼鹿 驼鹿（{0}）（）
+message.history.diagnostic	Capercaillie Capercaillie ({0}) ()	松鸡 松鸡（{0}）（）
+message.history.diagnostic	Capercaillie cub Capercaillie ({0}) ()	松鸡幼崽 松鸡（{0}）（）
+message.history.diagnostic	Cow cow ({0}) ()	母牛 母牛（{0}）（）
+message.history.diagnostic	Cow cub cow ({0}) ()	母牛幼崽 母牛（{0}）（）
+message.history.diagnostic	Dog Dog ({0}) ()	狗 狗（{0}）（）
+message.history.diagnostic	Dog puppy Dog ({0}) ()	狗幼犬 狗（{0}）（）
+message.history.diagnostic	Eagle owl Eagle owl ({0}) ()	雕鸮 雕鸮（{0}）（）
+message.history.diagnostic	Eagle owl cub Eagle owl ({0}) ()	雕鸮幼崽 雕鸮（{0}）（）
+message.history.diagnostic	Elk calf elk ({0}) ()	驼鹿幼崽 驼鹿（{0}）（）
+message.history.diagnostic	Elk elk ({0}) ()	驼鹿 驼鹿（{0}）（）
+message.history.diagnostic	Ermine Ermine ({0}) ()	白鼬 白鼬（{0}）（）
+message.history.diagnostic	Ermine cub Ermine ({0}) ()	白鼬幼崽 白鼬（{0}）（）
+message.history.diagnostic	Female bear Bear ({0}) ()	雌性熊 熊（{0}）（）
+message.history.diagnostic	Female dog Dog ({0}) ()	母狗 狗（{0}）（）
+message.history.diagnostic	Forest reindeer calf Forest reindeer ({0}) ()	森林驯鹿幼崽 森林驯鹿（{0}）（）
+message.history.diagnostic	Forest reindeer doe Forest reindeer ({0}) ()	森林驯鹿（雌性） 森林驯鹿（{0}）（）
+message.history.diagnostic	Forest reindeer stag Forest reindeer ({0}) ()	森林驯鹿（雄性） 森林驯鹿（{0}）（）
+message.history.diagnostic	Fox Fox ({0}) ()	狐狸 狐狸（{0}）（）
+message.history.diagnostic	Fox cub Fox ({0}) ()	狐狸幼崽 狐狸（{0}）（）
+message.history.diagnostic	Glutton Glutton ({0}) ()	狼獾 狼獾（{0}）（）
+message.history.diagnostic	Glutton cub Glutton ({0}) ()	狼獾幼崽 狼獾（{0}）（）
+message.history.diagnostic	Goldeneye Goldeneye ({0}) ()	鹊鸭 鹊鸭（{0}）（）
+message.history.diagnostic	Goldeneye cub Goldeneye ({0}) ()	鹊鸭幼崽 鹊鸭（{0}）（）
+message.history.diagnostic	Goshawk Goshawk ({0}) ()	苍鹰 苍鹰（{0}）（）
+message.history.diagnostic	Goshawk cub Goshawk ({0}) ()	苍鹰幼崽 苍鹰（{0}）（）
+message.history.diagnostic	Grey seal Grey seal ({0}) ()	灰海豹 灰海豹（{0}）（）
+message.history.diagnostic	Grey seal cub Grey seal ({0}) ()	灰海豹幼崽 灰海豹（{0}）（）
+message.history.diagnostic	Hare Hare ({0}) ()	野兔 野兔（{0}）（）
+message.history.diagnostic	Hare cub Hare ({0}) ()	野兔幼崽 野兔（{0}）（）
+message.history.diagnostic	Hazel grouse Hazel grouse ({0}) ()	花尾榛鸡 花尾榛鸡（{0}）（）
+message.history.diagnostic	Hazel grouse cub Hazel grouse ({0}) ()	花尾榛鸡幼崽 花尾榛鸡（{0}）（）
+message.history.diagnostic	Horse Horse ({0}) ()	马 马（{0}）（）
+message.history.diagnostic	Horse cub Horse ({0}) ()	马幼崽 马（{0}）（）
+message.history.diagnostic	Kuikka Kuikka ({0}) ()	潜鸟 潜鸟（{0}）（）
+message.history.diagnostic	Kuikka cub Kuikka ({0}) ()	潜鸟幼崽 潜鸟（{0}）（）
+message.history.diagnostic	Lamb sheep ({0}) ()	羊羔 绵羊（{0}）（）
+message.history.diagnostic	Lynx Lynx ({0}) ()	猞猁 猞猁（{0}）（）
+message.history.diagnostic	Lynx cub Lynx ({0}) ()	猞猁幼崽 猞猁（{0}）（）
+message.history.diagnostic	Mallard Mallard ({0}) ()	绿头鸭 绿头鸭（{0}）（）
+message.history.diagnostic	Mallard cub Mallard ({0}) ()	绿头鸭幼崽 绿头鸭（{0}）（）
+message.history.diagnostic	Piglet Wild boar ({0}) ()	小猪 野公猪（{0}）（）
+message.history.diagnostic	Piglet Wild sow ({0}) ()	小猪 野母猪（{0}）（）
+message.history.diagnostic	Piglet pig ({0}) ()	小猪 猪（{0}）（）
+message.history.diagnostic	Pine-marten Pine-marten ({0}) ()	松貂 松貂（{0}）（）
+message.history.diagnostic	Pine-marten cub Pine-marten ({0}) ()	松貂幼崽 松貂（{0}）（）
+message.history.diagnostic	Polecat Polecat ({0}) ()	艾鼬 艾鼬（{0}）（）
+message.history.diagnostic	Polecat cub Polecat ({0}) ()	艾鼬幼崽 艾鼬（{0}）（）
+message.history.diagnostic	Ram sheep ({0}) ()	公羊 绵羊（{0}）（）
+message.history.diagnostic	Raven Raven ({0}) ()	渡鸦 渡鸦（{0}）（）
+message.history.diagnostic	Raven cub Raven ({0}) ()	渡鸦幼崽 渡鸦（{0}）（）
+message.history.diagnostic	Reindeer calf reindeer ({0}) ()	驯鹿幼崽 驯鹿（{0}）（）
+message.history.diagnostic	Reindeer doe reindeer ({0}) ()	驯鹿（雌性） 驯鹿（{0}）（）
+message.history.diagnostic	Reindeer stag reindeer ({0}) ()	驯鹿（雄性） 驯鹿（{0}）（）
+message.history.diagnostic	Ringed seal Ringed seal ({0}) ()	环斑海豹 环斑海豹（{0}）（）
+message.history.diagnostic	Ringed seal cub Ringed seal ({0}) ()	环斑海豹幼崽 环斑海豹（{0}）（）
+message.history.diagnostic	Sheep sheep ({0}) ()	绵羊 绵羊（{0}）（）
+message.history.diagnostic	Snake Snake ({0}) ()	蛇 蛇（{0}）（）
+message.history.diagnostic	Snake cub Snake ({0}) ()	蛇幼崽 蛇（{0}）（）
+message.history.diagnostic	Sow pig ({0}) ()	母猪 猪（{0}）（）
+message.history.diagnostic	Squirrel Squirrel ({0}) ()	松鼠 松鼠（{0}）（）
+message.history.diagnostic	Squirrel cub Squirrel ({0}) ()	松鼠幼崽 松鼠（{0}）（）
+message.history.diagnostic	Swan Swan ({0}) ()	天鹅 天鹅（{0}）（）
+message.history.diagnostic	Swan cub Swan ({0}) ()	天鹅幼崽 天鹅（{0}）（）
+message.history.diagnostic	Tufted duck Tufted duck ({0}) ()	凤头潜鸭 凤头潜鸭（{0}）（）
+message.history.diagnostic	Tufted duck cub Tufted duck ({0}) ()	凤头潜鸭幼崽 凤头潜鸭（{0}）（）
+message.history.diagnostic	Weasel Weasel ({0}) ()	伶鼬 伶鼬（{0}）（）
+message.history.diagnostic	Weasel cub Weasel ({0}) ()	伶鼬幼崽 伶鼬（{0}）（）
+message.history.diagnostic	Wild boar Wild boar ({0}) ()	野公猪 野公猪（{0}）（）
+message.history.diagnostic	Wild sow Wild sow ({0}) ()	野母猪 野母猪（{0}）（）
+message.history.diagnostic	Willow grouse Willow grouse ({0}) ()	柳雷鸟 柳雷鸟（{0}）（）
+message.history.diagnostic	Willow grouse cub Willow grouse ({0}) ()	柳雷鸟幼崽 柳雷鸟（{0}）（）
+message.history.diagnostic	Wolf Wolf ({0}) ()	狼 狼（{0}）（）
+message.history.diagnostic	Wolf cub Wolf ({0}) ()	狼幼崽 狼（{0}）（）
+message.history.diagnostic	arctic fox Arctic fox ({0}) ()	北极狐 北极狐（{0}）（）
+message.history.diagnostic	arctic fox cub Arctic fox ({0}) ()	北极狐幼崽 北极狐（{0}）（）
+message.history.diagnostic	badger Badger ({0}) ()	獾 獾（{0}）（）
+message.history.diagnostic	badger cub Badger ({0}) ()	獾幼崽 獾（{0}）（）
+message.history.diagnostic	bear Bear ({0}) ()	熊 熊（{0}）（）
+message.history.diagnostic	bear cub Bear ({0}) ()	熊幼崽 熊（{0}）（）
+message.history.diagnostic	beaver Beaver ({0}) ()	河狸 河狸（{0}）（）
+message.history.diagnostic	beaver cub Beaver ({0}) ()	河狸幼崽 河狸（{0}）（）
+message.history.diagnostic	black grouse Black grouse ({0}) ()	黑琴鸡 黑琴鸡（{0}）（）
+message.history.diagnostic	black grouse cub Black grouse ({0}) ()	黑琴鸡幼崽 黑琴鸡（{0}）（）
+message.history.diagnostic	boar pig ({0}) ()	公猪 猪（{0}）（）
+message.history.diagnostic	bull bull ({0}) ()	公牛 公牛（{0}）（）
+message.history.diagnostic	bull cub bull ({0}) ()	公牛幼崽 公牛（{0}）（）
+message.history.diagnostic	bull elk elk ({0}) ()	雄性驼鹿 驼鹿（{0}）（）
+message.history.diagnostic	capercaillie Capercaillie ({0}) ()	松鸡 松鸡（{0}）（）
+message.history.diagnostic	capercaillie cub Capercaillie ({0}) ()	松鸡幼崽 松鸡（{0}）（）
+message.history.diagnostic	cow cow ({0}) ()	母牛 母牛（{0}）（）
+message.history.diagnostic	cow cub cow ({0}) ()	母牛幼崽 母牛（{0}）（）
+message.history.diagnostic	dog Dog ({0}) ()	狗 狗（{0}）（）
+message.history.diagnostic	dog puppy Dog ({0}) ()	狗幼犬 狗（{0}）（）
+message.history.diagnostic	eagle owl Eagle owl ({0}) ()	雕鸮 雕鸮（{0}）（）
+message.history.diagnostic	eagle owl cub Eagle owl ({0}) ()	雕鸮幼崽 雕鸮（{0}）（）
+message.history.diagnostic	elk calf elk ({0}) ()	驼鹿幼崽 驼鹿（{0}）（）
+message.history.diagnostic	elk elk ({0}) ()	驼鹿 驼鹿（{0}）（）
+message.history.diagnostic	ermine Ermine ({0}) ()	白鼬 白鼬（{0}）（）
+message.history.diagnostic	ermine cub Ermine ({0}) ()	白鼬幼崽 白鼬（{0}）（）
+message.history.diagnostic	female bear Bear ({0}) ()	雌性熊 熊（{0}）（）
+message.history.diagnostic	female dog Dog ({0}) ()	母狗 狗（{0}）（）
+message.history.diagnostic	forest reindeer calf Forest reindeer ({0}) ()	森林驯鹿幼崽 森林驯鹿（{0}）（）
+message.history.diagnostic	forest reindeer doe Forest reindeer ({0}) ()	森林驯鹿（雌性） 森林驯鹿（{0}）（）
+message.history.diagnostic	forest reindeer stag Forest reindeer ({0}) ()	森林驯鹿（雄性） 森林驯鹿（{0}）（）
+message.history.diagnostic	fox Fox ({0}) ()	狐狸 狐狸（{0}）（）
+message.history.diagnostic	fox cub Fox ({0}) ()	狐狸幼崽 狐狸（{0}）（）
+message.history.diagnostic	glutton Glutton ({0}) ()	狼獾 狼獾（{0}）（）
+message.history.diagnostic	glutton cub Glutton ({0}) ()	狼獾幼崽 狼獾（{0}）（）
+message.history.diagnostic	goldeneye Goldeneye ({0}) ()	鹊鸭 鹊鸭（{0}）（）
+message.history.diagnostic	goldeneye cub Goldeneye ({0}) ()	鹊鸭幼崽 鹊鸭（{0}）（）
+message.history.diagnostic	goshawk Goshawk ({0}) ()	苍鹰 苍鹰（{0}）（）
+message.history.diagnostic	goshawk cub Goshawk ({0}) ()	苍鹰幼崽 苍鹰（{0}）（）
+message.history.diagnostic	grey seal Grey seal ({0}) ()	灰海豹 灰海豹（{0}）（）
+message.history.diagnostic	grey seal cub Grey seal ({0}) ()	灰海豹幼崽 灰海豹（{0}）（）
+message.history.diagnostic	hare Hare ({0}) ()	野兔 野兔（{0}）（）
+message.history.diagnostic	hare cub Hare ({0}) ()	野兔幼崽 野兔（{0}）（）
+message.history.diagnostic	hazel grouse Hazel grouse ({0}) ()	花尾榛鸡 花尾榛鸡（{0}）（）
+message.history.diagnostic	hazel grouse cub Hazel grouse ({0}) ()	花尾榛鸡幼崽 花尾榛鸡（{0}）（）
+message.history.diagnostic	horse Horse ({0}) ()	马 马（{0}）（）
+message.history.diagnostic	horse cub Horse ({0}) ()	马幼崽 马（{0}）（）
+message.history.diagnostic	kuikka Kuikka ({0}) ()	潜鸟 潜鸟（{0}）（）
+message.history.diagnostic	kuikka cub Kuikka ({0}) ()	潜鸟幼崽 潜鸟（{0}）（）
+message.history.diagnostic	lamb sheep ({0}) ()	羊羔 绵羊（{0}）（）
+message.history.diagnostic	lynx Lynx ({0}) ()	猞猁 猞猁（{0}）（）
+message.history.diagnostic	lynx cub Lynx ({0}) ()	猞猁幼崽 猞猁（{0}）（）
+message.history.diagnostic	mallard Mallard ({0}) ()	绿头鸭 绿头鸭（{0}）（）
+message.history.diagnostic	mallard cub Mallard ({0}) ()	绿头鸭幼崽 绿头鸭（{0}）（）
+message.history.diagnostic	piglet Wild boar ({0}) ()	小猪 野公猪（{0}）（）
+message.history.diagnostic	piglet Wild sow ({0}) ()	小猪 野母猪（{0}）（）
+message.history.diagnostic	piglet pig ({0}) ()	小猪 猪（{0}）（）
+message.history.diagnostic	pine-marten Pine-marten ({0}) ()	松貂 松貂（{0}）（）
+message.history.diagnostic	pine-marten cub Pine-marten ({0}) ()	松貂幼崽 松貂（{0}）（）
+message.history.diagnostic	polecat Polecat ({0}) ()	艾鼬 艾鼬（{0}）（）
+message.history.diagnostic	polecat cub Polecat ({0}) ()	艾鼬幼崽 艾鼬（{0}）（）
+message.history.diagnostic	ram sheep ({0}) ()	公羊 绵羊（{0}）（）
+message.history.diagnostic	raven Raven ({0}) ()	渡鸦 渡鸦（{0}）（）
+message.history.diagnostic	raven cub Raven ({0}) ()	渡鸦幼崽 渡鸦（{0}）（）
+message.history.diagnostic	reindeer calf reindeer ({0}) ()	驯鹿幼崽 驯鹿（{0}）（）
+message.history.diagnostic	reindeer doe reindeer ({0}) ()	驯鹿（雌性） 驯鹿（{0}）（）
+message.history.diagnostic	reindeer stag reindeer ({0}) ()	驯鹿（雄性） 驯鹿（{0}）（）
+message.history.diagnostic	ringed seal Ringed seal ({0}) ()	环斑海豹 环斑海豹（{0}）（）
+message.history.diagnostic	ringed seal cub Ringed seal ({0}) ()	环斑海豹幼崽 环斑海豹（{0}）（）
+message.history.diagnostic	sheep sheep ({0}) ()	绵羊 绵羊（{0}）（）
+message.history.diagnostic	snake Snake ({0}) ()	蛇 蛇（{0}）（）
+message.history.diagnostic	snake cub Snake ({0}) ()	蛇幼崽 蛇（{0}）（）
+message.history.diagnostic	sow pig ({0}) ()	母猪 猪（{0}）（）
+message.history.diagnostic	squirrel Squirrel ({0}) ()	松鼠 松鼠（{0}）（）
+message.history.diagnostic	squirrel cub Squirrel ({0}) ()	松鼠幼崽 松鼠（{0}）（）
+message.history.diagnostic	swan Swan ({0}) ()	天鹅 天鹅（{0}）（）
+message.history.diagnostic	swan cub Swan ({0}) ()	天鹅幼崽 天鹅（{0}）（）
+message.history.diagnostic	tufted duck Tufted duck ({0}) ()	凤头潜鸭 凤头潜鸭（{0}）（）
+message.history.diagnostic	tufted duck cub Tufted duck ({0}) ()	凤头潜鸭幼崽 凤头潜鸭（{0}）（）
+message.history.diagnostic	weasel Weasel ({0}) ()	伶鼬 伶鼬（{0}）（）
+message.history.diagnostic	weasel cub Weasel ({0}) ()	伶鼬幼崽 伶鼬（{0}）（）
+message.history.diagnostic	wild boar Wild boar ({0}) ()	野公猪 野公猪（{0}）（）
+message.history.diagnostic	wild sow Wild sow ({0}) ()	野母猪 野母猪（{0}）（）
+message.history.diagnostic	willow grouse Willow grouse ({0}) ()	柳雷鸟 柳雷鸟（{0}）（）
+message.history.diagnostic	willow grouse cub Willow grouse ({0}) ()	柳雷鸟幼崽 柳雷鸟（{0}）（）
+message.history.diagnostic	wolf Wolf ({0}) ()	狼 狼（{0}）（）
+message.history.diagnostic	wolf cub Wolf ({0}) ()	狼幼崽 狼（{0}）（）

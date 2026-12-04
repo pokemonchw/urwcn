@@ -1,0 +1,401 @@
+index	category	id	native_name	baseitemlist_name	item_translation	earlier_evidence_name
+0	10	0	bronze bear pendant	bronze bear pendant	青铜熊吊坠	bronze bear pendant
+1	7	431	blueberries	blueberries	蓝莓	blueberries
+2	11	431	Blueberry shrub	Blueberry shrub	蓝莓灌木	Blueberry shrub
+3	7	431	lingonberries	lingonberries	越橘	lingonberries
+4	11	431	Lingonberry shrub	Lingonberry shrub	越橘灌木	Lingonberry shrub
+5	7	431	cranberries	cranberries	蔓越莓	cranberries
+6	11	431	Cranberry shrub	Cranberry shrub	蔓越莓灌木	Cranberry shrub
+7	7	431	northern bilberries	northern bilberries	北地蓝莓	northern bilberries
+8	11	431	Northern bilberry shrub	Northern bilberry shrub	北地蓝莓灌木	Northern bilberry shrub
+9	7	431	cloudberries	cloudberries	云莓	cloudberries
+10	3	0	Wooden tub	Wooden tub	木盆	Wooden tub
+11	10	0	bronze bear pendant	bronze bear pendant	青铜熊吊坠	bronze bear pendant
+12	10	0	bronze bracelet	bronze bracelet	青铜手镯	bronze bracelet
+13	10	0	bronze ball pendant	bronze ball pendant	青铜球吊坠	bronze ball pendant
+14	10	0	bronze brooch	bronze brooch	青铜胸针	bronze brooch
+15	10	0	small bronze brooch	small bronze brooch	小青铜胸针	small bronze brooch
+16	11	431	Cloudberry bramble	Cloudberry bramble	云莓丛	Cloudberry bramble
+17	10	0	bronze horse-ornamented comb	bronze horse-ornamented comb	青铜马纹梳	bronze horse-ornamented comb
+18	10	0	bronze flower-ornamented comb	bronze flower-ornamented comb	青铜花纹梳	bronze flower-ornamented comb
+19	7	431	strawberries	strawberries	草莓	strawberries
+20	10	0	silver ring	silver ring	银戒指	silver ring
+21	10	0	bronze bezel ring	bronze bezel ring	青铜镶座戒指	bronze bezel ring
+22	11	431	Strawberry shrub	Strawberry shrub	草莓丛	Strawberry shrub
+23	3	0	Wooden mug	Wooden mug	木马克杯	Wooden mug
+24	3	0	Wooden mug	Wooden mug	木马克杯	Wooden mug
+25	3	351	Wooden cup	Wooden cup	木杯	Wooden cup
+26	3	351	Wooden bowl	Wooden bowl	木碗	Wooden bowl
+27	3	352	Birch-bark box	Birch-bark box	桦皮盒	Birch-bark box
+28	3	353	Birch-bark basket	Birch-bark basket	桦皮篮	Birch-bark basket
+29	3	355	Shingle basket	Shingle basket	木片篮	Shingle basket
+30	7	0	Egg	Egg	蛋	Egg
+31	7	431	crowberries	crowberries	岩高兰果	crowberries
+32	11	431	Crowberry shrub	Crowberry shrub	岩高兰灌木	Crowberry shrub
+33	7	431	raspberries	raspberries	覆盆子	raspberries
+34	11	431	Raspberry bush	Raspberry bush	覆盆子灌木	Raspberry bush
+35	3	354	Birch-bark pot	Birch-bark pot	桦皮锅	Birch-bark pot
+36	7	431	black currants	black currants	黑加仑	black currants
+37	11	431	Black currant bush	Black currant bush	黑加仑灌木	Black currant bush
+38	7	434	Turnip seeds	Turnip seeds	芜菁种子	Turnip seeds
+39	7	433	Turnip	Turnip	芜菁	Turnip
+40	3	340	Wooden canteen	Wooden canteen	木水壶	Wooden canteen
+41	7	0	Rye bread	Rye bread	黑麦面包	Rye bread
+42	11	433	Turnip	Turnip	芜菁	Turnip
+43	7	432	peas	peas	豌豆	peas
+44	11	432	Pea	Pea	豌豆植株	Pea
+45	7	432	broad beans	broad beans	蚕豆	broad beans
+46	3	350	Bag	Bag	袋子	Bag
+47	7	0	Flat rye bread	Flat rye bread	黑麦薄饼	Flat rye bread
+48	11	432	Broad bean	Broad bean	蚕豆植株	Broad bean
+49	7	435	Barley grains	Barley grains	大麦粒	Barley grains
+50	11	438	Barley	Barley	大麦	Barley
+51	7	61	barley-flour	barley-flour	大麦粉	barley-flour
+52	7	435	Rye grains	Rye grains	黑麦粒	Rye grains
+53	11	438	Rye	Rye	黑麦	Rye
+54	7	61	rye-flour	rye-flour	黑麦粉	rye-flour
+55	7	434	Hemp seeds	Hemp seeds	大麻籽	Hemp seeds
+56	7	436	Hemp leaves	Hemp leaves	大麻叶	Hemp leaves
+57	11	430	Hemp	Hemp	大麻	Hemp
+58	7	434	Flax seeds	Flax seeds	亚麻籽	Flax seeds
+59	11	430	Flax	Flax	亚麻	Flax
+60	6	460	Spindle	Spindle	纺锤	Spindle
+61	7	434	Nettle seeds	Nettle seeds	荨麻种子	Nettle seeds
+62	7	436	Nettle leaves	Nettle leaves	荨麻叶	Nettle leaves
+63	11	430	Nettle	Nettle	荨麻	Nettle
+64	7	434	Yarrow seeds	Yarrow seeds	蓍草种子	Yarrow seeds
+65	7	436	Yarrow leaves	Yarrow leaves	蓍草叶	Yarrow leaves
+66	7	437	Yarrow flowers	Yarrow flowers	蓍草花	Yarrow flowers
+67	11	430	Yarrow	Yarrow	蓍草	Yarrow
+68	7	434	Sorrel seeds	Sorrel seeds	酸模种子	Sorrel seeds
+69	7	436	Sorrel leaves	Sorrel leaves	酸模叶	Sorrel leaves
+70	11	430	Sorrel	Sorrel	酸模	Sorrel
+71	7	436	Meadsweet leaves	Meadsweet leaves	蜜香草叶	Meadsweet leaves
+72	6	333	Birch-bark rope	Birch-bark rope	桦皮绳	Birch-bark rope
+73	6	333	Rope	Rope	粗绳	Rope
+74	6	327	Cord	Cord	细绳	Cord
+75	6	333	Leather rope	Leather rope	皮粗绳	Leather rope
+76	6	327	Leather cord	Leather cord	皮细绳	Leather cord
+77	6	327	Cloth cord	Cloth cord	布绳	Cloth cord
+78	7	437	Meadsweet flowers	Meadsweet flowers	蜜香草花	Meadsweet flowers
+79	11	430	Meadsweet	Meadsweet	蜜香草	Meadsweet
+80	6	230	vasta	vasta	桑拿桦枝束	vasta
+81	6	0	Sauna scoop	Sauna scoop	桑拿水勺	Sauna scoop
+82	7	436	Golden rod leaves	Golden rod leaves	一枝黄花叶	Golden rod leaves
+83	10	0	silver chain bracelet	silver chain bracelet	银链手镯	silver chain bracelet
+84	10	0	silver bird bracelet	silver bird bracelet	银鸟手镯	silver bird bracelet
+85	10	0	silver sun-symbol pendant	silver sun-symbol pendant	银太阳纹吊坠	silver sun-symbol pendant
+86	7	437	Golden rod flowers	Golden rod flowers	一枝黄花的花	Golden rod flowers
+87	11	430	Golden rod	Golden rod	一枝黄花	Golden rod
+88	7	437	Heather flowers	Heather flowers	石南花	Heather flowers
+89	11	430	Heather	Heather	石南	Heather
+90	6	312	Shovel blade	Shovel blade	铲头	Shovel blade
+91	7	513	Black ear mushroom	Black ear mushroom	黑耳菇	Black ear mushroom
+92	11	513	Black ear mushroom	Black ear mushroom	黑耳菇	Black ear mushroom
+93	8	205	Shingle	Shingle	木瓦	Shingle
+94	6	0	Torch	Torch	火把	Torch
+95	7	513	Sand mushroom	Sand mushroom	沙菇	Sand mushroom
+96	7	57	Salt	Salt	盐	Salt
+97	3	331	Pot	Pot	锅	Pot
+98	6	310	Shovel	Shovel	铁铲	Shovel
+99	6	311	Wooden shovel	Wooden shovel	木铲	Wooden shovel
+100	6	0	Skis	Skis	滑雪板	Skis
+101	6	0	Ski pole	Ski pole	滑雪杖	Ski pole
+102	11	513	Sand mushroom	Sand mushroom	沙菇	Sand mushroom
+103	7	513	Noaidi's mushroom	Noaidi's mushroom	诺艾迪菇	Noaidi's mushroom
+104	11	513	Noaidi's mushroom	Noaidi's mushroom	诺艾迪菇	Noaidi's mushroom
+105	2	0	trousers	trousers	裤子	trousers
+106	2	0	undershirt	undershirt	贴身衬衣	undershirt
+107	2	0	tunic	tunic	束腰外衣	tunic
+108	2	0	overcoat	overcoat	大衣	overcoat
+109	2	0	undergarment	undergarment	贴身长衣	undergarment
+110	2	0	dress	dress	长裙	dress
+111	2	0	shirt	shirt	衬衫	shirt
+112	2	0	leggings	leggings	护腿	leggings
+113	2	0	apron	apron	围裙	apron
+114	2	0	cowl	cowl	头颈罩	cowl
+115	2	0	cloak	cloak	斗篷	cloak
+116	2	0	veil	veil	头巾	veil
+117	2	0	footrags	footrags	裹脚布	footrags
+118	7	513	Yellowcoat mushroom	Yellowcoat mushroom	黄衣菇	Yellowcoat mushroom
+119	2	0	Bandage	Bandage	绷带	Bandage
+120	2	0	Linen undershirt	Linen undershirt	亚麻贴身衬衣	Linen undershirt
+121	2	0	Woollen undershirt	Woollen undershirt	羊毛贴身衬衣	Woollen undershirt
+122	2	0	Linen undergarment	Linen undergarment	亚麻贴身长衣	Linen undergarment
+123	2	0	Woollen undergarment	Woollen undergarment	羊毛贴身长衣	Woollen undergarment
+124	2	0	Linen shirt	Linen shirt	亚麻衬衫	Linen shirt
+125	2	0	Nettle shirt	Nettle shirt	荨麻布衬衫	Nettle shirt
+126	2	0	Woollen shirt	Woollen shirt	羊毛衬衫	Woollen shirt
+127	2	0	Linen tunic	Linen tunic	亚麻束腰外衣	Linen tunic
+128	2	0	Nettle tunic	Nettle tunic	荨麻布束腰外衣	Nettle tunic
+129	2	0	Woollen tunic	Woollen tunic	羊毛束腰外衣	Woollen tunic
+130	2	0	Woollen overcoat	Woollen overcoat	羊毛大衣	Woollen overcoat
+131	2	0	Woollen dress	Woollen dress	羊毛长裙	Woollen dress
+132	2	0	Linen dress	Linen dress	亚麻长裙	Linen dress
+133	2	0	Linen trousers	Linen trousers	亚麻裤	Linen trousers
+134	2	0	Nettle trousers	Nettle trousers	荨麻布裤	Nettle trousers
+135	2	0	Woollen trousers	Woollen trousers	羊毛裤	Woollen trousers
+136	2	0	Woollen leggings	Woollen leggings	羊毛护腿	Woollen leggings
+137	2	0	Nettle apron	Nettle apron	荨麻布围裙	Nettle apron
+138	2	0	Linen apron	Linen apron	亚麻围裙	Linen apron
+139	2	0	Woollen apron	Woollen apron	羊毛围裙	Woollen apron
+140	2	0	Linen footrags	Linen footrags	亚麻裹脚布	Linen footrags
+141	2	0	Woollen nalbound socks	Woollen nalbound socks	羊毛单针编织短袜	Woollen nalbound socks
+142	2	0	Woollen footrags	Woollen footrags	羊毛裹脚布	Woollen footrags
+143	2	0	Linen veil	Linen veil	亚麻头巾	Linen veil
+144	2	0	Woollen veil	Woollen veil	羊毛头巾	Woollen veil
+145	2	0	Linen cowl	Linen cowl	亚麻头颈罩	Linen cowl
+146	2	0	Woollen nalbound cowl	Woollen nalbound cowl	羊毛单针编织头颈罩	Woollen nalbound cowl
+147	2	0	Nettle cowl	Nettle cowl	荨麻布头颈罩	Nettle cowl
+148	2	0	Woollen nalbound cap	Woollen nalbound cap	羊毛单针编织帽	Woollen nalbound cap
+149	2	0	Woollen cloak	Woollen cloak	羊毛斗篷	Woollen cloak
+150	2	0	Woollen nalbound mittens	Woollen nalbound mittens	羊毛单针编织连指手套	Woollen nalbound mittens
+151	2	0	Leather cap	Leather cap	皮帽	Leather cap
+152	2	0	Leather belt	Leather belt	皮腰带	Leather belt
+153	2	0	Leather shirt	Leather shirt	皮衬衫	Leather shirt
+154	2	0	Leather leggings	Leather leggings	皮护腿	Leather leggings
+155	2	0	Leather shoes	Leather shoes	皮鞋	Leather trousers
+156	2	0	Leather boots	Leather boots	皮靴	Leather boots
+157	2	0	Fur cap	Fur cap	毛皮帽	Fur cap
+158	2	0	Fur shirt	Fur shirt	毛皮衬衫	Fur shirt
+159	2	0	Fur mittens	Fur mittens	毛皮连指手套	Fur mittens
+160	2	0	Fur leggings	Fur leggings	毛皮护腿	Fur leggings
+161	2	0	Fur hood	Fur hood	毛皮兜帽	Fur hood
+162	2	0	Fur boots	Fur boots	毛皮靴	Fur boots
+163	2	0	Fur cloak	Fur cloak	毛皮斗篷	Fur cloak
+164	2	0	Birch-bark necklace	Birch-bark necklace	桦皮项链	Birch-bark necklace
+165	2	0	Birch-bark shoes	Birch-bark shoes	桦皮鞋	Birch-bark shoes
+166	2	0	Birch-bark cap	Birch-bark cap	桦皮帽	Birch-bark cap
+167	2	0	Leather shin guards	Leather shin guards	皮护胫	Leather shin guards
+168	2	0	Leather forearm guards	Leather forearm guards	皮前臂护甲	Leather forearm guards
+169	2	0	Leather cuirass	Leather cuirass	皮胸甲	Leather cuirass
+170	2	0	Fur overcoat	Fur overcoat	毛皮大衣	Fur overcoat
+171	2	0	Fur overcoat	Fur overcoat	毛皮大衣	Fur overcoat
+172	2	0	Fur overcoat	Fur overcoat	毛皮大衣	Fur overcoat
+173	2	0	Leather trousers	Leather trousers	皮裤	Fur overcoat
+174	2	0	Woollen nalbound knee socks	Woollen nalbound knee socks	羊毛单针编织长袜	Woollen nalbound knee socks
+175	2	0	Mail Cowl	Mail Cowl	锁子甲头颈罩	Mail Cowl
+176	2	0	Long Mail Cowl	Long Mail Cowl	加长锁子甲头颈罩	Long Mail Cowl
+177	2	0	Mail Habergeon	Mail Habergeon	锁子甲短袖甲衣	Mail Habergeon
+178	2	0	Mail Hauberk	Mail Hauberk	锁子甲长身甲	Mail Hauberk
+179	2	0	Long Mail Hauberk	Long Mail Hauberk	加长锁子甲长身甲	Long Mail Hauberk
+180	2	0	Mail Leggings	Mail Leggings	锁子甲护腿	Mail Leggings
+181	2	0	Mail mittens	Mail mittens	锁子甲连指手套	Mail mittens
+182	2	0	Iron helm	Iron helm	铁头盔	Iron helm
+183	2	0	Iron spectacle helm	Iron spectacle helm	铁眼罩盔	Iron spectacle helm
+184	2	0	Lamellar hauberk	Lamellar hauberk	札甲长身甲	Lamellar hauberk
+185	2	0	Lamellar cuirass	Lamellar cuirass	札甲胸甲	Lamellar cuirass
+186	2	0	Lamellar rerebraces	Lamellar rerebraces	札甲上臂甲	Lamellar rerebraces
+187	2	0	Iron coudes	Iron coudes	铁护肘	Iron coudes
+188	2	0	Lamellar forearm guards	Lamellar forearm guards	札甲前臂护甲	Lamellar forearm guards
+189	2	0	Iron Kneecops	Iron Kneecops	铁护膝	Iron Kneecops
+190	2	0	Lamellar shin guards	Lamellar shin guards	札甲护胫	Lamellar shin guards
+191	11	513	Yellowcoat mushroom	Yellowcoat mushroom	黄衣菇	Yellowcoat mushroom
+192	7	513	Browncoat mushroom	Browncoat mushroom	褐衣菇	Browncoat mushroom
+193	11	513	Browncoat mushroom	Browncoat mushroom	褐衣菇	Browncoat mushroom
+194	7	513	Bearpaw mushroom	Bearpaw mushroom	熊掌菇	Bearpaw mushroom
+195	11	513	Bearpaw mushroom	Bearpaw mushroom	熊掌菇	Bearpaw mushroom
+196	7	513	Hairy mushroom	Hairy mushroom	毛菇	Hairy mushroom
+197	11	513	Hairy mushroom	Hairy mushroom	毛菇	Hairy mushroom
+198	7	513	Redlegger mushroom	Redlegger mushroom	红脚菇	Redlegger mushroom
+199	11	513	Redlegger mushroom	Redlegger mushroom	红脚菇	Redlegger mushroom
+200	1	0	Roundshield	Roundshield	圆盾	Roundshield
+201	1	0	Buckler	Buckler	小圆盾	Buckler
+202	6	601	Hunting Horn	Hunting Horn	猎号	Hunting Horn
+203	7	513	Yellow fingers mushroom	Yellow fingers mushroom	黄指菇	Yellow fingers mushroom
+204	11	513	Yellow fingers mushroom	Yellow fingers mushroom	黄指菇	Yellow fingers mushroom
+205	6	240	iron sewing needle	iron sewing needle	铁缝衣针	iron sewing needle
+206	6	240	bone sewing needle	bone sewing needle	骨缝衣针	bone sewing needle
+207	7	513	Tellervo's gift mushroom	Tellervo's gift mushroom	泰勒沃赠礼菇	Tellervo's gift mushroom
+208	11	513	Tellervo's gift mushroom	Tellervo's gift mushroom	泰勒沃赠礼菇	Tellervo's gift mushroom
+209	7	513	Ukko's mushroom	Ukko's mushroom	乌科菇	Ukko's mushroom
+210	11	513	Ukko's mushroom	Ukko's mushroom	乌科菇	Ukko's mushroom
+211	7	513	Soft mushroom	Soft mushroom	软菇	Soft mushroom
+212	7	490	Pike	Pike	狗鱼	Pike
+213	7	490	Roach	Roach	拟鲤	Roach
+214	7	490	Perch	Perch	鲈鱼	Perch
+215	7	490	Bream	Bream	鳊鱼	Bream
+216	7	490	Pike-perch	Pike-perch	梭鲈	Pike-perch
+217	7	490	Trout	Trout	鳟鱼	Trout
+218	7	490	Salmon	Salmon	鲑鱼	Salmon
+219	7	490	Burbot	Burbot	江鳕	Burbot
+220	7	490	Lavaret	Lavaret	白鲑	Lavaret
+221	6	249	Fishing rod	Fishing rod	钓竿	Fishing rod
+222	6	251	Lippo	Lippo	抄网	Lippo
+223	11	513	Soft mushroom	Soft mushroom	软菇	Soft mushroom
+224	7	513	Ringed mushroom	Ringed mushroom	环纹菇	Ringed mushroom
+225	6	250	wooden fishhook	wooden fishhook	木鱼钩	wooden fishhook
+226	6	250	bone fishhook	bone fishhook	骨鱼钩	bone fishhook
+227	6	250	iron fishhook	iron fishhook	铁鱼钩	iron fishhook
+228	11	513	Ringed mushroom	Ringed mushroom	环纹菇	Ringed mushroom
+229	7	433	Mother pipe root	Mother pipe root	母管草根	Mother pipe root
+230	6	801	Loop snare	Loop snare	绳套陷阱	Loop snare
+231	7	436	Mother pipe leaves	Mother pipe leaves	母管草叶	Mother pipe leaves
+232	7	437	Mother pipe flowers	Mother pipe flowers	母管草花	Mother pipe flowers
+233	6	800	Paw-board fox trap	Paw-board fox trap	夹爪板捕狐陷阱	Paw-board fox trap
+234	11	430	Mother pipe	Mother pipe	母管草	Mother pipe
+235	7	433	Bear pipe root	Bear pipe root	熊管草根	Bear pipe root
+236	7	436	Bear pipe leaves	Bear pipe leaves	熊管草叶	Bear pipe leaves
+237	7	437	Bear pipe flowers	Bear pipe flowers	熊管草花	Bear pipe flowers
+238	11	430	Bear pipe	Bear pipe	熊管草	Bear pipe
+239	6	0	Paddle	Paddle	桨	Paddle
+240	9	820	Punt	Punt	平底船	Punt
+241	6	210	Sesta	Sesta	撑篙	Sesta
+242	9	821	Raft	Raft	木筏	Raft
+243	7	433	Dog pipe root	Dog pipe root	犬管草根	Dog pipe root
+244	7	436	Dog pipe leaves	Dog pipe leaves	犬管草叶	Dog pipe leaves
+245	1	121	Bowstring	Bowstring	弓弦	Bowstring
+246	11	430	Dog pipe	Dog pipe	犬管草	Dog pipe
+247	7	433	Wolf pipe root	Wolf pipe root	狼管草根	Wolf pipe root
+248	7	436	Wolf pipe leaves	Wolf pipe leaves	狼管草叶	Wolf pipe leaves
+249	1	0	Stone knife	Stone knife	石刀	Stone knife
+250	1	0	Knife	Knife	刀	Knife
+251	1	0	Knife	Knife	刀	Knife
+252	1	0	Knife	Knife	刀	Knife
+253	1	150	Small knife	Small knife	小刀	Small knife
+254	1	151	Broad knife	Broad knife	宽刃刀	Broad knife
+255	1	152	Hunting knife	Hunting knife	猎刀	Hunting knife
+256	1	155	Fisher's knife	Fisher's knife	渔刀	Fisher's knife
+257	1	154	Kaumolais knife	Kaumolais knife	考莫刀	Kaumolais knife
+258	1	153	Northern knife	Northern knife	北方刀	Northern knife
+259	1	0	Skramasaksi	Skramasaksi	萨克斯长刀	Skramasaksi
+260	11	430	Wolf pipe	Wolf pipe	狼管草	Wolf pipe
+261	1	0	Shortsword	Shortsword	短剑	Shortsword
+262	1	0	Scimitar	Scimitar	弯刀	Scimitar
+263	1	0	Broadsword	Broadsword	阔剑	Broadsword
+264	7	433	Water lily root	Water lily root	睡莲根	Water lily root
+265	1	0	Njerpez scimitar	Njerpez scimitar	涅尔佩兹弯刀	Njerpez scimitar
+266	11	430	Water lily	Water lily	睡莲	Water lily
+267	1	0	Bastard Sword	Bastard Sword	手半剑	Bastard Sword
+268	1	0	Battlesword	Battlesword	战斗巨剑	Battlesword
+269	1	0	Club	Club	棍棒	Club
+270	1	0	Mace	Mace	钉头锤	Mace
+271	7	433	Riverpig root	Riverpig root	河猪草根	Riverpig root
+272	1	0	Maul	Maul	长柄重槌	Maul
+273	1	141	Sickle	Sickle	镰刀	Sickle
+274	1	141	Sickle	Sickle	镰刀	Sickle
+275	1	105	Handaxe	Handaxe	手斧	Handaxe
+276	1	105	Handaxe	Handaxe	手斧	Handaxe
+277	11	430	Riverpig	Riverpig	河猪草	Riverpig
+278	1	106	Battleaxe	Battleaxe	战斧	Battleaxe
+279	6	140	Grainflail	Grainflail	连枷	Grainflail
+280	7	434	Clayweed seeds	Clayweed seeds	黏土草种子	Clayweed seeds
+281	7	436	Clayweed leaves	Clayweed leaves	黏土草叶	Clayweed leaves
+282	11	430	Clayweed	Clayweed	黏土草	Clayweed
+283	1	701	Javelin	Javelin	标枪	Javelin
+284	8	334	Staff	Staff	木杆	Staff
+285	1	702	Spear	Spear	长矛	Spear
+286	1	703	Kaumolais spear	Kaumolais spear	考莫长矛	Kaumolais spear
+287	1	704	Trident	Trident	三齿鱼叉	Trident
+288	1	705	Small trident	Small trident	小鱼叉	Small trident
+289	1	706	Wide trident	Wide trident	宽鱼叉	Wide trident
+290	1	700	Northern spear	Northern spear	北方长矛	Northern spear
+291	1	707	Ango	Ango	安戈倒钩矛	Ango
+292	7	433	Bogbean root	Bogbean root	睡菜根	Bogbean root
+293	7	436	Bogbean leaves	Bogbean leaves	睡菜叶	Bogbean leaves
+294	6	0	Net	Net	渔网	Net
+295	1	120	Shortbow	Shortbow	短弓	Shortbow
+296	1	120	Longbow	Longbow	长弓	Longbow
+297	1	120	Crossbow	Crossbow	弩	Crossbow
+298	1	120	Heavy Crossbow	Heavy Crossbow	重弩	Heavy Crossbow
+299	1	120	Spruce quick-bow	Spruce quick-bow	云杉速制弓	Spruce quick-bow
+300	1	120	Northern bow	Northern bow	北方弓	Northern bow
+301	1	120	Hunting bow	Hunting bow	猎弓	Hunting bow
+302	1	0	Arrow	Arrow	箭	Arrow
+303	1	0	Arrow	Arrow	箭	Arrow
+304	1	0	Arrow	Arrow	箭	Arrow
+305	1	0	Arrow	Arrow	箭	Arrow
+306	1	260	bone arrowhead	bone arrowhead	骨箭头	bone arrowhead
+307	1	260	stone arrowhead	stone arrowhead	石箭头	stone arrowhead
+308	8	261	arrow shaft	arrow shaft	箭杆	arrow shaft
+309	1	260	arrowhead	arrowhead	箭头	arrowhead
+310	1	260	broadhead	broadhead	宽刃箭头	broadhead
+311	1	0	Blunt arrow	Blunt arrow	钝头箭	Blunt arrow
+312	1	0	Broadhead arrow	Broadhead arrow	宽刃箭	Broadhead arrow
+313	1	0	stone tipped arrow	stone tipped arrow	石镞箭	stone tipped arrow
+314	1	0	bone tipped arrow	bone tipped arrow	骨镞箭	bone tipped arrow
+315	1	100	Broad axe	Broad axe	宽刃斧	Broad axe
+316	1	101	Carving axe	Carving axe	刨削斧	Carving axe
+317	1	104	Splitting axe	Splitting axe	劈柴斧	Splitting axe
+318	1	102	Woodsman's axe	Woodsman's axe	伐木斧	Woodsman's axe
+319	11	430	Bogbean	Bogbean	睡菜	Bogbean
+320	6	211	Netting needle	Netting needle	织网梭	Netting needle
+321	7	433	Marsh calla root	Marsh calla root	水芋根	Marsh calla root
+322	1	99	Woodsman's axe head	Woodsman's axe head	伐木斧头	Woodsman's axe head
+323	1	99	Broad axe head	Broad axe head	宽刃斧头	Broad axe head
+324	1	99	Handaxe head	Handaxe head	手斧头	Handaxe head
+325	1	99	Carving axe head	Carving axe head	刨削斧头	Carving axe head
+326	1	99	Splitting axe head	Splitting axe head	劈柴斧头	Splitting axe head
+327	1	99	Battleaxe head	Battleaxe head	战斧头	Battleaxe head
+328	7	436	Marsh calla leaves	Marsh calla leaves	水芋叶	Marsh calla leaves
+329	1	300	Stone	Stone	石块	Stone
+330	1	0	Rock	Rock	岩石	Rock
+331	8	403	Board	Board	木板	Board
+332	11	430	Marsh calla	Marsh calla	水芋	Marsh calla
+333	7	433	Lake reed root	Lake reed root	湖苇根	Lake reed root
+334	8	313	Shovel haft	Shovel haft	铲柄	Shovel haft
+335	8	98	Axe haft	Axe haft	斧柄	Axe haft
+336	8	95	Spear haft	Spear haft	矛杆	Spear haft
+337	11	430	Lake reed	Lake reed	湖苇	Lake reed
+338	7	433	Milkweed root	Milkweed root	乳草根	Milkweed root
+339	7	436	Milkweed leaves	Milkweed leaves	乳草叶	Milkweed leaves
+340	8	204	Birch twig	Birch twig	桦树枝	Birch twig
+341	11	430	Milkweed	Milkweed	乳草	Milkweed
+342	7	433	Burdock root	Burdock root	牛蒡根	Burdock root
+343	7	436	Burdock leaves	Burdock leaves	牛蒡叶	Burdock leaves
+344	11	430	Burdock	Burdock	牛蒡	Burdock
+345	6	328	Birch withe	Birch withe	桦树柔枝绑条	Birch withe
+346	6	328	Spruce withe	Spruce withe	云杉柔枝绑条	Spruce withe
+347	8	0	Firewood	Firewood	柴火	Firewood
+348	8	200	Log	Log	原木	Log
+349	8	401	Block of wood	Block of wood	木块	Block of wood
+350	8	0	Branch	Branch	树枝	Branch
+351	8	201	Slender tree trunk	Slender tree trunk	细树干	Slender tree trunk
+352	8	405	Wood slat	Wood slat	木条	Wood slat
+353	8	0	Tree trunk	Tree trunk	树干	Tree trunk
+354	8	404	Wooden stake	Wooden stake	木桩	Wooden stake
+355	8	202	Spruce twig	Spruce twig	云杉枝	Spruce twig
+356	1	103	Stone-axe	Stone-axe	石斧	Stone-axe
+357	7	436	Stonecrop leaves	Stonecrop leaves	景天叶	Stonecrop leaves
+358	11	430	Stonecrop	Stonecrop	景天	Stonecrop
+359	7	433	Roseroot root	Roseroot root	红景天根	Roseroot root
+360	1	96	spear head	spear head	矛头	spear head
+361	1	96	Kaumolais spear head	Kaumolais spear head	考莫矛头	Kaumolais spear head
+362	1	96	Trident head	Trident head	三齿鱼叉头	Trident head
+363	1	96	Small trident head	Small trident head	小鱼叉头	Small trident head
+364	1	96	Wide trident head	Wide trident head	宽鱼叉头	Wide trident head
+365	1	96	Northern spear head	Northern spear head	北方矛头	Northern spear head
+366	1	96	Ango head	Ango head	安戈倒钩矛头	Ango head
+367	7	436	Roseroot leaves	Roseroot leaves	红景天叶	Roseroot leaves
+368	11	430	Roseroot	Roseroot	红景天	Roseroot
+369	7	436	Bog flower leaves	Bog flower leaves	沼泽花叶	Bog flower leaves
+370	11	430	Bog flower	Bog flower	沼泽花	Bog flower
+371	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+372	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+373	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+374	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+375	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+376	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+377	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+378	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+379	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+380	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+381	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+382	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+383	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+384	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+385	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+386	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+387	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+388	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+389	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+390	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+391	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+392	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+393	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+394	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+395	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+396	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+397	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+398	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*
+399	0	0	*unmatchablestring*	*unmatchablestring*		*unmatchablestring*

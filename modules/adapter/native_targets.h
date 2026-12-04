@@ -18,11 +18,6 @@ Status promote();
 // FAA4B precedes the portrait component's first renderer use and full clear.
 // Enlarges its native surface/renderer and reconstructs its native image assets.
 Status promote_hud();
-// Complete native target constructor extension. Inputs are taken from the
-// original owner's constructor; the shared implementation uses its current
-// real output density and registers the result with the same native owners.
-u32 create_component_texture(u32 renderer,u32 format,std::int32_t access,
-    std::int32_t logical_width,std::int32_t logical_height);
 void destroy_component_texture(u32 texture);
 using TextureDestroying=void (*)(u32 texture);
 void observe_component_texture_retirement(TextureDestroying);
@@ -39,17 +34,10 @@ struct SurfaceSource {
     u32 red_mask,green_mask,blue_mask,alpha_mask;
 };
 SurfaceSource component_surface_source(const void* native_surface);
-u32 create_component_surface(const SurfaceSource&);
 void destroy_component_surface(u32 native_surface);
 // The actual 10F950 input return has retired its upload texture. Adopt only
 // that still-live editor's original surface/renderer before its full redraw.
 Status promote_text_field(u32& native_surface,u32& native_renderer);
-struct HudTarget {u32 surface,renderer,direction,marker;};
-Status create_component_hud_target(const SurfaceSource&,HudTarget&);
-void destroy_component_hud_target(const HudTarget&);
-Status copy_hud_component(u32 native_surface);
-Status copy_cache_component(u32 native_surface,const render::Rect* source,
-    render::Rect* destination);
 std::vector<std::uint8_t> save();
 // Host calls this immediately after initialize/install, before game execution
 // resumes. Restores saved gateways and frees the unpublished temporary page.

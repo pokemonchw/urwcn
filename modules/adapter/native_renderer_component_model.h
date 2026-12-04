@@ -14,17 +14,15 @@ using Handle=u32;
 enum class Kind : u32 { panel,paragraph,text_block,heading,marked_button,label_box };
 enum class TargetKind:u32 { texture,software_surface };
 
-// These are actual native pointer-owning fields, not a captured texture or a
-// renderer guessed from the preceding draw. lifetime comes from that owner's
-// confirmed create/destroy protocol. The owner resolves its current resource
-// before painting; native_targets supplies its real current output density.
+// Native owner fields and their lifetime are retained for the existing
+// component/scene bookkeeping. The high-density text target is not yet
+// confirmed; the remaining bookkeeping is subject to the UI ownership audit.
 struct TargetSource {
     u64 lifetime;
     u32 renderer_owner_rva,texture_owner_rva;
     TargetKind kind=TargetKind::texture;
     u32 surface_owner_rva{};
 };
-struct NativeTarget { u32 renderer,texture;TargetKind kind; };
 struct PanelInputs {
     NativeAnchor origin;LayoutValue width,height;u32 flags,color;
     native_component_style::PanelStyle style;
@@ -59,7 +57,6 @@ u32 display_style(Handle);
 // Complete CFD10 writes its own native row instead of entering CF990.
 // Accept that row's canonical label after its ordinary/full locale consume.
 void commit_native_row(Handle);
-NativeTarget resolve_target(TargetSource);
 void retain(Handle);
 void release(Handle);
 void remove(Handle);
@@ -73,22 +70,12 @@ struct PaintServices {
     native_text_resource::Resolve resolve;
     Status (*encode_original)(const char*,std::vector<char>&);
     Status (*paragraph_words)(std::vector<char>&);
-    Status (*measure)(const char*,std::int32_t&);
     void (*enter)(Handle,Kind,u32 style);
     void (*leave)(Handle,Kind);
 };
 struct PreparedText { std::vector<std::vector<char>> fragments; };
-// Ordinary construction borrows these bytes for the same complete native
-// call. Locale paint resolves this identical neutral source again.
+// Ordinary construction borrows these bytes for the complete native call.
 Status prepare(Handle,const PaintServices&,PreparedText&);
-Status paint(Handle,const PaintServices&);
-
-// CFE08 precedes the confirmed CFE12 existing-row constructor/update decision.
-// During a synchronous marked-button materialization it lets the original
-// native branch recalculate its own geometry into the explicitly owned row.
-// No coordinates, widths or hit rectangles are written by this Hook.
-void append_hooks(std::vector<HookSpec>&);
-Status dispatch(const NativeEvent&,DispatchResult&,bool& handled);
 std::vector<std::uint8_t> save();
 void restore(const void*);
 void shutdown();

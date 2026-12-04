@@ -1,0 +1,23 @@
+part	native_site	native_resource	native_text	author_chinese	native_condition
+体型	4ADC44..4ADC4F	内置字面值／ADJ:SMALL	small 	小的	原尺寸小于或等于基准尺寸×0.8；之后 BIG 条件仍可能覆盖
+体型	4ADC7B..4ADC86	内置字面值／ADJ:BIG	big 	大的	原尺寸大于或等于基准尺寸×1.2；这是第二次原写入
+体型	4ADBC0..4ADC8E	原生空返回			原人物类别、基准零值、标志或尺寸条件未选择形容词时为空
+直接返回	4ADD47..4ADD76	原生格式 %s%s	体型前缀和人物名		复制记录原状态字节为0Dh；不进入下方状态词流
+姿态	4ADDBF→561B00	ACTIVITY_PROFILE:FALLEN	fallen	倒地	复制记录姿态字节为1；稍后原人物状态8会覆盖
+姿态	4ADDA5..4ADDB6	内置字面值	unconscious	昏迷	复制记录姿态字节为3或4；稍后原人物状态8会覆盖
+姿态	4ADE90→561B00	ACTIVITY_PROFILE:SLEEPING	sleeping	睡眠中	原人物状态字节为8；清空之前姿态与行为分支
+行为	4ADE16..4ADE27	内置字面值	aggressive	充满敌意	人物索引非-1且原状态字节为99或2；昏迷时清除
+行为	4ADE38..4ADE49	内置字面值	escaping	逃跑中	原状态字节为4；昏迷时清除
+伤势	4AE08E→561B00	OVERALL_INJURY:LOW	wounded	受伤	伤势字节非零，且不大于强度字节的两倍
+伤势	4AE0D5→561B00	OVERALL_INJURY:MED	seriously wounded	伤势严重	伤势字节大于强度两倍且不大于三倍
+伤势	4AE109→561B00	OVERALL_INJURY:HIGH	grievously wounded	伤势危重	伤势字节大于强度三倍
+位置活动	4ADEDC→561B00	ACTIVITY_PROFILE:FLYING	flying high	高飞中	原活动字段等于100
+位置活动	4ADF09→561B00	ACTIVITY_PROFILE:IN_A_TREE	in a tree	在树上	原活动字段等于200
+位置活动	4ADF4D..4ADF72	内置字面值	(diving)	（潜水中）	原活动字段等于-100
+关系控制	4AE00F→561B00	COMP_CONTROL:PARTY	party member	队伍成员	4AA240非零且护送标志未设；原索引为负或伙伴标志未设
+关系控制	4ADFE5→561B00	COMP_CONTROL:PARTNER	partner	伙伴	4AA240非零且护送标志未设；原索引非负且伙伴标志已设
+关系控制	4ADFBA..4ADFC9	内置字面值	escortee	被护送者	4AA240非零且护送标志已设
+关系控制	4AE1A7→561B00	COMP_CONTROL:LEASHED	leashed	牵绳拴着	原人物类别字节为9
+关系控制	4AE1E4→561B00	COMP_CONTROL:TIED	tied in place	拴在原地	原人物记录对应位为1
+未进入词流	4AE131..4AE195	内置临时缓冲	, bleeding injuries		伤势非零且出血字段非零；中间缓冲未作为词流输出
+未进入词流	4AE163..4AE195	内置临时缓冲	 injuries		伤势非零且出血字段为零；中间缓冲未作为词流输出

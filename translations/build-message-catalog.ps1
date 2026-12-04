@@ -51,7 +51,7 @@ foreach($name in @('direct','branches','branches_remaining','direct_dispatch','d
 }
 foreach($file in Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'messages_embedded') -Filter 'literals*.zh-CN.tsv') {
     foreach($line in [IO.File]::ReadAllLines($file.FullName)) {
-        if(!$line -or $line.StartsWith('#')) {continue}
+        if(!$line -or ($line.StartsWith('#') -and !$line.Contains("`t"))) {continue}
         $fields=$line.Split("`t",2)
         $entries['message.literal.'+(Hex-Text $fields[0])]=$fields[1]
     }

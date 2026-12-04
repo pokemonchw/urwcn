@@ -1,0 +1,24 @@
+# 46B9A0 wraps each exact caller title in ? %s; F6510 records the leading space.
+message.history	 CUT DOWN PLANTS	 砍取植物
+message.history	 GRIND FLOUR	 磨粉
+message.history	 REPAIR A PIECE OF CLOTHING	 修补衣物
+message.history	 Cut tying equipment	 截短绑缚材料
+message.history	 Join tying equipment	 接合绑缚材料
+message.history	 Remove teeth from a skull	 从头骨上取牙齿
+message.history	 CUT THE CARCASS	 分割尸体
+message.history	 TUOHITYO	 加工桦树皮
+message.history	 Threshing	 脱粒
+message.history	 REMOVE A HAFT	 拆除工具柄
+message.history	 REMOVE THE SPEAR HAFT	 拆除矛柄
+message.history	 REMOVE THE AXE HAFT	 拆除斧柄
+message.history	 REMOVE THE SHOVEL HAFT	 拆除铲柄
+message.history	 HAFT A TOOL	 安装工具柄
+message.history	 HAFT AN AXE	 安装斧柄
+message.history	 HAFT A SPEAR	 安装矛柄
+message.history	 HAFT A SHOVEL	 安装铲柄
+message.history	 NET	 渔网
+message.history	 REPAIR WORN-OUT NET	 修补破旧渔网
+message.history	 Treat the wound	 处理伤口
+message.history	 DOING HANDCRAFT	 手工制作
+message.history.form	 Light a {0}	 点燃{0}
+message.history.form	 {0} - {1} PORTIONS	 {0}——{1}份

@@ -35,7 +35,12 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         const auto component=event.arguments[0]==address(at<char>(0x1a9d94)) ?
             TextComponent::message_continue : TextComponent::message_more;
         std::vector<char> encoded;
-        const auto status=translate(component,ptr<char>(event.arguments[0]),nullptr,encoded);
+        auto status=resolve_display_text(component,ptr<char>(event.arguments[0]),nullptr,encoded);
+        if(status==Status::unavailable) {
+            std::string original;
+            status=decode_parser_original(ptr<char>(event.arguments[0]),original);
+            if(status==Status::ok) status=encode_component_original(original.c_str(),encoded);
+        }
         if(status!=Status::ok) return status;
         return lend_text(event,encoded,event.arguments[0],Scope::plain_button);
     }

@@ -1,0 +1,11 @@
+native_function	native_reference	branch	native_text	chinese_text	operand_origin
+53C220	53C2EC	本村找到智者	Yes. We have our %s.	有，我们村有{0}。	人物记录+30h姓名；随后进入539890的位置答复
+53C220	53C378	本村和附近都没找到智者	No, unfortunately not. And I'm afraid there isn't one nearby either.	很遗憾，没有。恐怕附近也找不到。	无
+53C220	53C393	附近找到智者的第一句	Not here, unfortunately.	很遗憾，这里没有。	无
+53C220	53C3D9	附近找到智者的第二句	But %s there is a village with a sage.	不过，有个村庄住着一位智者；{0}。	49C7D0实际方向和距离
+53C220	53C45E	附近找到智者的地点句	It's %s.	{0}。	53C44C使用49B040地区和55EC00地点构造
+53C480	53C56E	本村找到技能至少85的铁匠	Yes. We are proud to have %s %s as our blacksmith.	是的，我们很自豪，{0}{1}正是我们的铁匠。	55EA60实际等级及人物记录+30h姓名；随后进入539890的位置答复
+53C480	53C584	本村找到技能低于85的铁匠	Yes. We have our %s.	有，我们村有{0}。	人物记录+30h姓名；随后进入539890的位置答复
+53C480	53C616	本村和附近都没找到铁匠	No, there are no blacksmiths around here. You will have to ask elsewhere.	不，这附近没有铁匠，你得去别处问问。	无
+53C480	53C67F	附近找到铁匠的第一句	Not here, but you can find a %s blacksmith in a village %s.	这里没有，不过有个村庄有一位铁匠，技艺等级为{0}；{1}。	55EA60实际等级及49C7D0实际方向和距离
+53C480	53C701	附近找到铁匠的地点句	It's %s.	{0}。	53C6EF使用49B040地区和55EC00地点构造

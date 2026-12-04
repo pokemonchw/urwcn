@@ -1,0 +1,8 @@
+native_result	resource	native_text	chinese_text
+1	WOUND_STATE_VERY_SERIOUS	a deadly wound	足以致命
+2	WOUND_STATE_SERIOUS	a grievous wound with a risk of turning fatal	伤势严重，可能危及生命
+3 或 30 以及除已列分支外的数值	WOUND_STATE_BAD	a serious wound that may not heal easily	伤势较重，可能难以愈合
+4 或 20	WOUND_STATE_AVERAGE	a wound with good chances to heal normally	很有希望正常愈合
+5	WOUND_STATE_GOOD	healing just fine	愈合情况良好
+6 或 100	WOUND_STATE_VERY_GOOD	healing quickly and easily	能够迅速顺利地愈合
+61 或 62	原直接格式	!The treatment causes the %s to start bleeding.	!治疗使%s开始流血。

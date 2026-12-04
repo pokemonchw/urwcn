@@ -34,6 +34,14 @@ struct Frame {
     MessageText pending;
 };
 std::vector<Frame> frames;
+bool quantity_ancestor() {
+    return std::any_of(frames.begin(),frames.end(),[](const Frame& frame) {return frame.kind==Kind::quantity;});
+}
+bool refusal_name_ancestor() {
+    return std::any_of(frames.begin(),frames.end(),[](const Frame& frame) {
+        return frame.kind==Kind::name && (frame.callsite==0x1373d2 || frame.callsite==0x13740a);
+    });
+}
 
 void save(std::vector<unsigned char>& state) {
     message_state_write(state,static_cast<u32>(frames.size()));
@@ -76,7 +84,24 @@ Status format(Frame& frame,const char* domain,const char* source,
 void append(MessageText& destination,const MessageText& value) {
     destination=native_message_source::concat({std::move(destination),value});
 }
-void material_name(Frame& frame) {
+void material_name(Frame& frame,u32 callsite) {
+    // 451D3E copies the native name prefix before the first " wood", then
+    // appends the tree and discards the remainder. Translate that exact
+    // prefix through the same material grammar used for crafted names.
+    if(callsite==0x51d3e) {
+        auto lower=frame.base_source;
+        for(auto& c:lower) if(c>='A' && c<='Z') c=static_cast<char>(c-'A'+'a');
+        const auto boundary=lower.find(" wood");
+        if(boundary!=std::string::npos) {
+            const auto prefix=frame.base_source.substr(0,boundary);
+            MessageText material;
+            if(message_material_source(prefix.c_str(),material)==Status::ok) {
+                frame.body=native_message_source::format(message_source_lookup("item","%s %s"),
+                    {std::move(material),frame.tree},{"%s","%s"});
+                return;
+            }
+        }
+    }
     // Native 451C5B / 451D3E replace the selected descriptor's wood atom.
     // The exact descriptor names the immutable Chinese grammar pattern; the
     // English result is supplied by that same native construction on finish.
@@ -95,11 +120,13 @@ void observe_value(u32 callsite,u32 producer,const char*,const MessageText& sour
         if(callsite==0x5189c && producer==0xae750) frame.body=source;
         if(producer==0x15e2c0 && callsite>=0x51b3e && callsite<=0x51d9d) {
             frame.tree=source;
-            if(callsite==0x51c5b || callsite==0x51d3e) material_name(frame);
+            if(callsite==0x51c5b || callsite==0x51d3e) material_name(frame,callsite);
         }
+        if(producer==0xd4020 && callsite==0x525a3) frame.body=source;
         if((producer==0x15eff0 || producer==0x15f400) &&
            callsite>=0x52225 && callsite<=0x52522) frame.noun=source;
     } else {
+        if(producer==0xd4020 && callsite==0x52aae) frame.body=source;
         if(producer==0x51770) {
             if(callsite==0x52741) frame.body=frame.primary=source;
             if(callsite==0x527bf) frame.content=source;
@@ -173,6 +200,29 @@ void append_hooks(std::vector<HookSpec>& hooks) {
 }
 
 Status finish(const NativeEvent& event) {
+    // 3.89.1: each call returns an item name used by a confirmed native
+    // message formatter (or its article/work-name producer) immediately.
+    static constexpr u32 message_quantity_calls[]{
+        0x5395,0x2fa04,0x2fa31,0x2fdf4,0x2fe21,0x3efd5,0x3f02d,
+        0x40cc9,0x40d09,0x40f87,0x4447a,0x4448c,0x4c8e6,0x4ed9e,
+        0x50451,0x50732,0x50adc,0x511c1,0x54a74,0x54b0a,0x58125,0x58a2c,0x5ae3b,
+        0x681e9,0x693b9,0x693d1,0x69599,0x695f6,0x69f02,0x6a077,
+        0x6a1ac,0x86e83,0x8ab4d,0xab69a,0xab747,0xaf4e7,0xaf51d,0xaf623,
+        0xaf71c,0xb0c32,0xb0d21,0xe8f7b,0xe8fe7,0xe90a2,0x101a3a,
+        0x1072a2,0x1072db,0x10775a,0x10792b,0x118ee3,0x11da64,0x120d92,
+        0x121c6f,0x12b1dc,0x12c4aa,0x12f2fb,0x12fe2c,0x13b216,
+        0x16096f,0x165b0e,
+        0x165b77,0x165ed3,
+        0x166145,0x167562,0x1677eb,0x16c599,0x177db2,0x17b9e8,0x17bfc6
+    };
+    static constexpr u32 message_name_calls[]{
+        0x2da8,0x42b3,0x4614,0x4626,0x31c33,0x31c81,0x35013,0x350cb,
+        0x40c95,0x43895,0x44445,0x444b9,0x45660,0x47299,0x472e7,0x47309,
+        0x475d0,0x476fa,0x47749,0x47a69,0x47a9a,0x4c29a,0x4dcb1,
+        0x50afb,0x50b11,0x588f4,0x621a5,0x6223a,0x6226a,0x62898,
+        0x67f4a,0x6b277,0x96179,0x961f9,0x11e23c,0x1202db,
+        0x131324,0x160952,0x1702c6
+    };
     auto frame=std::move(frames.back());frames.pop_back();
     const auto owner=event.frame->eax;
     const auto producer=frame.kind==Kind::name ? 0x51770u : 0x52640u;
@@ -182,16 +232,31 @@ Status finish(const NativeEvent& event) {
         observe_value(frame.callsite,producer,ptr<char>(owner),frame.body);
         windows_message_values::observe_value(frame.callsite,producer,ptr<char>(owner),frame.body);
     } else {
-        // These trade builders copy this exact native name. An unavailable
-        // translation retains it rather than the reused buffer's old value.
-        if(frame.status==Status::unavailable &&
-           ((frame.kind==Kind::quantity && (frame.callsite==0x138121 || frame.callsite==0x13893b ||
+        // These confirmed display producers consume this exact native name.
+        // Translation-unavailable retains the current buffer's real value.
+        const bool message_quantity=frame.kind==Kind::quantity &&
+               (frame.callsite==0x138121 || frame.callsite==0x13893b ||
                 frame.callsite==0x133f95 || frame.callsite==0x133eb7 || frame.callsite==0x1349ef ||
-                frame.callsite==0x13df04 || frame.callsite==0x13ea32 ||
-                frame.callsite==0x13ea54 || frame.callsite==0x13fc50)) ||
-            (frame.kind==Kind::name && (frame.callsite==0x1373d2 ||
-                frame.callsite==0x13740a || frame.callsite==0x137c51))))
-            message_bind_source(ptr<char>(owner),message_source_identity(ptr<char>(owner)));
+                frame.callsite==0x1c8c5 || frame.callsite==0x13df04 || frame.callsite==0x13ea32 ||
+                frame.callsite==0x13ea54 || frame.callsite==0x13fc50 || frame.callsite==0x1395ab ||
+                frame.callsite==0x13b799 || frame.callsite==0x1414db || frame.callsite==0x13cd6d ||
+                (windows_build::is_3891() && std::find(std::begin(message_quantity_calls),
+                    std::end(message_quantity_calls),frame.callsite)!=std::end(message_quantity_calls)));
+        const bool message_name=frame.kind==Kind::name &&
+               (frame.callsite==0x1373d2 ||
+                frame.callsite==0x13740a || frame.callsite==0x137c51 ||
+                (windows_build::is_3891() && std::find(std::begin(message_name_calls),
+                    std::end(message_name_calls),frame.callsite)!=std::end(message_name_calls)));
+        if(frame.status==Status::unavailable && (message_quantity || message_name)) {
+            auto original=native_message_source::unavailable(message_source_utf8(ptr<char>(owner)));
+            message_bind_source(ptr<char>(owner),original);
+            // 440B20 appends the quantity into its result list. 5601C0
+            // consumes either name through its active resource-tag scope.
+            if(windows_build::is_3891() &&
+               ((frame.kind==Kind::quantity && (frame.callsite==0x40f87 || frame.callsite==0x16096f)) ||
+                (frame.kind==Kind::name && frame.callsite==0x160952)))
+                windows_message_values::observe_value(frame.callsite,producer,ptr<char>(owner),original);
+        }
         observe_status(frame.callsite,producer,frame.status);
     }
     return frame.status;

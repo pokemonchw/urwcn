@@ -1,0 +1,11 @@
+native_branch	native_text	chinese_text	native_source_or_condition
+水源询问选项	"Where is your village water supply?"	"你们村的水源在哪里？"	535200 原命令 [LOOKING FOR WELL]
+找到水源	Our water supply is {0}.	我们的水源位置：{0}。	53C090 使用 49C0B0 的实际位置
+未找到水源	We don't really have a water supply here within the village.	我们村里其实没有水源。	53C090 村庄内搜索结果
+近处且原生可见	right over there {0}, you see	就在那边，{0}，你看	49C0B0 使用 49B970 的实际方向
+近处但不可见；原室内条件成立	inside 	在里面，	原前缀随后连接其他位置片段
+近处但不可见；原距离指标小于9	just around the corner {0}	就在拐角附近，{0}	原前缀加 49B970 的实际方向
+近处但不可见；原距离指标为9至15	just nearby {0}	就在附近，{0}	原前缀加 49B970 的实际方向
+近处但不可见；原距离指标为16至32	{0}	{0}	只追加 49B970 的实际方向
+原距离指标至少33；公制	about {0} meters away {1}	约{0}米外，{1}	49C0B0 的实际整数及方向
+原距离指标至少33；英制	about {0} yards away {1}	约{0}码外，{1}	49C0B0 的实际整数及方向

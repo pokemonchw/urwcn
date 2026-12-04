@@ -1,6 +1,7 @@
-// DF7B0's real parent caches are reconstructed by their complete native
-// owners before the original named restore. No drawing contributions or
-// translated page fields are retained by this protocol.
+// This path invokes Mod-managed HUD or conversation reconstruction before
+// the native parent-cache restore. It depends on retained page state and does
+// not meet the current native UI ownership requirement; see the pending audit
+// in 20261111-conversation-all-text.md.
 namespace native_hud_language { Status rebuild(); Status save_second(); }
 namespace native_conversation_language {
 Status rebuild();bool owns(native_root_component::RootRevision);
@@ -354,8 +355,9 @@ Status restore_course_parent(const NativeEvent& event) {
     return status;
 }
 Status paragraph(const NativeEvent& event,bool item) {
-    // This is the original parser input resource, including semantic bindings
-    // and grammar operations. It contains no lines, geometry or UI snapshots.
+    // Pending UI-ownership violation: this retains the page's parser inputs
+    // and grammar, then replays them for an independently initiated redraw.
+    // See 20261111-conversation-all-text.md and 20261203-history-observation.md.
     const auto source=native_component_binding::current_paragraph_source();
     const auto name=address(at<void>(0x194370));
     const auto slot=named_slot(ptr<const char>(name));

@@ -1,0 +1,13 @@
+native_branch	native_text	chinese_text	native_source	native_command
+未找到	I have no idea if there are any.	我完全不知道有没有。	固定首句	
+未找到；熟悉度0或1	This is strange region to me too.	这一带对我来说也很陌生。	533CA0 所选固定说明	
+未找到；熟悉度2	But I really haven't wandered too far from here.	不过我也确实没有离这里太远。	533CA0 所选固定说明	
+未找到；熟悉度3	It might be that someone else would know better.	也许别人知道得更清楚。	533CA0 所选固定说明	
+未找到；熟悉度4	And I've been wandering around here a lot.	而且我经常在这一带走动。	533CA0 所选固定说明	
+未找到；其余熟悉度	I'm familiar with this region and I'm pretty sure of it.	我熟悉这一带，对这件事很有把握。	533CA0 所选固定说明	
+找到	There is a {0} in the {1} {2}.	往{1}，{2}有一处{0}。	原地貌类型、方向及55EC00地点	
+找到	It is {0}.	{0}。	55ED60 原距离	
+找到的类别是村庄	It is {0} village.	那是个{0}村庄。	48C6F0 原文化表项	
+找到的类别是湖泊或洞穴	（无新增对话选项）	（无新增对话选项）	53C720 在距离答复后直接返回	
+未找到；或找到远处村庄	"Well, do you know about ... ?"	"那么，你知不知道……？"	返回指路类别选项	[DIRECTIONS]
+找到附近村庄	"Yes, I know. How about more distant settlements?"	"嗯，这个我知道。更远的村落呢？"	继续询问更远的村庄	[LOOKING FOR DISTANT VILLAGE]

@@ -1,0 +1,5 @@
+relative_file	sha256	record_index	record_filter_class	name	skill_field	id	quality_byte_a5	condition_byte_59	flags_8c	name_selector_93	portion_selector_a6	associated_item_78
+ALICE/ALICE.OBJ	6bac3b67c5874d410cec56305e8f4c347aac9da21ff7f5cc26613444527c83c0	6	knife	Broad knife	KNIFE	151	0x84	0x0	0x2	0	0	0
+ALICE/ALICE.OBJ	6bac3b67c5874d410cec56305e8f4c347aac9da21ff7f5cc26613444527c83c0	370	arrow	Arrow	BOW	0	0x84	0x0	0x0	0	0	0
+ALICE/ALICE.OBJ	6bac3b67c5874d410cec56305e8f4c347aac9da21ff7f5cc26613444527c83c0	422	knife	Broad knife	KNIFE	151	0x84	0x0	0x2	0	0	0
+0xe80xb70xaf0xe90x870x8c0xe50x8d0xa1/0xe80xb70xaf0xe90x870x8c0xe50x8d0xa1.OBJ	a8c0f612d56bf53f3a925d1cc1d84f859e305bf908f8f4fbcb4ae984d37b17e9	6	knife	Knife	KNIFE	0	0x84	0x0	0x2	0	0	0

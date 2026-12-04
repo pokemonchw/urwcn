@@ -18,6 +18,9 @@ crafted-animal-format	%s fat	%s脂肪
 crafted-animal-format	%s bone	%s骨头
 crafted-animal-format	%s skull	%s头骨
 crafted-animal-format	%s tendon	%s肌腱
+crafted-animal-format	%s tooth	%s牙齿
+crafted-animal-format	%s feather	%s羽毛
+crafted-animal-format	%s droppings	%s粪便
 material.animal	creature	生物
 material.animal	human	人
 material.animal	boar	公猪
@@ -308,41 +311,41 @@ material.animal	sartolais shaman	萨尔托萨满
 material.animal	Sartolais shaman	萨尔托萨满
 material.animal	Old sartolais man	萨尔托老人
 material.animal	old sartolais man	萨尔托老人
-material.animal	islander Maiden	岛民少女
-material.animal	islander maiden	岛民少女
-material.animal	Islander Maiden	岛民少女
-material.animal	islander Housewife	岛民主妇
-material.animal	islander housewife	岛民主妇
-material.animal	Islander Housewife	岛民主妇
-material.animal	islander Woman	岛民女子
-material.animal	islander woman	岛民女子
-material.animal	Islander Woman	岛民女子
-material.animal	islander blacksmith	岛民铁匠
-material.animal	Islander blacksmith	岛民铁匠
-material.animal	islander peasant	岛民农民
-material.animal	Islander peasant	岛民农民
-material.animal	islander girl	岛民女孩
-material.animal	Islander girl	岛民女孩
-material.animal	islander robber	岛民强盗
-material.animal	Islander robber	岛民强盗
-material.animal	islander woodsman	岛民林人
-material.animal	Islander woodsman	岛民林人
-material.animal	islander sage	岛民智者
-material.animal	Islander sage	岛民智者
-material.animal	islander boy	岛民男孩
-material.animal	Islander boy	岛民男孩
-material.animal	islander craftsman	岛民工匠
-material.animal	Islander craftsman	岛民工匠
-material.animal	islander tribesman	岛民部落男子
-material.animal	Islander tribesman	岛民部落男子
-material.animal	islander hunter	岛民猎人
-material.animal	Islander hunter	岛民猎人
-material.animal	islander adventurer	岛民冒险者
-material.animal	Islander adventurer	岛民冒险者
-material.animal	islander shaman	岛民萨满
-material.animal	Islander shaman	岛民萨满
-material.animal	Old islander man	岛民老人
-material.animal	old islander man	岛民老人
+material.animal	islander Maiden	岛民中的少女
+material.animal	islander maiden	岛民中的少女
+material.animal	Islander Maiden	岛民中的少女
+material.animal	islander Housewife	岛民中的主妇
+material.animal	islander housewife	岛民中的主妇
+material.animal	Islander Housewife	岛民中的主妇
+material.animal	islander Woman	岛民中的女子
+material.animal	islander woman	岛民中的女子
+material.animal	Islander Woman	岛民中的女子
+material.animal	islander blacksmith	岛民中的铁匠
+material.animal	Islander blacksmith	岛民中的铁匠
+material.animal	islander peasant	岛民中的农民
+material.animal	Islander peasant	岛民中的农民
+material.animal	islander girl	岛民中的女孩
+material.animal	Islander girl	岛民中的女孩
+material.animal	islander robber	岛民中的强盗
+material.animal	Islander robber	岛民中的强盗
+material.animal	islander woodsman	岛民中的林人
+material.animal	Islander woodsman	岛民中的林人
+material.animal	islander sage	岛民中的智者
+material.animal	Islander sage	岛民中的智者
+material.animal	islander boy	岛民中的男孩
+material.animal	Islander boy	岛民中的男孩
+material.animal	islander craftsman	岛民中的工匠
+material.animal	Islander craftsman	岛民中的工匠
+material.animal	islander tribesman	岛民中的部落男子
+material.animal	Islander tribesman	岛民中的部落男子
+material.animal	islander hunter	岛民中的猎人
+material.animal	Islander hunter	岛民中的猎人
+material.animal	islander adventurer	岛民中的冒险者
+material.animal	Islander adventurer	岛民中的冒险者
+material.animal	islander shaman	岛民中的萨满
+material.animal	Islander shaman	岛民中的萨满
+material.animal	Old islander man	岛民中的老人
+material.animal	old islander man	岛民中的老人
 material.animal	koivulais Maiden	科伊武少女
 material.animal	koivulais maiden	科伊武少女
 material.animal	Koivulais Maiden	科伊武少女
@@ -483,41 +486,41 @@ material.animal	seal-tribe shaman	海豹部落萨满
 material.animal	Seal-tribe shaman	海豹部落萨满
 material.animal	Old seal-tribe man	海豹部落老人
 material.animal	old seal-tribe man	海豹部落老人
-material.animal	vagabond Maiden	流浪者少女
-material.animal	vagabond maiden	流浪者少女
-material.animal	Vagabond Maiden	流浪者少女
-material.animal	vagabond Housewife	流浪者主妇
-material.animal	vagabond housewife	流浪者主妇
-material.animal	Vagabond Housewife	流浪者主妇
-material.animal	vagabond Woman	流浪者女子
-material.animal	vagabond woman	流浪者女子
-material.animal	Vagabond Woman	流浪者女子
-material.animal	vagabond blacksmith	流浪者铁匠
-material.animal	Vagabond blacksmith	流浪者铁匠
-material.animal	vagabond peasant	流浪者农民
-material.animal	Vagabond peasant	流浪者农民
-material.animal	vagabond girl	流浪者女孩
-material.animal	Vagabond girl	流浪者女孩
-material.animal	vagabond robber	流浪者强盗
-material.animal	Vagabond robber	流浪者强盗
-material.animal	vagabond woodsman	流浪者林人
-material.animal	Vagabond woodsman	流浪者林人
-material.animal	vagabond sage	流浪者智者
-material.animal	Vagabond sage	流浪者智者
-material.animal	vagabond boy	流浪者男孩
-material.animal	Vagabond boy	流浪者男孩
-material.animal	vagabond craftsman	流浪者工匠
-material.animal	Vagabond craftsman	流浪者工匠
-material.animal	vagabond tribesman	流浪者部落男子
-material.animal	Vagabond tribesman	流浪者部落男子
-material.animal	vagabond hunter	流浪者猎人
-material.animal	Vagabond hunter	流浪者猎人
-material.animal	vagabond adventurer	流浪者冒险者
-material.animal	Vagabond adventurer	流浪者冒险者
-material.animal	vagabond shaman	流浪者萨满
-material.animal	Vagabond shaman	流浪者萨满
-material.animal	Old vagabond man	流浪者老人
-material.animal	old vagabond man	流浪者老人
+material.animal	vagabond Maiden	流浪者中的少女
+material.animal	vagabond maiden	流浪者中的少女
+material.animal	Vagabond Maiden	流浪者中的少女
+material.animal	vagabond Housewife	流浪者中的主妇
+material.animal	vagabond housewife	流浪者中的主妇
+material.animal	Vagabond Housewife	流浪者中的主妇
+material.animal	vagabond Woman	流浪者中的女子
+material.animal	vagabond woman	流浪者中的女子
+material.animal	Vagabond Woman	流浪者中的女子
+material.animal	vagabond blacksmith	流浪者中的铁匠
+material.animal	Vagabond blacksmith	流浪者中的铁匠
+material.animal	vagabond peasant	流浪者中的农民
+material.animal	Vagabond peasant	流浪者中的农民
+material.animal	vagabond girl	流浪者中的女孩
+material.animal	Vagabond girl	流浪者中的女孩
+material.animal	vagabond robber	流浪者中的强盗
+material.animal	Vagabond robber	流浪者中的强盗
+material.animal	vagabond woodsman	流浪者中的林人
+material.animal	Vagabond woodsman	流浪者中的林人
+material.animal	vagabond sage	流浪者中的智者
+material.animal	Vagabond sage	流浪者中的智者
+material.animal	vagabond boy	流浪者中的男孩
+material.animal	Vagabond boy	流浪者中的男孩
+material.animal	vagabond craftsman	流浪者中的工匠
+material.animal	Vagabond craftsman	流浪者中的工匠
+material.animal	vagabond tribesman	流浪者中的部落男子
+material.animal	Vagabond tribesman	流浪者中的部落男子
+material.animal	vagabond hunter	流浪者中的猎人
+material.animal	Vagabond hunter	流浪者中的猎人
+material.animal	vagabond adventurer	流浪者中的冒险者
+material.animal	Vagabond adventurer	流浪者中的冒险者
+material.animal	vagabond shaman	流浪者中的萨满
+material.animal	Vagabond shaman	流浪者中的萨满
+material.animal	Old vagabond man	流浪者中的老人
+material.animal	old vagabond man	流浪者中的老人
 material.animal	njerpez Maiden	涅尔佩兹少女
 material.animal	njerpez maiden	涅尔佩兹少女
 material.animal	Njerpez Maiden	涅尔佩兹少女
@@ -588,41 +591,41 @@ material.animal	foreign shaman	异乡萨满
 material.animal	Foreign shaman	异乡萨满
 material.animal	Old foreign man	异乡老人
 material.animal	old foreign man	异乡老人
-material.animal	forester Maiden	林地居民少女
-material.animal	forester maiden	林地居民少女
-material.animal	Forester Maiden	林地居民少女
-material.animal	forester Housewife	林地居民主妇
-material.animal	forester housewife	林地居民主妇
-material.animal	Forester Housewife	林地居民主妇
-material.animal	forester Woman	林地居民女子
-material.animal	forester woman	林地居民女子
-material.animal	Forester Woman	林地居民女子
-material.animal	forester blacksmith	林地居民铁匠
-material.animal	Forester blacksmith	林地居民铁匠
-material.animal	forester peasant	林地居民农民
-material.animal	Forester peasant	林地居民农民
-material.animal	forester girl	林地居民女孩
-material.animal	Forester girl	林地居民女孩
-material.animal	forester robber	林地居民强盗
-material.animal	Forester robber	林地居民强盗
-material.animal	forester woodsman	林地居民林人
-material.animal	Forester woodsman	林地居民林人
-material.animal	forester sage	林地居民智者
-material.animal	Forester sage	林地居民智者
-material.animal	forester boy	林地居民男孩
-material.animal	Forester boy	林地居民男孩
-material.animal	forester craftsman	林地居民工匠
-material.animal	Forester craftsman	林地居民工匠
-material.animal	forester tribesman	林地居民部落男子
-material.animal	Forester tribesman	林地居民部落男子
-material.animal	forester hunter	林地居民猎人
-material.animal	Forester hunter	林地居民猎人
-material.animal	forester adventurer	林地居民冒险者
-material.animal	Forester adventurer	林地居民冒险者
-material.animal	forester shaman	林地居民萨满
-material.animal	Forester shaman	林地居民萨满
-material.animal	Old forester man	林地居民老人
-material.animal	old forester man	林地居民老人
+material.animal	forester Maiden	林地居民中的少女
+material.animal	forester maiden	林地居民中的少女
+material.animal	Forester Maiden	林地居民中的少女
+material.animal	forester Housewife	林地居民中的主妇
+material.animal	forester housewife	林地居民中的主妇
+material.animal	Forester Housewife	林地居民中的主妇
+material.animal	forester Woman	林地居民中的女子
+material.animal	forester woman	林地居民中的女子
+material.animal	Forester Woman	林地居民中的女子
+material.animal	forester blacksmith	林地居民中的铁匠
+material.animal	Forester blacksmith	林地居民中的铁匠
+material.animal	forester peasant	林地居民中的农民
+material.animal	Forester peasant	林地居民中的农民
+material.animal	forester girl	林地居民中的女孩
+material.animal	Forester girl	林地居民中的女孩
+material.animal	forester robber	林地居民中的强盗
+material.animal	Forester robber	林地居民中的强盗
+material.animal	forester woodsman	林地居民中的林人
+material.animal	Forester woodsman	林地居民中的林人
+material.animal	forester sage	林地居民中的智者
+material.animal	Forester sage	林地居民中的智者
+material.animal	forester boy	林地居民中的男孩
+material.animal	Forester boy	林地居民中的男孩
+material.animal	forester craftsman	林地居民中的工匠
+material.animal	Forester craftsman	林地居民中的工匠
+material.animal	forester tribesman	林地居民中的部落男子
+material.animal	Forester tribesman	林地居民中的部落男子
+material.animal	forester hunter	林地居民中的猎人
+material.animal	Forester hunter	林地居民中的猎人
+material.animal	forester adventurer	林地居民中的冒险者
+material.animal	Forester adventurer	林地居民中的冒险者
+material.animal	forester shaman	林地居民中的萨满
+material.animal	Forester shaman	林地居民中的萨满
+material.animal	Old forester man	林地居民中的老人
+material.animal	old forester man	林地居民中的老人
 material.animal	wandering Maiden	流浪的少女
 material.animal	wandering maiden	流浪的少女
 material.animal	Wandering Maiden	流浪的少女

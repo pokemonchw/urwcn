@@ -1,0 +1,9 @@
+native_live	chinese_live	native_history	chinese_history	native_intensity_condition	native_type_condition
+:It starts to rain.	:开始下雨了。	It starts to rain.	开始下雨了。	先前强度为0，本次非0	本次类型为1
+:It starts to snow.	:开始下雪了。	It starts to snow.	开始下雪了。	先前强度为0，本次非0	本次类型不为1
+:The rain ceases.	:雨停了。	The rain ceases.	雨停了。	先前强度非0，本次为0	先前类型为1
+:The snowing ceases.	:雪停了。	The snowing ceases.	雪停了。	先前强度非0，本次为0	先前类型不为1
+:The rain increases.	:雨越下越大。	The rain increases.	雨越下越大。	先前及本次均非0；按原有符号字节比较，本次大于先前	本次类型为1
+:It starts to snow harder.	:雪开始下得更大了。	It starts to snow harder.	雪开始下得更大了。	先前及本次均非0；按原有符号字节比较，本次大于先前	本次类型不为1
+:The rain decreases.	:雨势减小了。	The rain decreases.	雨势减小了。	先前及本次均非0；按原有符号字节比较，本次小于先前	本次类型为1
+:The snowing eases a bit.	:雪势稍微减弱了。	The snowing eases a bit.	雪势稍微减弱了。	先前及本次均非0；按原有符号字节比较，本次小于先前	本次类型不为1

@@ -6,7 +6,7 @@
 namespace windows_conversation_sources { Status source(const char*,MessageText&); }
 namespace windows_message_formats {
 constexpr u32 first_hook=0xb600;
-enum class Kind { signed32,signed_long32,unsigned32,real64,character,domain,descriptor,bound,optional_bound,control,literal,speech };
+enum class Kind { signed32,signed_long32,unsigned32,real64,character,domain,descriptor,bound,optional_bound,control,literal,speech,debug_generated_name };
 struct Parameter {
     u32 word;
     const char* conversion;
@@ -176,7 +176,7 @@ const Entry entries[]{
     {0x47728,0x197348,"format.00597348",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::bound,nullptr}}},
     {0x4775e,0x19738c,"format.0059738c",{{2,"%s",Kind::bound,nullptr}}},
     {0x47aaf,0x1974d0,"format.005974d0",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::bound,nullptr},{4,"%s",Kind::bound,nullptr}}},
-    {0x4904b,0x0,nullptr,{{2,"%s",Kind::domain,"material"}}},
+    {0x4904b,0x0,nullptr,{{2,"%s",Kind::domain,"skill"}}},
     {0x4908b,0x1903bc,"format.005903bc",{{2,"%d",Kind::signed32,nullptr}}},
     {0x490c4,0x19789c,"format.0059789c",{{2,"%s",Kind::bound,nullptr}}},
     {0x4c2b5,0x0,nullptr,{{2,"%s",Kind::bound,nullptr}}},
@@ -263,7 +263,7 @@ const Entry entries[]{
     {0x62b4a,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x62bff,0x1993f0,"format.005993f0",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x62c2f,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
-    {0x65282,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.0059a1d0"},{3,"%s",Kind::bound,nullptr},{4,"%s",Kind::literal,"format.0059a1cc"}}},
+    {0x65282,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.0059a1d0"},{3,"%s",Kind::domain,"craft-requirement-description"},{4,"%s",Kind::literal,"format.0059a1cc"}}},
     {0x6550b,0x19a1d4,"format.0059a1d4",{{2,"%s",Kind::descriptor,nullptr},{3,"%s",Kind::domain,"material"},{4,"%.2f",Kind::real64,nullptr}}},
     {0x65541,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x65615,0x19a1f0,"format.0059a1f0",{{2,"%s",Kind::domain,"material"}}},
@@ -369,8 +369,9 @@ const Entry entries[]{
     {0x8a123,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x8aa5e,0x19d080,"format.0059d080",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr},{6,"%d",Kind::signed32,nullptr},{7,"%d",Kind::signed32,nullptr}}},
     {0x8aa8e,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
-    {0x8b525,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.0059d104"},{3,"%s",Kind::domain,"identity"},{4,"%s",Kind::control,nullptr}}},
-    {0x8b588,0x19d130,"format.0059d130",{{2,"%s",Kind::domain,"identity"}}},
+    // Search input and the selected creature's +30h name stay original.
+    {0x8b525,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.0059d104"},{3,"%s",Kind::control,nullptr},{4,"%s",Kind::control,nullptr}}},
+    {0x8b588,0x19d130,"format.0059d130",{{2,"%s",Kind::control,nullptr}}},
     {0x8b5b3,0x19d13c,"format.0059d13c",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x8b5db,0x19d14c,"format.0059d14c",{{2,"%d",Kind::signed32,nullptr},{3,"%u",Kind::unsigned32,nullptr}}},
     {0x8b5fd,0x19d160,"format.0059d160",{{2,"%u",Kind::unsigned32,nullptr}}},
@@ -471,7 +472,7 @@ const Entry entries[]{
     {0x107593,0x1ac28c,"format.005ac28c",{{2,"%s",Kind::bound,nullptr}}},
     {0x1075e8,0x1ac2ac,"format.005ac2ac",{{2,"%s",Kind::domain,"location-relative"}}},
     {0x1075e8,0x1ac2cc,"format.005ac2cc",{{2,"%s",Kind::domain,"location-relative"}}},
-    {0x107724,0x1ac2e4,"format.005ac2e4",{{2,"%s",Kind::domain,"identity"}}},
+    {0x107724,0x1ac2e4,"format.005ac2e4",{{2,"%s",Kind::control,nullptr}}},
     {0x10776f,0x1ac2fc,"format.005ac2fc",{{2,"%s",Kind::bound,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr}}},
     {0x1077ea,0x1ac320,"format.005ac320",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::bound,nullptr},{4,"%s",Kind::bound,nullptr}}},
     {0x10780e,0x18c680,"format.0058c680",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::bound,nullptr}}},
@@ -651,7 +652,7 @@ const Entry entries[]{
     {0x157957,0x1cc698,"format.005cc698",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x157987,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x158bc1,0x1cc808,"format.005cc808",{{2,"%s",Kind::bound,nullptr}}},
-    {0x1612f7,0x1d80dc,"format.005d80dc",{{2,"%s",Kind::domain,"identity"}}},
+    {0x1612f7,0x1d80dc,"format.005d80dc",{{2,"%s",Kind::control,nullptr}}},
     {0x1614e1,0x1d8104,"format.005d8104",{{2,"%s",Kind::control,nullptr}}},
     {0x1616a9,0x1d8188,"format.005d8188",{{2,"%s",Kind::control,nullptr}}},
     {0x16390d,0x1d88c4,"format.005d88c4",{{2,"%s",Kind::literal,"format.00592d20"}}},
@@ -786,8 +787,8 @@ const Entry entries[]{
     {0x175060,0x1acf34,"format.005acf34",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x175095,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x1750ee,0x1dad60,"format.005dad60",{{2,"%d",Kind::signed32,nullptr}}},
-    {0x175421,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::control,nullptr},{3,"%s",Kind::domain,"identity"},{4,"%s",Kind::control,nullptr}}},
-    {0x175461,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::control,nullptr},{3,"%s",Kind::domain,"identity"},{4,"%s",Kind::control,nullptr}}},
+    {0x175421,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.005dadc0"},{3,"%s",Kind::debug_generated_name,nullptr},{4,"%s",Kind::control,nullptr}}},
+    {0x175461,0x1a9f38,"format.005a9f38",{{2,"%s",Kind::literal,"format.005dadc8"},{3,"%s",Kind::debug_generated_name,nullptr},{4,"%s",Kind::control,nullptr}}},
     {0x17627b,0x1dae74,"format.005dae74",{{2,"%d",Kind::signed32,nullptr}}},
     {0x1762a9,0x1dae84,"format.005dae84",{{2,"%d",Kind::signed32,nullptr}}},
     {0x1765ac,0x1daea8,"format.005daea8",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
@@ -858,7 +859,8 @@ const Entry entries[]{
     {0x17ad14,0x1dba78,"format.005dba78",{{2,"%d",Kind::signed32,nullptr}}},
     {0x17ad74,0x1dba94,"format.005dba94",{{2,"%.2f",Kind::real64,nullptr}}},
     {0x17ae77,0x1dbaa8,"format.005dbaa8",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
-    {0x17aea8,0x1dbabc,"format.005dbabc",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"identity"},{4,"%d",Kind::signed32,nullptr}}},
+    // 57CE15 writes a decimal selector here; 57CDD2 clears the same field.
+    {0x17aea8,0x1dbabc,"format.005dbabc",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::control,nullptr},{4,"%d",Kind::signed32,nullptr}}},
     {0x17aed7,0x1dbadc,"format.005dbadc",{{2,"%d",Kind::signed32,nullptr},{3,"%u",Kind::unsigned32,nullptr}}},
     {0x17af85,0x1dbaf8,"format.005dbaf8",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr},{6,"%d",Kind::signed32,nullptr}}},
     {0x17afac,0x1dbb18,"format.005dbb18",{{2,"%d",Kind::signed32,nullptr}}},
@@ -876,7 +878,8 @@ const Entry entries[]{
     {0x17b812,0x1dbc48,"format.005dbc48",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x17b8d1,0x1dbc54,"format.005dbc54",{{2,"%s",Kind::descriptor,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr}}},
     {0x17ba02,0x1dbc90,"format.005dbc90",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::bound,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr}}},
-    {0x17babd,0x1dbca4,"format.005dbca4",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%d",Kind::signed32,nullptr},{5,"%s",Kind::domain,"identity"}}},
+    // 57BA77 passes the copied creature record's +30h proper-name field.
+    {0x17babd,0x1dbca4,"format.005dbca4",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%d",Kind::signed32,nullptr},{5,"%s",Kind::control,nullptr}}},
     {0x17bae7,0x1dbcb4,"format.005dbcb4",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x17bb30,0x1dbcc0,"format.005dbcc0",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr},{6,"%d",Kind::signed32,nullptr}}},
     {0x17bb82,0x1dbcf4,"format.005dbcf4",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr},{5,"%d",Kind::signed32,nullptr}}},
@@ -893,8 +896,9 @@ const Entry entries[]{
     {0x17c035,0x1dbeb4,"format.005dbeb4",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x17c05b,0x1dbec0,"format.005dbec0",{{2,"%d",Kind::signed32,nullptr}}},
     {0x17c0cf,0x1dbecc,"format.005dbecc",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
-    {0x17c130,0x1dbef8,"format.005dbef8",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%s",Kind::domain,"identity"},{5,"%d",Kind::signed32,nullptr},{6,"%d",Kind::signed32,nullptr},{7,"%d",Kind::signed32,nullptr},{8,"%d",Kind::signed32,nullptr},{9,"%d",Kind::signed32,nullptr},{10,"%d",Kind::signed32,nullptr}}},
-    {0x17c156,0x1dbf3c,"format.005dbf3c",{{2,"%s",Kind::domain,"identity"}}},
+    // Both operands are descriptor+4Ch TILEGFX identifiers, not identity text.
+    {0x17c130,0x1dbef8,"format.005dbef8",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%s",Kind::control,nullptr},{5,"%d",Kind::signed32,nullptr},{6,"%d",Kind::signed32,nullptr},{7,"%d",Kind::signed32,nullptr},{8,"%d",Kind::signed32,nullptr},{9,"%d",Kind::signed32,nullptr},{10,"%d",Kind::signed32,nullptr}}},
+    {0x17c156,0x1dbf3c,"format.005dbf3c",{{2,"%s",Kind::control,nullptr}}},
     {0x17c188,0x1dbf48,"format.005dbf48",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
     {0x17c1be,0x1dbf54,"format.005dbf54",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr},{4,"%d",Kind::signed32,nullptr}}},
     {0x17c1e7,0x1dbf70,"format.005dbf70",{{2,"%d",Kind::signed32,nullptr}}},
@@ -1034,6 +1038,17 @@ const Entry entries[]{
     {0xdbb85,0x1a5e2c,"format.005a5e2c",{{2,"%d",Kind::signed32,nullptr},{3,"%s",Kind::domain,"npc"},{4,"%d",Kind::signed32,nullptr}}},
     {0x127b2b,0x1b0438,"format.005b0438",{{2,"%s",Kind::control,nullptr},{3,"%d",Kind::signed32,nullptr}}},
 #include "windows_message_formats_additional_numeric.inc"
+    // 56738F constructs the actual light-item requirement title consumed by
+    // 56740C -> 46B760 and its diagnostic message.
+    {0x16738f,0x1d9690,"format.005d9690",{{2,"%s",Kind::descriptor,nullptr}}},
+    {0x384a2,0x193e24,"format.00593e24",{{2,"%s",Kind::bound,nullptr},{3,"%d",Kind::signed32,nullptr}}},
+    // 4B0C4D/4B0D3C format the selected PICK_UP resource with the actual
+    // 452640 item before passing the local buffer to 4FDCB0.
+    {0xb0c4d,0x0,nullptr,{{2,"%s",Kind::bound,nullptr}}},
+    {0xb0d3c,0x0,nullptr,{{2,"%s",Kind::bound,nullptr}}},
+    // 4FE946 builds the original history-viewer debug coordinates before
+    // 4FE957 appends the resulting text to the current native paragraph.
+    {0xfe946,0x1aac20,"format.005aac20",{{2,"%d",Kind::signed32,nullptr},{3,"%d",Kind::signed32,nullptr}}},
 };
 
 // This is only the synchronous before/after state of one native sprintf call.
@@ -1077,6 +1092,16 @@ void append_hooks(std::vector<HookSpec>& hooks) {
             count=std::max(count,argument_words(entries[last]));
             ++last;
         }
+        // 4AECB0 uses these two formatted values both for diagnostics and
+        // its following native description; the value builder owns them.
+        if(windows_build::is_3891() &&
+           (entries[first].site==0xaf533 || entries[first].site==0xaf732)) {
+            first=last;continue;
+        }
+        if(!windows_build::is_3891() &&
+           (entries[first].site==0xb0c4d || entries[first].site==0xb0d3c || entries[first].site==0xfe946)) {
+            first=last;continue;
+        }
         hooks.push_back(native_name_input::native_call(first_hook+static_cast<u32>(first),
             entries[first].site,0x10d0,count));
         first=last;
@@ -1117,6 +1142,9 @@ MessageText parameter_source(const NativeEvent& event,const Parameter& parameter
     case Kind::control:
         // Only individually proven native control data or identifiers use this.
         return message_source_identity(ptr<char>(word));
+    case Kind::debug_generated_name:
+        return windows_build::is_3891() ? message_source_bound(ptr<char>(word)) :
+            message_source_identity(ptr<char>(word));
     case Kind::literal:
         return message_source_template(parameter.tag,ptr<char>(word));
     case Kind::speech: {
@@ -1127,6 +1155,35 @@ MessageText parameter_source(const NativeEvent& event,const Parameter& parameter
 }
 
 MessageText construct(const NativeEvent& event,const Entry& entry,Status& status) {
+    if(windows_build::is_3891() && entry.site==0xf6f53) {
+        // 4F6F40 is a native three-part wrapper. Its three known callers
+        // supply different complete messages and different operand origins.
+        const auto caller=*ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base);
+        if(caller==0x2dbc) {
+            return native_message_source::format(
+                message_source_lookup("message.wrapper","#Gathering %s..."),
+                {message_source_bound(ptr<char>(event.arguments[3]))},{"%s"});
+        }
+        if(caller==0xa0139) {
+            const auto* name=ptr<char>(event.arguments[3]);
+            MessageText item;
+            status=message_crafted_item_source(reinterpret_cast<const unsigned char*>(name)-9,name,item);
+            if(status==Status::unavailable) {
+                status=Status::ok;
+                return native_message_source::concat({message_source_identity(ptr<char>(event.arguments[2])),
+                    message_source_identity(name),message_source_identity(ptr<char>(event.arguments[4]))});
+            }
+            if(status!=Status::ok) return {};
+            return native_message_source::format(message_source_lookup("message.wrapper",
+                "!To shove your %s ahead you must have sesta or paddle wielded!"),
+                {std::move(item)},{"%s"});
+        }
+        if(caller==0x17a57a) {
+            return native_message_source::concat({message_source_identity(ptr<char>(event.arguments[2])),
+                message_source_bound(ptr<char>(event.arguments[3])),
+                message_source_identity(ptr<char>(event.arguments[4]))});
+        }
+    }
     auto pattern=entry.format ?
         message_source_template(entry.key,ptr<char>(event.arguments[1])) :
         message_source_bound(ptr<char>(event.arguments[1]));
@@ -1147,7 +1204,15 @@ MessageText construct(const NativeEvent& event,const Entry& entry,Status& status
         if(status!=Status::ok) return {};
         conversions.emplace_back(parameter.conversion);
     }
-    return native_message_source::format(std::move(pattern),std::move(values),std::move(conversions));
+    auto source=native_message_source::format(std::move(pattern),std::move(values),std::move(conversions));
+    if(entry.site==0x18454a) {
+        // 58454A supplies severity first and the selected BODYPART second.
+        // The Chinese format names the body part first; keep both actual
+        // native operands while projecting them in that explicit order.
+        std::swap(source.children[1],source.children[2]);
+        source.syntax={"{1}","{0}"};
+    }
+    return source;
 }
 
 Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
@@ -1170,6 +1235,10 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     pending.pop_back();
     if(current.source_status==Status::ok)
         message_bind_source(ptr<char>(current.destination),std::move(current.source));
+    else if(current.source_status==Status::unavailable) {
+        const auto* original=ptr<char>(current.destination);
+        message_bind_source(original,native_message_source::unavailable(message_source_utf8(original)));
+    }
     return current.source_status;
 }
 }

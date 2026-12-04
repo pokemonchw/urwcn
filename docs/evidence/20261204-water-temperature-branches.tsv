@@ -1,0 +1,9 @@
+native_value_range	native_adjective	chinese_adjective	native_live_49fe5a	native_live_50867b	chinese_live	native_history	chinese_history
+x < 4	freezing cold	冷得刺骨	!The water is freezing cold.	_The water is freezing cold.	水冷得刺骨。	The water is freezing cold.	水冷得刺骨。
+4 ≤ x < 8	really cold	很冷	!The water is really cold.	_The water is really cold.	水很冷。	The water is really cold.	水很冷。
+8 ≤ x < 11	cold	冷	!The water is cold.	_The water is cold.	水冷。	The water is cold.	水冷。
+11 ≤ x < 14	chilly	有些冷	!The water is chilly.	_The water is chilly.	水有些冷。	The water is chilly.	水有些冷。
+14 ≤ x < 17	cool	有些凉	!The water is cool.	_The water is cool.	水有些凉。	The water is cool.	水有些凉。
+17 ≤ x < 19	rather warm	较暖	!The water is rather warm.	_The water is rather warm.	水较暖。	The water is rather warm.	水较暖。
+19 ≤ x < 22	warm	温热	!The water is warm.	_The water is warm.	水温热。	The water is warm.	水温热。
+x ≥ 22	very warm	很暖	!The water is very warm.	_The water is very warm.	水很暖。	The water is very warm.	水很暖。

@@ -1,0 +1,27 @@
+native_branch	native_selector_or_index	native_address	native_text	chinese_text
+疾病固定	10	005a5120	Influenza	流感
+疾病固定	11	005a512c	Plague	瘟疫
+疾病固定	20	005a5134	Nausea	恶心
+疾病固定	21	005a513c	Stomach-ache	胃痛
+疾病固定	23	005a5170	Poisoning	中毒
+疾病固定	24	005a517c	Deadly poisoning	致命中毒
+疾病固定	25	005a5460	Hallucinating	幻觉
+疾病默认	12–19、22及大于25	005a5470	Vague ailment	不明病症
+伤口名称槽	4	005e6736	Bruise	瘀伤
+伤口名称槽	5	005e6768	Fracture	骨折
+伤口名称槽	6	005e679a	Crush	压伤
+伤口名称槽	7	005e67cc	Shallow cut	浅割伤
+伤口名称槽	8	005e67fe	Serious cut	严重割伤
+伤口名称槽	9	005e6830	Deep cut	深割伤
+伤口名称槽	10	005e6862	Minor puncture	轻微刺伤
+伤口名称槽	11	005e6894	Serious puncture	严重刺伤
+伤口名称槽	12	005e68c6	Deep puncture	深刺伤
+伤口名称槽	13	005e68f8	Minor burn	轻微烧伤
+伤口名称槽	14	005e692a	Serious burn	严重烧伤
+伤口名称槽	15	005e695c	Grievous burn	重度烧伤
+伤口名称槽	16	005e698e	Minor frost	轻微冻伤
+伤口名称槽	17	005e69c0	Frostbite	冻伤
+伤口名称槽	18	005e69f2	Severe frostbite	重度冻伤
+伤口名称槽	19	005e6a24	Shallow tear	浅撕裂伤
+伤口名称槽	20	005e6a56	Serious bite	严重咬伤
+伤口名称槽	21	005e6a88	Grievous bite	重度咬伤

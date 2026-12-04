@@ -58,6 +58,10 @@ const ValueFormat value_formats[]={
     {0x48e3d,0x48d50,3,"bowstring",{"bowstring"}},
     {0x48ed0,0x48d50,3,"bowstring",{"bowstring"}},
     {0x197f5,0x19610,3,"time",{"time"}},
+    // 419810 combines the selected TIMESPAN_DAY resource or time of day
+    // with its native format before returning the order-ready time.
+    {0x19903,0x19810,3,"time",{"conversation.form"}},
+    {0x19969,0x19810,3,"time",{"time"}},
     {0x19a15,0x199b0,3,"time",{"signed"}},
     {0x19b1f,0x199b0,3,"time",{"signed"}},
     {0x19b86,0x199b0,3,"time",{"time"}},
@@ -79,6 +83,45 @@ const ValueFormat value_formats[]={
     {0x4bac0,0x4b800,4,"unit",{"native_real"}},
     // 542F2A combines this animal's actual size and AD4F0 name.
     {0x142f2a,0x142d30,4,"corpse",{"bound","bound"}},
+    // 4AECB0's first eight debug lines enter its native paragraph stream.
+    {0xafa48,0xaecb0,6,"creature.debug",{"double","double"}},
+    {0xafb2c,0xaecb0,4,"creature.debug",{"signed","signed"}},
+    {0xafb64,0xaecb0,5,"creature.debug",{"unsigned","signed","signed"}},
+    {0xafbdc,0xaecb0,5,"creature.debug",{"signed","signed","signed"}},
+    {0xafc0b,0xaecb0,4,"creature.debug",{"unsigned","unsigned"}},
+    {0xafc39,0xaecb0,4,"creature.debug",{"signed","signed"}},
+    {0xafc96,0xaecb0,6,"creature.debug",{"signed","signed","signed","signed"}},
+    {0xafcc9,0xaecb0,6,"creature.debug",{"signed","unsigned","signed","unsigned"}},
+    {0xafdb8,0xaecb0,5,"format.005a083c",{"signed","signed","signed"}},
+    {0xafe07,0xaecb0,7,"format.005a0870",{"double","double_width2","signed"}},
+    {0xafe46,0xaecb0,5,"format.005a089c",{"signed","signed","signed"}},
+    {0xaff24,0xaecb0,6,"format.005a08c4",{"double","double"}},
+    {0xaffa0,0xaecb0,10,"format.005a08ec",{"double","double","double","double"}},
+    {0xafff6,0xaecb0,6,"format.005a091c",{"signed","signed","signed","signed"}},
+    {0xb001e,0xaecb0,3,"format.005a0950",{"signed"}},
+    {0xb0065,0xaecb0,6,"format.005a0968",{"double","double"}},
+    {0xb009d,0xaecb0,6,"format.005a098c",{"signed","signed","signed","signed"}},
+    {0xb015d,0xaecb0,5,"format.005a09c0",{"signed","signed","signed"}},
+    {0xb0188,0xaecb0,3,"format.005a09f0",{"signed"}},
+    {0xb0309,0xaecb0,5,"format.005a0a04",{"double","signed"}},
+    {0xb0389,0xaecb0,5,"format.005a0a34",{"unsigned","signed","signed"}},
+    {0xb03b8,0xaecb0,4,"format.005a0a6c",{"signed","signed"}},
+    {0xb03e8,0xaecb0,4,"format.005a0a88",{"signed","signed"}},
+    {0xb0418,0xaecb0,4,"format.005a0ab0",{"signed","signed"}},
+    {0xb0450,0xaecb0,5,"format.005a0ad0",{"signed","signed","signed"}},
+    {0xb048e,0xaecb0,5,"format.005a0af4",{"signed","double"}},
+    {0xb0353,0xaecb0,4,"creature.debug",{"bound","bound"}},
+    {0xaf0c3,0xaecb0,3,"creature.profile.format",{"bound"}},
+    {0xaf154,0xaecb0,3,"creature.profile.format",{"bound"}},
+    {0xaf1a2,0xaecb0,3,"creature.profile.format",{"bound"}},
+    {0xaf1cf,0xaecb0,3,"creature.profile.format",{"bound"}},
+    {0xaf1f5,0xaecb0,3,"creature.profile.bound-format",{"creature.shield-position"}},
+    {0xaf21b,0xaecb0,3,"creature.profile.bound-format",{"creature.shield-position"}},
+    {0xaf241,0xaecb0,3,"creature.profile.bound-format",{"creature.shield-position"}},
+    {0xaf2fb,0xaecb0,3,"creature.profile.format",{"bound"}},
+    {0xaf333,0xaecb0,3,"creature.profile.format",{"bound"}},
+    {0xaf4fd,0xaecb0,3,"creature.profile.format",{"bound"}},
+    {0xaf639,0xaecb0,3,"creature.profile.format",{"bound"}},
 };
 struct FormatPending {u32 owner;MessageText text;};
 std::vector<FormatPending> value_format_pending;
@@ -99,13 +142,22 @@ MessageText identity_source(const Pending& call,const char* original) {
         if(i->producer==0x846c0 && i->original==original) return i->text;
     return message_source_lookup("identity",original);
 }
+MessageText injury_bodypart(MessageText side,MessageText part) {
+    // 4D71B0 and 4D4EF0 join their selected side and 4D4600 body part.
+    // Chinese names a sided eye as 左眼/右眼 rather than 左眼睛/右眼睛.
+    if(part.original=="eye" && (side.original=="left " || side.original=="right ")) {
+        const auto original=side.original+part.original;
+        return message_source_lookup("injury.side-body",original.c_str());
+    }
+    return native_message_source::concat({std::move(side),std::move(part)});
+}
 MessageText injury_source(const Pending& call,const char* original) {
     if(call.input.empty()) return message_source_lookup("injury",original);
     MessageText part;
     for(const auto& child:call.children) if(child.producer==0xd4600) part=child.text;
-    const auto side=call.input=="none" ? native_message_source::original(""):
+    auto side=call.input=="none" ? native_message_source::original(""):
         message_source_lookup("injury",call.input.c_str());
-    auto text=pattern("injury","%s in %s",{call.text,native_message_source::concat({side,part})});
+    auto text=pattern("injury","%s in %s",{call.text,injury_bodypart(std::move(side),std::move(part))});
     for(const auto& child:call.children) if(child.site==0xd73f5) text=native_message_source::concat({text,child.text});
     return text;
 }
@@ -153,8 +205,12 @@ Status dispatch_unit(const NativeEvent& event,bool& handled) {
 }
 void append_builder_hooks(std::vector<HookSpec>& hooks) {
     using native_name_input::instruction;
-    for(u32 i=0;i<sizeof(value_formats)/sizeof(value_formats[0]);++i)
+    for(u32 i=0;i<sizeof(value_formats)/sizeof(value_formats[0]);++i) {
+        if(!windows_build::is_3891() && value_formats[i].producer==0xaecb0 &&
+           (std::strncmp(value_formats[i].domain,"creature.",9)==0 ||
+            std::strncmp(value_formats[i].domain,"format.",7)==0)) continue;
         hooks.push_back(native_name_input::native_call(first_format+i,value_formats[i].site,0x10d0,value_formats[i].words));
+    }
     const auto absolute=[&](u32 id,u32 site,u32 rva,unsigned char opcode) {
         auto hook=instruction(id,site,{opcode,0,0,0,0});const auto value=address(at<char>(rva));
         std::memcpy(hook.expected+1,&value,4);hooks.push_back(hook);
@@ -224,13 +280,19 @@ Status dispatch_builder(const NativeEvent& event,bool& handled) {
         } else if(std::strcmp(type,"double")==0) {
             conversion="%.2f";u64 bits;std::memcpy(&bits,event.arguments+word,sizeof(bits));word+=2;
             value=native_message_source::scalar(native_message_source::Scalar::real64,bits,conversion);
+        } else if(std::strcmp(type,"double_width2")==0) {
+            conversion="%2.f";u64 bits;std::memcpy(&bits,event.arguments+word,sizeof(bits));word+=2;
+            value=native_message_source::scalar(native_message_source::Scalar::real64,bits,conversion);
         } else if(std::strcmp(type,"native_real")==0) {
             conversion=native_format;u64 bits;std::memcpy(&bits,event.arguments+word,sizeof(bits));word+=2;
             value=native_message_source::scalar(native_message_source::Scalar::real64,bits,conversion);
         } else value=message_source_lookup(type,ptr<char>(event.arguments[word++]));
         values.push_back(std::move(value));conversions.push_back(std::move(conversion));
     }
-    call.text=native_message_source::format(message_source_lookup(entry.domain,native_format),std::move(values),std::move(conversions));
+    auto pattern=std::strcmp(entry.domain,"creature.profile.bound-format")==0 ? message_source_bound(native_format):
+        std::strncmp(entry.domain,"format.",7)==0 ? message_source_template(entry.domain,native_format):
+        message_source_lookup(entry.domain,native_format);
+    call.text=native_message_source::format(std::move(pattern),std::move(values),std::move(conversions));
     if(entry.producer==0x846c0) pending.back().input.clear();
     value_format_pending.push_back(std::move(call));return Status::ok;
 }

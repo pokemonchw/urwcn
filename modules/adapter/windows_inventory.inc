@@ -103,15 +103,24 @@ native_text_resource::TextSource expression(const char* original,const MessageTe
         native_text_resource::TextPolicy::semantic,{},{}};
 }
 Status consume_source(const NativeEvent& e,const native_text_resource::TextSource& source,u32 argument,Scope scope) {
-    native_component_binding::bind_source(e,source);
+    auto selected=source;
+    std::vector<char> encoded;
+    if(chinese_enabled) {
+        auto status=native_text_resource::resolve_source(source,resolve_display_text,encode_component_original,encoded);
+        if(status==Status::unavailable) {
+            std::string original;
+            status=decode_parser_original(ptr<char>(e.arguments[argument]),original);
+            if(status==Status::ok) status=encode_component_original(original.c_str(),encoded);
+            if(status==Status::ok) selected=native_text_resource::original_text(original.c_str());
+        }
+        if(status!=Status::ok) return status;
+    }
+    native_component_binding::bind_source(e,selected);
     // CFAF0 forwards this label to CF990 while constructing the accepted
     // native Menu. Keep its semantic source with that same original row.
     if(scope==Scope::setup_exit || scope==Scope::creation_button)
-        native_menu_component::bind_constructor_row(e.token,source);
+        native_menu_component::bind_constructor_row(e.token,selected);
     if(!chinese_enabled) return Status::ok;
-    std::vector<char> encoded;
-    const auto status=native_text_resource::resolve_source(source,resolve_display_text,encode_component_original,encoded);
-    if(status!=Status::ok) return status;
     return lend_text(e,encoded,e.arguments[argument],scope,
         scope==Scope::text ? e.arguments[2] : *at<u32>(0x5F54A9C));
 }
@@ -180,6 +189,10 @@ Status measure_expression(const char* original,render::Metrics& measured) {
     std::vector<char> encoded;
     const auto& source=windows_messages::values.at(address(original)).text;
     auto status=resolve_display_text(TextComponent::native_message_expression,original,expression_key(source).c_str(),encoded);
+    if(status==Status::unavailable) {
+        std::string utf8;status=decode_parser_original(original,utf8);
+        if(status==Status::ok) status=encode_component_original(utf8.c_str(),encoded);
+    }
     return status==Status::ok ? metrics_at_outline(encoded.data(),0,measured) : status;
 }
 void append_hooks(std::vector<HookSpec>& hooks) {
@@ -339,6 +352,7 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
         // Its original displacement and the following keycap CALL still run.
         const char* original="Use hotkeys, mouse click or ";
         std::vector<char> encoded;auto status=resolve_display_text(TextComponent::message_value,original,"inventory.ui",encoded);
+        if(status==Status::unavailable) status=encode_component_original(original,encoded);
         if(status!=Status::ok) return status;
         render::Metrics measured{};status=metrics_at_outline(encoded.data(),0,measured);
         if(status!=Status::ok) return status;

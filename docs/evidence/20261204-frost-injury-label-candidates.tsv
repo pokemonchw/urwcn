@@ -1,0 +1,217 @@
+injury_name	native_bodypart	side_condition	native_label	history_label_after_lowercase	chinese_history_label	bleeding_condition	native_label_with_bleeding	chinese_history_label_with_bleeding
+Minor frost	skull	0 或 2	Minor frost in left skull	minor frost in left skull	左头颅的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left skull (bleeding)	左头颅的轻微冻伤（流血）
+Minor frost	skull	1	Minor frost in right skull	minor frost in right skull	右头颅的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right skull (bleeding)	右头颅的轻微冻伤（流血）
+Minor frost	skull	其他	Minor frost in skull	minor frost in skull	头颅的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in skull (bleeding)	头颅的轻微冻伤（流血）
+Minor frost	eye	0 或 2	Minor frost in left eye	minor frost in left eye	左眼的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left eye (bleeding)	左眼的轻微冻伤（流血）
+Minor frost	eye	1	Minor frost in right eye	minor frost in right eye	右眼的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right eye (bleeding)	右眼的轻微冻伤（流血）
+Minor frost	eye	其他	Minor frost in eye	minor frost in eye	眼睛的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in eye (bleeding)	眼睛的轻微冻伤（流血）
+Minor frost	face	0 或 2	Minor frost in left face	minor frost in left face	左面部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left face (bleeding)	左面部的轻微冻伤（流血）
+Minor frost	face	1	Minor frost in right face	minor frost in right face	右面部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right face (bleeding)	右面部的轻微冻伤（流血）
+Minor frost	face	其他	Minor frost in face	minor frost in face	面部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in face (bleeding)	面部的轻微冻伤（流血）
+Minor frost	neck	0 或 2	Minor frost in left neck	minor frost in left neck	左颈部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left neck (bleeding)	左颈部的轻微冻伤（流血）
+Minor frost	neck	1	Minor frost in right neck	minor frost in right neck	右颈部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right neck (bleeding)	右颈部的轻微冻伤（流血）
+Minor frost	neck	其他	Minor frost in neck	minor frost in neck	颈部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in neck (bleeding)	颈部的轻微冻伤（流血）
+Minor frost	shoulder	0 或 2	Minor frost in left shoulder	minor frost in left shoulder	左肩部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left shoulder (bleeding)	左肩部的轻微冻伤（流血）
+Minor frost	shoulder	1	Minor frost in right shoulder	minor frost in right shoulder	右肩部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right shoulder (bleeding)	右肩部的轻微冻伤（流血）
+Minor frost	shoulder	其他	Minor frost in shoulder	minor frost in shoulder	肩部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in shoulder (bleeding)	肩部的轻微冻伤（流血）
+Minor frost	upper arm	0 或 2	Minor frost in left upper arm	minor frost in left upper arm	左上臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left upper arm (bleeding)	左上臂的轻微冻伤（流血）
+Minor frost	upper arm	1	Minor frost in right upper arm	minor frost in right upper arm	右上臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right upper arm (bleeding)	右上臂的轻微冻伤（流血）
+Minor frost	upper arm	其他	Minor frost in upper arm	minor frost in upper arm	上臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in upper arm (bleeding)	上臂的轻微冻伤（流血）
+Minor frost	elbow	0 或 2	Minor frost in left elbow	minor frost in left elbow	左肘部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left elbow (bleeding)	左肘部的轻微冻伤（流血）
+Minor frost	elbow	1	Minor frost in right elbow	minor frost in right elbow	右肘部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right elbow (bleeding)	右肘部的轻微冻伤（流血）
+Minor frost	elbow	其他	Minor frost in elbow	minor frost in elbow	肘部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in elbow (bleeding)	肘部的轻微冻伤（流血）
+Minor frost	forearm	0 或 2	Minor frost in left forearm	minor frost in left forearm	左前臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left forearm (bleeding)	左前臂的轻微冻伤（流血）
+Minor frost	forearm	1	Minor frost in right forearm	minor frost in right forearm	右前臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right forearm (bleeding)	右前臂的轻微冻伤（流血）
+Minor frost	forearm	其他	Minor frost in forearm	minor frost in forearm	前臂的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in forearm (bleeding)	前臂的轻微冻伤（流血）
+Minor frost	foreleg	0 或 2	Minor frost in left foreleg	minor frost in left foreleg	左前腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left foreleg (bleeding)	左前腿的轻微冻伤（流血）
+Minor frost	foreleg	1	Minor frost in right foreleg	minor frost in right foreleg	右前腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right foreleg (bleeding)	右前腿的轻微冻伤（流血）
+Minor frost	foreleg	其他	Minor frost in foreleg	minor frost in foreleg	前腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in foreleg (bleeding)	前腿的轻微冻伤（流血）
+Minor frost	hand	0 或 2	Minor frost in left hand	minor frost in left hand	左手的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left hand (bleeding)	左手的轻微冻伤（流血）
+Minor frost	hand	1	Minor frost in right hand	minor frost in right hand	右手的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right hand (bleeding)	右手的轻微冻伤（流血）
+Minor frost	hand	其他	Minor frost in hand	minor frost in hand	手的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in hand (bleeding)	手的轻微冻伤（流血）
+Minor frost	paw	0 或 2	Minor frost in left paw	minor frost in left paw	左爪掌的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left paw (bleeding)	左爪掌的轻微冻伤（流血）
+Minor frost	paw	1	Minor frost in right paw	minor frost in right paw	右爪掌的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right paw (bleeding)	右爪掌的轻微冻伤（流血）
+Minor frost	paw	其他	Minor frost in paw	minor frost in paw	爪掌的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in paw (bleeding)	爪掌的轻微冻伤（流血）
+Minor frost	thorax	0 或 2	Minor frost in left thorax	minor frost in left thorax	左胸部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left thorax (bleeding)	左胸部的轻微冻伤（流血）
+Minor frost	thorax	1	Minor frost in right thorax	minor frost in right thorax	右胸部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right thorax (bleeding)	右胸部的轻微冻伤（流血）
+Minor frost	thorax	其他	Minor frost in thorax	minor frost in thorax	胸部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in thorax (bleeding)	胸部的轻微冻伤（流血）
+Minor frost	abdomen	0 或 2	Minor frost in left abdomen	minor frost in left abdomen	左腹部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left abdomen (bleeding)	左腹部的轻微冻伤（流血）
+Minor frost	abdomen	1	Minor frost in right abdomen	minor frost in right abdomen	右腹部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right abdomen (bleeding)	右腹部的轻微冻伤（流血）
+Minor frost	abdomen	其他	Minor frost in abdomen	minor frost in abdomen	腹部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in abdomen (bleeding)	腹部的轻微冻伤（流血）
+Minor frost	hip	0 或 2	Minor frost in left hip	minor frost in left hip	左髋部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left hip (bleeding)	左髋部的轻微冻伤（流血）
+Minor frost	hip	1	Minor frost in right hip	minor frost in right hip	右髋部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right hip (bleeding)	右髋部的轻微冻伤（流血）
+Minor frost	hip	其他	Minor frost in hip	minor frost in hip	髋部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in hip (bleeding)	髋部的轻微冻伤（流血）
+Minor frost	groin	0 或 2	Minor frost in left groin	minor frost in left groin	左腹股沟的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left groin (bleeding)	左腹股沟的轻微冻伤（流血）
+Minor frost	groin	1	Minor frost in right groin	minor frost in right groin	右腹股沟的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right groin (bleeding)	右腹股沟的轻微冻伤（流血）
+Minor frost	groin	其他	Minor frost in groin	minor frost in groin	腹股沟的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in groin (bleeding)	腹股沟的轻微冻伤（流血）
+Minor frost	thigh	0 或 2	Minor frost in left thigh	minor frost in left thigh	左大腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left thigh (bleeding)	左大腿的轻微冻伤（流血）
+Minor frost	thigh	1	Minor frost in right thigh	minor frost in right thigh	右大腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right thigh (bleeding)	右大腿的轻微冻伤（流血）
+Minor frost	thigh	其他	Minor frost in thigh	minor frost in thigh	大腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in thigh (bleeding)	大腿的轻微冻伤（流血）
+Minor frost	knee	0 或 2	Minor frost in left knee	minor frost in left knee	左膝部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left knee (bleeding)	左膝部的轻微冻伤（流血）
+Minor frost	knee	1	Minor frost in right knee	minor frost in right knee	右膝部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right knee (bleeding)	右膝部的轻微冻伤（流血）
+Minor frost	knee	其他	Minor frost in knee	minor frost in knee	膝部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in knee (bleeding)	膝部的轻微冻伤（流血）
+Minor frost	calf	0 或 2	Minor frost in left calf	minor frost in left calf	左小腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left calf (bleeding)	左小腿的轻微冻伤（流血）
+Minor frost	calf	1	Minor frost in right calf	minor frost in right calf	右小腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right calf (bleeding)	右小腿的轻微冻伤（流血）
+Minor frost	calf	其他	Minor frost in calf	minor frost in calf	小腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in calf (bleeding)	小腿的轻微冻伤（流血）
+Minor frost	shank	0 或 2	Minor frost in left shank	minor frost in left shank	左胫部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left shank (bleeding)	左胫部的轻微冻伤（流血）
+Minor frost	shank	1	Minor frost in right shank	minor frost in right shank	右胫部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right shank (bleeding)	右胫部的轻微冻伤（流血）
+Minor frost	shank	其他	Minor frost in shank	minor frost in shank	胫部的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in shank (bleeding)	胫部的轻微冻伤（流血）
+Minor frost	foot	0 或 2	Minor frost in left foot	minor frost in left foot	左脚的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left foot (bleeding)	左脚的轻微冻伤（流血）
+Minor frost	foot	1	Minor frost in right foot	minor frost in right foot	右脚的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right foot (bleeding)	右脚的轻微冻伤（流血）
+Minor frost	foot	其他	Minor frost in foot	minor frost in foot	脚的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in foot (bleeding)	脚的轻微冻伤（流血）
+Minor frost	hindleg	0 或 2	Minor frost in left hindleg	minor frost in left hindleg	左后腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left hindleg (bleeding)	左后腿的轻微冻伤（流血）
+Minor frost	hindleg	1	Minor frost in right hindleg	minor frost in right hindleg	右后腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right hindleg (bleeding)	右后腿的轻微冻伤（流血）
+Minor frost	hindleg	其他	Minor frost in hindleg	minor frost in hindleg	后腿的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in hindleg (bleeding)	后腿的轻微冻伤（流血）
+Minor frost	hoof	0 或 2	Minor frost in left hoof	minor frost in left hoof	左蹄子的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left hoof (bleeding)	左蹄子的轻微冻伤（流血）
+Minor frost	hoof	1	Minor frost in right hoof	minor frost in right hoof	右蹄子的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right hoof (bleeding)	右蹄子的轻微冻伤（流血）
+Minor frost	hoof	其他	Minor frost in hoof	minor frost in hoof	蹄子的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in hoof (bleeding)	蹄子的轻微冻伤（流血）
+Minor frost	tail	0 或 2	Minor frost in left tail	minor frost in left tail	左尾巴的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left tail (bleeding)	左尾巴的轻微冻伤（流血）
+Minor frost	tail	1	Minor frost in right tail	minor frost in right tail	右尾巴的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right tail (bleeding)	右尾巴的轻微冻伤（流血）
+Minor frost	tail	其他	Minor frost in tail	minor frost in tail	尾巴的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in tail (bleeding)	尾巴的轻微冻伤（流血）
+Minor frost	wing	0 或 2	Minor frost in left wing	minor frost in left wing	左翅膀的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in left wing (bleeding)	左翅膀的轻微冻伤（流血）
+Minor frost	wing	1	Minor frost in right wing	minor frost in right wing	右翅膀的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in right wing (bleeding)	右翅膀的轻微冻伤（流血）
+Minor frost	wing	其他	Minor frost in wing	minor frost in wing	翅膀的轻微冻伤	人物非 -1 且出血字段非零	Minor frost in wing (bleeding)	翅膀的轻微冻伤（流血）
+Frostbite	skull	0 或 2	Frostbite in left skull	frostbite in left skull	左头颅的冻伤	人物非 -1 且出血字段非零	Frostbite in left skull (bleeding)	左头颅的冻伤（流血）
+Frostbite	skull	1	Frostbite in right skull	frostbite in right skull	右头颅的冻伤	人物非 -1 且出血字段非零	Frostbite in right skull (bleeding)	右头颅的冻伤（流血）
+Frostbite	skull	其他	Frostbite in skull	frostbite in skull	头颅的冻伤	人物非 -1 且出血字段非零	Frostbite in skull (bleeding)	头颅的冻伤（流血）
+Frostbite	eye	0 或 2	Frostbite in left eye	frostbite in left eye	左眼的冻伤	人物非 -1 且出血字段非零	Frostbite in left eye (bleeding)	左眼的冻伤（流血）
+Frostbite	eye	1	Frostbite in right eye	frostbite in right eye	右眼的冻伤	人物非 -1 且出血字段非零	Frostbite in right eye (bleeding)	右眼的冻伤（流血）
+Frostbite	eye	其他	Frostbite in eye	frostbite in eye	眼睛的冻伤	人物非 -1 且出血字段非零	Frostbite in eye (bleeding)	眼睛的冻伤（流血）
+Frostbite	face	0 或 2	Frostbite in left face	frostbite in left face	左面部的冻伤	人物非 -1 且出血字段非零	Frostbite in left face (bleeding)	左面部的冻伤（流血）
+Frostbite	face	1	Frostbite in right face	frostbite in right face	右面部的冻伤	人物非 -1 且出血字段非零	Frostbite in right face (bleeding)	右面部的冻伤（流血）
+Frostbite	face	其他	Frostbite in face	frostbite in face	面部的冻伤	人物非 -1 且出血字段非零	Frostbite in face (bleeding)	面部的冻伤（流血）
+Frostbite	neck	0 或 2	Frostbite in left neck	frostbite in left neck	左颈部的冻伤	人物非 -1 且出血字段非零	Frostbite in left neck (bleeding)	左颈部的冻伤（流血）
+Frostbite	neck	1	Frostbite in right neck	frostbite in right neck	右颈部的冻伤	人物非 -1 且出血字段非零	Frostbite in right neck (bleeding)	右颈部的冻伤（流血）
+Frostbite	neck	其他	Frostbite in neck	frostbite in neck	颈部的冻伤	人物非 -1 且出血字段非零	Frostbite in neck (bleeding)	颈部的冻伤（流血）
+Frostbite	shoulder	0 或 2	Frostbite in left shoulder	frostbite in left shoulder	左肩部的冻伤	人物非 -1 且出血字段非零	Frostbite in left shoulder (bleeding)	左肩部的冻伤（流血）
+Frostbite	shoulder	1	Frostbite in right shoulder	frostbite in right shoulder	右肩部的冻伤	人物非 -1 且出血字段非零	Frostbite in right shoulder (bleeding)	右肩部的冻伤（流血）
+Frostbite	shoulder	其他	Frostbite in shoulder	frostbite in shoulder	肩部的冻伤	人物非 -1 且出血字段非零	Frostbite in shoulder (bleeding)	肩部的冻伤（流血）
+Frostbite	upper arm	0 或 2	Frostbite in left upper arm	frostbite in left upper arm	左上臂的冻伤	人物非 -1 且出血字段非零	Frostbite in left upper arm (bleeding)	左上臂的冻伤（流血）
+Frostbite	upper arm	1	Frostbite in right upper arm	frostbite in right upper arm	右上臂的冻伤	人物非 -1 且出血字段非零	Frostbite in right upper arm (bleeding)	右上臂的冻伤（流血）
+Frostbite	upper arm	其他	Frostbite in upper arm	frostbite in upper arm	上臂的冻伤	人物非 -1 且出血字段非零	Frostbite in upper arm (bleeding)	上臂的冻伤（流血）
+Frostbite	elbow	0 或 2	Frostbite in left elbow	frostbite in left elbow	左肘部的冻伤	人物非 -1 且出血字段非零	Frostbite in left elbow (bleeding)	左肘部的冻伤（流血）
+Frostbite	elbow	1	Frostbite in right elbow	frostbite in right elbow	右肘部的冻伤	人物非 -1 且出血字段非零	Frostbite in right elbow (bleeding)	右肘部的冻伤（流血）
+Frostbite	elbow	其他	Frostbite in elbow	frostbite in elbow	肘部的冻伤	人物非 -1 且出血字段非零	Frostbite in elbow (bleeding)	肘部的冻伤（流血）
+Frostbite	forearm	0 或 2	Frostbite in left forearm	frostbite in left forearm	左前臂的冻伤	人物非 -1 且出血字段非零	Frostbite in left forearm (bleeding)	左前臂的冻伤（流血）
+Frostbite	forearm	1	Frostbite in right forearm	frostbite in right forearm	右前臂的冻伤	人物非 -1 且出血字段非零	Frostbite in right forearm (bleeding)	右前臂的冻伤（流血）
+Frostbite	forearm	其他	Frostbite in forearm	frostbite in forearm	前臂的冻伤	人物非 -1 且出血字段非零	Frostbite in forearm (bleeding)	前臂的冻伤（流血）
+Frostbite	foreleg	0 或 2	Frostbite in left foreleg	frostbite in left foreleg	左前腿的冻伤	人物非 -1 且出血字段非零	Frostbite in left foreleg (bleeding)	左前腿的冻伤（流血）
+Frostbite	foreleg	1	Frostbite in right foreleg	frostbite in right foreleg	右前腿的冻伤	人物非 -1 且出血字段非零	Frostbite in right foreleg (bleeding)	右前腿的冻伤（流血）
+Frostbite	foreleg	其他	Frostbite in foreleg	frostbite in foreleg	前腿的冻伤	人物非 -1 且出血字段非零	Frostbite in foreleg (bleeding)	前腿的冻伤（流血）
+Frostbite	hand	0 或 2	Frostbite in left hand	frostbite in left hand	左手的冻伤	人物非 -1 且出血字段非零	Frostbite in left hand (bleeding)	左手的冻伤（流血）
+Frostbite	hand	1	Frostbite in right hand	frostbite in right hand	右手的冻伤	人物非 -1 且出血字段非零	Frostbite in right hand (bleeding)	右手的冻伤（流血）
+Frostbite	hand	其他	Frostbite in hand	frostbite in hand	手的冻伤	人物非 -1 且出血字段非零	Frostbite in hand (bleeding)	手的冻伤（流血）
+Frostbite	paw	0 或 2	Frostbite in left paw	frostbite in left paw	左爪掌的冻伤	人物非 -1 且出血字段非零	Frostbite in left paw (bleeding)	左爪掌的冻伤（流血）
+Frostbite	paw	1	Frostbite in right paw	frostbite in right paw	右爪掌的冻伤	人物非 -1 且出血字段非零	Frostbite in right paw (bleeding)	右爪掌的冻伤（流血）
+Frostbite	paw	其他	Frostbite in paw	frostbite in paw	爪掌的冻伤	人物非 -1 且出血字段非零	Frostbite in paw (bleeding)	爪掌的冻伤（流血）
+Frostbite	thorax	0 或 2	Frostbite in left thorax	frostbite in left thorax	左胸部的冻伤	人物非 -1 且出血字段非零	Frostbite in left thorax (bleeding)	左胸部的冻伤（流血）
+Frostbite	thorax	1	Frostbite in right thorax	frostbite in right thorax	右胸部的冻伤	人物非 -1 且出血字段非零	Frostbite in right thorax (bleeding)	右胸部的冻伤（流血）
+Frostbite	thorax	其他	Frostbite in thorax	frostbite in thorax	胸部的冻伤	人物非 -1 且出血字段非零	Frostbite in thorax (bleeding)	胸部的冻伤（流血）
+Frostbite	abdomen	0 或 2	Frostbite in left abdomen	frostbite in left abdomen	左腹部的冻伤	人物非 -1 且出血字段非零	Frostbite in left abdomen (bleeding)	左腹部的冻伤（流血）
+Frostbite	abdomen	1	Frostbite in right abdomen	frostbite in right abdomen	右腹部的冻伤	人物非 -1 且出血字段非零	Frostbite in right abdomen (bleeding)	右腹部的冻伤（流血）
+Frostbite	abdomen	其他	Frostbite in abdomen	frostbite in abdomen	腹部的冻伤	人物非 -1 且出血字段非零	Frostbite in abdomen (bleeding)	腹部的冻伤（流血）
+Frostbite	hip	0 或 2	Frostbite in left hip	frostbite in left hip	左髋部的冻伤	人物非 -1 且出血字段非零	Frostbite in left hip (bleeding)	左髋部的冻伤（流血）
+Frostbite	hip	1	Frostbite in right hip	frostbite in right hip	右髋部的冻伤	人物非 -1 且出血字段非零	Frostbite in right hip (bleeding)	右髋部的冻伤（流血）
+Frostbite	hip	其他	Frostbite in hip	frostbite in hip	髋部的冻伤	人物非 -1 且出血字段非零	Frostbite in hip (bleeding)	髋部的冻伤（流血）
+Frostbite	groin	0 或 2	Frostbite in left groin	frostbite in left groin	左腹股沟的冻伤	人物非 -1 且出血字段非零	Frostbite in left groin (bleeding)	左腹股沟的冻伤（流血）
+Frostbite	groin	1	Frostbite in right groin	frostbite in right groin	右腹股沟的冻伤	人物非 -1 且出血字段非零	Frostbite in right groin (bleeding)	右腹股沟的冻伤（流血）
+Frostbite	groin	其他	Frostbite in groin	frostbite in groin	腹股沟的冻伤	人物非 -1 且出血字段非零	Frostbite in groin (bleeding)	腹股沟的冻伤（流血）
+Frostbite	thigh	0 或 2	Frostbite in left thigh	frostbite in left thigh	左大腿的冻伤	人物非 -1 且出血字段非零	Frostbite in left thigh (bleeding)	左大腿的冻伤（流血）
+Frostbite	thigh	1	Frostbite in right thigh	frostbite in right thigh	右大腿的冻伤	人物非 -1 且出血字段非零	Frostbite in right thigh (bleeding)	右大腿的冻伤（流血）
+Frostbite	thigh	其他	Frostbite in thigh	frostbite in thigh	大腿的冻伤	人物非 -1 且出血字段非零	Frostbite in thigh (bleeding)	大腿的冻伤（流血）
+Frostbite	knee	0 或 2	Frostbite in left knee	frostbite in left knee	左膝部的冻伤	人物非 -1 且出血字段非零	Frostbite in left knee (bleeding)	左膝部的冻伤（流血）
+Frostbite	knee	1	Frostbite in right knee	frostbite in right knee	右膝部的冻伤	人物非 -1 且出血字段非零	Frostbite in right knee (bleeding)	右膝部的冻伤（流血）
+Frostbite	knee	其他	Frostbite in knee	frostbite in knee	膝部的冻伤	人物非 -1 且出血字段非零	Frostbite in knee (bleeding)	膝部的冻伤（流血）
+Frostbite	calf	0 或 2	Frostbite in left calf	frostbite in left calf	左小腿的冻伤	人物非 -1 且出血字段非零	Frostbite in left calf (bleeding)	左小腿的冻伤（流血）
+Frostbite	calf	1	Frostbite in right calf	frostbite in right calf	右小腿的冻伤	人物非 -1 且出血字段非零	Frostbite in right calf (bleeding)	右小腿的冻伤（流血）
+Frostbite	calf	其他	Frostbite in calf	frostbite in calf	小腿的冻伤	人物非 -1 且出血字段非零	Frostbite in calf (bleeding)	小腿的冻伤（流血）
+Frostbite	shank	0 或 2	Frostbite in left shank	frostbite in left shank	左胫部的冻伤	人物非 -1 且出血字段非零	Frostbite in left shank (bleeding)	左胫部的冻伤（流血）
+Frostbite	shank	1	Frostbite in right shank	frostbite in right shank	右胫部的冻伤	人物非 -1 且出血字段非零	Frostbite in right shank (bleeding)	右胫部的冻伤（流血）
+Frostbite	shank	其他	Frostbite in shank	frostbite in shank	胫部的冻伤	人物非 -1 且出血字段非零	Frostbite in shank (bleeding)	胫部的冻伤（流血）
+Frostbite	foot	0 或 2	Frostbite in left foot	frostbite in left foot	左脚的冻伤	人物非 -1 且出血字段非零	Frostbite in left foot (bleeding)	左脚的冻伤（流血）
+Frostbite	foot	1	Frostbite in right foot	frostbite in right foot	右脚的冻伤	人物非 -1 且出血字段非零	Frostbite in right foot (bleeding)	右脚的冻伤（流血）
+Frostbite	foot	其他	Frostbite in foot	frostbite in foot	脚的冻伤	人物非 -1 且出血字段非零	Frostbite in foot (bleeding)	脚的冻伤（流血）
+Frostbite	hindleg	0 或 2	Frostbite in left hindleg	frostbite in left hindleg	左后腿的冻伤	人物非 -1 且出血字段非零	Frostbite in left hindleg (bleeding)	左后腿的冻伤（流血）
+Frostbite	hindleg	1	Frostbite in right hindleg	frostbite in right hindleg	右后腿的冻伤	人物非 -1 且出血字段非零	Frostbite in right hindleg (bleeding)	右后腿的冻伤（流血）
+Frostbite	hindleg	其他	Frostbite in hindleg	frostbite in hindleg	后腿的冻伤	人物非 -1 且出血字段非零	Frostbite in hindleg (bleeding)	后腿的冻伤（流血）
+Frostbite	hoof	0 或 2	Frostbite in left hoof	frostbite in left hoof	左蹄子的冻伤	人物非 -1 且出血字段非零	Frostbite in left hoof (bleeding)	左蹄子的冻伤（流血）
+Frostbite	hoof	1	Frostbite in right hoof	frostbite in right hoof	右蹄子的冻伤	人物非 -1 且出血字段非零	Frostbite in right hoof (bleeding)	右蹄子的冻伤（流血）
+Frostbite	hoof	其他	Frostbite in hoof	frostbite in hoof	蹄子的冻伤	人物非 -1 且出血字段非零	Frostbite in hoof (bleeding)	蹄子的冻伤（流血）
+Frostbite	tail	0 或 2	Frostbite in left tail	frostbite in left tail	左尾巴的冻伤	人物非 -1 且出血字段非零	Frostbite in left tail (bleeding)	左尾巴的冻伤（流血）
+Frostbite	tail	1	Frostbite in right tail	frostbite in right tail	右尾巴的冻伤	人物非 -1 且出血字段非零	Frostbite in right tail (bleeding)	右尾巴的冻伤（流血）
+Frostbite	tail	其他	Frostbite in tail	frostbite in tail	尾巴的冻伤	人物非 -1 且出血字段非零	Frostbite in tail (bleeding)	尾巴的冻伤（流血）
+Frostbite	wing	0 或 2	Frostbite in left wing	frostbite in left wing	左翅膀的冻伤	人物非 -1 且出血字段非零	Frostbite in left wing (bleeding)	左翅膀的冻伤（流血）
+Frostbite	wing	1	Frostbite in right wing	frostbite in right wing	右翅膀的冻伤	人物非 -1 且出血字段非零	Frostbite in right wing (bleeding)	右翅膀的冻伤（流血）
+Frostbite	wing	其他	Frostbite in wing	frostbite in wing	翅膀的冻伤	人物非 -1 且出血字段非零	Frostbite in wing (bleeding)	翅膀的冻伤（流血）
+Severe frostbite	skull	0 或 2	Severe frostbite in left skull	severe frostbite in left skull	左头颅的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left skull (bleeding)	左头颅的重度冻伤（流血）
+Severe frostbite	skull	1	Severe frostbite in right skull	severe frostbite in right skull	右头颅的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right skull (bleeding)	右头颅的重度冻伤（流血）
+Severe frostbite	skull	其他	Severe frostbite in skull	severe frostbite in skull	头颅的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in skull (bleeding)	头颅的重度冻伤（流血）
+Severe frostbite	eye	0 或 2	Severe frostbite in left eye	severe frostbite in left eye	左眼的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left eye (bleeding)	左眼的重度冻伤（流血）
+Severe frostbite	eye	1	Severe frostbite in right eye	severe frostbite in right eye	右眼的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right eye (bleeding)	右眼的重度冻伤（流血）
+Severe frostbite	eye	其他	Severe frostbite in eye	severe frostbite in eye	眼睛的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in eye (bleeding)	眼睛的重度冻伤（流血）
+Severe frostbite	face	0 或 2	Severe frostbite in left face	severe frostbite in left face	左面部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left face (bleeding)	左面部的重度冻伤（流血）
+Severe frostbite	face	1	Severe frostbite in right face	severe frostbite in right face	右面部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right face (bleeding)	右面部的重度冻伤（流血）
+Severe frostbite	face	其他	Severe frostbite in face	severe frostbite in face	面部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in face (bleeding)	面部的重度冻伤（流血）
+Severe frostbite	neck	0 或 2	Severe frostbite in left neck	severe frostbite in left neck	左颈部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left neck (bleeding)	左颈部的重度冻伤（流血）
+Severe frostbite	neck	1	Severe frostbite in right neck	severe frostbite in right neck	右颈部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right neck (bleeding)	右颈部的重度冻伤（流血）
+Severe frostbite	neck	其他	Severe frostbite in neck	severe frostbite in neck	颈部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in neck (bleeding)	颈部的重度冻伤（流血）
+Severe frostbite	shoulder	0 或 2	Severe frostbite in left shoulder	severe frostbite in left shoulder	左肩部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left shoulder (bleeding)	左肩部的重度冻伤（流血）
+Severe frostbite	shoulder	1	Severe frostbite in right shoulder	severe frostbite in right shoulder	右肩部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right shoulder (bleeding)	右肩部的重度冻伤（流血）
+Severe frostbite	shoulder	其他	Severe frostbite in shoulder	severe frostbite in shoulder	肩部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in shoulder (bleeding)	肩部的重度冻伤（流血）
+Severe frostbite	upper arm	0 或 2	Severe frostbite in left upper arm	severe frostbite in left upper arm	左上臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left upper arm (bleeding)	左上臂的重度冻伤（流血）
+Severe frostbite	upper arm	1	Severe frostbite in right upper arm	severe frostbite in right upper arm	右上臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right upper arm (bleeding)	右上臂的重度冻伤（流血）
+Severe frostbite	upper arm	其他	Severe frostbite in upper arm	severe frostbite in upper arm	上臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in upper arm (bleeding)	上臂的重度冻伤（流血）
+Severe frostbite	elbow	0 或 2	Severe frostbite in left elbow	severe frostbite in left elbow	左肘部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left elbow (bleeding)	左肘部的重度冻伤（流血）
+Severe frostbite	elbow	1	Severe frostbite in right elbow	severe frostbite in right elbow	右肘部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right elbow (bleeding)	右肘部的重度冻伤（流血）
+Severe frostbite	elbow	其他	Severe frostbite in elbow	severe frostbite in elbow	肘部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in elbow (bleeding)	肘部的重度冻伤（流血）
+Severe frostbite	forearm	0 或 2	Severe frostbite in left forearm	severe frostbite in left forearm	左前臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left forearm (bleeding)	左前臂的重度冻伤（流血）
+Severe frostbite	forearm	1	Severe frostbite in right forearm	severe frostbite in right forearm	右前臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right forearm (bleeding)	右前臂的重度冻伤（流血）
+Severe frostbite	forearm	其他	Severe frostbite in forearm	severe frostbite in forearm	前臂的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in forearm (bleeding)	前臂的重度冻伤（流血）
+Severe frostbite	foreleg	0 或 2	Severe frostbite in left foreleg	severe frostbite in left foreleg	左前腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left foreleg (bleeding)	左前腿的重度冻伤（流血）
+Severe frostbite	foreleg	1	Severe frostbite in right foreleg	severe frostbite in right foreleg	右前腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right foreleg (bleeding)	右前腿的重度冻伤（流血）
+Severe frostbite	foreleg	其他	Severe frostbite in foreleg	severe frostbite in foreleg	前腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in foreleg (bleeding)	前腿的重度冻伤（流血）
+Severe frostbite	hand	0 或 2	Severe frostbite in left hand	severe frostbite in left hand	左手的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left hand (bleeding)	左手的重度冻伤（流血）
+Severe frostbite	hand	1	Severe frostbite in right hand	severe frostbite in right hand	右手的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right hand (bleeding)	右手的重度冻伤（流血）
+Severe frostbite	hand	其他	Severe frostbite in hand	severe frostbite in hand	手的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in hand (bleeding)	手的重度冻伤（流血）
+Severe frostbite	paw	0 或 2	Severe frostbite in left paw	severe frostbite in left paw	左爪掌的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left paw (bleeding)	左爪掌的重度冻伤（流血）
+Severe frostbite	paw	1	Severe frostbite in right paw	severe frostbite in right paw	右爪掌的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right paw (bleeding)	右爪掌的重度冻伤（流血）
+Severe frostbite	paw	其他	Severe frostbite in paw	severe frostbite in paw	爪掌的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in paw (bleeding)	爪掌的重度冻伤（流血）
+Severe frostbite	thorax	0 或 2	Severe frostbite in left thorax	severe frostbite in left thorax	左胸部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left thorax (bleeding)	左胸部的重度冻伤（流血）
+Severe frostbite	thorax	1	Severe frostbite in right thorax	severe frostbite in right thorax	右胸部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right thorax (bleeding)	右胸部的重度冻伤（流血）
+Severe frostbite	thorax	其他	Severe frostbite in thorax	severe frostbite in thorax	胸部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in thorax (bleeding)	胸部的重度冻伤（流血）
+Severe frostbite	abdomen	0 或 2	Severe frostbite in left abdomen	severe frostbite in left abdomen	左腹部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left abdomen (bleeding)	左腹部的重度冻伤（流血）
+Severe frostbite	abdomen	1	Severe frostbite in right abdomen	severe frostbite in right abdomen	右腹部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right abdomen (bleeding)	右腹部的重度冻伤（流血）
+Severe frostbite	abdomen	其他	Severe frostbite in abdomen	severe frostbite in abdomen	腹部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in abdomen (bleeding)	腹部的重度冻伤（流血）
+Severe frostbite	hip	0 或 2	Severe frostbite in left hip	severe frostbite in left hip	左髋部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left hip (bleeding)	左髋部的重度冻伤（流血）
+Severe frostbite	hip	1	Severe frostbite in right hip	severe frostbite in right hip	右髋部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right hip (bleeding)	右髋部的重度冻伤（流血）
+Severe frostbite	hip	其他	Severe frostbite in hip	severe frostbite in hip	髋部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in hip (bleeding)	髋部的重度冻伤（流血）
+Severe frostbite	groin	0 或 2	Severe frostbite in left groin	severe frostbite in left groin	左腹股沟的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left groin (bleeding)	左腹股沟的重度冻伤（流血）
+Severe frostbite	groin	1	Severe frostbite in right groin	severe frostbite in right groin	右腹股沟的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right groin (bleeding)	右腹股沟的重度冻伤（流血）
+Severe frostbite	groin	其他	Severe frostbite in groin	severe frostbite in groin	腹股沟的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in groin (bleeding)	腹股沟的重度冻伤（流血）
+Severe frostbite	thigh	0 或 2	Severe frostbite in left thigh	severe frostbite in left thigh	左大腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left thigh (bleeding)	左大腿的重度冻伤（流血）
+Severe frostbite	thigh	1	Severe frostbite in right thigh	severe frostbite in right thigh	右大腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right thigh (bleeding)	右大腿的重度冻伤（流血）
+Severe frostbite	thigh	其他	Severe frostbite in thigh	severe frostbite in thigh	大腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in thigh (bleeding)	大腿的重度冻伤（流血）
+Severe frostbite	knee	0 或 2	Severe frostbite in left knee	severe frostbite in left knee	左膝部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left knee (bleeding)	左膝部的重度冻伤（流血）
+Severe frostbite	knee	1	Severe frostbite in right knee	severe frostbite in right knee	右膝部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right knee (bleeding)	右膝部的重度冻伤（流血）
+Severe frostbite	knee	其他	Severe frostbite in knee	severe frostbite in knee	膝部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in knee (bleeding)	膝部的重度冻伤（流血）
+Severe frostbite	calf	0 或 2	Severe frostbite in left calf	severe frostbite in left calf	左小腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left calf (bleeding)	左小腿的重度冻伤（流血）
+Severe frostbite	calf	1	Severe frostbite in right calf	severe frostbite in right calf	右小腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right calf (bleeding)	右小腿的重度冻伤（流血）
+Severe frostbite	calf	其他	Severe frostbite in calf	severe frostbite in calf	小腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in calf (bleeding)	小腿的重度冻伤（流血）
+Severe frostbite	shank	0 或 2	Severe frostbite in left shank	severe frostbite in left shank	左胫部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left shank (bleeding)	左胫部的重度冻伤（流血）
+Severe frostbite	shank	1	Severe frostbite in right shank	severe frostbite in right shank	右胫部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right shank (bleeding)	右胫部的重度冻伤（流血）
+Severe frostbite	shank	其他	Severe frostbite in shank	severe frostbite in shank	胫部的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in shank (bleeding)	胫部的重度冻伤（流血）
+Severe frostbite	foot	0 或 2	Severe frostbite in left foot	severe frostbite in left foot	左脚的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left foot (bleeding)	左脚的重度冻伤（流血）
+Severe frostbite	foot	1	Severe frostbite in right foot	severe frostbite in right foot	右脚的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right foot (bleeding)	右脚的重度冻伤（流血）
+Severe frostbite	foot	其他	Severe frostbite in foot	severe frostbite in foot	脚的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in foot (bleeding)	脚的重度冻伤（流血）
+Severe frostbite	hindleg	0 或 2	Severe frostbite in left hindleg	severe frostbite in left hindleg	左后腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left hindleg (bleeding)	左后腿的重度冻伤（流血）
+Severe frostbite	hindleg	1	Severe frostbite in right hindleg	severe frostbite in right hindleg	右后腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right hindleg (bleeding)	右后腿的重度冻伤（流血）
+Severe frostbite	hindleg	其他	Severe frostbite in hindleg	severe frostbite in hindleg	后腿的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in hindleg (bleeding)	后腿的重度冻伤（流血）
+Severe frostbite	hoof	0 或 2	Severe frostbite in left hoof	severe frostbite in left hoof	左蹄子的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left hoof (bleeding)	左蹄子的重度冻伤（流血）
+Severe frostbite	hoof	1	Severe frostbite in right hoof	severe frostbite in right hoof	右蹄子的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right hoof (bleeding)	右蹄子的重度冻伤（流血）
+Severe frostbite	hoof	其他	Severe frostbite in hoof	severe frostbite in hoof	蹄子的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in hoof (bleeding)	蹄子的重度冻伤（流血）
+Severe frostbite	tail	0 或 2	Severe frostbite in left tail	severe frostbite in left tail	左尾巴的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left tail (bleeding)	左尾巴的重度冻伤（流血）
+Severe frostbite	tail	1	Severe frostbite in right tail	severe frostbite in right tail	右尾巴的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right tail (bleeding)	右尾巴的重度冻伤（流血）
+Severe frostbite	tail	其他	Severe frostbite in tail	severe frostbite in tail	尾巴的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in tail (bleeding)	尾巴的重度冻伤（流血）
+Severe frostbite	wing	0 或 2	Severe frostbite in left wing	severe frostbite in left wing	左翅膀的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in left wing (bleeding)	左翅膀的重度冻伤（流血）
+Severe frostbite	wing	1	Severe frostbite in right wing	severe frostbite in right wing	右翅膀的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in right wing (bleeding)	右翅膀的重度冻伤（流血）
+Severe frostbite	wing	其他	Severe frostbite in wing	severe frostbite in wing	翅膀的重度冻伤	人物非 -1 且出血字段非零	Severe frostbite in wing (bleeding)	翅膀的重度冻伤（流血）

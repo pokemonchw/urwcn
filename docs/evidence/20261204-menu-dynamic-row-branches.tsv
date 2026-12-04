@@ -1,0 +1,15 @@
+native_call	native_source	branch_or_operand	history_handling
+4D8EC7	4D8B70	Clean the wound；原状态位 08h	WOUND TREATMENT 完整历史键
+4D8FA4	4D8B70	Apply a compress to the wound；原状态位 04h	WOUND TREATMENT 完整历史键
+4D9074	4D8B70	Splint the fractured bone；原状态位 20h	WOUND TREATMENT 完整历史键
+4D9124	4D8B70	Dress the wound；原状态位 10h	WOUND TREATMENT 完整历史键
+4D91D5	4D8A10	Stop the wound from bleeding；原状态位 02h	WOUND TREATMENT 完整历史键
+4D92D4	4D8B70	Warm up the injured body part；原状态位 40h	WOUND TREATMENT 完整历史键
+52CF58	52C070	Head 加原选难度注释	原回显在竖线处移除注释；Head 菜单词元
+52D016	52C070	Arms 加原选难度注释	原回显在竖线处移除注释；Arms 菜单词元
+52D0C9	52C070	Legs 加原选难度注释	原回显在竖线处移除注释；Legs 菜单词元
+52ED06	52ECA5	Block with 及实际物品名称	Defense Maneuver 完整历史语法；截断身份另记
+52EDD7	52ED76	Counterstrike with 及第一手实际物品名称	Defense Maneuver 完整历史语法；截断身份另记
+52EEA8	52EE47	Counterstrike with 及第二手实际物品名称	Defense Maneuver 完整历史语法；截断身份另记
+5435A6	5434F7..543540	Eat now；原条件可追加 (all)	动物命令历史选项词元
+5436C8	543627..543670	Attack；原条件可追加 (all)	动物命令历史选项词元

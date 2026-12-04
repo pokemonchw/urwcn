@@ -1,0 +1,9 @@
+creature.debug	hinta: %.2f (= %.2f rahaa)	价格：%.2f（相当于%.2f货币）
+creature.debug	AGE: %d months (%d dats)	年龄：%d个月（%d天）
+creature.debug	days_played:%u ensitap.:%d (%d)<br>	游戏天数：%u 首次接触：%d（%d）<br>
+creature.debug	energy: %d/%d obstacle:%d<br>	体力：%d/%d 障碍：%d<br>
+creature.debug	ruokavalio #1:%u #2:%u<br>	饮食 #1：%u #2：%u<br>
+creature.debug	lauma: %d lstatus: %d<br>	群体：%d 群体状态：%d<br>
+creature.debug	PUUHA: %d (aika: %d) PAAPUUHA: %d saalistaako:%d<br>	活动：%d（时间：%d）主要活动：%d 是否狩猎：%d<br>
+creature.debug	NPC: %d SOTU: %u OMISTAJA: %d QUEST: %u<br>	人物：%d SOTU：%u 主人：%d 任务：%u<br>
+creature.debug	''%s'' ''%s''<br>	“%s” “%s”<br>

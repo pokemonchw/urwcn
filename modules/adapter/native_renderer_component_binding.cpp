@@ -66,22 +66,10 @@ std::map<u32,HookSpec> metadata;
 std::vector<EventInput> events;
 std::map<u64,Borrow> borrows;
 bool painting{},preparing{};
-enum class BackgroundPaint:u32 { none,hud_frame,overlay };
-BackgroundPaint background_paint{};
 std::optional<MapInputs> ordinary_map;
 u64 ordinary_map_scope{};
 const Owner* map_paint_source{};
 std::map<u64,std::vector<char>> map_title_borrows;
-struct CacheResource {
-    bool hud;
-    u32 field,previous,replacement,renderer,caller_target;
-    std::vector<std::pair<u32,u32>> aliases;
-    native_targets::HudTarget previous_hud{},replacement_hud{};
-};
-std::vector<std::vector<CacheResource>> cache_resources;
-struct HeadingCopy {bool building;u32 previous;};
-HeadingCopy heading_copy{};
-
 template<class T> T& native(u32 rva) { return *reinterpret_cast<T*>(base+rva); }
 template<class T> T* pointer(u32 value) { return reinterpret_cast<T*>(static_cast<std::uintptr_t>(value)); }
 u32 address(const void* value) { return static_cast<u32>(reinterpret_cast<std::uintptr_t>(value)); }
@@ -291,37 +279,6 @@ Status construct(const NativeEvent& event,const HookSpec& hook,const EventInput&
     else event.arguments[text_argument]=text_address;
     return Status::ok;
 }
-struct BackgroundCall {u32 function,surface,texture;std::int32_t width,height;};
-struct HudFrameCall {u32 function,color_import;};
-extern "C" __attribute__((naked)) void URWCN_CALL renderer_hud_frame(const HudFrameCall*) {
-    __asm__ __volatile__(
-        "pushl %ebx\n\t" "movl 8(%esp),%eax\n\t"
-        "movl 4(%eax),%ebx\n\t" "call *(%eax)\n\t"
-        "popl %ebx\n\t" "ret\n\t");
-}
-extern "C" __attribute__((naked)) void URWCN_CALL renderer_hud_frame_return() {
-    __asm__ __volatile__("addl $8,%esp\n\tret\n\t");
-}
-extern "C" __attribute__((naked)) void URWCN_CALL renderer_overlay_body() {
-    __asm__ __volatile__("subl $32,%esp\n\tjmp *%eax\n\t");
-}
-extern "C" __attribute__((naked)) void URWCN_CALL renderer_overlay_background(u32) {
-    __asm__ __volatile__(
-        "pushl %ebx\n\tpushl %esi\n\tpushl %edi\n\tpushl %ebp\n\t"
-        "movl 20(%esp),%eax\n\tcall _renderer_overlay_body\n\t"
-        "popl %ebp\n\tpopl %edi\n\tpopl %esi\n\tpopl %ebx\n\tret\n\t");
-}
-extern "C" __attribute__((naked)) void URWCN_CALL renderer_overlay_return() {
-    __asm__ __volatile__("ret\n\t");
-}
-extern "C" __attribute__((naked)) void URWCN_CALL renderer_background(const BackgroundCall*) {
-    __asm__ __volatile__(
-        "pushl %ebx\n\t" "movl 8(%esp),%ebx\n\t"
-        "pushl 16(%ebx)\n\t" "pushl 12(%ebx)\n\t"
-        "pushl $0\n\t" "pushl $0\n\t" "pushl 8(%ebx)\n\t"
-        "xorl %ecx,%ecx\n\t" "movl 4(%ebx),%edx\n\t"
-        "call *(%ebx)\n\t" "addl $20,%esp\n\t" "popl %ebx\n\t" "ret\n\t");
-}
 struct Writer {
     std::vector<std::uint8_t> bytes;
     template<class T> void value(T v) {
@@ -369,7 +326,7 @@ void configure(std::uintptr_t image_base,const model::PaintServices& paint_servi
     native_targets::observe_component_texture_retirement(native_texture_destroying);
     native_targets::observe_component_surface_retirement(native_surface_destroying);
     native_hud_icons::configure(base,target_source,hud_icon_constructed);
-    background_paint=BackgroundPaint::none;ordinary_map.reset();map_paint_source=nullptr;map_title_borrows.clear();cache_resources.clear();heading_copy={};
+    ordinary_map.reset();map_paint_source=nullptr;map_title_borrows.clear();
 }
 void configure_resource_services(const native_culture_legend::Services& callbacks) {resource_services=callbacks;}
 void register_hooks(std::vector<HookSpec>& hooks) {
@@ -396,8 +353,6 @@ void register_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(call(map_consumer_cultures,0xE61F1,0xE3EE0,0));
     hooks.push_back(call(map_consumer_indicators,0xE6209,0xE3EE0,0));
     hooks.push_back(call(hud_copy,0xFB242,0x116E20,0));
-    HookSpec copy_previous{hud_copy_previous,HookKind::inline_code,0x116EA3,0,0,6,{0x8B,0x80}};
-    const auto image_slots=static_cast<u32>(base+0xA3849F8);std::memcpy(copy_previous.expected+2,&image_slots,4);hooks.push_back(copy_previous);
     native_hud_icons::append_hooks(hooks);
     metadata.clear();for(const auto& hook:hooks) metadata.emplace(hook.id,hook);
 }
@@ -410,20 +365,8 @@ void begin_event(const NativeEvent& event) {
 }
 Status finish_event(const NativeEvent& event,DispatchResult& result,Status status) {
     const auto input=events.back();events.pop_back();
-    if(finish_overlay_background(event,result)) return status;
-    if(event.id==hud_frame_end && background_paint==BackgroundPaint::hud_frame) {
-        result.resume_rva=address(reinterpret_cast<const void*>(&renderer_hud_frame_return))-static_cast<u32>(base);
-        return status;
-    }
     bool icon_handled{};const auto icon_status=native_hud_icons::dispatch(event,result,icon_handled);
     if(icon_handled) return status==Status::ok?icon_status:status;
-    if(event.id==hud_copy_previous) {
-        if(heading_copy.building) {
-            auto& texture=native<u32>(0xA3849F8+event.frame->eax);
-            heading_copy.previous=texture;texture=0;
-        }
-        return status;
-    }
     if(event.id==hud_copy) {
         if(status!=Status::ok) return status;
         const auto handle=writable(hud_overlay);auto& owner=owners.find(handle)->second.owner;
@@ -537,13 +480,6 @@ void hud_icon_constructed(u32 field,u32 handle) {
     else {native_hud_icons::release(*previous);*previous=handle;}
     native_ui_scene::renderer_constructed(current);
 }
-bool finish_overlay_background(const NativeEvent& event,DispatchResult& result) {
-    if(background_paint!=BackgroundPaint::overlay || event.phase!=NativePhase::inline_before) return false;
-    const auto hook=metadata.find(event.id);
-    if(hook==metadata.end() || hook->second.site_rva!=0xFB01C) return false;
-    result.resume_rva=address(reinterpret_cast<const void*>(&renderer_overlay_return))-static_cast<u32>(base);
-    return true;
-}
 MenuHandle menu_owner(Handle handle) {return owners.find(handle)->second.owner.menu;}
 void retain(Handle handle) {++owners.find(handle)->second.references;}
 void release(Handle handle) {
@@ -555,36 +491,7 @@ Handle snapshot(Handle handle,MenuHandle menu) {
     for(auto& icon:copy.icons) icon=native_hud_icons::snapshot(icon,copy.target);
     const auto result=next_handle++;owners.emplace(result,Version{1,std::move(copy)});return result;
 }
-Status paint_hud(const Owner& owner,PaintDestination destination) {
-    native_targets::HudTarget replacement;
-    const auto created=native_targets::create_component_hud_target(owner.software_constructor,replacement);
-    if(created!=Status::ok) return created;
-    const native_targets::HudTarget previous{native<u32>(hud_surface),native<u32>(hud_renderer),
-        native<u32>(0x61BBAD8),native<u32>(0x61BBB38)};
-    native<u32>(hud_surface)=replacement.surface;native<u32>(hud_renderer)=replacement.renderer;
-    native<u32>(0x61BBAD8)=replacement.direction;native<u32>(0x61BBB38)=replacement.marker;
-    painting=true;background_paint=BackgroundPaint::hud_frame;
-    const HudFrameCall frame{static_cast<u32>(base+0xFAA53),native<u32>(0x18C1E4)};
-    renderer_hud_frame(&frame);background_paint=BackgroundPaint::none;
-    Status status=Status::ok;
-    for(const auto child:owner.children) {status=model::paint(child,services);if(status!=Status::ok) break;}
-    if(status==Status::ok)
-        for(const auto icon:owner.icons) {status=native_hud_icons::paint(icon);if(status!=Status::ok) break;}
-    if(status==Status::ok) status=native_targets::copy_hud_component(replacement.surface);
-    if(status==Status::ok && destination==PaintDestination::native_surface_cache) {
-        CacheResource resource{};resource.hud=true;resource.previous_hud=previous;resource.replacement_hud=replacement;
-        cache_resources.back().push_back(std::move(resource));
-    } else if(status!=Status::ok) {
-        native<u32>(hud_surface)=previous.surface;native<u32>(hud_renderer)=previous.renderer;
-        native<u32>(0x61BBAD8)=previous.direction;native<u32>(0x61BBB38)=previous.marker;
-        native_targets::destroy_component_hud_target(replacement);
-    } else {
-        native_resources.insert_or_assign(hud_surface,replacement.surface);
-        native_targets::destroy_component_hud_target(previous);
-    }
-    painting=false;return status;
-}
-Status paint_known_map(const Owner& owner,PaintDestination destination) {
+Status paint_known_map(const Owner& owner) {
     using GetTarget=u32 (__cdecl *)(u32);
     using SetTarget=int (__cdecl *)(u32,u32);
     using NativeFactory=void (URWCN_CALL *)();
@@ -604,10 +511,7 @@ Status paint_known_map(const Owner& owner,PaintDestination destination) {
     std::vector<std::pair<u32,u32>> aliases;
     for(const auto alias:{0x5F4EB08u,0xA1C1CBCu})
         if(native<u32>(alias)==previous) {aliases.push_back({alias,previous});native<u32>(alias)=replacement;}
-    if(status==Status::ok && destination==PaintDestination::native_surface_cache) {
-        cache_resources.back().push_back({false,known_map_owner,previous,replacement,renderer,caller_target,std::move(aliases)});
-        set_target(renderer,caller_target);
-    } else if(status!=Status::ok) {
+    if(status!=Status::ok) {
         native<u32>(known_map_owner)=previous;for(const auto [alias,value]:aliases) native<u32>(alias)=value;
         set_target(renderer,caller_target);native_targets::destroy_component_texture(replacement);
     } else {
@@ -621,90 +525,9 @@ Status paint_known_map(const Owner& owner,PaintDestination destination) {
 Status construct_known_map() {
     const auto handle=current_owners.find(known_map_owner)->second;
     retain(handle);
-    const auto status=paint_known_map(owners.find(handle)->second.owner,PaintDestination::active_native_owner);
+    const auto status=paint_known_map(owners.find(handle)->second.owner);
     release(handle);
     return status;
-}
-void paint_heading_copy(PaintDestination destination,u32 renderer,u32& caller_target) {
-    // The native factory finds its own 'headingicons' record by the original
-    // literal. Its selected existing slot, rather than a remembered ordinal,
-    // supplies the old resource at the confirmed 116EA3 owner read.
-    using Copy=u32 (URWCN_CALL *)();
-    heading_copy={true,0};const auto slot=reinterpret_cast<Copy>(base+0x116E20)();heading_copy.building=false;
-    const auto field=0xA3849F8+slot*0xC48;const auto replacement=native<u32>(field);
-    if(destination==PaintDestination::native_surface_cache)
-        cache_resources.back().push_back({false,field,heading_copy.previous,replacement,renderer,caller_target,{}});
-    else if(heading_copy.previous) {
-        if(caller_target==heading_copy.previous) caller_target=replacement;
-        native_targets::destroy_component_texture(heading_copy.previous);
-    }
-    // The copy constructor does not modify this original record's native HUD
-    // rectangle. FB250..FB279 owns that rectangle through current HUD globals.
-}
-Status paint(Handle handle,PaintDestination destination) {
-    const auto& owner=owners.find(handle)->second.owner;
-    if(owner.target.kind==model::TargetKind::software_surface) return paint_hud(owner,destination);
-    if(owner.background==Background::native_known_map) return paint_known_map(owner,destination);
-    const auto field=owner.target.texture_owner_rva;const auto previous=native<u32>(field);
-    const auto renderer=native<u32>(owner.target.renderer_owner_rva);
-    using GetTarget=u32 (__cdecl *)(u32);
-    using SetTarget=int (__cdecl *)(u32,u32);
-    auto caller_target=native<GetTarget>(0x18C26C)(renderer);
-    const auto set_target=native<SetTarget>(0x18C288);
-    const auto& ctor=owner.constructor;
-    const auto texture=native_targets::create_component_texture(renderer,ctor.format,ctor.access,ctor.width,ctor.height);
-    if(!texture) return Status::failed;
-    std::vector<std::pair<u32,u32>> aliases;
-    if(field==magic_owner) {
-        for(const auto alias:{0x5F4EB08u,0xA1C1CBCu})
-            if(native<u32>(alias)==previous) {aliases.push_back({alias,previous});native<u32>(alias)=texture;}
-    }
-    native<u32>(field)=texture;painting=true;
-    if(owner.background==Background::native_surface) {
-        const BackgroundCall call{static_cast<u32>(base+0x113090),native<u32>(owner.surface_owner),texture,
-            owner.background_width,owner.background_height};renderer_background(&call);
-    } else if(owner.background==Background::native_overlay_clear) {
-        background_paint=BackgroundPaint::overlay;
-        renderer_overlay_background(static_cast<u32>(base+0xFAFE2));
-        background_paint=BackgroundPaint::none;
-    }
-    Status status=Status::ok;
-    for(const auto child:owner.children) {status=model::paint(child,services);if(status!=Status::ok) break;}
-    if(status==Status::ok)
-        for(const auto icon:owner.icons) {status=native_hud_icons::paint(icon);if(status!=Status::ok) break;}
-    if(status==Status::ok && owner.copied) paint_heading_copy(destination,renderer,caller_target);
-    if(status==Status::ok && destination==PaintDestination::native_surface_cache) {
-        cache_resources.back().push_back({false,field,previous,texture,renderer,caller_target,std::move(aliases)});
-        set_target(renderer,caller_target);
-    } else if(status!=Status::ok) {
-        native<u32>(field)=previous;for(const auto [alias,value]:aliases) native<u32>(alias)=value;
-        set_target(renderer,caller_target);
-        native_targets::destroy_component_texture(texture);
-    } else {
-        native_resources.insert_or_assign(field,texture);
-        set_target(renderer,previous && caller_target==previous?texture:caller_target);
-        if(previous) native_targets::destroy_component_texture(previous);
-    }
-    painting=false;return status;
-}
-void begin_native_cache_resources() {cache_resources.emplace_back();}
-void end_native_cache_resources() {
-    const auto resources=std::move(cache_resources.back());cache_resources.pop_back();
-    painting=true;
-    for(auto resource=resources.rbegin();resource!=resources.rend();++resource) {
-        if(resource->hud) {
-            native<u32>(hud_surface)=resource->previous_hud.surface;native<u32>(hud_renderer)=resource->previous_hud.renderer;
-            native<u32>(0x61BBAD8)=resource->previous_hud.direction;native<u32>(0x61BBB38)=resource->previous_hud.marker;
-            native_targets::destroy_component_hud_target(resource->replacement_hud);
-        } else {
-            native<u32>(resource->field)=resource->previous;
-            for(const auto [field,value]:resource->aliases) native<u32>(field)=value;
-            using SetTarget=int (__cdecl *)(u32,u32);
-            native<SetTarget>(0x18C288)(resource->renderer,resource->caller_target);
-            native_targets::destroy_component_texture(resource->replacement);
-        }
-    }
-    painting=false;
 }
 void activate(Handle handle) {
     const auto field=owner_field(owners.find(handle)->second.owner);
@@ -777,7 +600,7 @@ void restore(const void* payload) {
     Reader in{static_cast<const std::uint8_t*>(payload)};next_handle=in.value<u32>();next_lifetime=in.value<u64>();
     const auto count=in.value<u32>(),current=in.value<u32>(),resources=in.value<u32>();
     owners.clear();current_owners.clear();native_resources.clear();events.clear();borrows.clear();painting=false;preparing=false;
-    ordinary_map.reset();map_paint_source=nullptr;map_title_borrows.clear();background_paint=BackgroundPaint::none;cache_resources.clear();heading_copy={};
+    ordinary_map.reset();map_paint_source=nullptr;map_title_borrows.clear();
     for(u32 index=0;index<count;++index) {
         const auto handle=in.value<u32>(),references=in.value<u32>();Owner v{};v.key=in.key();
         v.target.lifetime=in.value<u64>();v.target.renderer_owner_rva=in.value<u32>();v.target.texture_owner_rva=in.value<u32>();
@@ -808,6 +631,6 @@ void shutdown() {
     native_targets::observe_component_surface_retirement(nullptr);
     for(const auto& [handle,version]:owners) {(void)handle;release_children(version.owner);}
     owners.clear();current_owners.clear();native_resources.clear();metadata.clear();events.clear();borrows.clear();
-    ordinary_map.reset();map_paint_source=nullptr;map_title_borrows.clear();cache_resources.clear();heading_copy={};services={};resource_services={};base=0;
+    ordinary_map.reset();map_paint_source=nullptr;map_title_borrows.clear();services={};resource_services={};base=0;
 }
 }

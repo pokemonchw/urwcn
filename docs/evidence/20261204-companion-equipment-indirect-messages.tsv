@@ -1,0 +1,4 @@
+native_path	native_condition	native_text	chinese_text	display_source
+53EC20 → 41A550 → 418EF0 → 418FA9 → 418FB0	48C160 返回零；原遍历计数大于1900；41A0A0结果小于100且递增后计数大于10	#Whoa, items all over the place! Hoard wisely and spread your stuff over a larger area.	#哇，东西堆得到处都是！合理囤积，把物品分散放到更大的区域。	WARNING_MAP_ITEM_LIMIT 原资源；随后原条件可调用继续提示
+53EC20 → 4866D0 → 486D70 → 486E83/486E98/486ECE → 486EDB	原债务记录物品名称非空且调试标志非零	? debti: %s	? 债务物品：%s	452640该次原物品名称及原调试包装
+53EC20 → 4866D0 → 486D70 → 486F8B → 486F98	原债务状态非空且调试标志非零	? debtrefresh: got debt	? 刷新债务：仍有债务	原固定文本及原调试包装

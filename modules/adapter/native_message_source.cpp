@@ -39,6 +39,7 @@ std::string string_read(const unsigned char*& input) {
 }
 }
 Text original(std::string english) { Text text;text.original=std::move(english);return text; }
+Text unavailable(std::string english) { auto text=original(std::move(english));text.kind=Kind::unavailable;return text; }
 Text lookup(TextComponent component,std::string english,std::string key) {
     auto text=original(std::move(english));text.kind=Kind::lookup;text.component=component;text.key=std::move(key);return text;
 }
@@ -82,6 +83,7 @@ Status project(const Text& text,Lookup resolver,bool chinese,std::string& output
     if(!chinese) {output=text.original;return Status::ok;}
     switch(text.kind) {
     case Kind::original:output=text.original;return Status::ok;
+    case Kind::unavailable:return Status::unavailable;
     case Kind::lookup:return resolver(text.component,text.original.c_str(),text.key.empty()?nullptr:text.key.c_str(),output);
     case Kind::scalar:output=number(text);return Status::ok;
     case Kind::format: {

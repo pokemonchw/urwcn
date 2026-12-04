@@ -93,21 +93,21 @@ material	Forest reindeer	森林驯鹿
 material	Forest reindeer calf	森林驯鹿幼崽
 material	Forest reindeer doe	森林驯鹿（雌性）
 material	Forest reindeer stag	森林驯鹿（雄性）
-material	Forester Housewife	林地居民主妇
-material	Forester Maiden	林地居民少女
-material	Forester Woman	林地居民女子
-material	Forester adventurer	林地居民冒险者
-material	Forester blacksmith	林地居民铁匠
-material	Forester boy	林地居民男孩
-material	Forester craftsman	林地居民工匠
-material	Forester girl	林地居民女孩
-material	Forester hunter	林地居民猎人
-material	Forester peasant	林地居民农民
-material	Forester robber	林地居民强盗
-material	Forester sage	林地居民智者
-material	Forester shaman	林地居民萨满
-material	Forester tribesman	林地居民部落男子
-material	Forester woodsman	林地居民林人
+material	Forester Housewife	林地居民中的主妇
+material	Forester Maiden	林地居民中的少女
+material	Forester Woman	林地居民中的女子
+material	Forester adventurer	林地居民中的冒险者
+material	Forester blacksmith	林地居民中的铁匠
+material	Forester boy	林地居民中的男孩
+material	Forester craftsman	林地居民中的工匠
+material	Forester girl	林地居民中的女孩
+material	Forester hunter	林地居民中的猎人
+material	Forester peasant	林地居民中的农民
+material	Forester robber	林地居民中的强盗
+material	Forester sage	林地居民中的智者
+material	Forester shaman	林地居民中的萨满
+material	Forester tribesman	林地居民中的部落男子
+material	Forester woodsman	林地居民中的林人
 material	Fox	狐狸
 material	Fox cub	狐狸幼崽
 material	Glutton	狼獾
@@ -128,21 +128,21 @@ material	Heather	石南
 material	Horse	马
 material	Horse cub	马幼崽
 material	Human	人
-material	Islander Housewife	岛民主妇
-material	Islander Maiden	岛民少女
-material	Islander Woman	岛民女子
-material	Islander adventurer	岛民冒险者
-material	Islander blacksmith	岛民铁匠
-material	Islander boy	岛民男孩
-material	Islander craftsman	岛民工匠
-material	Islander girl	岛民女孩
-material	Islander hunter	岛民猎人
-material	Islander peasant	岛民农民
-material	Islander robber	岛民强盗
-material	Islander sage	岛民智者
-material	Islander shaman	岛民萨满
-material	Islander tribesman	岛民部落男子
-material	Islander woodsman	岛民林人
+material	Islander Housewife	岛民中的主妇
+material	Islander Maiden	岛民中的少女
+material	Islander Woman	岛民中的女子
+material	Islander adventurer	岛民中的冒险者
+material	Islander blacksmith	岛民中的铁匠
+material	Islander boy	岛民中的男孩
+material	Islander craftsman	岛民中的工匠
+material	Islander girl	岛民中的女孩
+material	Islander hunter	岛民中的猎人
+material	Islander peasant	岛民中的农民
+material	Islander robber	岛民中的强盗
+material	Islander sage	岛民中的智者
+material	Islander shaman	岛民中的萨满
+material	Islander tribesman	岛民中的部落男子
+material	Islander woodsman	岛民中的林人
 material	KNIFE	刀
 material	Kaumolais Housewife	考莫主妇
 material	Kaumolais Maiden	考莫少女
@@ -244,8 +244,8 @@ material	Northern bilberry	北方越橘
 material	Northern bilberry shrub	北地蓝莓灌木
 material	Old driikiläis man	德里基老人
 material	Old foreign man	异乡老人
-material	Old forester man	林地居民老人
-material	Old islander man	岛民老人
+material	Old forester man	林地居民中的老人
+material	Old islander man	岛民中的老人
 material	Old kaumolais man	考莫老人
 material	Old kiesseläis man	基耶塞老人
 material	Old koivulais man	科伊武老人
@@ -257,7 +257,7 @@ material	Old owl-tribe man	猫头鹰部落老人
 material	Old reemiläis man	雷埃米老人
 material	Old sartolais man	萨尔托老人
 material	Old seal-tribe man	海豹部落老人
-material	Old vagabond man	流浪者老人
+material	Old vagabond man	流浪者中的老人
 material	Old wandering man	流浪的老人
 material	Owl-tribe Housewife	猫头鹰部落主妇
 material	Owl-tribe Maiden	猫头鹰部落少女
@@ -365,21 +365,21 @@ material	Tufted duck	凤头潜鸭
 material	Tufted duck cub	凤头潜鸭幼崽
 material	Turnip	芜菁
 material	Ukko's mushroom	乌科菇
-material	Vagabond Housewife	流浪者主妇
-material	Vagabond Maiden	流浪者少女
-material	Vagabond Woman	流浪者女子
-material	Vagabond adventurer	流浪者冒险者
-material	Vagabond blacksmith	流浪者铁匠
-material	Vagabond boy	流浪者男孩
-material	Vagabond craftsman	流浪者工匠
-material	Vagabond girl	流浪者女孩
-material	Vagabond hunter	流浪者猎人
-material	Vagabond peasant	流浪者农民
-material	Vagabond robber	流浪者强盗
-material	Vagabond sage	流浪者智者
-material	Vagabond shaman	流浪者萨满
-material	Vagabond tribesman	流浪者部落男子
-material	Vagabond woodsman	流浪者林人
+material	Vagabond Housewife	流浪者中的主妇
+material	Vagabond Maiden	流浪者中的少女
+material	Vagabond Woman	流浪者中的女子
+material	Vagabond adventurer	流浪者中的冒险者
+material	Vagabond blacksmith	流浪者中的铁匠
+material	Vagabond boy	流浪者中的男孩
+material	Vagabond craftsman	流浪者中的工匠
+material	Vagabond girl	流浪者中的女孩
+material	Vagabond hunter	流浪者中的猎人
+material	Vagabond peasant	流浪者中的农民
+material	Vagabond robber	流浪者中的强盗
+material	Vagabond sage	流浪者中的智者
+material	Vagabond shaman	流浪者中的萨满
+material	Vagabond tribesman	流浪者中的部落男子
+material	Vagabond woodsman	流浪者中的林人
 material	Wandering Housewife	流浪的主妇
 material	Wandering Maiden	流浪的少女
 material	Wandering Woman	流浪的女子
@@ -502,24 +502,24 @@ material	forest reindeer	森林驯鹿
 material	forest reindeer calf	森林驯鹿幼崽
 material	forest reindeer doe	森林驯鹿（雌性）
 material	forest reindeer stag	森林驯鹿（雄性）
-material	forester Housewife	林地居民主妇
-material	forester Maiden	林地居民少女
-material	forester Woman	林地居民女子
-material	forester adventurer	林地居民冒险者
-material	forester blacksmith	林地居民铁匠
-material	forester boy	林地居民男孩
-material	forester craftsman	林地居民工匠
-material	forester girl	林地居民女孩
-material	forester housewife	林地居民主妇
-material	forester hunter	林地居民猎人
-material	forester maiden	林地居民少女
-material	forester peasant	林地居民农民
-material	forester robber	林地居民强盗
-material	forester sage	林地居民智者
-material	forester shaman	林地居民萨满
-material	forester tribesman	林地居民部落男子
-material	forester woman	林地居民女子
-material	forester woodsman	林地居民林人
+material	forester Housewife	林地居民中的主妇
+material	forester Maiden	林地居民中的少女
+material	forester Woman	林地居民中的女子
+material	forester adventurer	林地居民中的冒险者
+material	forester blacksmith	林地居民中的铁匠
+material	forester boy	林地居民中的男孩
+material	forester craftsman	林地居民中的工匠
+material	forester girl	林地居民中的女孩
+material	forester housewife	林地居民中的主妇
+material	forester hunter	林地居民中的猎人
+material	forester maiden	林地居民中的少女
+material	forester peasant	林地居民中的农民
+material	forester robber	林地居民中的强盗
+material	forester sage	林地居民中的智者
+material	forester shaman	林地居民中的萨满
+material	forester tribesman	林地居民中的部落男子
+material	forester woman	林地居民中的女子
+material	forester woodsman	林地居民中的林人
 material	fox	狐狸
 material	fox cub	狐狸幼崽
 material	glutton	狼獾
@@ -540,24 +540,24 @@ material	heather	石南
 material	horse	马
 material	horse cub	马幼崽
 material	human	人
-material	islander Housewife	岛民主妇
-material	islander Maiden	岛民少女
-material	islander Woman	岛民女子
-material	islander adventurer	岛民冒险者
-material	islander blacksmith	岛民铁匠
-material	islander boy	岛民男孩
-material	islander craftsman	岛民工匠
-material	islander girl	岛民女孩
-material	islander housewife	岛民主妇
-material	islander hunter	岛民猎人
-material	islander maiden	岛民少女
-material	islander peasant	岛民农民
-material	islander robber	岛民强盗
-material	islander sage	岛民智者
-material	islander shaman	岛民萨满
-material	islander tribesman	岛民部落男子
-material	islander woman	岛民女子
-material	islander woodsman	岛民林人
+material	islander Housewife	岛民中的主妇
+material	islander Maiden	岛民中的少女
+material	islander Woman	岛民中的女子
+material	islander adventurer	岛民中的冒险者
+material	islander blacksmith	岛民中的铁匠
+material	islander boy	岛民中的男孩
+material	islander craftsman	岛民中的工匠
+material	islander girl	岛民中的女孩
+material	islander housewife	岛民中的主妇
+material	islander hunter	岛民中的猎人
+material	islander maiden	岛民中的少女
+material	islander peasant	岛民中的农民
+material	islander robber	岛民中的强盗
+material	islander sage	岛民中的智者
+material	islander shaman	岛民中的萨满
+material	islander tribesman	岛民中的部落男子
+material	islander woman	岛民中的女子
+material	islander woodsman	岛民中的林人
 material	kaumolais Housewife	考莫主妇
 material	kaumolais Maiden	考莫少女
 material	kaumolais Woman	考莫女子
@@ -670,8 +670,8 @@ material	noaidi's mushroom	诺艾迪菇
 material	northern bilberry	北方越橘
 material	old driikiläis man	德里基老人
 material	old foreign man	异乡老人
-material	old forester man	林地居民老人
-material	old islander man	岛民老人
+material	old forester man	林地居民中的老人
+material	old islander man	岛民中的老人
 material	old kaumolais man	考莫老人
 material	old kiesseläis man	基耶塞老人
 material	old koivulais man	科伊武老人
@@ -683,7 +683,7 @@ material	old owl-tribe man	猫头鹰部落老人
 material	old reemiläis man	雷埃米老人
 material	old sartolais man	萨尔托老人
 material	old seal-tribe man	海豹部落老人
-material	old vagabond man	流浪者老人
+material	old vagabond man	流浪者中的老人
 material	old wandering man	流浪的老人
 material	owl-tribe Housewife	猫头鹰部落主妇
 material	owl-tribe Maiden	猫头鹰部落少女
@@ -800,24 +800,24 @@ material	tufted duck cub	凤头潜鸭幼崽
 material	turnip	芜菁
 material	ukko's mushroom	乌科菇
 material	unknown	未知材料
-material	vagabond Housewife	流浪者主妇
-material	vagabond Maiden	流浪者少女
-material	vagabond Woman	流浪者女子
-material	vagabond adventurer	流浪者冒险者
-material	vagabond blacksmith	流浪者铁匠
-material	vagabond boy	流浪者男孩
-material	vagabond craftsman	流浪者工匠
-material	vagabond girl	流浪者女孩
-material	vagabond housewife	流浪者主妇
-material	vagabond hunter	流浪者猎人
-material	vagabond maiden	流浪者少女
-material	vagabond peasant	流浪者农民
-material	vagabond robber	流浪者强盗
-material	vagabond sage	流浪者智者
-material	vagabond shaman	流浪者萨满
-material	vagabond tribesman	流浪者部落男子
-material	vagabond woman	流浪者女子
-material	vagabond woodsman	流浪者林人
+material	vagabond Housewife	流浪者中的主妇
+material	vagabond Maiden	流浪者中的少女
+material	vagabond Woman	流浪者中的女子
+material	vagabond adventurer	流浪者中的冒险者
+material	vagabond blacksmith	流浪者中的铁匠
+material	vagabond boy	流浪者中的男孩
+material	vagabond craftsman	流浪者中的工匠
+material	vagabond girl	流浪者中的女孩
+material	vagabond housewife	流浪者中的主妇
+material	vagabond hunter	流浪者中的猎人
+material	vagabond maiden	流浪者中的少女
+material	vagabond peasant	流浪者中的农民
+material	vagabond robber	流浪者中的强盗
+material	vagabond sage	流浪者中的智者
+material	vagabond shaman	流浪者中的萨满
+material	vagabond tribesman	流浪者中的部落男子
+material	vagabond woman	流浪者中的女子
+material	vagabond woodsman	流浪者中的林人
 material	wandering Housewife	流浪的主妇
 material	wandering Maiden	流浪的少女
 material	wandering Woman	流浪的女子

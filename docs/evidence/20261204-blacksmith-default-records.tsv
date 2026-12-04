@@ -1,0 +1,32 @@
+index	native_name_va	native_name	chinese_name	chinese_lowercase	native_category	days	required_skill	quantity
+0	005e2c98	Knife	刀	刀	knife	4	50	1
+1	005e2d24	Small knife	小刀	小刀	knife	4	50	1
+2	005e2db0	Broad knife	宽刃刀	宽刃刀	knife	5	50	1
+3	005e2e3c	Hunting knife	猎刀	猎刀	knife	5	50	1
+4	005e2ec8	Fisher's knife	渔刀	渔刀	knife	7	50	1
+5	005e2f54	Kaumolais knife	考莫刀	考莫刀	knife	8	85	1
+6	005e2fe0	Northern knife	北方刀	北方刀	knife	10	50	1
+7	005e306c	Skramasaksi	萨克斯长刀	萨克斯长刀	knife	14	85	1
+8	005e30f8	Sickle	镰刀	镰刀	tool	6	50	1
+9	005e3184	Pot	锅	锅	tool	8	50	1
+10	005e3210	Shovel	铁铲	铁铲	tool	4	50	1
+11	005e329c	Iron fishhook	铁鱼钩	铁鱼钩	tool	3	50	6
+12	005e3328	Iron sewing needle	铁缝衣针	铁缝衣针	tool	3	50	1
+13	005e33b4	Handaxe	手斧	手斧	axe	8	50	1
+14	005e3440	Carving axe	刨削斧	刨削斧	axe	12	50	1
+15	005e34cc	Splitting axe	劈柴斧	劈柴斧	axe	12	50	1
+16	005e3558	Woodsman's axe	伐木斧	伐木斧	axe	12	50	1
+17	005e35e4	Broad axe	宽刃斧	宽刃斧	axe	14	50	1
+18	005e3670	Spear	长矛	长矛	spear	5	50	1
+19	005e36fc	Kaumolais spear	考莫长矛	考莫长矛	spear	7	50	1
+20	005e3788	Northern spear	北方长矛	北方长矛	spear	7	50	1
+21	005e3814	Ango	安戈倒钩矛	安戈倒钩矛	spear	14	50	1
+22	005e38a0	Trident	三齿鱼叉	三齿鱼叉	spear	6	50	1
+23	005e392c	Wide trident	宽鱼叉	宽鱼叉	spear	8	50	1
+24	005e39b8	arrowhead	箭头	箭头	arrow	4	50	12
+25	005e3a44	broadhead	宽刃箭头	宽刃箭头	arrow	5	50	12
+26	005e3ad0	Shortsword	短剑	短剑	sword	21	85	1
+27	005e3b5c	Broadsword	阔剑	阔剑	sword	30	85	1
+28	005e3be8	Iron helm	铁头盔	铁头盔	helm	12	50	1
+29	005e3c74	Iron spectacle helm	铁眼罩盔	铁眼罩盔	helm	18	85	1
+30	005e3d00	Roundshield	圆盾	圆盾	shield	12	50	1

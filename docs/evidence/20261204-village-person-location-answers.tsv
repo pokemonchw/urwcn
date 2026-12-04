@@ -1,0 +1,8 @@
+branch	native_text	chinese_text	native_operand
+找到人物且最大轴差不大于50；该人物就是说话者	Well, here I am.	我不就在这里吗。	无
+未找到对应人物记录或索引为原无效值	I don't know.	我不知道。	无
+找到人物但相距至少51格	I think %s is around here, but I don't know where exactly.	我想{0}就在这附近，但我不知道具体在哪里。	原选择的he或she
+人物可见	%s is right over there, you see.	你看，{0}就在那边。	原选择的He或She
+人物在背后	%s is right over there, behind your back.	{0}就在那里，在你身后。	原选择的He或She
+不久前在室内	A while ago %s was inside %s.	不久前，{0}还在室内，{1}。	原选择的he或she；拐角、附近加方向或方向
+刚才在附近走动	At least a moment ago %s was wandering around here %s.	至少刚才，{0}还在附近走动，{1}。	原选择的he或she；拐角、附近加方向或方向

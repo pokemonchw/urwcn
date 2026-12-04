@@ -14,7 +14,7 @@ enum Hook : u32 {
     build_begin=0xb500,initial_lookup,tag_value,hear_lookup,body_lookup,
     hear_format,build_finish,chat_selected,chat_expand,chat_finish,chat_enter,
     lookup_plain_selected,lookup_branch_selected,lookup_debug_selector,
-    lookup_diagnostic,lookup_hear_selected,herbal_effect_name
+    lookup_diagnostic,lookup_hear_selected,herbal_effect_name,quest_expand
 };
 
 enum class LookupOrigin : u32 { key_reference,selected_template,debug_selector,diagnostic };
@@ -134,6 +134,7 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     std::memcpy(hear_selected.expected+1,&hear,4);
     hooks.push_back(hear_selected);
     hooks.push_back(native_call(herbal_effect_name,0x3c802,0xf6510,0));
+    hooks.push_back(native_call(quest_expand,0x13a804,0x161330,0));
 }
 
 void begin_lookup(Build& build) {
@@ -167,18 +168,119 @@ Text* expanding_text(u32 owner) {
     return nullptr;
 }
 
+struct ReorderedPart {u32 child;const char* before;};
+struct ReorderedTemplate {
+    const char* key;const char* source;
+    std::vector<const char*> display_units;
+    std::vector<ReorderedPart> native_parts;
+};
+const ReorderedTemplate reordered_templates[]{
+#include "windows_message_reordered_templates.inc"
+};
+const std::string native_only_key(1,'\0');
+const ReorderedTemplate* reordered_template(const Text& text,const std::string& source) {
+    const auto selector=text.key.find(':');
+    for(const auto& entry:reordered_templates)
+        if(text.key.compare(0,selector,entry.key)==0 && source==entry.source) return &entry;
+    return nullptr;
+}
+struct ReorderedLocation {const ReorderedPart* part;std::size_t offset;};
+ReorderedLocation reordered_part(const ReorderedTemplate& entry,const Text& text,std::size_t position) {
+    std::size_t start=0;
+    for(const auto& part:entry.native_parts) {
+        start+=std::strlen(part.before);
+        const auto end=start+text.source.children[part.child].original.size();
+        if(position<end) return {&part,position-start};
+        start=end;
+    }
+    return {nullptr,0};
+}
+void prepare_reordered_template(Text& text) {
+    if(text.source.kind!=native_message_source::Kind::lookup ||
+       text.source.component!=TextComponent::message_template) return;
+    const auto* entry=reordered_template(text,text.source.original);
+    if(!entry) return;
+    const auto original=text.source.original;
+    auto pattern=std::move(text.source);
+    text.source={};text.source.kind=native_message_source::Kind::format;text.source.original=original;
+    text.source.children.push_back(std::move(pattern));
+    for(const auto* token:entry->display_units) {
+        text.source.syntax.emplace_back(token);
+        text.source.children.push_back(native_message_source::original(token));
+    }
+}
+
 bool enclosed(const std::string& text,std::size_t position,char open,char close) {
     const auto left=text.rfind(open,position);
     const auto right=text.rfind(close,position);
     return left!=std::string::npos && (right==std::string::npos || left>right);
 }
 
+std::string native_marker(const Text& text,char open,char close) {
+    const auto* input=ptr<const char>(text.owner);
+    const auto* first=std::strchr(input,open);
+    const auto* last=std::strchr(input,close);
+    const std::string raw(first,static_cast<std::size_t>(last-first)+1);
+    return message_source_utf8(raw.c_str());
+}
+
 Status expand_observed_tag(Text& text,const char* tag,const char* value) {
-    const std::string token=std::string("<")+tag+">";
+    const auto token=native_marker(text,'<','>');
     const auto position=text.source.original.find(token);
-    const bool control=enclosed(text.source.original,position,'[',']') ||
-                       enclosed(text.source.original,position,'{','}');
-    auto replacement=control ? message_source_identity(value) : message_source_tag(tag,value);
+    if(text.key==native_only_key) {
+        text.source.original.replace(position,token.size(),message_source_utf8(value));
+        return text.status;
+    }
+    const bool selector=enclosed(text.source.original,position,'[',']');
+    const bool sound=enclosed(text.source.original,position,'{','}');
+    // The confirmed quest and chat callers consume these expanded values as
+    // display text; unlike 561B00, they do not expand bracket selectors.
+    // The speech and diagnostic callers still pass sound markers to F6510.
+    const bool control=text.key!="quest-tagged-reply.native" &&
+        text.query!="chat.direct-display.native" &&
+        (sound || (selector && text.query!="chat.message-display.native"));
+    auto replacement=control ?
+        message_source_identity(value) : message_source_tag(tag,value);
+    if(text.source.kind==native_message_source::Kind::format) {
+        const auto* entry=reordered_template(text,text.source.children.front().original);
+        if(entry) if(const auto location=reordered_part(*entry,text,position);location.part) {
+            auto& child=text.source.children[location.part->child];
+            if(child.original.compare(location.offset,token.size(),token)!=0) {
+                auto original=text.source.original;
+                original.replace(position,token.size(),message_source_utf8(value));
+                text.source=native_message_source::unavailable(std::move(original));
+                text.key=native_only_key;
+                return text.status;
+            }
+            text.source.original.replace(position,token.size(),replacement.original);
+            child=native_message_source::replace_first(std::move(child),token,std::move(replacement));
+            return text.status;
+        }
+    }
+    if(text.key=="quest-tagged-reply.native" &&
+       text.source.kind==native_message_source::Kind::format) {
+        const auto& pattern=text.source.children.front().original;
+        const bool animal=pattern=="It is not your {0} being lost, {1}, but we would surely appreciate some help.";
+        const bool messenger=pattern=="Got the reply from {0} yet, {1}, huh?";
+        if(animal || messenger) {
+            // Both native sentences put the name before plr_identity; their
+            // Chinese templates put that identity first. Select the original
+            // field before translating, so tags inside a name stay there.
+            const auto prefix=animal ? std::strlen("It is not your ") : std::strlen("Got the reply from ");
+            const auto child=position<prefix+text.source.children[2].original.size() ? 2u : 1u;
+            if(text.source.children[child].original.find(token)==std::string::npos) {
+                auto original=text.source.original;
+                original.replace(position,token.size(),message_source_utf8(value));
+                text.source=native_message_source::unavailable(std::move(original));
+                text.key=native_only_key;
+                return text.status;
+            }
+            text.source.original.replace(position,token.size(),replacement.original);
+            text.source.children[child]=native_message_source::replace_first(
+                std::move(text.source.children[child]),token,std::move(replacement));
+            return text.status;
+        }
+    }
     text.source=native_message_source::replace_first(std::move(text.source),token,std::move(replacement));
     return text.status;
 }
@@ -188,7 +290,30 @@ Status selected_subvalue(Text& text,const NativeEvent& event) {
         begin_lookup(builds.back());text.query=ptr<char>(event.frame->ecx);return text.status;
     }
     auto selected=lookup_source(builds.back(),text.query.c_str(),ptr<char>(event.frame->eax));
-    const auto token=std::string("[")+message_source_utf8(text.query.c_str())+"]";
+    const auto token=native_marker(text,'[',']');
+    if(text.key==native_only_key) {
+        text.source.original.replace(text.source.original.find(token),token.size(),selected.original);
+        text.query.clear();return text.status;
+    }
+    if(text.source.kind==native_message_source::Kind::format) {
+        const auto* entry=reordered_template(text,text.source.children.front().original);
+        if(entry) {
+            const auto position=text.source.original.find(token);
+            if(const auto location=reordered_part(*entry,text,position);location.part) {
+                auto& child=text.source.children[location.part->child];
+                if(child.original.compare(location.offset,token.size(),token)!=0) {
+                    auto original=text.source.original;
+                    original.replace(position,token.size(),selected.original);
+                    text.source=native_message_source::unavailable(std::move(original));
+                    text.key=native_only_key;
+                    text.query.clear();return text.status;
+                }
+                text.source.original.replace(position,token.size(),selected.original);
+                child=native_message_source::replace_first(std::move(child),token,std::move(selected));
+                text.query.clear();return text.status;
+            }
+        }
+    }
     text.source=native_message_source::replace_first(std::move(text.source),token,std::move(selected));
     text.query.clear();return text.status;
 }
@@ -209,9 +334,32 @@ Status finish_build() {
 }
 
 Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
-    handled=event.id>=build_begin && event.id<=herbal_effect_name;
+    handled=event.id>=build_begin && event.id<=quest_expand;
     if(!handled) return Status::ok;
     switch(event.id) {
+    case quest_expand:
+        if(event.phase==NativePhase::before) {
+            chats.emplace_back();
+            auto& chat=chats.back();
+            chat.body.owner=event.frame->ecx;
+            chat.body.key="quest-tagged-reply.native";
+            // 53A7F1 has just copied this reply into the native local.
+            windows_messages::values.erase(chat.body.owner);
+            chat.active=windows_conversation_sources::quest_tag_source(
+                ptr<char>(chat.body.owner),chat.body.source);
+            if(chat.active && chat.body.source.key=="quest-native-original")
+                chat.body.key=native_only_key;
+            chat.body.present=chat.active;
+        } else {
+            auto& chat=chats.back();
+            if(chat.active) {
+                auto source=native_message_source::concat({std::move(chat.body.source)});
+                source.key="quest-tagged-reply.native";
+                message_bind_source(ptr<char>(chat.body.owner),std::move(source));
+            }
+            chats.pop_back();
+        }
+        return Status::ok;
     case herbal_effect_name:
         // 43B9D0's final loop passes each record's +1 name field (CCB stride).
         if(event.phase==NativePhase::before) {
@@ -240,9 +388,12 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
         }
         build.body.present=true;
         build.body.source=lookup_source(build,build.body.key.c_str(),ptr<char>(event.frame->eax));
+        prepare_reordered_template(build.body);
         build.hear.present=build.lookup_hear;
-        if(build.hear.present)
+        if(build.hear.present) {
             build.hear.source=message_source_template(build.hear.key.c_str(),ptr<char>(build.hear.owner));
+            prepare_reordered_template(build.hear);
+        }
         return build.body.status!=Status::ok ? build.body.status : build.hear.status;
     }
     case tag_value:
@@ -278,6 +429,26 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     case chat_enter:
         chats.emplace_back();
         chats.back().body.key=ptr<char>(event.frame->ecx);
+        {
+            // 561480 returns to the native dialogue, speech, greeting or
+            // diagnostic display paths at these direct 3.89.1 call sites.
+            static constexpr u32 sites[]{
+                0x2616a,0x264d3,0x13699a,0x136d67,0x138d2b,0x138e0f,
+                0x13bb90,0x13bcfc,0x13bd4e,0x13d2fc,0x13daaa,0x13dd1a,
+                0x13de24,0x13dfea,0x13e006,0x13e138,0x13e897,0x140379,
+                0x1405d0,0x1405ff,0x1408a1,0x1408e5,0x140921,0x14098b,
+                0x1409d5,0x140a1e,0x140aaf,0x140ac5,0x140f2c,0x140f5f,
+                0x140f92,0x141013,0x141038,0x1410e0,0x141303,0x141347,
+                0x141395,0x1415a6,0x1416f6,0x141707,0x177c2c,0x177c3d,
+                0x177c4e,0x1796ac,0x1796bd
+            };
+            static constexpr u32 message_sites[]{0x2616a,0x264d3,0x177c2c,
+                0x177c3d,0x177c4e,0x1796ac,0x1796bd};
+            const auto site=*ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base)-5;
+            if(std::find(std::begin(sites),std::end(sites),site)!=std::end(sites))
+                chats.back().body.query=std::find(std::begin(message_sites),std::end(message_sites),site)!=
+                    std::end(message_sites) ? "chat.message-display.native" : "chat.direct-display.native";
+        }
         return Status::ok;
     case chat_selected: {
         auto& chat=chats.back();
@@ -312,7 +483,17 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
                chat.body.key=="TRADE_LETS_BARTER" || chat.body.key=="TRADE_ACCEPT_OFFER" ||
                chat.body.key=="TRADE_BRIEFING" || chat.body.key=="TRADE_STOPPAGE" ||
                chat.body.key=="TRADE_BANNED" || chat.body.key=="DROP_OUR_GOODS" ||
-               chat.body.key=="NPC_CAN_TRADE" || chat.body.key=="NPC_CANT_TRADE") {
+               chat.body.key=="NPC_CAN_TRADE" || chat.body.key=="NPC_CANT_TRADE" ||
+               chat.body.key=="DELIVER_COMP" || chat.body.key=="DELIVER_GENERAL" ||
+               chat.body.key=="DELIVER_HELP" || chat.body.key=="INTRODUCTION_REMARK" ||
+               chat.body.key=="FAILED_PAYMENT" || chat.body.key=="MISCHIEF_TELL_OFF" ||
+               chat.body.key=="ADULT_TOPIC" || chat.body.key=="MURDER_CHARGE" ||
+               chat.body.key=="BANISH_PRECAUTION" || chat.body.key=="MURDER_SUSPICION" ||
+               chat.body.key=="THEFT_CHARGE" || chat.body.key=="THEFT_SUSPICION" ||
+               chat.body.key=="GREET_QUERY" || chat.body.key=="LOWREP_REFUSAL" ||
+               chat.body.key=="BLACKSMITH_UNCLAIMED_ORDER" || chat.body.key=="GREET" ||
+               chat.body.key=="GREET_MORNING" || chat.body.key=="GREET_NIGHT" ||
+               chat.body.key=="GREET_LONG_TIME" || chat.body.key=="GREET_LONGER_TIME") {
                 source=native_message_source::concat({std::move(source)});
                 source.key="trade-resource.native";
             }

@@ -20,6 +20,7 @@ $lines=foreach($r in $rows) {
             $domain=$domains[$stringIndex++]
             if($domain -eq 'bound'){$kind='bound'}
             elseif($domain -eq 'optional_bound'){$kind='optional_bound'}
+            elseif($domain -eq 'debug_generated_name'){$kind='debug_generated_name'}
             elseif($domain -eq 'descriptor'){$kind='descriptor'}
             elseif($domain -eq 'control'){$kind='control'}
             elseif($domain.StartsWith('literal:')){$kind='literal';$tag='"format.'+$domain.Substring(8)+'"'}

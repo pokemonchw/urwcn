@@ -28,6 +28,8 @@ Status translate_hud(const HostApi* host,const TextRequest& request,void* output
     if(status!=Status::ok) return status;
     if(request.component==TextComponent::hud_action || request.component==TextComponent::hud_direction)
         translated.insert(0,original,0,original.find_first_not_of(' '));
+    if(request.component==TextComponent::hud_speed)
+        translated.append(original,original.find(':')+1,std::string::npos);
     return copy_text(translated,output,capacity);
 }
 }

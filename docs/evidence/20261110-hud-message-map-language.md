@@ -50,6 +50,8 @@
 
 另外两个实际显示 producer 也消费同一完整源：`hud_speed_number` 使用 `display_units()`，因此其 suffix 与原单位 formatter 的已接受输入一致；`native_hud_icons::borrow_direction()` 同步借给 `FAF04 / FB01C` 的真实 IconSource producer，其记录与原 `FAF3B` 绘制读取相同方向，纯构造不把借用方向写回游戏字段。该指针只覆盖一次完整原 FAA30 调用，不保存进任何 payload；configure / restore / shutdown 均清除此同步借用。
 
+2026-12-04 更正：上文速度单位的处理将原标题中的单位移到了数字调用，不能作为保留原生文字边界的依据。现已按 `4FAE38` 实际完整标题保留单位，`4FAEFF` 只消费原数字；源码与静态指令见 [HUD 速度调用审查](20261111-conversation-all-text.md)。这一更正不涉及上文方向图标来源。
+
 ## 实际分页等待与 More 缓存
 
 英文消息中的中文姓名使用同一完整 `F6510` 消费范围。`windows_messages::borrow` 从已接受消息的完整原 UTF-8 输入判断 Unicode 需求；编码时以同步 `UnicodeMeasure` 提供原生传输，随后将同一个 Unicode 字形/度量范围交给该 Display 自身的原生命周期，直至 `finish`。因此原字符拆分、单词容量、换行、光标推进和最终即时字形消费同一种编码与字体。原低字节/Nordic 输入不靠高位字节猜测成 Unicode。

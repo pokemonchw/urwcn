@@ -1,6 +1,14 @@
 # Complete native F6510 bodies using the terrain, NPC and action producers.
+message.history.form	"Eat now, {0}."	“吃吧，{0}。”
+message.history.form	"Attack, {0}, attack!"	“攻击，{0}，攻击！”
+message.history.form	"Stay there, {0}."	“待在那里，{0}。”
+message.history.form	"Come {0} come!"	“过来，{0}，过来！”
+message.history.form	1st weapon: {0}	第一把武器：{0}
+message.history.form	2nd weapon: {0}	第二把武器：{0}
 message.history.form	That's not possible because the ground is {0}!	无法这样做，因为地面{0}！
 message.history.form	Placing {0} there is either too far or incorrectly aligned from the framework center!	把{0}放在那里会离框架中心太远，或者与框架方向不一致！
+message.history.form	You successfully deconstructed the {0}.	你成功拆除了{0}。
+message.history.form	Freezeitem: {0} * {1} [extrach: {2}]	冷冻物品：{0} × {1}［额外属性：{2}］
 message.history.form	It is not possible to peel bark from a {0} at this time of the year.	每年这个时候无法从{0}上剥取树皮。
 message.history.form	That's only a {0} and doesn't provide proper bark.	那只是一株{0}，无法提供合用的树皮。
 message.history.form	That's only a {0} and doesn't provide proper branches.	那只是一株{0}，无法提供合用的树枝。
@@ -205,9 +213,9 @@ message.history	The water is freezing cold.	水冷得刺骨。
 message.history	The water is really cold.	水很冷。
 message.history	The water is cold.	水冷。
 message.history	The water is chilly.	水有些冷。
-message.history	The water is cool.	水凉爽。
+message.history	The water is cool.	水有些凉。
 message.history	The water is rather warm.	水较暖。
-message.history	The water is warm.	水温暖。
+message.history	The water is warm.	水温热。
 # 419610/4199B0 time phrases, 563840 action, and 4D71B0 injury expressions.
 message.history.form	This fire will burn {0}.	这堆火还会燃烧{0}。
 message.history.form	This process should be complete {0}.	这个过程预计{0}完成。
@@ -218,11 +226,13 @@ message.history.form	Bleeding of the {0} is now stopped.	{0}的出血已经止�
 message.history.form	The treatment causes the {0} to start bleeding.	治疗导致{0}开始流血。
 message.history.form	{0} in {1}	{1}的{0}
 message.history.form	{0} (bleeding)	{0}（流血）
-message.history.form	left {0}	左侧{0}
-message.history.form	right {0}	右侧{0}
+message.history.form	left {0}	左{0}
+message.history.form	right {0}	右{0}
 # 523410 selected mobility penalties and their native joins.
 message.history.form	You are not able move ahead {0}!	{0}，你无法继续前进！
 message.history.form	You can't run any longer {0}!	{0}，你再也跑不动了！
+message.history	You are not able move ahead !	你无法继续前进！
+message.history	You can't run any longer !	你再也跑不动了！
 message.history.form	due to {0}	由于{0}
 message.history.form	mostly due to {0}	主要由于{0}
 message.history.form	due to {0} and {1}	由于{0}和{1}
@@ -299,7 +309,7 @@ message.history.form	Your {0} misses its mark and flies at {1} on its course!	�
 message.history.form	{0} {1} misses its mark and flies at {2} on its course!	{0}{1}没有击中目标，转而飞向了途中的{2}！
 message.history.form	Your {0} narrowly misses its mark but flies at {1} behind!	你的{0}擦过目标，飞向了后面的{1}！
 message.history.form	{0} {1} narrowly misses its mark but flies at {2} behind!	{0}{1}擦过目标，飞向了后面的{2}！
-message.history.form	{0} rises back on {1} feet.	{0}重新用{1}双脚站了起来。
+message.history.form	{0} rises back on {1} feet.	{0}用{1}脚重新站了起来。
 message.history.form	The impact doesn't penetrate {0} armour.	这一击没能穿透{0}护甲。
 message.history.form	The impact doesn't hurt {0}.	这一击没能伤到{0}。
 message.history.form	{0} drops dead in an instant!	{0}当场倒地身亡！

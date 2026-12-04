@@ -1,0 +1,12 @@
+条件 / 顺序	原生选择	原文	中文词值
+角色索引非负、类别非 1、角色 +1 为 9 或 +60h 为 -1、种类 +BCh 为 26Ah 时才计算狗饥饿	先清空局部缓冲	空	空
+同一条件下，角色 +98h 的有符号 16 位值小于 434A10 返回值除以 2（整数除法）	写入缓冲	hungry	饿了
+同一条件下，角色 +98h 的有符号 16 位值小于 434A10 返回值除以 4（整数除法）	覆盖缓冲	very hungry	很饿
+同一条件下，角色 +98h 的有符号 16 位值小于 0	再次覆盖缓冲	starved	饿坏了
+完成以上判断后缓冲非空	追加最终饥饿词	最终原文	最终词值
+ceil 后的疲劳整数 ≤ 0	不追加疲劳词	空	空
+1–10	OVERALL_FATIGUE:LITTLE	a little bit fatigued	有点疲倦
+11–30	OVERALL_FATIGUE:LOW	slightly fatigued	略感疲倦
+31–50	OVERALL_FATIGUE:MED	fatigued	疲倦
+51–70	OVERALL_FATIGUE:HIGH	very fatigued	十分疲倦
+71 及以上	OVERALL_FATIGUE:GREAT	breathless	喘不过气

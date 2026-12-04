@@ -1,0 +1,5 @@
+native_selector	native_branch	native_suffix	chinese_suffix	native_effect
+0	4D80CC	 is getting dramatically worse.	正在急剧恶化。	原状态先减1，未变为零时再减1
+1	4D80F7	 is getting worse.	正在恶化。	原状态减1
+2	4D8118	 eases a bit.	稍有好转。	原状态加1
+3	4D813B	 is getting much better.	正在明显好转。	原状态加2

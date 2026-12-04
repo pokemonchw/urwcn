@@ -1,0 +1,20 @@
+native_callsite	legacy_semantic_address	current_format_address	native_format	formal_chinese_format	scope
+005838a1	005dcba4	005dcbb4	Vaikuttava lämpötila: %.2f	有效温度：%.2f	message_debug
+00583ade	005dcbc0	005dcbd0	PALELTUMAKOHTAOLETUS %s	默认冻伤部位：%s	message
+00583b14	005aad8c	005aad9c	? %s	? %s	message_debug_wrapper
+00583b53	005dcbd8	005dcbe8	kylmapoikkeama: %d	低温偏差：%d	message_numeric
+00583b89	005aad8c	005aad9c	? %s	? %s	message_debug_wrapper
+00583c71	005dcbec	005dcbfc	Kylmäpoikkeutettu lämpötila: %d	寒冷修正后的温度：%d	message_debug
+00583c71	005dcc0c	005dcc1c	Lämminpoikketettu lämpötila: %d	温暖修正后的温度：%d	message_debug
+00583ca7	005aad8c	005aad9c	? %s	? %s	message_debug_wrapper
+00583ff5	005dcc2c	005dcc3c	maxrise balance: %.2f bodymod %.2f	最大升温平衡：%.2f；身体修正：%.2f	message_numeric
+00584035	005dcc50	005dcc60	maxrise: %.2f	最大升温：%.2f	message_numeric
+00584074	005dcc60	005dcc70	PLR_Lampotila: %d bodytemp_mod: %.2f	玩家体温：%d；体温修正：%.2f	message_numeric
+005840aa	005aad8c	005aad9c	? %s	? %s	message_debug_wrapper
+00584104	005dcc88	005dcc98	%d -> %d	%d → %d	message
+0058413d	005aad8c	005aad9c	? %s	? %s	message_debug_wrapper
+005842db	005dcc94	005dcca4	:%s	:%s	message_builder
+0058444a	005dcc98	005dcca8	ARVOTTU PALELTUMAKOHTA: %s - %d	随机选出的冻伤部位：%s；%d	message
+0058447f	005aad8c	005aad9c	? %s	? %s	message_debug_wrapper
+005844bb	005dccb8	005dccc8	!Your %s feels cold.	!你的%s感到寒冷。	message
+0058454a	005dcce8	005dccf8	:You feel a %s frostbite in your %s.	:你的{1}感到{0}冻伤。	message

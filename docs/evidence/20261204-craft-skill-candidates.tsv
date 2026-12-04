@@ -1,0 +1,122 @@
+hide_min	hide_max	timber_min	timber_max	first_native	second_native	first_chinese	second_chinese
+0	4	0	4	I'm unskilled in hideworking 	and timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺也一样。
+0	4	5	14	I'm unskilled in hideworking 	and untrained with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为未经训练。
+0	4	15	24	I'm unskilled in hideworking 	and amateur with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为业余。
+0	4	25	34	I'm unskilled in hideworking 	and novice with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为初学。
+0	4	35	44	I'm unskilled in hideworking 	and adequate with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为尚可。
+0	4	45	54	I'm unskilled in hideworking 	and competent with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为胜任。
+0	4	55	64	I'm unskilled in hideworking 	and skilled with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为熟练。
+0	4	65	74	I'm unskilled in hideworking 	and talented with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为出众。
+0	4	75	84	I'm unskilled in hideworking 	and expert with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为专家。
+0	4	85	94	I'm unskilled in hideworking 	and master with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为大师。
+0	4	95	255	I'm unskilled in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为毫无技艺，	我的伐木技艺等级也为宗师。
+5	14	0	4	I'm untrained in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为毫无技艺。
+5	14	5	14	I'm untrained in hideworking 	and timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺也一样。
+5	14	15	24	I'm untrained in hideworking 	and amateur with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为业余。
+5	14	25	34	I'm untrained in hideworking 	and novice with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为初学。
+5	14	35	44	I'm untrained in hideworking 	and adequate with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为尚可。
+5	14	45	54	I'm untrained in hideworking 	and competent with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为胜任。
+5	14	55	64	I'm untrained in hideworking 	and skilled with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为熟练。
+5	14	65	74	I'm untrained in hideworking 	and talented with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为出众。
+5	14	75	84	I'm untrained in hideworking 	and expert with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为专家。
+5	14	85	94	I'm untrained in hideworking 	and master with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为大师。
+5	14	95	255	I'm untrained in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为未经训练，	我的伐木技艺等级也为宗师。
+15	24	0	4	I'm amateur in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为毫无技艺。
+15	24	5	14	I'm amateur in hideworking 	and untrained with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为未经训练。
+15	24	15	24	I'm amateur in hideworking 	and timbercraft.	我的制革技艺等级为业余，	我的伐木技艺也一样。
+15	24	25	34	I'm amateur in hideworking 	and novice with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为初学。
+15	24	35	44	I'm amateur in hideworking 	and adequate with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为尚可。
+15	24	45	54	I'm amateur in hideworking 	and competent with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为胜任。
+15	24	55	64	I'm amateur in hideworking 	and skilled with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为熟练。
+15	24	65	74	I'm amateur in hideworking 	and talented with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为出众。
+15	24	75	84	I'm amateur in hideworking 	and expert with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为专家。
+15	24	85	94	I'm amateur in hideworking 	and master with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为大师。
+15	24	95	255	I'm amateur in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为业余，	我的伐木技艺等级也为宗师。
+25	34	0	4	I'm novice in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为毫无技艺。
+25	34	5	14	I'm novice in hideworking 	and untrained with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为未经训练。
+25	34	15	24	I'm novice in hideworking 	and amateur with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为业余。
+25	34	25	34	I'm novice in hideworking 	and timbercraft.	我的制革技艺等级为初学，	我的伐木技艺也一样。
+25	34	35	44	I'm novice in hideworking 	and adequate with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为尚可。
+25	34	45	54	I'm novice in hideworking 	and competent with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为胜任。
+25	34	55	64	I'm novice in hideworking 	and skilled with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为熟练。
+25	34	65	74	I'm novice in hideworking 	and talented with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为出众。
+25	34	75	84	I'm novice in hideworking 	and expert with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为专家。
+25	34	85	94	I'm novice in hideworking 	and master with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为大师。
+25	34	95	255	I'm novice in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为初学，	我的伐木技艺等级也为宗师。
+35	44	0	4	I'm adequate in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为毫无技艺。
+35	44	5	14	I'm adequate in hideworking 	and untrained with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为未经训练。
+35	44	15	24	I'm adequate in hideworking 	and amateur with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为业余。
+35	44	25	34	I'm adequate in hideworking 	and novice with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为初学。
+35	44	35	44	I'm adequate in hideworking 	and timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺也一样。
+35	44	45	54	I'm adequate in hideworking 	and competent with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为胜任。
+35	44	55	64	I'm adequate in hideworking 	and skilled with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为熟练。
+35	44	65	74	I'm adequate in hideworking 	and talented with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为出众。
+35	44	75	84	I'm adequate in hideworking 	and expert with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为专家。
+35	44	85	94	I'm adequate in hideworking 	and master with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为大师。
+35	44	95	255	I'm adequate in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为尚可，	我的伐木技艺等级也为宗师。
+45	54	0	4	I'm competent in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为毫无技艺。
+45	54	5	14	I'm competent in hideworking 	and untrained with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为未经训练。
+45	54	15	24	I'm competent in hideworking 	and amateur with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为业余。
+45	54	25	34	I'm competent in hideworking 	and novice with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为初学。
+45	54	35	44	I'm competent in hideworking 	and adequate with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为尚可。
+45	54	45	54	I'm competent in hideworking 	and timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺也一样。
+45	54	55	64	I'm competent in hideworking 	and skilled with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为熟练。
+45	54	65	74	I'm competent in hideworking 	and talented with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为出众。
+45	54	75	84	I'm competent in hideworking 	and expert with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为专家。
+45	54	85	94	I'm competent in hideworking 	and master with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为大师。
+45	54	95	255	I'm competent in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为胜任，	我的伐木技艺等级也为宗师。
+55	64	0	4	I'm skilled in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为毫无技艺。
+55	64	5	14	I'm skilled in hideworking 	and untrained with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为未经训练。
+55	64	15	24	I'm skilled in hideworking 	and amateur with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为业余。
+55	64	25	34	I'm skilled in hideworking 	and novice with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为初学。
+55	64	35	44	I'm skilled in hideworking 	and adequate with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为尚可。
+55	64	45	54	I'm skilled in hideworking 	and competent with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为胜任。
+55	64	55	64	I'm skilled in hideworking 	and timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺也一样。
+55	64	65	74	I'm skilled in hideworking 	and talented with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为出众。
+55	64	75	84	I'm skilled in hideworking 	and expert with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为专家。
+55	64	85	94	I'm skilled in hideworking 	and master with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为大师。
+55	64	95	255	I'm skilled in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为熟练，	我的伐木技艺等级也为宗师。
+65	74	0	4	I'm talented in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为毫无技艺。
+65	74	5	14	I'm talented in hideworking 	and untrained with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为未经训练。
+65	74	15	24	I'm talented in hideworking 	and amateur with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为业余。
+65	74	25	34	I'm talented in hideworking 	and novice with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为初学。
+65	74	35	44	I'm talented in hideworking 	and adequate with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为尚可。
+65	74	45	54	I'm talented in hideworking 	and competent with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为胜任。
+65	74	55	64	I'm talented in hideworking 	and skilled with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为熟练。
+65	74	65	74	I'm talented in hideworking 	and timbercraft.	我的制革技艺等级为出众，	我的伐木技艺也一样。
+65	74	75	84	I'm talented in hideworking 	and expert with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为专家。
+65	74	85	94	I'm talented in hideworking 	and master with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为大师。
+65	74	95	255	I'm talented in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为出众，	我的伐木技艺等级也为宗师。
+75	84	0	4	I'm expert in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为毫无技艺。
+75	84	5	14	I'm expert in hideworking 	and untrained with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为未经训练。
+75	84	15	24	I'm expert in hideworking 	and amateur with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为业余。
+75	84	25	34	I'm expert in hideworking 	and novice with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为初学。
+75	84	35	44	I'm expert in hideworking 	and adequate with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为尚可。
+75	84	45	54	I'm expert in hideworking 	and competent with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为胜任。
+75	84	55	64	I'm expert in hideworking 	and skilled with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为熟练。
+75	84	65	74	I'm expert in hideworking 	and talented with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为出众。
+75	84	75	84	I'm expert in hideworking 	and timbercraft.	我的制革技艺等级为专家，	我的伐木技艺也一样。
+75	84	85	94	I'm expert in hideworking 	and master with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为大师。
+75	84	95	255	I'm expert in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为专家，	我的伐木技艺等级也为宗师。
+85	94	0	4	I'm master in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为毫无技艺。
+85	94	5	14	I'm master in hideworking 	and untrained with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为未经训练。
+85	94	15	24	I'm master in hideworking 	and amateur with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为业余。
+85	94	25	34	I'm master in hideworking 	and novice with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为初学。
+85	94	35	44	I'm master in hideworking 	and adequate with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为尚可。
+85	94	45	54	I'm master in hideworking 	and competent with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为胜任。
+85	94	55	64	I'm master in hideworking 	and skilled with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为熟练。
+85	94	65	74	I'm master in hideworking 	and talented with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为出众。
+85	94	75	84	I'm master in hideworking 	and expert with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为专家。
+85	94	85	94	I'm master in hideworking 	and timbercraft.	我的制革技艺等级为大师，	我的伐木技艺也一样。
+85	94	95	255	I'm master in hideworking 	and grandmaster with timbercraft.	我的制革技艺等级为大师，	我的伐木技艺等级也为宗师。
+95	255	0	4	I'm grandmaster in hideworking 	and unskilled with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为毫无技艺。
+95	255	5	14	I'm grandmaster in hideworking 	and untrained with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为未经训练。
+95	255	15	24	I'm grandmaster in hideworking 	and amateur with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为业余。
+95	255	25	34	I'm grandmaster in hideworking 	and novice with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为初学。
+95	255	35	44	I'm grandmaster in hideworking 	and adequate with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为尚可。
+95	255	45	54	I'm grandmaster in hideworking 	and competent with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为胜任。
+95	255	55	64	I'm grandmaster in hideworking 	and skilled with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为熟练。
+95	255	65	74	I'm grandmaster in hideworking 	and talented with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为出众。
+95	255	75	84	I'm grandmaster in hideworking 	and expert with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为专家。
+95	255	85	94	I'm grandmaster in hideworking 	and master with timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺等级也为大师。
+95	255	95	255	I'm grandmaster in hideworking 	and timbercraft.	我的制革技艺等级为宗师，	我的伐木技艺也一样。

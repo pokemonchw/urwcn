@@ -1,0 +1,23 @@
+native_call	actual_first_input	input_class	chinese_candidate	static_scope
+40CC67	%s/%s.CRS open error!	原路径加固定后缀	无法打开文件：{原路径}	4F56A0 → 40CB20 的文件读取失败分支
+40CDA0	%s/%s.CRS open error!	原路径加固定后缀	无法打开文件：{原路径}	40CC70 文件读取失败
+40CF60	%s/%s.CRS open error!	原路径加固定后缀	无法打开文件：{原路径}	40CE40 文件读取失败
+40D7B9	%s/%s.CRS couldn't be opened!	原路径加固定后缀	无法打开文件：{原路径}	40D650 文件打开失败
+40E029	%s/%s.CRS open error!	原路径加固定后缀	无法打开文件：{原路径}	40D800 文件打开失败
+4104E4	ini_skills.txt missing	固定原文	缺少 ini_skills.txt	原技能初始化文件打开失败
+4107E0	原 EBP-408h 缓冲	实际原生路径输入	保留实际路径	40E380 另记录带路径的日志；当前显示调用传缓冲本身
+410D30	ERROR! Couldn't write CONSTANT.OBJ	固定原文	错误！无法写入 CONSTANT.OBJ	原文件写入分支
+410D3A	ERROR! Couldn't write CONSTANT.OBJ?	固定原文	错误！无法写入 CONSTANT.OBJ？	直接调用存在；前一调用不返回，不能据此认定此条可达
+412EB7	COULDN'T _TMKDIR CHARDIR!	固定原文	无法通过 _TMKDIR 创建 CHARDIR！	原目录创建失败
+4133D7	Failed to save character!	固定原文	保存角色失败！	原保存失败
+48C942	UrW couldn't open linedist.arr	固定原文	不真实的世界无法打开 linedist.arr	原数据文件打开失败
+495C28	UrW couldn't open characterpath/WORLD.DAT	固定原文	不真实的世界无法打开 characterpath/WORLD.DAT	原世界文件的两次打开均失败
+4BCF99	messages/%s_uname_flora.txt missing!	原资源路径加固定后缀	缺少文件：{原路径}	原资源打开失败
+4D1AF2	空字符串	原空输入	无显示正文	4E6D20 跳过五个绘制调用
+4DE93D	Could not create ANCESTORS folder!	固定原文	无法创建 ANCESTORS 文件夹！	原纪念目录创建失败
+4DE963	Could not create %s folder!	原格式与路径参数	无法创建文件夹：{原路径}	原格式化后直接调用
+4E71EF	空字符串	原空输入	无显示正文	原退出路径，4E6D20 跳过五个绘制调用
+56D0FD	Wrong character file specified as a command-line parameter.	固定原文	命令行指定的角色文件不正确。	原角色读取分支
+56D107	Couldn't open object data!	固定原文	无法打开物品数据！	直接调用存在；前一调用不返回，不能据此认定此条可达
+57FEAE	Can't migrate! This savegame needs a remedy. Report the issue at forums or by e-mail.	固定原文	无法迁移！此存档需要修复，请在论坛或通过电子邮件报告问题。	原存档迁移分支
+580E0C	空字符串	原空输入	无显示正文	原退出路径，4E6D20 跳过五个绘制调用

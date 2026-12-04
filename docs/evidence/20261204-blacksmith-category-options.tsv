@@ -1,0 +1,9 @@
+category_selector	native_option	chinese_option	native_list_element
+TOOL	"I need some tools."	"我需要一些工具。"	tools
+KNIFE	"I need a knife."	"我需要一把刀。"	knives
+AXE	"I need an axe."	"我需要一把斧头。"	axes
+SPEAR	"I need a spear."	"我需要一支长矛。"	spears
+ARROW	"I need some arrowheads."	"我需要一些箭头。"	arrowheads
+SWORD	"I need a sword."	"我需要一把剑。"	swords
+HELM	"I need a helmet."	"我需要一顶头盔。"	a helmet
+SHIELD	"I need a shield."	"我需要一面盾牌。"	a shield

@@ -1,0 +1,11 @@
+native_name	native_lower_plural	source_domain	chinese_value	native_note
+KNIFE	knives	skill	刀	当前ini_skills条目；参数j按skill词域接受
+SWORD	swords	skill	剑	当前ini_skills条目；参数j按skill词域接受
+AXE	axes	skill	斧	当前ini_skills条目；参数j按skill词域接受
+SPEAR	spears	skill	长矛	当前ini_skills条目；参数j按skill词域接受
+CLUB	clubs	skill	棍棒	当前ini_skills条目；参数j按skill词域接受
+BOW	bows	skill	弓	当前ini_skills条目；参数j按skill词域接受
+CROSSBOW	crossbows	skill	弩	当前ini_skills条目；参数j按skill词域接受
+SHIELD	shields	skill	盾牌	当前ini_skills条目；参数j按skill词域接受
+FLAIL	flails	conversation.form	连枷	40FC30接受；词形类型j
+DAGGER	knives	skill	刀	526430先将DAGGER原地规范为KNIFE

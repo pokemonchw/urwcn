@@ -122,7 +122,7 @@ Status accepted(const NativeEvent& event,u32 speaker) {
     if(constructing) {
         construction_status=lend_conversation_sentence(event);return construction_status;
     }
-    if(!owns(native_root_component::current())) return Status::ok;
+    if(!owns(native_root_component::current())) return lend_conversation_sentence(event);
     std::string original;
     const auto status=decode_parser_original(ptr<const char>(event.frame->ecx),original);
     if(status!=Status::ok) return status;
@@ -289,6 +289,9 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     if(event.id==emote_text) {
         if(windows_build::is_3891()) {
             begin(event,Scope::hud_centered,event.arguments[3]);
+            if(!emote_constructing &&
+               *ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base)==0x1395D4)
+                return lend_conversation_reward_emote(event,event.arguments[1],event.arguments[3]);
             return lend_conversation_display(event,event.arguments[1],Scope::hud_centered,event.arguments[3]);
         }
         const auto original=ptr<const char>(event.arguments[1]);

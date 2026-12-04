@@ -1,6 +1,26 @@
 Culture information: native text metrics, tokenization, and link boundaries
 Static inspection date: 2026-10-19
 
+2026-12-04 follow-up, pending: the retained Linux disassembly shows that
+choose_culture at 1c030 clears EDX before its 1c03c call to 4fe10. That
+existing adapter scope therefore takes the native 92-byte branch, not the
+53-byte branch. The retained full disassembly has 11 direct calls to 4fe10:
+1c03c, 6a6c4, d190d, fc7ca, 1071c0, 1084cb, 1256e0, 1295d0,
+12977c, 129e7e and 129fc4. Each clears EDX in the immediate setup before the
+call, so none selects the 53-byte branch. The latter exists in the function,
+but this direct-call enumeration does not prove an indirect caller cannot
+select it. The other ten direct calls are outside the current
+culture_preview_scope. The existing culture_preview_text substitutes a
+topic-keyed summary without comparing the actual 4fffb input, and
+spell_footer_text similarly substitutes spells.footer.summary at 502b9.
+Both can ignore native truncation or a modified GAME.NFO; they remain to be
+corrected at their own confirmed native display boundaries. The 53-byte
+inputs have not been translated or connected by this follow-up. The original
+urw3-bin cited below is no longer present at that path; these conclusions use
+the retained disassembly, not a newly inspected executable. The formal
+package currently contains the Windows modules, so a Linux build must not be
+published over them as if it were the same platform.
+
 Evidence source
 ---------------
 build/analysis/linux-x86_64.asm, generated from the installed symbol-bearing

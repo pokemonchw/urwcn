@@ -124,11 +124,7 @@ Status dispatch_windows_profile(const NativeEvent& e,DispatchResult& result,bool
         break;
     case about_title_text:
         if(in(Scope::profile_panel)) {
-            render::Metrics measured{};
-            const auto status=windows_title_metrics(ptr<char>(e.arguments[0]),measured);
-            if(status!=Status::ok)return status;
-            const auto x=static_cast<std::int32_t>(e.frame->ecx);
-            active.push_back({e.token,Scope::text,0,x,1,x+measured.logical_width/2,e.arguments[2]});
+            begin(e,Scope::text,e.arguments[2]);
             return Status::ok;
         }
         break;

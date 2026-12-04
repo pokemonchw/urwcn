@@ -1,5 +1,13 @@
 # 天气预报的完整原生文本来源
 
+2026-12-04 后续补正：下文“此次闭合的共用消息消费者”为当时状态，不是当前全部接入范围。现在 `539EB0 → 587AB0` 的闲谈预报也在 `539EB5` 原复制边界关联当次来源，并由 `539ED4 → 5339B0` 消费；原复制循环从 `539EC1` 开始，完整依据和发布记录见 [村民对话来源](20261203-dialogue-village-actor.md)。这只说明当次对白的来源传递，不解决既有整段重建问题。当前 PE 的三个时段前缀经 `windows_3891_rdata.inc` 已列映射读取，70 条完整天气描述逐原文对照正式 `weather.description` 词库均一致；70 项是有限构词候选，不表示所有组合都由天气生成器实际选到。
+
+再核对 `windows_message_weather.inc::forecast_copy` 的翻译不可用状态：原函数在 `587F75` 的当次完整输出未能按两种已确认语法识别时，适配器此前直接将 `unavailable` 返回钩子，没有为此次输出绑定来源。`urwcn_inline_dispatch` 不根据该返回状态跳过原指令，因此原复制仍会执行；不能据此断言游戏业务中止。现将该实际输出及其不可翻译状态绑定到 `0AA41EE0`，原复制与返回继续执行；`521D8F → 521DA4 → 4F6510` 或 `539EB5 → 539ED4 → 5339B0` 分别传递到各自完整文本显示入口，再按已授权行为显示实际原文。成功识别的七十项词值及原天气计算不变，不重算天气、不引入页面重建。本项根据当前 PE 的直接调用和源码静态修正；没有启动游戏或运行测试，编译及发布另记。
+
+统一队列请求 `fea66b0772fd424a9907a47db77f0a36`、批次 `8090375645fe43d3be6324f30b38e8c8` 成功编译 Adapter，事务 `8e916a31f7ef4c8d8cc618d353edc149` 正式发布；旧件保存在 `回收/20261204-070315-8e916a31f7ef4c8d8cc618d353edc149/`。完整结果、日志和发布回执已读取，正式与构建 Adapter SHA-256 均为 `bf322de02337ca99e8ccd48c60ac28756c8dfd4c7db04d37912cd44a307732ab`；编译有既存警告，未请求 Reload，没有运行游戏或测试。
+
+再次按当前 PE 的 `5873BE..5874DF` 与 `587E22/587E77/587ECA` 直接引用修正下表和证据生成器中的物理地址：相关天气字符串在这版均比旧语义地址高 `10h`，共享句点 `59285C` 不移动。生成器现接受实际 PE 路径；以当前文件重新生成后，70 行证据地址变为实际引用地址，`values.weather.zh-CN.tsv` 的 SHA-256 前后均为 `b8018310a033ea1d0ba9abfa257e23543d6e2cd25b47c70c9266ca8e7f4781d8`，正式词库无需重新发布。此更正只覆盖列出的天气常量，不推断其他地址均有相同偏移。
+
 静态来源为 `settlement-weather-forecast-source-ghidra.c`（587AB0）、`settlement-weather-description-ghidra.c`（587300）、`build/windows-sync-pe.asm` 和安装 PE 的只读字符串。未编译、测试或运行游戏。
 
 ## 587300 的全部描述分支
@@ -8,21 +16,21 @@
 
 | 原生参数 | 实际分支 | 字符串 VA |
 | --- | --- | --- |
-| `[EBP+0C] <= -8` | much colder than | 5DCE94 |
-| -7 到 -5 | colder than | 5DCEA8 |
-| -4 到 -2 | slightly colder than | 5DCEB4 |
-| -1 到 1 | about the same as | 5DCECC |
-| 2 到 4 | slightly warmer than | 5DCEE0 |
-| 5 到 7 | warmer than | 5DCEF8 |
-| >= 8 | much warmer than | 5DCF04 |
-| 所有温差 | ` now. ` | 5DCF18 |
-| `[EBP+10] == 0` | `It won't be ` | 5DCF20 |
-| 非零 | `It will be ` | 5DCF30 |
-| `[EBP+14] >= 0` / < 0 | raining / snowing | 5DCF3C / 5DCF44 |
+| `[EBP+0C] <= -8` | much colder than | 5DCEA4 |
+| -7 到 -5 | colder than | 5DCEB8 |
+| -4 到 -2 | slightly colder than | 5DCEC4 |
+| -1 到 1 | about the same as | 5DCEDC |
+| 2 到 4 | slightly warmer than | 5DCEF0 |
+| 5 到 7 | warmer than | 5DCF08 |
+| >= 8 | much warmer than | 5DCF14 |
+| 所有温差 | ` now. ` | 5DCF28 |
+| `[EBP+10] == 0` | `It won't be ` | 5DCF30 |
+| 非零 | `It will be ` | 5DCF40 |
+| `[EBP+14] >= 0` / < 0 | raining / snowing | 5DCF4C / 5DCF54 |
 | `[EBP+10] < 0` | 不追加标点或强度词 | 5874A9、5874C0、5874DA 直接到 5874EF |
 | == 0 或 6 到 12 | 句点 | 59285C |
-| 1 到 5 | ` a little.` | 5DCF4C |
-| >= 13 | ` a lot.` | 5DCF58 |
+| 1 到 5 | ` a little.` | 5DCF5C |
+| >= 13 | ` a lot.` | 5DCF68 |
 
 由这七种温差、五种降水强度及雨/雪两类构成 70 个完整描述。`generate-settlement-weather-inventory.ps1` 从 PE 读取实际英文常量，枚举上述已确认语法并写出 70 条 `weather.description` 精确词条及证据清单；不枚举任意数字或读取游戏运行状态。负数分支原生没有最后的标点，词条单独保留该区别。
 
@@ -30,8 +38,8 @@
 
 函数先由原生业务计算天气参数。文本部分只存在以下两种结果：
 
-- `[EBP+14] < 12`：587E1B 返回描述；587E31 追加 `5DCF60`（白天），587E3A 追加描述，587E46 追加 `58C8C0` 的一个空格。随后 587E70、587E86、587E8F 追加夜间描述。
-- `[EBP+14] >= 12`：先经 587E70、587E86、587E8F 追加 `5DCF88` 的夜间描述，再经 587EC3、587ED9、587EE2 追加 `5DCFB4` 的明天描述；明天前缀本身包含一个开头空格。
+- `[EBP+14] < 12`：587E1B 返回描述；587E31 追加 `5DCF70`（白天），587E3A 追加描述，587E46 追加 `58C8C0` 的一个空格。随后 587E70、587E86、587E8F 追加夜间描述。
+- `[EBP+14] >= 12`：先经 587E70、587E86、587E8F 追加 `5DCF98` 的夜间描述，再经 587EC3、587ED9、587EE2 追加 `5DCFC4` 的明天描述；明天前缀本身包含一个开头空格。
 
 587F1D 将 stringstream 提取到 std::string，587F57 移入 `[EBP-40]`。587F72 读取 capacity 到 EDI；587F75、587F78 准备短字符串地址与长字符串指针；587F7B/587F83 选择实际存储；587F86..587F92 原生逐字节复制到 AA41EE0。
 

@@ -226,7 +226,7 @@ Status translate_skills_limit(TextComponent component,const char* value,std::vec
 Status translate_help_record(TextComponent component,const char* value,std::vector<char>& encoded);
 Status resolve_native_message_expression(TextComponent,const char*,std::vector<char>&);
 Status resolve_hud_wielded_text(TextComponent,const char*,std::vector<char>&);
-Status resolve_encyclopedia_preview_summary(const char*,std::vector<char>&);
+Status resolve_encyclopedia_preview_summary(const char*,const char*,std::vector<char>&);
 Status native_text_limit(std::vector<char>&,std::int32_t,std::int32_t,u32);
 Status resolve_display_text(TextComponent component,const char* original,const char* value,std::vector<char>& encoded) {
     // The same neutral native component resolves against the global language.
@@ -238,7 +238,7 @@ Status resolve_display_text(TextComponent component,const char* original,const c
     if(component==TextComponent::hud_wielded_item_text || component==TextComponent::hud_wielded_shield_text)
         return resolve_hud_wielded_text(component,value,encoded);
     if(component==TextComponent::encyclopedia_preview_summary)
-        return resolve_encyclopedia_preview_summary(value,encoded);
+        return resolve_encyclopedia_preview_summary(original,value,encoded);
     if(component==TextComponent::culture_back) return translate_culture_back(original,value,encoded);
     if(component==TextComponent::skills_limit_improve || component==TextComponent::skills_limit_degrade)
         return translate_skills_limit(component,value,encoded);
@@ -330,10 +330,6 @@ Status draw(const NativeEvent& e) {
         static_cast<std::int32_t>(e.frame->edx),*at<u32>(0xA211068));
     const auto* context=text_context();
     if(!context) request.outline=*ptr<u32>(e.frame->ebp+0x10)&1u;
-    if(context && context->centered) {
-        request.centered=1;
-        request.center_x=context->center_x+request.x-context->text_x;
-    }
     render::Metrics output{};
     u32 bytes=sizeof(output);
     return host->invoke(ModuleId::render,render::op::draw,&request,sizeof(request),&output,&bytes);
@@ -405,7 +401,7 @@ Status centered_text(const NativeEvent& e) {
     default:break;
     }
     native_component_binding::note_center(e,x+measured.logical_width/2);
-    active.push_back({e.token,Scope::text,0,x,1,x+measured.logical_width/2,e.arguments[2]});
+    active.push_back({e.token,Scope::text,0,0,0,0,e.arguments[2]});
     return Status::ok;
 }
 
@@ -483,17 +479,6 @@ void enter_component_paint(native_component_model::Handle handle,native_componen
         model.paragraph.fragments.begin(),model.paragraph.fragments.end(),source_requires_unicode);
     if(!chinese_enabled && unicode)
         active.push_back({component_paint_token(handle),Scope::profile_identity_unicode,0,0,0,0,outline});
-    if(chinese_enabled && kind==Kind::button && model.source.native_source==0x124C3E &&
-       model.text.component==TextComponent::about_press_key) {
-        // User-authorized positioning exception for this About button only.
-        // Its panel has already consumed these actual native x/width inputs;
-        // reuse them on ordinary construction and existing cache repaint alike.
-        const auto& panel=native_component_model::get(native_component_model::current(
-            {model.source.owner,0x124848,static_cast<u32>(TextComponent::about_title)}));
-        const auto& input=std::get<native_component_model::PanelInputs>(panel.inputs);
-        context.centered=1;
-        context.center_x=input.origin.x.input+input.width.input/2;
-    }
     if(kind==Kind::hud_status_cell)
         active.push_back({component_paint_token(handle),Scope::hud_penalty,0,0,0,0,outline});
     // TextBlock paint passes the measured left edge to native 10E5A0.
@@ -521,7 +506,7 @@ void leave_renderer_component(native_renderer_component_model::Handle handle,
 }
 native_renderer_component_model::PaintServices renderer_component_services() {
     return {resolve_display_text,encode_component_original,encode_component_words,
-        measure_component_text,enter_renderer_component,leave_renderer_component};
+        enter_renderer_component,leave_renderer_component};
 }
 void enter_culture_resource(u64 revision) {
     active.push_back({0xFFFFFFFB00000000ull|revision,Scope::native_renderer_resource,0,0,0,0,0});
@@ -578,6 +563,11 @@ Status append(const NativeEvent& e,TextComponent component) {
     }
     std::vector<char> encoded;
     auto result=translate(component,original,nullptr,encoded);
+    if(result==Status::unavailable && component==TextComponent::world_month) {
+        std::string native;result=decode_parser_original(ptr<char>(e.frame->edx),native);
+        if(result==Status::ok) result=encode_component_original(native.c_str(),encoded);
+        if(result==Status::ok) native_component_binding::note_original_for_consumer(e,native.c_str());
+    }
     if(result!=Status::ok) return result;
     const auto words=native_paragraph_words(encoded.data());
     encoded.assign(words.begin(),words.end());encoded.push_back(0);
@@ -676,6 +666,7 @@ Status wait(const NativeEvent&);
 Status menu(const NativeEvent&,bool&,u32&);
 }
 namespace native_hud_language {
+extern bool constructing;
 Status dispatch(const NativeEvent&,DispatchResult&,bool&);
 }
 namespace native_parent_cache_language {
@@ -737,8 +728,6 @@ Status dispatch_native(const NativeEvent& e,DispatchResult& result) {
     native_component=native_ui_cache_owners::dispatch(e,result,handled);
     if(handled) return native_component;
     native_component=native_menu_storage::dispatch(e,result,handled);
-    if(handled) return native_component;
-    native_component=native_renderer_component_model::dispatch(e,result,handled);
     if(handled) return native_component;
     native_component=native_image_component::dispatch(e,result,handled);
     if(handled) return native_component;
@@ -980,14 +969,7 @@ Status dispatch_native(const NativeEvent& e,DispatchResult& result) {
         return lend_text(e,encoded,e.arguments[0],Scope::plain_button);
     }
     case about_button_width:
-        if(in(Scope::plain_button)) {
-            const auto status=native_button::width(e,result,metrics);
-            if(status!=Status::ok) return status;
-            const auto button=std::find_if(active.rbegin(),active.rend(),
-                [](const Active& scope){return scope.kind==Scope::plain_button;});
-            if(button->centered) native_button::center(e,button->center_x);
-            return Status::ok;
-        }
+        if(in(Scope::plain_button)) return native_button::width(e,result,metrics);
         if(native_name_input::contains_display(native_button::label(e)) &&
            !std::strchr(native_button::label(e),'.')) return native_button::width(e,result,metrics);
         break;
@@ -1521,6 +1503,7 @@ Status translate_culture_back(const char*,const char* topic,std::vector<char>& e
 Status bind_conversation_text(const NativeEvent&,u32&);
 Status lend_conversation_sentence(const NativeEvent&);
 Status lend_conversation_display(const NativeEvent&,u32&,Scope,u32);
+Status lend_conversation_reward_emote(const NativeEvent&,u32&,u32);
 const MessageText* conversation_trade_source(const NativeEvent& event) {
     const auto caller=*ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base);
     const char* key;
@@ -1530,6 +1513,7 @@ const MessageText* conversation_trade_source(const NativeEvent& event) {
     case 0x1385CB:key="trade-refusal.native";break;
     case 0x1384A7:key="trade-inventory-error.native";break;
     case 0x138AEB:key="trade-return.native";break;
+    case 0x13E37D:key="robbery-demand.native";break;
     default:return nullptr;
     }
     const auto found=windows_messages::values.find(event.frame->ecx);
@@ -1543,7 +1527,11 @@ const MessageText* conversation_trade_source(const NativeEvent& event) {
 #include "native_text_edit_language.inc"
 #include "windows_keyboard_help.inc"
 #include "windows_target_help.inc"
-namespace windows_conversation_sources { std::string native_lowercase_actor(const char*); }
+namespace windows_conversation_sources {
+std::string native_lowercase_actor_bytes(const char*);
+std::string native_lowercase_actor(const char*);
+bool quest_tag_source(const char*,MessageText&);
+}
 #include "windows_message_values.inc"
 #include "windows_message_crafted_items.inc"
 #include "windows_message_items.inc"
@@ -1585,6 +1573,27 @@ namespace windows_conversation_sources { std::string native_lowercase_actor(cons
 #include "windows_message_log.inc"
 #include "windows_handcraft_work.inc"
 
+Status bind_hud_place_gloss(const NativeEvent& e) {
+    const auto* original=ptr<char>(e.arguments[1]);
+    std::string projected;
+    auto status=Status::ok;
+    if(chinese_enabled) {
+        const auto* gloss=ptr<char>(e.frame->ebp-0x1a8);
+        status=message_project_source(windows_messages::values.at(address(gloss)).text,true,projected);
+        if(status==Status::ok) projected='"'+projected+'"';
+    }
+    if(!chinese_enabled || status==Status::unavailable) {
+        projected.clear();
+        status=decode_parser_original(original,projected);
+    }
+    if(status!=Status::ok) return status;
+    if(!chinese_enabled && native_name_input::requires_unicode(projected.c_str()))
+        begin(e,Scope::profile_identity_unicode);
+    std::vector<char> encoded;
+    status=encode_component_original(projected.c_str(),encoded);
+    return status==Status::ok ? lend_text(e,encoded,e.arguments[1],Scope::hud_centered,e.arguments[3]) : status;
+}
+
 Status bind_hud_location(const NativeEvent& e) {
     const auto* original=ptr<char>(e.arguments[1]);
     const auto& source=windows_messages::values.at(address(original)).text;
@@ -1593,6 +1602,12 @@ Status bind_hud_location(const NativeEvent& e) {
     std::vector<char> encoded;
     const auto key=windows_inventory::expression_key(source);
     status=resolve_display_text(TextComponent::native_message_expression,original,key.c_str(),encoded);
+    if(status==Status::unavailable) {
+        std::string native;
+        status=decode_parser_original(original,native);
+        if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+        if(status==Status::ok) native_component_binding::note_original_for_consumer(e,native.c_str());
+    }
     if(status!=Status::ok) return status;
     return lend_text(e,encoded,e.arguments[1],Scope::hud_centered,e.arguments[3]);
 }
@@ -1983,7 +1998,6 @@ Status URWCN_CALL initialize(const HostApi* api) {
     native_culture_legend::append_hooks(hooks);
     native_image_component::append_hooks(hooks);
     native_ui_cache_owners::append_hooks(hooks);
-    native_renderer_component_model::append_hooks(hooks);
     native_component_binding::register_hooks(hooks);
     native_renderer_component_binding::register_hooks(hooks);
     status=host->install_hooks(hooks.data(),static_cast<u32>(hooks.size()));

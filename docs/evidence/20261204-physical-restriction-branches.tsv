@@ -1,0 +1,22 @@
+branch	native_text	chinese_text	native_source_or_condition
+姿态限制	&To %s, first you need to get on your feet.	&要%s，得先站起来。	原 PHYSREQ_STANCE；动作来自当次参数或 do that
+姿态提示	_You should be standing to perform this properly.	_你应该站起来，才能好好完成这项动作。	原姿态与参数标志决定是否显示；按正式实时字面量为准
+无法行动	&With %s, you are in no condition to %s!	&由于%s，你的身体状况无法%s！	原 PHYSREQ_CANT；第一参数为下列伤势列表，第二参数为实际动作
+同时显示需求	_%s needed.	_需要%s。	原五个要求词值之一
+仅一侧可用	_%s needed, but only your %s is in usable condition.	_需要%s，但你只有%s还能正常使用。	原要求词和实际可用侧
+动作变慢	!It will be slow and difficult to %s now.	!现在要%s会缓慢而艰难。	原条件成立时使用当次动作
+伤势列表	badly injured arms	双臂重伤	原手臂分支
+伤势列表	badly injured hands	双手重伤	原手部分支
+伤势列表	badly injured arms and badly injured hands	双臂重伤和双手重伤	手臂及手部两项皆被原生加入
+伤势列表	hurt body	身体受伤	原列表为空时写入
+需求	better condition	更好的身体状况	原初始化词
+需求	both arms	双臂	原手臂条件
+需求	one usable arm	一条可用的手臂	原手臂条件
+需求	both hands	双手	原手部条件
+需求	one usable hand	一只可用的手	原手部条件
+可用侧	other arm	另一条手臂	原选择
+可用侧	right arm	右臂	原选择
+可用侧	left arm	左臂	原选择
+可用侧	other hand	另一只手	原选择
+可用侧	right hand	右手	原选择
+可用侧	left hand	左手	原选择

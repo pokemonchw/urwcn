@@ -13,6 +13,10 @@ std::string identity(const char* value) {
 }
 }
 
+std::string message_value_key(const char* domain,const char* original) {
+    return "message.value."+std::string(domain)+"."+identity(original);
+}
+
 urwcn::Status translate_message(const urwcn::HostApi* host,const urwcn::TextRequest& request,
                               void* output,urwcn::u32* capacity) {
     using namespace urwcn;
@@ -33,7 +37,7 @@ urwcn::Status translate_message(const urwcn::HostApi* host,const urwcn::TextRequ
         break;
     }
     case TextComponent::message_value:
-        key+="value."+std::string(request.value)+"."+identity(request.original);
+        key=message_value_key(request.value,request.original);
         break;
     case TextComponent::message_continue:key+="continue";break;
     case TextComponent::message_more:key+="more";break;

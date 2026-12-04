@@ -1,0 +1,11 @@
+message.history.form	{0} has fully healed!	{0}已完全痊愈！
+message.history.form	{0} seems to ease and go away!	{0}似乎正在减轻并消退！
+message.history.form	This step is complete {0}. After that, continue tanning the skin until the whole process is finished off.	这一步将在{0}完成。之后请继续鞣制，直到整个过程完成。
+message.history	You owe us for the goods you have picked.	你拿了我们的货，还欠着账。
+message.history	Would you care to barter for the goods you've gotten?	要不要谈谈你拿走的那些货物怎么换？
+message.history.geography	Near {0}	靠近{0}
+message.history.geography	Border location of {0}{1} area right next to {2} in the {3}	{0}{1}地区的边界，紧邻{3}的{2}
+message.history.proper-input	Looking for {0}	正在寻找{0}
+message.history.proper-input	Name: {0}	姓名：{0}
+message.history.proper-input	ERROR: {0} is missing!	错误：缺少{0}！
+message.history.geography	{0} "{0}"	{0}“{0}”

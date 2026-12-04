@@ -48,8 +48,8 @@ $specs=@'
 00574dcc|bound|Actual574D97 TYOAIKA_mod fragment thenF6510
 00574f15|bound|Actual574EE0 TYOAIKA_mod fragment thenF6510
 00575095|bound|Actual575060 TYOAIKA_mod fragment thenF6510
-00575421|control;identity;control|Northf dataset label,4C1BF0(CL F,EDX8) generated propername,empty suffix
-00575461|control;identity;control|Westf dataset label,4C1BF0(CL F,EDX1) generated propername,empty suffix
+00575421|literal:005dadc0;debug_generated_name;control|Northf dataset label,4C1BF0(CL F,EDX8) generated propername or original missing-file diagnostic,empty suffix
+00575461|literal:005dadc8;debug_generated_name;control|Westf dataset label,4C1BF0(CL F,EDX1) generated propername or original missing-file diagnostic,empty suffix
 0057a542|bound;bound|4846C0 actual native identity/classification results;57A575 wrapper displays
 0057a662|numeric|57A671 directF6510
 0057b382|numeric|57B391 directF6510

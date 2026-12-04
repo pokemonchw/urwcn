@@ -1,0 +1,8 @@
+原角色字段 / 条件	原生构造	源词值 / 中文词值	显示边界状态
++14Ch 的 32 位值非零	4AF134 选择 NPC_INFO_WIELDING，原生首字母大写后由 4AF154 加颜色与换行	实际选择的 NPC_INFO_WIELDING 资源	来源已关联；查看页消费者待接入
++2D0h 的 32 位值非零	4AF182 选择第二次 NPC_INFO_WIELDING，原生首字母大写后由 4AF1A2 加颜色与换行	实际选择的 NPC_INFO_WIELDING 资源	来源已关联；查看页消费者待接入
++2D0h 非零且 +2CFh 的位 8、2、4 均未置	即使其他位非零，4AF1F5/4AF21B/4AF241 均不覆盖第二次 NPC_INFO_WIELDING	保留该次已选资源	原生位值保持不变
++2D0h 非零且 +2CFh 位 8 置位、位 2 和位 4 均未置	4AF1F5 使用 NPC_INFO_SHIELD 和 on left side 覆盖第二次持用描述	on left side → 在左侧	来源已关联；查看页消费者待接入
++2D0h 非零且 +2CFh 位 2 置位、位 4 未置	4AF21B 使用 NPC_INFO_SHIELD 和 in center 覆盖此前结果	in center → 在中央	来源已关联；查看页消费者待接入
++2D0h 非零且 +2CFh 位 4 置位	4AF241 使用 NPC_INFO_SHIELD 和 high 覆盖此前结果	high → 举高	来源已关联；查看页消费者待接入
++2D0h 为零	不进入第二次持用及盾牌位置构造	无第二段	不依据其他位置位另加文字

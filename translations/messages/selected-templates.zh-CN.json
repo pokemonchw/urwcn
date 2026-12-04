@@ -2852,7 +2852,7 @@
       "selector": "*",
       "kind": "branch",
       "source": "<npc_desc> rises back on [PP_GEN:<who>] feet.",
-      "target": "<npc_desc>重新用[PP_GEN:<who>]双脚站了起来。"
+      "target": "<npc_desc>用[PP_GEN:<who>]脚重新站了起来。"
     },
     {
       "file": "urw_combat.txt",
@@ -2870,7 +2870,7 @@
       "selector": "*",
       "kind": "branch",
       "source": "<npc_desc> struggles to get back on [PP_GEN:<npc>] feet.",
-      "target": "<npc_desc>挣扎着想用[PP_GEN:<npc>]双脚站起来。"
+      "target": "<npc_desc>挣扎着想用[PP_GEN:<npc>]脚站起来。"
     },
     {
       "file": "urw_combat.txt",
@@ -7028,7 +7028,7 @@
       "selector": "",
       "kind": "plain",
       "source": "&With %s, you are in no condition to %s!",
-      "target": "&你正%s，没法%s！"
+      "target": "&由于%s，你的身体状况无法%s！"
     },
     {
       "file": "urw_msg.txt",

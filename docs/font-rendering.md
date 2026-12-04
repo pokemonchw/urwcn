@@ -98,13 +98,13 @@ TTF_SizeUTF8 的完整串宽度与 TTF_RenderUTF8_Blended 使用同一字体状�
 
 已有静态证据表明软件路径 0x10AF90 从全局 RVA 0x61BBB10 取得 surface 像素和 pitch，上传至原生纹理后，以 NULL 源矩形和目标矩形调用 SDL_RenderCopy。原生 renderer 路径 0x10B480 也复制完整原生纹理。它们说明已有画面如何进入输出 viewport，**不证明软件面的文字已经按最终密度生成，也不授权在该复制处重放文字**。详见 [输出映射静态记录](evidence/font-rendering-static.txt)。
 
-原生软件面扩展必须以目标创建、尺寸及 pitch、坐标与裁剪变换、实际写入和复制消费者，以及覆盖、重绘与销毁边界为依据，不能只改宽高或切换某个 renderer 标志就宣称完成迁移。本轮已确认边界见 [原生高清目标记录](evidence/20261019-native-hd-target-boundaries.md)，源码、编译与正式迁移状态分别见 [交付记录](evidence/20261019-native-hd-delivery.md)。
+原生软件面的创建、尺寸及 pitch、上传和复制路径已有部分静态证据，但尚未确认能按真实输出密度直接接收这些界面文字的原生目标。`modules/adapter/native_targets.cpp::promote/replace_surface` 现有实现替换并放大主面及相关缓存，影响原生资源生命周期，待整改；不能以其编译或发布认定原生高清文字接口已经接入。详见[高清目标记录的后续补正](evidence/20261019-native-hd-target-boundaries.md)和[缓存及渲染复查](evidence/20261203-trade-suggestion-native.md)；[交付记录](evidence/20261019-native-hd-delivery.md)仅保留当时的实现和发布历史。
 
 尚未取得这些证据时，应明确记录高清接入未完成，继续确认原生目标扩展接口。不得以最终 RenderCopy 重建整幅源、Present 叠字、另一套 UI 或 1× 放大填补缺口。本规范不虚构一个现成的目标扩展接口。
 
 在已确认能原尺寸接收字形的原生目标上，位置采用该调用的实际坐标变换，提交尺寸与字形光栅尺寸相同。非等比的背景变换不构成横向拉伸字形的理由；自然宽度须以已确认的坐标关系交还原生 UI，而不能由 Mod 另排页面。
 
-SDL 输出像素不等于经过 Windows 合成后的显示像素。2026-10-19 用户原图中的 1.5 倍重采样、DPI-unaware 游戏窗口及显示器 150% 缩放共同确认了系统位图放大问题。根启动器须在创建游戏进程前设置其继承环境 `SDL_WINDOWS_DPI_AWARENESS=permonitorv2`，由游戏实际加载的 SDL 2.30.0 在视频初始化、窗口创建前消费。保持 `SDL_WINDOWS_DPI_SCALING` 的既有默认像素坐标语义，不通过修改逻辑尺寸或输入映射补偿；既有字形路径随后按原生实际目标密度生成字形。字体代码和热更新不在已创建窗口中改变进程 DPI 策略。证据、上轮 100% 排除结论的更正及源码/交付状态见 [DPI 启动修正记录](evidence/20261019-font-dpi-startup.md)。
+SDL 输出像素不等于经过 Windows 合成后的显示像素。2026-10-19 用户原图中的 1.5 倍重采样、DPI-unaware 游戏窗口及显示器 150% 缩放共同确认了系统位图放大问题。根启动器须在创建游戏进程前设置其继承环境 `SDL_WINDOWS_DPI_AWARENESS=permonitorv2`，由游戏实际加载的 SDL 2.30.0 在视频初始化、窗口创建前消费。保持 `SDL_WINDOWS_DPI_SCALING` 的既有默认像素坐标语义，不通过修改逻辑尺寸或输入映射补偿；启动器的 DPI 设置本身不能证明文字已绘入真实输出密度的原生目标。字体代码和热更新不在已创建窗口中改变进程 DPI 策略。证据、上轮 100% 排除结论的更正及源码/交付状态见 [DPI 启动修正记录](evidence/20261019-font-dpi-startup.md)。
 
 ## SDL 状态与资源生命周期
 

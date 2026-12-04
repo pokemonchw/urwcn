@@ -1,3 +1,10 @@
+namespace windows_message_history {
+bool robber_quest_reply(const std::string&,native_message_source::Text&);
+bool robber_quest_contact(const std::string&,native_message_source::Text&);
+bool robber_quest_region(const std::string&,bool,native_message_source::Text&);
+bool robber_quest_activity(const std::string&,native_message_source::Text&);
+bool robber_quest_witness(const std::string&,native_message_source::Text&);
+}
 // Complete native conversation inputs, reconstructed from their statically
 // extracted text grammar. This contains no page, position or drawing state.
 namespace windows_conversation_sources {
@@ -7,9 +14,11 @@ struct Lexeme {const char* source;const char* domain;const char* key;char kind;}
 const Form forms[]{
 #include "windows_conversation_forms.inc"
 #include "windows_conversation_speech_forms.inc"
+#include "windows_conversation_corpse_forms.inc"
 #include "windows_memorial_forms.inc"
 };
 const Lexeme lexemes[]{
+#include "windows_message_bark_lexemes.inc"
 #include "windows_conversation_lexemes.inc"
 };
 const char* append_pieces[]{
@@ -50,7 +59,24 @@ struct Grammar {
     }
 };
 const Grammar& grammar() {static const Grammar value;return value;}
-bool parse(const std::string&,char,Text&);
+// 54BA30 inserts a native culture-table entry into either "people" or
+// "men". Resolve that exact entry in its sentence-specific word domain.
+bool culture_people(const std::string& input,char kind,Text& output) {
+    const auto& words=grammar().words;
+    const auto word=words.find(input);
+    if(word==words.end()) return false;
+    for(const auto* lexeme:word->second) {
+        if(std::strcmp(lexeme->domain,"culture.native")!=0) continue;
+        output=native_message_source::lookup(TextComponent::message_value,lexeme->key,
+            kind=='.'?"culture.native.people":"culture.native.men");
+        return true;
+    }
+    return false;
+}
+bool parse_impl(const std::string&,char,Text&,bool);
+bool parse(const std::string& input,char kind,Text& output) {
+    return parse_impl(input,kind,output,false);
+}
 bool accepts(char input,char source) {
     if(input=='t') return true;
     if(input=='C') return source=='c';
@@ -61,7 +87,10 @@ bool accepts(char input,char source) {
     if(input=='g') return source=='g' || source=='d' || source=='k';
     return input==source;
 }
-bool domain(const std::string& input,char kind,Text& output) {
+bool domain(const std::string& input,char kind,Text& output,bool quest_tags=false) {
+    if(quest_tags && kind=='p' && input=="<plr_identity>") {
+        output=native_message_source::original(input);return true;
+    }
     if(kind=='n') {output=native_message_source::original(input);return true;}
     if(kind=='a') {
         if(input!=message_source_utf8(at<char>(0xA32A6E8))) return false;
@@ -71,12 +100,12 @@ bool domain(const std::string& input,char kind,Text& output) {
         if(input.empty() || input.find_first_not_of("0123456789.+- ")!=std::string::npos) return false;
         output=native_message_source::original(input);return true;
     }
-    return parse(input,kind,output);
+    return parse_impl(input,kind,output,quest_tags);
 }
-bool item_actor_domain(const std::string& input,char kind,Text& output) {
-    return domain(input,kind=='c'?'C':kind,output);
+bool item_actor_domain(const std::string& input,char kind,Text& output,bool quest_tags) {
+    return domain(input,kind=='c'?'C':kind,output,quest_tags);
 }
-std::string native_lowercase_actor(const char* name) {
+std::string native_lowercase_actor_bytes(const char* name) {
     std::string lower;
     const auto to_lower=*at<int (__cdecl *)(int)>(0x18C504);
     for(auto* p=reinterpret_cast<const unsigned char*>(name);*p;) {
@@ -88,11 +117,15 @@ std::string native_lowercase_actor(const char* name) {
         else if(value==0x94 || value==0x99 || value==0xd6) value=0xf6;
         lower.push_back(static_cast<char>(value));
     }
+    return lower;
+}
+std::string native_lowercase_actor(const char* name) {
+    const auto lower=native_lowercase_actor_bytes(name);
     return message_source_utf8(lower.c_str());
 }
-using Domain=bool (*)(const std::string&,char,Text&);
+template<class Domain>
 bool match(const Rule& rule,const std::string& input,std::size_t slot,std::size_t position,
-           std::vector<std::string>& operands,std::vector<Text>& values,Domain resolve=domain) {
+           std::vector<std::string>& operands,std::vector<Text>& values,Domain resolve) {
     const auto& literal=rule.literals[slot];
     if(input.compare(position,literal.size(),literal)!=0) return false;
     position+=literal.size();
@@ -119,8 +152,9 @@ bool match(const Rule& rule,const std::string& input,std::size_t slot,std::size_
     }
     return false;
 }
-bool parse(const std::string& input,char kind,Text& output) {
+bool parse_impl(const std::string& input,char kind,Text& output,bool quest_tags) {
     if(input.empty()) {output=native_message_source::original("");return true;}
+    if(kind=='.' || kind=='/') return culture_people(input,kind,output);
     // plr_identity's native proper-name branch is precisely this game field.
     if(kind=='p' && input==message_source_utf8(at<char>(0xA32A6E8))) {
         output=native_message_source::original(input);return true;
@@ -140,7 +174,13 @@ bool parse(const std::string& input,char kind,Text& output) {
     const auto word=data.words.find(input);
     if(word!=data.words.end()) {
         for(const auto* lexeme:word->second) {
-            if(!accepts(kind,lexeme->kind)) continue;
+            // These native identifiers can share spellings with other words;
+            // retain the producer's specific word domain.
+            if(kind=='j' ? std::strcmp(lexeme->domain,"skill")!=0 :
+               kind=='O' ? std::strcmp(lexeme->domain,"activity")!=0 :
+               kind=='R' ? std::strcmp(lexeme->domain,"treasure")!=0 :
+               kind=='H' ? std::strcmp(lexeme->domain,"terrain")!=0 :
+               kind=='Q' ? std::strcmp(lexeme->domain,"sound.noun")!=0 : !accepts(kind,lexeme->kind)) continue;
             output=native_message_source::lookup(TextComponent::message_value,lexeme->key,lexeme->domain);return true;
         }
     }
@@ -158,7 +198,34 @@ bool parse(const std::string& input,char kind,Text& output) {
         if(!accepts(kind,rule.kind)) continue;
         std::vector<std::string> operands(rule.slots.size());
         std::vector<Text> values;
-        if(!match(rule,input,0,0,operands,values,kind=='C'?item_actor_domain:domain)) continue;
+        const auto resolve=[kind,quest_tags](const std::string& value,char value_kind,Text& text) {
+            return kind=='C' ? item_actor_domain(value,value_kind,text,quest_tags) :
+                domain(value,value_kind,text,quest_tags);
+        };
+        if(!match(rule,input,0,0,operands,values,resolve)) {
+            // 53E7EF and 537D43 format these exact complete sentences.
+            // An unresolved actual operand must not be consumed as a name
+            // by the shorter "I'm {0}." identity rule.
+            if(rule.kind=='t' &&
+               ((rule.slots=="h" && rule.source=="I'm working on it. Come ask again {0}.") ||
+                (rule.slots=="t" && rule.source=="I'm afraid that {0} is too much for me to carry right now.")) &&
+               match(rule,input,0,0,operands,values,
+                   [](const std::string& value,char,Text& text) {
+                       text=native_message_source::original(value);return true;
+                   })) {
+                output=native_message_source::unavailable(input);
+                return true;
+            }
+            continue;
+        }
+        // 4527FC and 4529CC persist the same English shape with different
+        // container and portion meanings. This grammar has no producer field
+        // to choose between them; preserve the complete native display input.
+        if(rule.kind=='i' && rule.source=="{0} of {1}" &&
+           rule.slots=="ii" && rule.domain=="conversation.lexical.item") {
+            output=native_message_source::unavailable(input);
+            return true;
+        }
         // Original parameter order and Chinese grammatical order are both
         // explicit static metadata. Keep each proper name in its own operand.
         output={};output.kind=native_message_source::Kind::format;output.original=input;
@@ -190,13 +257,13 @@ bool parse(const std::string& input,char kind,Text& output) {
             const std::string atom(piece);
             if(input.size()<=atom.size()) continue;
             Text rest;
-            if(input.compare(0,atom.size(),atom)==0 && parse(input.substr(atom.size()),'t',rest)) {
+            if(input.compare(0,atom.size(),atom)==0 && parse_impl(input.substr(atom.size()),'t',rest,quest_tags)) {
                 output=native_message_source::concat({native_message_source::lookup(
                     TextComponent::message_value,atom,"conversation.form"),std::move(rest)});
                 return true;
             }
             if(input.compare(input.size()-atom.size(),atom.size(),atom)==0 &&
-               parse(input.substr(0,input.size()-atom.size()),'t',rest)) {
+               parse_impl(input.substr(0,input.size()-atom.size()),'t',rest,quest_tags)) {
                 output=native_message_source::concat({std::move(rest),native_message_source::lookup(
                     TextComponent::message_value,atom,"conversation.form")});
                 return true;
@@ -205,8 +272,69 @@ bool parse(const std::string& input,char kind,Text& output) {
     }
     return false;
 }
+bool quest_requested_quantity_unavailable(const std::string& phrase,bool quest_tags) {
+    // 549E20/549E44 construct this actual quantity and item phrase.
+    const auto separator=phrase.find(" of those ");
+    const bool single=phrase.compare(0,4,"one ")==0;
+    if(!single && (separator==std::string::npos || separator==0 ||
+       phrase.substr(0,separator).find_first_not_of("0123456789")!=std::string::npos)) return false;
+    const auto name=single ? phrase.substr(4) : phrase.substr(separator+10);
+    Text translated;
+    return !parse_impl(name,'i',translated,quest_tags);
+}
+bool quest_requested_item(const std::string& input,Text& output) {
+    // 549B40 writes this exact reply with the selected quantity phrase into
+    // the saved quest; 53A520 reads that reply.
+    const std::string prefix="I appreciate your kindness, <plr_identity>. So, ";
+    const std::string suffix=" is what I'm asking.";
+    if(input.size()<prefix.size()+suffix.size() ||
+       input.compare(0,prefix.size(),prefix)!=0 ||
+       input.compare(input.size()-suffix.size(),suffix.size(),suffix)!=0) return false;
+    const auto phrase=input.substr(prefix.size(),input.size()-prefix.size()-suffix.size());
+    if(!quest_requested_quantity_unavailable(phrase,true)) return false;
+    output=native_message_source::original(input);
+    output.key="quest-native-original";
+    return true;
+}
+bool quest_request_intro(const std::string& input,Text& output) {
+    // 54A117/54A132 append these two selected native sentences to TALKLINE 0.
+    const std::string suffix=", huh?";
+    const std::string request="Say, would it be possible for you to give me ";
+    for(const auto* category:{"quality arrows","nice knives"}) {
+        const auto first=std::string("It appears you've got ")+category+
+            " and that's just what I happen to need. ";
+        const auto prefix=first+request;
+        if(input.size()<prefix.size()+suffix.size() ||
+           input.compare(0,prefix.size(),prefix)!=0 ||
+           input.compare(input.size()-suffix.size(),suffix.size(),suffix)!=0) continue;
+        const auto phrase=input.substr(prefix.size(),input.size()-prefix.size()-suffix.size());
+        if(!quest_requested_quantity_unavailable(phrase,false)) return false;
+        output=native_message_source::original(input);
+        return true;
+    }
+    return false;
+}
+bool quest_offered_reward(const std::string& input,Text& output) {
+    // 549B40 inserts the already-selected reward into this saved reply.
+    const std::string prefix="I need all my gear, <plr_identity>, and if you do also then so be it. ";
+    const std::string suffix=" is all I can trade away, if you care.";
+    if(input.size()<prefix.size()+suffix.size() ||
+       input.compare(0,prefix.size(),prefix)!=0 ||
+       input.compare(input.size()-suffix.size(),suffix.size(),suffix)!=0) return false;
+    const auto reward=input.substr(prefix.size(),input.size()-prefix.size()-suffix.size());
+    Text translated;
+    if(parse_impl(reward,'t',translated,true)) return false;
+    output=native_message_source::original(input);
+    output.key="quest-native-original";
+    return true;
+}
+bool quest_tag_source(const char* original,Text& output) {
+    const auto input=message_source_utf8(original);
+    return parse_impl(input,'t',output,true) || quest_requested_item(input,output) || quest_offered_reward(input,output);
+}
 Status source(const char* original,Text& output) {
-    return parse(message_source_utf8(original),'t',output)?Status::ok:Status::unavailable;
+    const auto input=message_source_utf8(original);
+    return parse(input,'t',output) || quest_request_intro(input,output)?Status::ok:Status::unavailable;
 }
 Status utf8(const char* original,std::string& output) {
     Text text;
@@ -219,7 +347,8 @@ Status bind_line(native_menu_component::Handle menu,u32 row,const char* label) {
         const auto* option=at<char>(0xA21289C+i*0x19C);
         const auto found=windows_messages::values.find(address(option));
         if(found==windows_messages::values.end() || found->second.source!=option ||
-           found->second.text.key!="trade-animal-option.native" || std::strcmp(label,option)!=0) continue;
+           (found->second.text.key!="trade-animal-option.native" &&
+            found->second.text.key!="craft-order-option.native") || std::strcmp(label,option)!=0) continue;
         std::string translated;const auto status=message_project_source(found->second.text,true,translated);
         if(status==Status::unavailable) {
             const auto original=message_source_utf8(label);
@@ -276,6 +405,41 @@ Status lend_conversation_sentence(const NativeEvent& event) {
     case 0x13EE4B:key="trade-animal.native";break;
     case 0x142461:key="trade-animal-list.native";break;
     case 0x136DAC:key="trade-delivery.native";break;
+    case 0x13B880:key="gift-player.native";break;
+    case 0x13B23E:key="delivery-question.native";break;
+    case 0x13CDBF:case 0x13CE33:key="order-confirmation.native";break;
+    case 0x13CE04:case 0x13CE78:key="order-duration.native";break;
+    case 0x13D29F:key="order-list.native";break;
+    case 0x13D0A3:key="order-start.native";break;
+    case 0x1408C4:key="crime-rumor.native";break;
+    case 0x13C382:case 0x13C3EC:case 0x13C620:case 0x13C68F:
+        key="village-location-sentence.native";break;
+    case 0x13C2FF:case 0x13C597:key="same-village-named.native";break;
+    case 0x135559:case 0x135636:case 0x1359DF:case 0x135A59:
+        key="village-skill-sentence.native";break;
+    case 0x13C85C:key="terrain-direction.native";break;
+    case 0x13C887:key="terrain-distance.native";break;
+    case 0x13C8CE:key="terrain-village-culture.native";break;
+    case 0x13BF85:key="missing-companion.native";break;
+    case 0x13BF1C:key="companion-debt.native";break;
+    case 0x13C1F6:key="water-source.native";break;
+    case 0x13A2C1:key="village-gossip.native";break;
+    case 0x139ED9:key="village-weather.native";break;
+    case 0x13E850:key="smith-order-time.native";break;
+    case 0x139867:key="self-introduction.native";break;
+    case 0x13991A:key="person-location.native";break;
+    case 0x1417E1:case 0x135FE0:case 0x13C062:case 0x140CDA:
+        key="companion-activity.native";break;
+    case 0x140D9A:key="companion-duration.native";break;
+    case 0x13A818:key="quest-tagged-reply.native";break;
+    case 0x13BD08:key="trade-inventory-error.native";break;
+    case 0x13BB9C:key="trade-resource.native";break;
+    case 0x13E012:case 0x13E144:case 0x140385:case 0x1405DC:
+    case 0x13BD7E:case 0x13D328:case 0x13E8BC:
+    case 0x13E4E1:case 0x14108A:case 0x1410AC:
+    case 0x1408F1:case 0x14092D:case 0x140997:case 0x1409E1:
+    case 0x140A2A:case 0x140ABB:case 0x1410EC:case 0x1415B2:
+        key="trade-resource.native";break;
     case 0x136D73:case 0x1369A6:case 0x138D37:case 0x138E1B:
     case 0x13DAB6:case 0x13DD26:case 0x13DE30:case 0x13DFF6:
     case 0x14060B:case 0x140AD1:case 0x14130F:case 0x141353:case 0x1413A1:
@@ -287,29 +451,101 @@ Status lend_conversation_sentence(const NativeEvent& event) {
         const auto found=windows_messages::values.find(event.frame->ecx);
         if(found!=windows_messages::values.end() && found->second.source==original &&
            (found->second.text.key==key ||
-            (caller_rva==0x141713 && found->second.text.key=="trade-demand.native")))
+            (caller_rva==0x141713 && found->second.text.key=="trade-demand.native") ||
+            (caller_rva==0x13BD08 && found->second.text.key=="trade-resource.native")))
             trade=&found->second.text;
+    }
+    if(!native_conversation_language::constructing && caller_rva==0x14287B) {
+        const auto* option=ptr<const char>(event.frame->ecx-2);
+        const auto found=windows_messages::values.find(event.frame->ecx-2);
+        if(found!=windows_messages::values.end() && found->second.source==option &&
+           found->second.text.key=="craft-order-option.native")
+            trade=&found->second.text.children[1];
+    }
+    windows_conversation_sources::Text quest_reply;
+    constexpr const char* robber_prefix=
+        "I was lost in the woods when I met them and then ran for my life without watching scenery. ";
+    constexpr const char* contact_prefix=
+        "If you really are up to confronting them you should talk to ";
+    constexpr const char* sighting_prefix=
+        "I sure did! And I was lucky it didn't end up to be the last time for me to roam in forests of ";
+    constexpr const char* robbery_prefix=
+        "As soon as they noticed me they grabbed their blades and stepped forward. ";
+    constexpr const char* activity_prefix="They move around ";
+    constexpr const char* witness_middle=
+        " was out in the woods and stumbled into them by accident. He was lucky to get away alive as they didn't hesitate to attack. You really should go talk to ";
+    const bool robber_story=std::strncmp(original,robber_prefix,std::strlen(robber_prefix))==0;
+    const bool robber_contact=std::strncmp(original,contact_prefix,std::strlen(contact_prefix))==0;
+    const bool robber_sighting=std::strncmp(original,sighting_prefix,std::strlen(sighting_prefix))==0;
+    const bool robber_robbery=std::strncmp(original,robbery_prefix,std::strlen(robbery_prefix))==0;
+    const bool robber_activity=std::strncmp(original,activity_prefix,std::strlen(activity_prefix))==0 &&
+        std::strstr(original," and can be lurking anywhere out there now. Sneaky forest robbers!")!=nullptr;
+    const bool robber_witness=std::strstr(original,witness_middle)!=nullptr;
+    if(!native_conversation_language::constructing && !trade && caller_rva==0x13A818 &&
+       (robber_story || robber_contact || robber_sighting || robber_robbery || robber_activity || robber_witness)) {
+        const auto input=message_source_utf8(original);
+        const bool translated=robber_story ? windows_message_history::robber_quest_reply(input,quest_reply) :
+            robber_contact ? windows_message_history::robber_quest_contact(input,quest_reply) :
+            robber_activity ? windows_message_history::robber_quest_activity(input,quest_reply) :
+            robber_witness ? windows_message_history::robber_quest_witness(input,quest_reply) :
+            windows_message_history::robber_quest_region(input,robber_robbery,quest_reply);
+        if(!translated)
+            quest_reply=native_message_source::original(input);
+        trade=&quest_reply;
     }
     auto status=trade ? message_project_source(*trade,true,utf8) :
         windows_conversation_sources::utf8(original,utf8);
-    // A missing translation leaves the accepted native input in ECX.  The
-    // original word flow consumes it and a redraw can finish normally.
-    if(status==Status::unavailable) return Status::ok;
+    // The original input can contain native single-byte Nordic letters.
+    // Lend its decoded text to the same native word flow when translation is
+    // unavailable, so the existing scalar boundary handles those letters.
+    if(status==Status::unavailable) {
+        utf8.clear();
+        status=decode_parser_original(original,utf8);
+    }
     if(status!=Status::ok) return status;
-    // Only this read-only native word-flow invocation sees the UTF-8 loan.
-    // Its accepted English sentence remains with the existing logical owner.
-    std::vector<char> display;status=encode_parser_original(utf8.c_str(),display);
-    if(status!=Status::ok) return status;
+    // 533A16/5343A6 consume UTF-8 scalars and encode each for native drawing.
+    // Keep the loan in UTF-8, including translated sentences' original names.
+    std::vector<char> display(utf8.begin(),utf8.end());display.push_back('\0');
     auto loan=event;loan.token=0xFFFFFFF600000000ull|event.frame->ebp;
     return lend_text(loan,display,event.frame->ecx,Scope::allocation);
 }
 Status lend_conversation_display(const NativeEvent& event,u32& input,Scope scope,u32 outline) {
-    windows_conversation_sources::Text text;
-    auto status=windows_conversation_sources::source(ptr<const char>(input),text);
-    if(status!=Status::ok) return status;
-    const auto source=windows_inventory::expression(ptr<const char>(input),text);
     if(!chinese_enabled) return Status::ok;
+    const auto* original=ptr<const char>(input);
+    windows_conversation_sources::Text text;
+    auto status=windows_conversation_sources::source(original,text);
     std::vector<char> encoded;
-    status=native_text_resource::resolve_source(source,resolve_display_text,encode_component_original,encoded);
+    if(status==Status::ok) {
+        const auto source=windows_inventory::expression(original,text);
+        status=native_text_resource::resolve_source(source,resolve_display_text,encode_component_original,encoded);
+    }
+    if(status==Status::unavailable) {
+        std::string native;
+        status=decode_parser_original(original,native);
+        if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+    }
     return status==Status::ok?lend_text(event,encoded,input,scope,outline):status;
+}
+Status lend_conversation_reward_emote(const NativeEvent& event,u32& input,u32 outline) {
+    if(!chinese_enabled) return Status::ok;
+    const auto* original=ptr<const char>(input);
+    const auto lend_original=[&] {
+        std::string native;
+        auto status=decode_parser_original(original,native);
+        std::vector<char> encoded;
+        if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+        return status==Status::ok ? lend_text(event,encoded,input,Scope::hud_centered,outline) : status;
+    };
+    const auto* actor=at<const char>(0x5D51408+*at<u32>(0xA220630)*0x568);
+    MessageText subject;
+    if(!windows_conversation_sources::parse(message_source_utf8(actor),'c',subject)) return lend_original();
+    auto action=message_source_bound(ptr<const char>(event.frame->esi));
+    auto sentence=native_message_source::format(
+        message_source_lookup("conversation.form.t.ct","{0} {1}"),
+        {std::move(subject),std::move(action)},{"{0}","{1}"});
+    const auto source=windows_inventory::expression(original,sentence);
+    std::vector<char> encoded;
+    const auto status=native_text_resource::resolve_source(source,resolve_display_text,encode_component_original,encoded);
+    if(status==Status::unavailable) return lend_original();
+    return status==Status::ok?lend_text(event,encoded,input,Scope::hud_centered,outline):status;
 }

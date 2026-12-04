@@ -1,0 +1,10 @@
+native_function	branch	native_text	chinese_text	native_command	native_condition	dispatch_target
+535200	水源选项	"Where is your village water supply?"	"你们村的水源在哪里？"	[LOOKING FOR WELL]	原人物条件成立且 495F30(1) 非零	53C090
+535200	村庄选项	"I'm looking for a village."	"我在找一个村庄。"	[LOOKING FOR VILLAGE]	当前人物记录 +87h 非零	53C720(CL=EFh, 栈参数=0)
+535200	湖泊选项	"I need to find a lake."	"我想找个湖泊。"	[LOOKING FOR LAKE]	当前人物记录 +87h 非零	53C720(CL=F7h, 栈参数=0)
+535200	洞穴选项	"Are there any caves around here?"	"这附近有洞穴吗？"	[LOOKING FOR CAVE]	当前人物记录 +87h 非零	53C720(CL=3Ch, 栈参数=0)
+535200	拒绝指路	Sorry, but I can't help you with any directions.	抱歉，问路的事我帮不上忙。		当前人物记录 +87h 为零	5339B0
+535200	拒绝后的原说明	This is strange region to me too.	这一带对我来说也很陌生。		此入口的 +87h 为零，533CA0 选择 0／1 分支	5339B0
+535200	选项提示	What do you need to know?	你想知道什么？		原选项数组中存在非空项	5339B0
+535A90	智者选项	"Is there a sage here?"	"这里有智者吗？"	[LOOKING FOR SAGE]	人物满足原通用条件，且类别字节不为 0Dh	53C220
+535A90	铁匠选项	"Is there a blacksmith here?"	"这里有铁匠吗？"	[LOOKING FOR BLACKSMITH]	人物满足原通用条件，且类型字段不为 245h	53C480

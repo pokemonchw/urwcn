@@ -9,3 +9,13 @@
 统一队列请求 `85524bacd7ba41d3b4a47713fbcbe0d3`、批次 `d91153d6cdcc4bd087acdfe7d9f69d39` 编译成功，已读取结果与完整日志。事务 `ea3a427267c245ddad828845c2508b24` 已正式发布 adapter 和词库，原文件位于 `回收/20261203-173036-ea3a427267c245ddad828845c2508b24/`。正式 adapter 与构建件 SHA-256 均为 `8da6fa3e8566b4d2ea1168a58dcffb109d7e546cea0a018729a6f365a3173d41`，正式词库与源码词库均为 `e17af78a9523429213c5e71d0a1a5508e23b9c04d8f19ad43e0eb94f76e0bef5`。发布前未发现游戏进程，无 Reload。
 
 扩充至 77 条及声音分支的后续请求 `e6c09219c2b84282bed21b5b92c7aeff`、批次 `d3f049fd973940669b75056a317a4279` 成功，已读取结果与完整日志。事务 `5da85290064c42e1b7ff4c9c214cf657` 已正式发布 adapter 与词库，旧文件位于 `回收/20261203-173217-5da85290064c42e1b7ff4c9c214cf657/`。正式 adapter 与构建件 SHA-256 均为 `f570d22161770d7cb2c5d04d3d720754e2a4430e72a56c02f5d30216a8287928`，正式词库与源码词库均为 `ee39f87dfa110c276f6d56be26a6710140cc4818f998ed0bdfebfc67ecadda95`；发布前未发现游戏进程，无 Reload。
+
+后续对已登记的 `urw_msg.txt` 选中模板按“同时含尖括号标签和 printf 格式项”筛查，共 12 个资源键：`PICK_UP`、`CANT_PICK_PREPARING`、`ITEM_INVALID`、`ITEM_IN_USE`、`ITEM_BEING_WORN`、`NPC_SAYS`、`NPC_SHOUTS`、`TRAP_ENTER`、`TRAP_FREE`、`PET_TIED`、`RAWMAT_INVALID`、`WEAR_SIMILAR`。当前历史句式中均有对应完整结构；参数仍受人物专名、原物品和旧记录丢失边界的限制。该筛查只针对当前作者清单及此两种语法同时出现的资源，不覆盖其他控制语法或未登记资源。
+
+再检查已登记 `urw_msg.txt` 模板中仍含 `[KEY:...]` 的 19 条：其中四条 `NPC_IS_CARRYING/NPC_IS_WEARING/NPC_LOOKS_LIKE/NPC_IS_INJURED` 是 `4AECB0` 人物查看页片段，按 `20261203-history-combat-standalone.md` 不作为完整历史句；其余为声响方向、成熟／开花／枯萎时间和播种等待消息，现有历史句式均有相应完整结构。上述是对已登记源模板的静态分类，不证明自定义资源、无记录参数的历史消息或查看页面已完全处理。
+
+`CANT_THROW_IN_MELEE`、`MOVE_DONE`、`TOOL_SELECTED` 的作者资源含动态标签，但当前 Windows PE 字节和安装目录的 `.txt/.dat` 搜索仅在 `messages/urw_msg.txt` 中发现这些键，没有发现当前程序中的直接键引用。仅凭资源存在不能证明当前版本会显示它们，也不能排除未搜索的间接或外部自定义调用；不把这三个结果当作所有资源键的调用闭合证明。
+
+对上述首批 77 条清单以外的已登记带标签 `urw_msg.txt` 模板，另用去除控制标记、标签及格式项后的较长固定文本查找历史语法；除四个 `4AECB0` 页面片段、`NPC_SHOUTS` 中的 C++ 引号转义，以及上述三个 PE 中未见键的资源外，均找到相应固定片段。该比对只用于筛选，并不检查参数域、所有变体或间接调用，也不证明历史翻译已穷尽。
+
+继续扫描当前 PE 对 `4F6510` 的直接调用：向前最多 12 条指令，遇调用、跳转、返回或对 ECX 的其他写入即停止；只取直接送入 ECX、位于 `.rdata`、包含英文且不含格式符与标签的可打印 ASCII 固定输入，得到 452 处调用、400 个去重完整文本。这 400 项均有正式词库中的精确 `message.literal` 键；`build-message-catalog.ps1` 从该类键生成原生去标记及大小写形式的历史键。这个有限扫描没有涵盖寄存器中继、动态缓冲、资源选择、其他编码或间接调用，不能据此声称所有历史文本已闭合；也没有运行游戏或测试。

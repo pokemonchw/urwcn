@@ -1,15 +1,11 @@
 #include "world_hud_text.h"
+#include "message_text.h"
 #include "sdk/service_helpers.h"
-#include "sdk/utf8.h"
 #include <string_view>
 
 namespace urwcn {
 namespace {
 struct Lexeme { const char* english; const char* key; };
-// Original 0A3E70 initializer and 0A8F50 join rules are recorded in
-// docs/evidence/world-hud-ghidra.c. These arrays contain vocabulary only.
-#include "world_place_lexemes.inc"
-
 Status lookup(const HostApi* host,const std::string& key,std::string& result) {
     const CatalogRequest request{key.c_str()};
     return invoke_text(host,ModuleId::catalog,catalog_op::lookup,&request,sizeof(request),result);
@@ -21,52 +17,19 @@ std::string lower_initial(std::string text) {
     if(text[0]>='A' && text[0]<='Z') text[0]+=32;
     return text;
 }
-std::string native_lexeme(const char* text) {
-    std::string unicode;
-    for(auto* p=reinterpret_cast<const unsigned char*>(text);*p;++p) append_utf8(unicode,*p);
-    return unicode;
-}
 std::string display_name(std::string_view source) {
-    // Native 10E5A0 remaps C4/E4/F6 to its original Finnish font entries.
-    // Preserve those same letters when the display name enters UTF-8.
-    std::string result;
-    for(const unsigned char c:source) {
-        switch(c) {
-        case 0xC4: result+="\xC3\x84"; break;
-        case 0xE4: result+="\xC3\xA4"; break;
-        case 0xF6: result+="\xC3\xB6"; break;
-        default: result+=static_cast<char>(c); break;
-        }
-    }
-    return result;
+    // TextRequest supplies UTF-8. Preserve the complete name, including
+    // multibyte scalars whose lead byte also denotes a native single byte.
+    return std::string(source);
 }
 Status place_gloss(const HostApi* host,const std::string& source,
                    std::string_view native_name,std::string& result) {
     // 0A8F50's 0x8000 named-place branch supplies the same proper name for
     // both languages. Preserve that confirmed branch's user/world name.
     if(std::string_view(source)==native_name) { result=display_name(source); return Status::ok; }
-    for(const auto& prefix:place_prefixes) {
-        std::string first=native_lexeme(prefix.english);
-        const bool separated=first.back()=='_';
-        if(separated) first.back()=' ';
-        if(source.compare(0,first.size(),first)!=0) continue;
-        for(const auto& suffix:place_suffixes) {
-            std::string second=native_lexeme(suffix.english);
-            if(second[0]=='_') {
-                if(separated) second.erase(0,1);
-                else second[0]=' ';
-            }
-            if(source.compare(first.size(),std::string::npos,second)!=0) continue;
-            std::string a,b;
-            auto status=lookup(host,prefix.key,a);
-            if(status!=Status::ok) return status;
-            status=lookup(host,suffix.key,b);
-            if(status!=Status::ok) return status;
-            result=a+b;
-            return Status::ok;
-        }
-    }
-    return Status::unavailable;
+    // The complete 4A8F50 gloss is already the key used by conversation.
+    // Its authored values also cover joins with repeated Chinese words.
+    return lookup(host,message_value_key("conversation.place",source.c_str()),result);
 }
 Status culture(const HostApi* host,const std::string& source,std::string& result) {
     return lookup(host,"world.culture."+source,result);

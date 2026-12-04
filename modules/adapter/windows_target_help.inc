@@ -79,6 +79,10 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
         std::vector<char> encoded;
         auto status=resolve_display_text(TextComponent::target_help_text,original,
             creature_key(original),encoded);
+        if(status==Status::unavailable) {
+            std::string utf8;status=decode_parser_original(original,utf8);
+            if(status==Status::ok) status=encode_component_original(utf8.c_str(),encoded);
+        }
         if(status!=Status::ok) return status;
         render::Metrics measured{};status=metrics_at_outline(encoded.data(),0,measured);
         if(status!=Status::ok) return status;
@@ -91,7 +95,14 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
     }
     if(e.phase==NativePhase::after) return Status::ok;
     std::vector<char> encoded;
-    const auto status=translate(TextComponent::target_help_text,ptr<char>(*destination),key.c_str(),encoded);
+    const auto* original=ptr<char>(*destination);
+    auto status=resolve_display_text(TextComponent::target_help_text,original,key.c_str(),encoded);
+    if(status==Status::unavailable) {
+        std::string utf8;status=decode_parser_original(original,utf8);
+        if(status==Status::ok) status=encode_component_original(utf8.c_str(),encoded);
+        if(status==Status::ok) native_component_binding::note_original_for_consumer(e,utf8.c_str());
+    } else if(status==Status::ok)
+        native_component_binding::note_source({TextComponent::target_help_text,original,key.c_str()});
     if(status!=Status::ok) return status;
     if(e.id==mouse || e.id==cursor || e.id==action_prompt || e.id==action_keys) {
         // The original 162300 tokenizer and 10EB40 paragraph keep ownership

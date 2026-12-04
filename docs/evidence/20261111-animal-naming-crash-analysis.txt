@@ -1,0 +1,126 @@
+2026-11-11 给牛命名后闪退：静态反编译分析
+
+结论与边界
+
+当前没有本次玩家异常地址、转储或实际输入名字，尚未定位具体崩溃指令。
+已确认命名确认后的直接执行范围：Mod 输入收尾 -> 原生名字复制 ->
+SOUND_NORMAL 资源展开 -> Mod 消息语义投影 -> 原生消息绘制。
+声音反馈是命名动作本身立即执行的步骤，不能把“取完名字闪退”直接等同于输入缓冲溢出。
+本次没有修改业务源码，没有编译、发布、热加载、启动游戏、模拟输入或运行测试。
+
+分析对象
+
+- 磁盘原 PE：/home/lulika/.local/share/Steam/steamapps/common/UnRealWorld/urw.exe
+- Windows x86 3.89.1，SHA-256：
+  c6ed73642c1b1cb1f86b818c7586224398c2f0554f6114ced31bc40ff071806d
+- 玩家实际 PE、平台及汉化清单尚未提供，不能将本机文件身份当成玩家文件身份。
+- 以下原生地址均为 VA，首选基址 00400000；Mod 源码 HookSpec 使用 RVA。
+- 使用已有 Ghidra 工程 inventory3891，以 -readOnly -noanalysis 重新反编译六个
+  原生函数并补入 fastcall 参数签名；Ghidra 正常结束并报告丢弃只读程序改动。
+  另直接从上述原 PE 导出命名、输入与声音资源构建的反汇编。
+
+证据文件
+
+build/analysis/animal-naming-20261111/AnimalNamingDecompile.java
+build/analysis/animal-naming-20261111/native-ghidra.c
+build/analysis/animal-naming-20261111/name-animal.asm
+build/analysis/animal-naming-20261111/getst.asm
+build/analysis/animal-naming-20261111/sound-resource-builder.asm
+build/analysis/animal-naming-20261111/direct-branch-ingress.tsv
+build/analysis/animal-naming-20261111/console.log
+build/analysis/animal-naming-20261111/ghidra.log
+
+已经确认的实际原生链
+
+1. 00546200 的非人类命令分支于 00546E86 调用 00543340。
+   00543340 处理 N（0x4E）后于 00543D40 调用 NameAnimal(005431D0)。
+   原 animal index 保存在 ESI，GetText 按原生约定保存和恢复 ESI。
+2. 005431EB 调用 NpcDisplayName(actor, 6)，原 sprintf 组装提问。
+   0054320B 输出提问，00543215 输出 "#Type a name: "。
+3. 0054321A 把 EDX 设为 0x0F，0054321F 清 ECX；00543221 调用
+   GetText(color=0, capacity=15)。原共享输入缓冲为 0A89B9A8，100 字节。
+   原普通字符追加在 0050F859 比较当前字节长度和 capacity；只有小于时追加。
+4. Enter/Escape 于 0050F8B5 跳到 0050F924，先经过 Mod finished Hook
+   （RVA 10F924），再走原 flag 清零、cookie 检查及 epilogue。
+   0050F927 明确把共享输入地址写入 EAX，00543226 后的复制消费这个地址。
+   Ghidra 将安全 cookie helper 误呈现为返回值来源，必须以这些原指令为准，
+   不能据反编译伪代码推断 GetText 返回空指针。
+5. NameAnimal 复制输入到自己的 1028 字节正文局部。非空且非 Escape 时，
+   00543266 对 record+1DCh OR 3，0054326D 取得 record+30h 专名地址，
+   00543277..00543282 逐字节复制名字及 NUL。普通逐键输入最多写入16字节。
+   record+40h 有其他原生字段消费者，因此不能任意扩大原15字节输入容量。
+6. 00543289 把 actor 写入 0A622A4C；0054328F 调用
+   MessageResource("SOUND_NORMAL")，00543296 调用 Message(F6510)。
+   随后返回 AnimalCommands。NameAnimal 本身没有存档写入调用。
+7. 实际 urw_sounds.txt 的 SOUND_NORMAL 可见分支是
+   [*:{<npc_sound>}<npc_defdesc> [SND_PRES:<npc_sound>].]
+   其听觉分支同样带声音字段与 SND_NOUN/IN_DIR 子资源。
+   既有完整 005601C0 反编译表明 npc_defdesc 使用 NpcDisplayName(actor,2)。
+   命名已设置 known 的低两位，这次返回路径直接读取 record+30h 的新专名。
+   modules/adapter/windows_message_values.inc:647..659 对同一 flags/known 分支
+   构造 identity 来源；这里没有发现把新名字误当 actor 索引的静态证据。
+
+优先定位范围，而非已确定根因
+
+A. 命名完成后声音反馈的汉化资源链
+
+这是成功命名后立即新增的一整段调用，且必然消费新专名。
+windows_message_resources.inc:176..193 把真实标签和子资源展开同步为语义表达式；
+native_message_source.cpp:59..62 与 :97..100 随后分别替换原文和投影中的 token。
+windows_messages.inc:409..413 按真实 sound_field 去掉投影结果的声音前缀。
+若玩家包里的实际语义来源或模板与本机不同，具体应核对这里的 token/声音字段身份；
+现在没有发现该玩家包确实缺 token 或右花括号的证据，不能把这些前提写成既成事实。
+本机正式词库中的 SOUND_NORMAL 主分支、听觉分支保留了对应标签和声音花括号；
+npc 的 "%s called %s"、"%s the %s"、"bull %s"、"the %s" 等模式的
+原文与译文参数数量也对应。本机这些普通词条没有提供可直接宣布修复的缺陷。
+不能据此擅加找不到 token 就跳过、退回原文、忽略声音字段等保护或兜底。
+
+B. GetText 确认退出时的 Mod 语义输入收尾
+
+native_text_edit_language.inc:195..208 用真实 HUD Flow 的最后一条记录绑定输入；
+:223..229 在 finished Hook 按 editing.root/editing.prompt 写回完整显示值。
+该 Hook 在真正返回命名函数之前执行，属于“按回车马上退出”的准确检查边界。
+两级 map 查找直接使用已有语义身份；目前没有证据表明本次身份已经失效。
+仅看到直接解引用不能证明根因，也不能据此擅加空状态默认值或跳过写回。
+
+C. 已确定的中文输入生命周期缺口
+
+native_name_input.inc:13..16 的活动 getst 仅定义角色姓名与百科关键词；
+:123 仅在角色姓名调用119AB设置 scope；关键词活动由3E58E调用者单独开启。
+动物命名调用143221虽然列入 native_text_edit_language 的 HUD 语言重建调用者，
+却没有相应 native_name_input 活动输入范围。因而该路径没有接入现成的
+StartTextInput、SDL提交追加与按完整UTF-8字符退格的生命周期。
+影响：不能把“提示和语言切换已覆盖”当成“动物中文取名已完整支持”。
+状态：确定缺口，待按原143221调用与真实GetText退出生命周期整改。
+这本身尚不能证明为什么该玩家闪退；原普通输入长度限制仍是15字节。
+
+补丁控制流静态核对
+
+逐一列出输入、命名提示、资源展开及消息入口的43个相关Hook区间，读取
+windows-3891-native-full.asm 的直接 CALL/JMP/Jcc/LOOP 目标，与区间内部比较。
+direct-branch-ingress.tsv 没有发现直接目标落到这些区间的非起始字节。
+GetText 的 edit_dispatch 所覆盖相对分支由 dispatch 明确选择原始两条后继，
+没有当作普通字节搬进 trampoline 重放。
+该结果只涉及所列43区间及可读出的直接边，不是所有钩子、间接跳表或运行状态
+的全程序证明，也不能排除玩家旧版本中已改动的补丁。
+
+为什么日志空白不能反推根因
+
+src/loader/crash_report.cpp:49..55 的 first_chance 只记录列出的五类异常。
+这不是记录每一步命名/每个资源参数的业务日志。没有有价值日志不能证明
+崩溃发生在原生名字复制、Mod消息投影或GetText收尾中的任一特定位置。
+
+既有所有权问题的状态
+
+本次读取到 native_ui_scene.cpp:12 的 Child/Container 历史组件集合，以及
+:314..351 的 cache_saved 对 menu/flow/message 等来源制作历史 snapshot。
+它们已在20261111-p-command-crash.md中列为原生UI/缓存所有权待退役项。
+影响：Mod仍保留独立历史组件集合与冻结语义副本；即使当前没有整页Scene绘制入口，
+也不能把既有状态认定为已经完成用户要求的所有权整改。
+状态：待整改，本次没有扩展、修改或把它作为“给牛命名”闪退的已确认原因。
+
+本次交付状态
+
+已完成：只读反编译、反汇编、源码与正式本机词库静态比对、分析证据落盘。
+未修改业务源码；未编译产物；未替换正式文件；未运行游戏或任何测试。
+没有通过猜测输入内容或缺字段添加保护、回退、兜底或断言。

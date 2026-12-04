@@ -1,0 +1,78 @@
+# 563840 lowercases the selected 563190 activity for 4DC790 action messages.
+action	active fishing	主动捕鱼
+action	apply tanning material	涂抹鞣料
+action	arrow	制作箭
+action	bait a trap	给陷阱放诱饵
+action	big deadfall trap	大型压落陷阱
+action	boards	制木板
+action	boil	水煮
+action	bowstring	制作弓弦
+action	build a fire	生火
+action	chop blocks of wood	劈木块
+action	clean the skin	清理兽皮
+action	command pets and companions	指挥动物与同伴
+action	cook	烹饪
+action	craft an item	制作物品
+action	craft modded item	制作自定义物品
+action	cure the skin (for preservation)	腌制兽皮（防腐保存）
+action	cut a carcass for meat	肢解取肉
+action	de-hair (for rawhide/leather)	脱毛（制作生皮或皮革）
+action	deconstruct something	拆解
+action	dry (for preservation)	风干保存
+action	drying	晾干
+action	ember-roasted turnips	余烬烤芜菁
+action	empty a container	倒空容器
+action	extract plant fibre	提取植物纤维
+action	fell a tree	伐树
+action	fill with water, or milk into	盛水或挤奶入容器
+action	get up (stand)	起身站立
+action	grind flour	磨粉
+action	haft a weapon or tool	为武器或工具装柄
+action	harvest and pick	收获与采集
+action	harvest down	割下收获
+action	haul items	拖运物品
+action	heavy deadfall bear trap	重型压落捕熊陷阱
+action	join ropes and cords	接长绳索
+action	light lever trap	轻型杠杆陷阱
+action	log	截木
+action	make a hole in the ice	凿冰洞
+action	net	制作渔网
+action	pack an animal	给动物装载货物
+action	peel bark	剥树皮
+action	post spruce	制云杉撑杆
+action	pour something into a container	倒入容器
+action	prepare the soil	整地
+action	push/pack items	推动或装载物品
+action	remove the haft	拆下柄杆
+action	reset triggered trap	重新布设已触发的陷阱
+action	retrieve a net	收网
+action	retting	沤麻
+action	rinse and dry the skin	漂洗并晾干兽皮
+action	roast in embers	埋入余烬烘烤
+action	roast on fire	火烤
+action	roasted meat	烤肉
+action	salt (for preservation)	盐腌保存
+action	salted meat	盐腌肉
+action	separate sinew fibre	分离肌腱纤维
+action	set a net	下网
+action	set a trap	布设陷阱
+action	shorten ropes and cords	截短绳索
+action	skin an animal	剥皮
+action	small deadfall trap	小型压落陷阱
+action	smoke (for preservation)	烟熏保存
+action	smoked meat	熏肉
+action	soak the skin	浸泡兽皮
+action	soften the skin	揉软兽皮
+action	split firewood	劈柴
+action	talk to someone	交谈
+action	tan the skin	鞣皮
+action	tendon drying	晾干肌腱
+action	thresh (for grain/seeds/leaves)	脱粒（取谷粒、种子或叶片）
+action	throw an item/shoot an arrow	投掷物品或射箭
+action	trap pit	陷坑
+action	trap pit with sharp stakes	尖桩陷坑
+action	twigs and branches	收集细枝与树枝
+action	unpack an animal	卸下动物驮载的货物
+action	wild flour	野生植物粉
+action	withe	制作柔韧枝条绳
+action	wounds and injuries	伤口与伤病

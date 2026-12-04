@@ -100,7 +100,9 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     if(event.id==moon_call) {
         if(event.phase==NativePhase::after) {
             const auto* source=ptr<char>(event.frame->eax);
-            frame.moon=message_source_lookup("calendar.moon",source);message_bind_source(source,frame.moon);
+            // 55E910 appends the actual MONTH_NAME resource, including its
+            // selected phase, rather than a Gregorian calendar month.
+            frame.moon=message_source_lookup("memorial.form.M",source);message_bind_source(source,frame.moon);
         }
         return Status::ok;
     }

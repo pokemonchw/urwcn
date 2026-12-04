@@ -1,0 +1,16 @@
+native_selector	native_display_call	native_text	chinese_text	native_branch
+1	004da967	!You awake! You have been attacked.	!你惊醒了！你受到了攻击。	AWAKEN_BY:FIGHT
+2	004da98d	!You wake up covered in sweat! You've just had the worst nightmare you've ever experienced!	!你醒来时满身大汗!刚才的噩梦是你经历过最可怕的一个!	随后显示下一条
+2	004da997	You hear silent voices from the shadows and notice that your limbs are aching a lot.	你听到阴影里传来低语，四肢也疼痛不已。	紧接噩梦句
+3	004da9a6	Something wakes you up.	有什么东西把你弄醒了。	随后随机选择下一条
+3	004da9ec	You think you heard some rustle.	你似乎听到了一阵窸窣声。	原随机结果为1
+3	004da9ff	You think you saw something move in the distance.	你似乎看到远处有什么东西动了一下。	原随机结果不为1
+5	004daa77	Brr! You wake up shivering from the coldness.	嘶!你冻醒了，浑身直打哆嗦。	寒冷
+6	004daa77	!You wake up to the rain.	!雨把你弄醒了。	降水类型1
+6	004daa77	!You wake up to the snowfall.	!雪把你弄醒了。	降水类型非1
+7	004daa30	=You wake up to a strange feeling, as if being watched.	=你醒来时感觉异样，仿佛有人正在注视着你。	随后调用4FB870
+10	004daa77	&Your sleep is interrupted by strange noises.	&奇怪的声响打断了你的睡眠。	奇怪声响
+其他，含4/8/9但不含100	004daa77	&Hunger wakes you.	&饥饿把你唤醒。	栈上原选择值1；AWAKEN_BY:HUNGER
+其他，含4/8/9但不含100	004daa77	&You are awakened by thirst.	&你被渴醒了。	栈上原选择值2；AWAKEN_BY:THIRST
+其他，含4/8/9但不含100	004daa5d	:You wake up.	:你醒来了。	栈上原选择值其他；WAKE_UP的玩家资源
+100	无	无	无	原函数清理后直接返回

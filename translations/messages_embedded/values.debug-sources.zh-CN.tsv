@@ -1,2 +1,5 @@
 domain	source	target
+debug.generated-name	{0} notfound	未找到{0}
 debug.label	prot:	防护：
+debug.label	a 	甲：
+debug.label	b 	乙：

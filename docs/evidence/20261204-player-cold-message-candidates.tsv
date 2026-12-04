@@ -1,0 +1,69 @@
+native_index	body_selector	native_bodypart	native_degree	native_live	chinese_live	native_history	chinese_history
+0	SKULL	skull	cold	!Your skull feels cold.	!你的头颅感到寒冷。	Your skull feels cold.	你的头颅感到寒冷。
+0	SKULL	skull	minor	:You feel a minor frostbite in your skull.	:你的头颅感到轻微冻伤。	You feel a minor frostbite in your skull.	你的头颅感到轻微冻伤。
+0	SKULL	skull	serious	:You feel a serious frostbite in your skull.	:你的头颅感到严重冻伤。	You feel a serious frostbite in your skull.	你的头颅感到严重冻伤。
+0	SKULL	skull	severe	:You feel a severe frostbite in your skull.	:你的头颅感到重度冻伤。	You feel a severe frostbite in your skull.	你的头颅感到重度冻伤。
+1	EYE	eye	cold	!Your eye feels cold.	!你的眼睛感到寒冷。	Your eye feels cold.	你的眼睛感到寒冷。
+1	EYE	eye	minor	:You feel a minor frostbite in your eye.	:你的眼睛感到轻微冻伤。	You feel a minor frostbite in your eye.	你的眼睛感到轻微冻伤。
+1	EYE	eye	serious	:You feel a serious frostbite in your eye.	:你的眼睛感到严重冻伤。	You feel a serious frostbite in your eye.	你的眼睛感到严重冻伤。
+1	EYE	eye	severe	:You feel a severe frostbite in your eye.	:你的眼睛感到重度冻伤。	You feel a severe frostbite in your eye.	你的眼睛感到重度冻伤。
+2	FACE	face	cold	!Your face feels cold.	!你的面部感到寒冷。	Your face feels cold.	你的面部感到寒冷。
+2	FACE	face	minor	:You feel a minor frostbite in your face.	:你的面部感到轻微冻伤。	You feel a minor frostbite in your face.	你的面部感到轻微冻伤。
+2	FACE	face	serious	:You feel a serious frostbite in your face.	:你的面部感到严重冻伤。	You feel a serious frostbite in your face.	你的面部感到严重冻伤。
+2	FACE	face	severe	:You feel a severe frostbite in your face.	:你的面部感到重度冻伤。	You feel a severe frostbite in your face.	你的面部感到重度冻伤。
+3	NECK	neck	cold	!Your neck feels cold.	!你的颈部感到寒冷。	Your neck feels cold.	你的颈部感到寒冷。
+3	NECK	neck	minor	:You feel a minor frostbite in your neck.	:你的颈部感到轻微冻伤。	You feel a minor frostbite in your neck.	你的颈部感到轻微冻伤。
+3	NECK	neck	serious	:You feel a serious frostbite in your neck.	:你的颈部感到严重冻伤。	You feel a serious frostbite in your neck.	你的颈部感到严重冻伤。
+3	NECK	neck	severe	:You feel a severe frostbite in your neck.	:你的颈部感到重度冻伤。	You feel a severe frostbite in your neck.	你的颈部感到重度冻伤。
+4	SHOULDER	shoulder	cold	!Your shoulder feels cold.	!你的肩部感到寒冷。	Your shoulder feels cold.	你的肩部感到寒冷。
+4	SHOULDER	shoulder	minor	:You feel a minor frostbite in your shoulder.	:你的肩部感到轻微冻伤。	You feel a minor frostbite in your shoulder.	你的肩部感到轻微冻伤。
+4	SHOULDER	shoulder	serious	:You feel a serious frostbite in your shoulder.	:你的肩部感到严重冻伤。	You feel a serious frostbite in your shoulder.	你的肩部感到严重冻伤。
+4	SHOULDER	shoulder	severe	:You feel a severe frostbite in your shoulder.	:你的肩部感到重度冻伤。	You feel a severe frostbite in your shoulder.	你的肩部感到重度冻伤。
+5	UPPER ARM	upper arm	cold	!Your upper arm feels cold.	!你的上臂感到寒冷。	Your upper arm feels cold.	你的上臂感到寒冷。
+5	UPPER ARM	upper arm	minor	:You feel a minor frostbite in your upper arm.	:你的上臂感到轻微冻伤。	You feel a minor frostbite in your upper arm.	你的上臂感到轻微冻伤。
+5	UPPER ARM	upper arm	serious	:You feel a serious frostbite in your upper arm.	:你的上臂感到严重冻伤。	You feel a serious frostbite in your upper arm.	你的上臂感到严重冻伤。
+5	UPPER ARM	upper arm	severe	:You feel a severe frostbite in your upper arm.	:你的上臂感到重度冻伤。	You feel a severe frostbite in your upper arm.	你的上臂感到重度冻伤。
+6	ELBOW	elbow	cold	!Your elbow feels cold.	!你的肘部感到寒冷。	Your elbow feels cold.	你的肘部感到寒冷。
+6	ELBOW	elbow	minor	:You feel a minor frostbite in your elbow.	:你的肘部感到轻微冻伤。	You feel a minor frostbite in your elbow.	你的肘部感到轻微冻伤。
+6	ELBOW	elbow	serious	:You feel a serious frostbite in your elbow.	:你的肘部感到严重冻伤。	You feel a serious frostbite in your elbow.	你的肘部感到严重冻伤。
+6	ELBOW	elbow	severe	:You feel a severe frostbite in your elbow.	:你的肘部感到重度冻伤。	You feel a severe frostbite in your elbow.	你的肘部感到重度冻伤。
+7	FOREARM	forearm	cold	!Your forearm feels cold.	!你的前臂感到寒冷。	Your forearm feels cold.	你的前臂感到寒冷。
+7	FOREARM	forearm	minor	:You feel a minor frostbite in your forearm.	:你的前臂感到轻微冻伤。	You feel a minor frostbite in your forearm.	你的前臂感到轻微冻伤。
+7	FOREARM	forearm	serious	:You feel a serious frostbite in your forearm.	:你的前臂感到严重冻伤。	You feel a serious frostbite in your forearm.	你的前臂感到严重冻伤。
+7	FOREARM	forearm	severe	:You feel a severe frostbite in your forearm.	:你的前臂感到重度冻伤。	You feel a severe frostbite in your forearm.	你的前臂感到重度冻伤。
+8	HAND	hand	cold	!Your hand feels cold.	!你的手感到寒冷。	Your hand feels cold.	你的手感到寒冷。
+8	HAND	hand	minor	:You feel a minor frostbite in your hand.	:你的手感到轻微冻伤。	You feel a minor frostbite in your hand.	你的手感到轻微冻伤。
+8	HAND	hand	serious	:You feel a serious frostbite in your hand.	:你的手感到严重冻伤。	You feel a serious frostbite in your hand.	你的手感到严重冻伤。
+8	HAND	hand	severe	:You feel a severe frostbite in your hand.	:你的手感到重度冻伤。	You feel a severe frostbite in your hand.	你的手感到重度冻伤。
+9	THORAX	thorax	cold	!Your thorax feels cold.	!你的胸部感到寒冷。	Your thorax feels cold.	你的胸部感到寒冷。
+9	THORAX	thorax	minor	:You feel a minor frostbite in your thorax.	:你的胸部感到轻微冻伤。	You feel a minor frostbite in your thorax.	你的胸部感到轻微冻伤。
+9	THORAX	thorax	serious	:You feel a serious frostbite in your thorax.	:你的胸部感到严重冻伤。	You feel a serious frostbite in your thorax.	你的胸部感到严重冻伤。
+9	THORAX	thorax	severe	:You feel a severe frostbite in your thorax.	:你的胸部感到重度冻伤。	You feel a severe frostbite in your thorax.	你的胸部感到重度冻伤。
+10	ABDOMEN	abdomen	cold	!Your abdomen feels cold.	!你的腹部感到寒冷。	Your abdomen feels cold.	你的腹部感到寒冷。
+10	ABDOMEN	abdomen	minor	:You feel a minor frostbite in your abdomen.	:你的腹部感到轻微冻伤。	You feel a minor frostbite in your abdomen.	你的腹部感到轻微冻伤。
+10	ABDOMEN	abdomen	serious	:You feel a serious frostbite in your abdomen.	:你的腹部感到严重冻伤。	You feel a serious frostbite in your abdomen.	你的腹部感到严重冻伤。
+10	ABDOMEN	abdomen	severe	:You feel a severe frostbite in your abdomen.	:你的腹部感到重度冻伤。	You feel a severe frostbite in your abdomen.	你的腹部感到重度冻伤。
+11	HIP	hip	cold	!Your hip feels cold.	!你的髋部感到寒冷。	Your hip feels cold.	你的髋部感到寒冷。
+11	HIP	hip	minor	:You feel a minor frostbite in your hip.	:你的髋部感到轻微冻伤。	You feel a minor frostbite in your hip.	你的髋部感到轻微冻伤。
+11	HIP	hip	serious	:You feel a serious frostbite in your hip.	:你的髋部感到严重冻伤。	You feel a serious frostbite in your hip.	你的髋部感到严重冻伤。
+11	HIP	hip	severe	:You feel a severe frostbite in your hip.	:你的髋部感到重度冻伤。	You feel a severe frostbite in your hip.	你的髋部感到重度冻伤。
+12	GROIN	groin	cold	!Your groin feels cold.	!你的腹股沟感到寒冷。	Your groin feels cold.	你的腹股沟感到寒冷。
+12	GROIN	groin	minor	:You feel a minor frostbite in your groin.	:你的腹股沟感到轻微冻伤。	You feel a minor frostbite in your groin.	你的腹股沟感到轻微冻伤。
+12	GROIN	groin	serious	:You feel a serious frostbite in your groin.	:你的腹股沟感到严重冻伤。	You feel a serious frostbite in your groin.	你的腹股沟感到严重冻伤。
+12	GROIN	groin	severe	:You feel a severe frostbite in your groin.	:你的腹股沟感到重度冻伤。	You feel a severe frostbite in your groin.	你的腹股沟感到重度冻伤。
+13	THIGH	thigh	cold	!Your thigh feels cold.	!你的大腿感到寒冷。	Your thigh feels cold.	你的大腿感到寒冷。
+13	THIGH	thigh	minor	:You feel a minor frostbite in your thigh.	:你的大腿感到轻微冻伤。	You feel a minor frostbite in your thigh.	你的大腿感到轻微冻伤。
+13	THIGH	thigh	serious	:You feel a serious frostbite in your thigh.	:你的大腿感到严重冻伤。	You feel a serious frostbite in your thigh.	你的大腿感到严重冻伤。
+13	THIGH	thigh	severe	:You feel a severe frostbite in your thigh.	:你的大腿感到重度冻伤。	You feel a severe frostbite in your thigh.	你的大腿感到重度冻伤。
+14	KNEE	knee	cold	!Your knee feels cold.	!你的膝部感到寒冷。	Your knee feels cold.	你的膝部感到寒冷。
+14	KNEE	knee	minor	:You feel a minor frostbite in your knee.	:你的膝部感到轻微冻伤。	You feel a minor frostbite in your knee.	你的膝部感到轻微冻伤。
+14	KNEE	knee	serious	:You feel a serious frostbite in your knee.	:你的膝部感到严重冻伤。	You feel a serious frostbite in your knee.	你的膝部感到严重冻伤。
+14	KNEE	knee	severe	:You feel a severe frostbite in your knee.	:你的膝部感到重度冻伤。	You feel a severe frostbite in your knee.	你的膝部感到重度冻伤。
+15	CALF	calf	cold	!Your calf feels cold.	!你的小腿感到寒冷。	Your calf feels cold.	你的小腿感到寒冷。
+15	CALF	calf	minor	:You feel a minor frostbite in your calf.	:你的小腿感到轻微冻伤。	You feel a minor frostbite in your calf.	你的小腿感到轻微冻伤。
+15	CALF	calf	serious	:You feel a serious frostbite in your calf.	:你的小腿感到严重冻伤。	You feel a serious frostbite in your calf.	你的小腿感到严重冻伤。
+15	CALF	calf	severe	:You feel a severe frostbite in your calf.	:你的小腿感到重度冻伤。	You feel a severe frostbite in your calf.	你的小腿感到重度冻伤。
+16	FOOT	foot	cold	!Your foot feels cold.	!你的脚感到寒冷。	Your foot feels cold.	你的脚感到寒冷。
+16	FOOT	foot	minor	:You feel a minor frostbite in your foot.	:你的脚感到轻微冻伤。	You feel a minor frostbite in your foot.	你的脚感到轻微冻伤。
+16	FOOT	foot	serious	:You feel a serious frostbite in your foot.	:你的脚感到严重冻伤。	You feel a serious frostbite in your foot.	你的脚感到严重冻伤。
+16	FOOT	foot	severe	:You feel a severe frostbite in your foot.	:你的脚感到重度冻伤。	You feel a severe frostbite in your foot.	你的脚感到重度冻伤。

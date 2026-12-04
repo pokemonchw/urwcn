@@ -1,0 +1,11 @@
+domain	source	target
+conversation.corpse.named	dead small {0} the {1}	死去的{0}（小型{1}）
+conversation.corpse.named	dead big {0} the {1}	死去的{0}（大型{1}）
+conversation.corpse.named	dead {0} the {1}	死去的{0}（{1}）
+conversation.corpse.named	small {0} the {1} carcass	{0}（小型{1}）的尸体
+conversation.corpse.named	big {0} the {1} carcass	{0}（大型{1}）的尸体
+conversation.corpse.named	{0} the {1} carcass	{0}（{1}）的尸体
+conversation.corpse.named	dead small {0}	死去的小型{0}
+conversation.corpse.named	dead big {0}	死去的大型{0}
+conversation.corpse.named	small {0} carcass	小型{0}的尸体
+conversation.corpse.named	big {0} carcass	大型{0}的尸体

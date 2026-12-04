@@ -1,0 +1,92 @@
+native_producer	source_domain	native_text	chinese_text	branch_scope
+49B970	geography.direction	east	东方	其他原生标志候选
+49B970	geography.direction	east from here	此处东方	其他原生标志候选
+49B970	geography.direction	in the east	在东方	其他原生标志候选
+49B970	geography.direction	in the east from here	在此处东方	标志1的铁匠／智者指路候选
+49B970	geography.direction	directly in the east	在正东方	其他原生标志候选
+49B970	geography.direction	directly in the east from here	在此处正东方	标志1的铁匠／智者指路候选
+49B970	geography.direction	north-east	东北方	其他原生标志候选
+49B970	geography.direction	north-east from here	此处东北方	其他原生标志候选
+49B970	geography.direction	in the north-east	在东北方	其他原生标志候选
+49B970	geography.direction	in the north-east from here	在此处东北方	标志1的铁匠／智者指路候选
+49B970	geography.direction	directly in the north-east	在正东北方	其他原生标志候选
+49B970	geography.direction	directly in the north-east from here	在此处正东北方	标志1的铁匠／智者指路候选
+49B970	geography.direction	north	北方	其他原生标志候选
+49B970	geography.direction	north from here	此处北方	其他原生标志候选
+49B970	geography.direction	in the north	在北方	其他原生标志候选
+49B970	geography.direction	in the north from here	在此处北方	标志1的铁匠／智者指路候选
+49B970	geography.direction	directly in the north	在正北方	其他原生标志候选
+49B970	geography.direction	directly in the north from here	在此处正北方	标志1的铁匠／智者指路候选
+49B970	geography.direction	north-west	西北方	其他原生标志候选
+49B970	geography.direction	north-west from here	此处西北方	其他原生标志候选
+49B970	geography.direction	in the north-west	在西北方	其他原生标志候选
+49B970	geography.direction	in the north-west from here	在此处西北方	标志1的铁匠／智者指路候选
+49B970	geography.direction	directly in the north-west	在正西北方	其他原生标志候选
+49B970	geography.direction	directly in the north-west from here	在此处正西北方	标志1的铁匠／智者指路候选
+49B970	geography.direction	west	西方	其他原生标志候选
+49B970	geography.direction	west from here	此处西方	其他原生标志候选
+49B970	geography.direction	in the west	在西方	其他原生标志候选
+49B970	geography.direction	in the west from here	在此处西方	标志1的铁匠／智者指路候选
+49B970	geography.direction	directly in the west	在正西方	其他原生标志候选
+49B970	geography.direction	directly in the west from here	在此处正西方	标志1的铁匠／智者指路候选
+49B970	geography.direction	south-west	西南方	其他原生标志候选
+49B970	geography.direction	south-west from here	此处西南方	其他原生标志候选
+49B970	geography.direction	in the south-west	在西南方	其他原生标志候选
+49B970	geography.direction	in the south-west from here	在此处西南方	标志1的铁匠／智者指路候选
+49B970	geography.direction	directly in the south-west	在正西南方	其他原生标志候选
+49B970	geography.direction	directly in the south-west from here	在此处正西南方	标志1的铁匠／智者指路候选
+49B970	geography.direction	south	南方	其他原生标志候选
+49B970	geography.direction	south from here	此处南方	其他原生标志候选
+49B970	geography.direction	in the south	在南方	其他原生标志候选
+49B970	geography.direction	in the south from here	在此处南方	标志1的铁匠／智者指路候选
+49B970	geography.direction	directly in the south	在正南方	其他原生标志候选
+49B970	geography.direction	directly in the south from here	在此处正南方	标志1的铁匠／智者指路候选
+49B970	geography.direction	south-east	东南方	其他原生标志候选
+49B970	geography.direction	south-east from here	此处东南方	其他原生标志候选
+49B970	geography.direction	in the south-east	在东南方	其他原生标志候选
+49B970	geography.direction	in the south-east from here	在此处东南方	标志1的铁匠／智者指路候选
+49B970	geography.direction	directly in the south-east	在正东南方	其他原生标志候选
+49B970	geography.direction	directly in the south-east from here	在此处正东南方	标志1的铁匠／智者指路候选
+49BB30	geography.format	about %d kilometers	约%d公里	原格式与追加片段
+49BB30	geography.format	about %d miles	约%d英里	原格式与追加片段
+49BB30	geography.format	 or at least %d kilometers	，或至少%d公里	原格式与追加片段
+49BB30	geography.format	 or at least %d miles	，或至少%d英里	原格式与追加片段
+49BB30	geography.format	 away	相距%s	原格式与追加片段
+49BB30	geography.distance	less than a kilometer	不到一公里	短距离其他标志候选
+49BB30	geography.distance	half a kilometer	半公里	短距离其他标志候选
+49BB30	geography.distance	just a couple of kilometers	仅两三公里	短距离其他标志候选
+49BB30	geography.distance	less than a mile	不到一英里	短距离其他标志候选
+49BB30	geography.distance	half a mile	半英里	短距离其他标志候选
+49BB30	geography.distance	just a couple of miles	仅两三英里	短距离其他标志候选
+49BB30	geography.distance	over a week's walk	步行超过一周的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	a week's walk	步行一周的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	six day's walk	步行六天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	five day's walk	步行五天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	four day's walk	步行四天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	three day's walk	步行三天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	around three day's walk	步行约三天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	two day's walk	步行两天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	around two day's walk	步行约两天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	a day's walk	步行一天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	half a day's walk	步行半天的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	few hours walk	步行几小时的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	an hours walk	步行一小时的路程	步行标志的时长词，后续还需追加原数字距离
+49BB30	geography.distance	less than a kilometer away	相距不到一公里	标志1的铁匠／智者短距离候选
+49BB30	geography.distance	half a kilometer away	相距半公里	标志1的铁匠／智者短距离候选
+49BB30	geography.distance	just a couple of kilometers away	相距仅两三公里	标志1的铁匠／智者短距离候选
+49BB30	geography.distance	less than a mile away	相距不到一英里	标志1的铁匠／智者短距离候选
+49BB30	geography.distance	half a mile away	相距半英里	标志1的铁匠／智者短距离候选
+49BB30	geography.distance	just a couple of miles away	相距仅两三英里	标志1的铁匠／智者短距离候选
+49BB30	geography.distance	over a week's walk away	相距步行超过一周的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	a week's walk away	相距步行一周的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	six day's walk away	相距步行六天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	five day's walk away	相距步行五天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	four day's walk away	相距步行四天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	three day's walk away	相距步行三天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	around three day's walk away	相距步行约三天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	two day's walk away	相距步行两天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	around two day's walk away	相距步行约两天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	a day's walk away	相距步行一天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	half a day's walk away	相距步行半天的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	few hours walk away	相距步行几小时的路程	带away的步行词值；49BB30步行分支先追加数字距离
+49BB30	geography.distance	an hours walk away	相距步行一小时的路程	带away的步行词值；49BB30步行分支先追加数字距离

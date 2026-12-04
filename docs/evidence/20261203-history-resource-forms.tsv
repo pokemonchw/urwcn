@@ -11,8 +11,8 @@ CANT_PICK_CRAFTING	*	0041befb,0044cb2c	The {0} here aren't finished yet. You may
 CARRY_NOTHING	*	00455228,004ab5c2	{0} is not carrying anything!	{0}身上什么也没带！	c
 CARRY_TOO_HEAVY	*	0044c556,00459169	Burden of {0} is too much for {1} to carry!	{0}太重，{1}扛不动！	ic
 BURIED_IN_BOG		0041b52a	{0} is buried in the bog.	{0}陷进沼泽了。	i
-ICE_BREAKS	*	00492390,004a27a1	{0} falls through the ice.	{0}掉进了冰窟窿。	c
-ICE_CLIMB_SUCCESS	*	0049f168	{0} manages to get back on the ice.	{0}成功爬回了冰面。	c
+ICE_BREAKS	*	0049d9ef	{0} falls through the ice.	{0}掉进了冰窟窿。	c
+ICE_CLIMB_SUCCESS	*	0049e288	{0} manages to get back on the ice.	{0}成功爬回了冰面。	c
 NPC_DEATH	*	0042b6ec	{0} dies.	{0}死了。	c
 NPC_DEATH_PEACEFUL	*	0042b6f8	{0} sighs once, then stays laying dead still.	{0}叹了口气，随后躺着一动不动，死去了。	c
 NPC_DEATH_DROWN	*	0056b4be	{0} seems to have drowned.	{0}似乎溺死了。	c

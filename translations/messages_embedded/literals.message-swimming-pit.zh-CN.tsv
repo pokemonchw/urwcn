@@ -1,0 +1,13 @@
+# 51B830 swimming exertion branches, assembled for F6510 at 51B9FA.
+&You swim at ease.	&你游得很轻松。
+&You feel slightly fatigued from swimming.	&游泳让你感到有些疲劳。
+&You are moderately fatigued from swimming.	&游泳让你感到颇为疲劳。
+&You are lacking the strength to swim much longer.	&你已经没有多少力气继续游泳了。
+&You are exhausted and having trouble to keep afloat!	&你筋疲力尽，难以浮在水面上！
+&You struggle in the water with your last bit of strength! You are in danger of drowning!	&你用尽最后的力气在水中挣扎！你有溺水的危险！
+# 566190 native digging and filling branches, assembled for F6510 at 566403 / 5664E9.
+#You continue filling up the pit.	#你继续填坑。
+#You start digging a pit.	#你开始挖坑。
+#You start filling up the pit.	#你开始填坑。
+# 51EB90 stores the fixed dry-hide completion message into task record +184h.
+:The skin is now left to soak completely until it can be worked on.	:现在把皮留在水中充分浸泡，直到可以继续加工。

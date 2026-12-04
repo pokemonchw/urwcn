@@ -1,0 +1,25 @@
+# 518760 / 4BE870 / 4BEB50 names retained in native descriptors.
+item	pine bark chunk	松树皮块
+item	Pine bark chunk	松树皮块
+item	birch-bark strip	桦树皮条
+item	Birch-bark strip	桦树皮条
+item	birch-bark	桦树皮
+item	Birch-bark	桦树皮
+item	alder bark	桤树皮
+item	Alder bark	桤树皮
+item	aspen bark	山杨树皮
+item	Aspen bark	山杨树皮
+item	rowan bark	花楸树皮
+item	Rowan bark	花楸树皮
+# Complete 461CF0 history grammar, after F6510 case/control processing.
+message.history.tool	{0}{1}	{0}{1}
+message.history.tool	The {0} is {1} tool here	在这里，{0}是{1}的工具
+message.history.tool	the {0} is {1} tool here	在这里，{0}是{1}的工具
+message.history.tool	For one step that {0} is {1} tool	在其中一个步骤中，{0}是{1}的工具
+message.history.tool	for one step that {0} is {1} tool	在其中一个步骤中，{0}是{1}的工具
+message.history.tool	The {0} is used	使用{0}
+message.history.tool	the {0} is used	使用{0}
+message.history.tool	 but suffers from {0} quality.	，但{0}品质影响了它的表现。
+message.history.tool	 and its {0} quality certainly helps.	，{0}品质也确实有所帮助。
+message.history.tool	 and, what is worse, of {0} quality.	，更糟的是，它的品质还是{0}。
+message.history.tool	 even though its {0} quality counts.	，不过{0}品质仍有所帮助。

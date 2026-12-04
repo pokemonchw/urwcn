@@ -1,0 +1,10 @@
+branch	native_text	chinese_text	native_operand
+订单索引为-1	I'm sorry. There's a bug. I can't forge that.	抱歉，程序出了问题，我锻造不了那件东西。	无；原函数返回
+有效订单确认	Very well. You shall have %s.	很好，我会为你准备{0}。	实际订单物品；单件经原冠词函数，多件使用原名称
+单件制作时长	It will take me %s to make it.	做这件东西需要{0}。	TIMESPAN_DAY实际资源选择
+多件制作时长	It will take me %s to make them.	做这些东西需要{0}。	TIMESPAN_DAY实际资源选择
+单件付款说明	Come back then, and bring some goods to pay for it. Alright?	到时回来，带些货物支付这件东西的价钱，好吗？	无
+多件付款说明	Come back then, and bring some goods to pay for them. Alright?	到时回来，带些货物支付这些东西的价钱，好吗？	无
+接受选项	"Ok, it's a deal."	"好，就这么说定了。"	原命令BLACKSMITH FINALIZE ORDER和实际订单索引
+付款询问选项	"What do you want as a payment?"	"你想要什么作为报酬？"	原命令BLACKSMITH PAYMENT QUERY和实际订单索引
+改变主意选项	"Umm, I've changed my mind."	"嗯，我改主意了。"	原命令ASK BLACKSMITH SERVICES

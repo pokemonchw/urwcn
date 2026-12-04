@@ -1,5 +1,7 @@
 # 建造选项、子菜单与百科预览漏译
 
+**2026-12-04 审查更正，待整改：**下文“原生 UI 与限制”关于菜单缓存和真实输出密度的结论不能作为当前合规证明。`modules/adapter/native_menu_model.cpp::snapshot/capture_into/activate` 会保存并恢复整页菜单记录，`native_menu_component.cpp::paint` 与 `native_generic_menu_language.inc::menu` 会主动重建该页面；这影响建造菜单及共用菜单的显示和选择生命周期。`native_targets.cpp::promote/replace_surface` 替换、放大主表面和缓存的实现也不符合当前原生目标要求，尚未确认可供这些页面使用的原生高清文字目标。上述旧实现及文档所述结论均待整改，既有发布不能证明其合规；具体审查见[原生 UI 所有权记录](20261111-conversation-all-text.md)。
+
 2026-11-12（Asia/Shanghai）。对象为截图中的Windows x86《不真实的世界》3.89.1 / Steam Build 26139145。源码已补接建造选项、木建筑、科塔帐篷三个菜单的实际原生消费者，并补齐两条菜单百科预览调用和图形预览标题。完整范围与逐分支处理见[分支清单](20261112-building-menu-branches.md)。
 
 本记录保留上一阶段实际交付，不表示当时已完成全部业务分支。用户后续指出箭矢及材料说明仍漏译，范围已纠正为所有手工制作后续分支和消息，见[完整业务记录](20261112-handcraft-business-native.md)。

@@ -1,0 +1,25 @@
+resource	native_call	selector	native_template	chinese_template
+DO_OPEN_DOOR	49E4D6→49E4DF / 4A31D9→4A31E0	PC	{OPEN_DOOR}You open the door.	{OPEN_DOOR}你打开了门。
+DO_OPEN_DOOR	49E4D6→49E4DF	*	{OPEN_DOOR}<npc_desc> opens a door.	{OPEN_DOOR}<npc_desc>打开了一扇门。
+DO_OPEN_DOOR	49E4D6→49E4DF	HEAR	{OPEN_DOOR}You hear a door opening.	{OPEN_DOOR}你听到开门声。
+DO_CLOSE_DOOR	49EBBB→49EBC4 / 4A33FC→4A3403	PC	{CLOSE_DOOR}You close the door.	{CLOSE_DOOR}你关上了门。
+DO_CLOSE_DOOR	49EBBB→49EBC4	*	{CLOSE_DOOR}<npc_desc> closes a door.	{CLOSE_DOOR}<npc_desc>关上了一扇门。
+DO_CLOSE_DOOR	49EBBB→49EBC4	HEAR	{CLOSES_DOOR}You hear a door closing.	{CLOSES_DOOR}你听到关门声。
+DO_OPEN_GATE	4A3223→4A31D9→4A31E0	PC	You open the gate.	你打开了栅门。
+DO_OPEN_GATE	4A3223→4A31D9→4A31E0	*	<npc_desc> opens a gate.	<npc_desc>打开了一扇栅门。
+DO_OPEN_GATE	4A3223→4A31D9→4A31E0	HEAR	You hear a gate being opened.	你听到栅门被打开的声音。
+DO_CLOSE_GATE	4A344D→4A33FC→4A3403	PC	You close the gate.	你关上了栅门。
+DO_CLOSE_GATE	4A344D→4A33FC→4A3403	*	<npc_desc> closes a gate.	<npc_desc>关上了一扇栅门。
+DO_CLOSE_GATE	4A344D→4A33FC→4A3403	HEAR	You hear a gate being closed.	你听到栅门被关上的声音。
+DO_TREECLIMB	41DDB1→41DDBE	*	<npc_desc> climbs up into a tree.	<npc_desc>爬上了一棵树。
+DO_TREECLIMB	41DDB1→41DDBE	HEAR	You hear branches rustling in the [IN_DIR:<npc_direction>].	你听到[IN_DIR:<npc_direction>]传来树枝的沙沙声。
+DO_LAND	41CF72→41CF7B	*	<npc_desc> lands down.	<npc_desc>落了下来。
+DO_LAND	41CF72→41CF7B	HEAR	You hear rustle of wings from the [IN_DIR:<npc_direction>].	你听到[IN_DIR:<npc_direction>]传来翅膀扑动的声音。
+DO_FLY	41D1A6→41D1AF	*	<npc_desc> flies up into the air.	<npc_desc>飞上天空。
+DO_FLY	41D1A6→41D1AF	HEAR	You hear rustle of wings from the [IN_DIR:<npc_direction>].	你听到[IN_DIR:<npc_direction>]传来翅膀扑动的声音。
+DO_DIVE	41D084→41D08D	*	{splash}<npc_desc> dives under the water.	{splash}<npc_desc>潜入水中。
+DO_DIVE	41D084→41D08D	HEAR	{splash}You hear a splash from the [IN_DIR:<npc_direction>].	{splash}你听到[IN_DIR:<npc_direction>]传来扑通一声。
+DO_DROP_DOWN	41D38C→41D395	*	<npc_defdesc> drops down on the ground.	<npc_defdesc>掉落在地。
+DO_DROP_DOWN	41D38C→41D395	HEAR	You hear a thud from the [IN_DIR:<npc_direction>].	你听到[IN_DIR:<npc_direction>]传来一声闷响。
+DO_FALL_PRONE	41D35D→41D364及41D3C9→41D3D2	PC	&You fall prone.	&你扑倒在地。
+DO_FALL_PRONE	41D35D→41D364及41D3C9→41D3D2	*	<npc_defdesc> falls prone.	<npc_defdesc>扑倒在地。

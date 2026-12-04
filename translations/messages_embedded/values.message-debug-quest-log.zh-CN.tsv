@@ -1,0 +1,3 @@
+# 575280 consumes the native P/EP branch after QUEST_LOGGER is set or cleared.
+message.debug.quest-log	P	任务日志已启用
+message.debug.quest-log	EP	任务日志已关闭

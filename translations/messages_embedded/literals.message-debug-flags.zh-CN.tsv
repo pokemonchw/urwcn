@@ -1,0 +1,18 @@
+# 57A876 clears the same native bit that 57A862 sets.
+clred	已清除
+# 5751E1 selects *.QST; 575200 clears each native actor quest reference.
+qkilled	任务已清除
+# 5710E7 toggles NEWGFX and the matching GUPD flag; input command is unchanged.
+gupd	新版图形已启用
+no gupd	新版图形已关闭
+# 57ADB2 toggles the time-and-items debug flag after the native message.
+dea	切换时间与物品调试
+# The 57B7F6 and 57B959 paths check the same buried-item record type.
+tres	宝藏
+# The native number prompt is shared by NPC and map-record branches.
+setmc | mc num?	设置对象 | 输入编号？
+setmc | select loc	设置地图对象 | 选择位置
+# 57AA08 selects the native success-roll debug mode.
+wizard suc - CF always	调试成功判定 - 始终大失败
+wizard suc - CS always	调试成功判定 - 始终大成功
+wizard suc - ML 80%, random	调试成功判定 - 技能等级 80%，随机

@@ -1,0 +1,15 @@
+unit	max_axis_difference	native_distance	chinese_distance	source_kind
+公里	1–4	half a kilometer away	相距半公里	geography.distance
+公里	5–9	less than a kilometer away	相距不到一公里	geography.distance
+公里	10–29	just a couple of kilometers away	相距仅两三公里	geography.distance
+公里	30	about 3 kilometers away	相距约3公里	geography.format
+公里	31–40	about 4 kilometers away	相距约4公里	geography.format
+公里	41–50	about 5 kilometers away	相距约5公里	geography.format
+公里	51–60	about 6 kilometers away	相距约6公里	geography.format
+公里	61–70	about 7 kilometers away	相距约7公里	geography.format
+英里	1–7	half a mile away	相距半英里	geography.distance
+英里	8–15	less than a mile away	相距不到一英里	geography.distance
+英里	16–47	just a couple of miles away	相距仅两三英里	geography.distance
+英里	48	about 3 miles away	相距约3英里	geography.format
+英里	49–64	about 4 miles away	相距约4英里	geography.format
+英里	65–70	about 5 miles away	相距约5英里	geography.format

@@ -1,0 +1,5 @@
+native_condition	native_result	chinese_source	producer	operand
+actor = -1	human	人	4AD57A..4AD5A4	none
+actor != -1; (known & 2) == 0; (known & 1) == 0; (category != 1 or debug == 0)	D	实际称谓的 npc 词值	4AD5A5..4AD5ED、4ADA31..4ADA4A、4ADAB2	D 为本次按原类别、类型和状态确定的描述
+actor != -1; (known & 2) == 0; ((known & 1) != 0 or (category == 1 and debug != 0))	N the D	N（D）	4ADA31..4ADA7F、4ADAB2	N 为原姓名；D 为本次原描述
+actor != -1; (known & 2) != 0	D called N	D，名叫N	4ADAB2..4ADB17	此分支在前述名称分支之后执行；原程序将首字节小写

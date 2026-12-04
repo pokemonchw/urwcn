@@ -1,0 +1,101 @@
+native_skill	selector	score_min	score_max	native_rating	native_full_sentence	chinese_full_sentence
+trapping	普通 0	0	4	unskilled	I reckon your trapping skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在设陷捕猎方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+trapping	普通 0	5	14	untrained	I reckon your trapping skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在设陷捕猎方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+trapping	普通 0	15	24	amateur	I reckon your trapping skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在设陷捕猎方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+trapping	普通 0	25	34	novice	I reckon your trapping skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在设陷捕猎方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+trapping	普通 0	35	39	adequate	I reckon your trapping skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在设陷捕猎方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+trapping	普通 0	40	44	adequate	I trust you are adequate already, but with my trapping experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在设陷捕猎方面的经验，我还是能教你进一步提高这些本领。
+trapping	普通 0	45	54	competent	I trust you are competent already, but with my trapping experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在设陷捕猎方面的经验，我还是能教你进一步提高这些本领。
+trapping	普通 0	55	64	skilled	I trust you are skilled already, but with my trapping experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在设陷捕猎方面的经验，我还是能教你进一步提高这些本领。
+trapping	普通 0	65	74	talented	I trust you are talented already, but with my trapping experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在设陷捕猎方面的经验，我还是能教你进一步提高这些本领。
+trapping	普通 0	75	80	expert	I trust you are expert already, but with my trapping experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在设陷捕猎方面的经验，我还是能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	0	4	unskilled	I reckon your tracking skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在追踪方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	5	14	untrained	I reckon your tracking skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在追踪方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	15	24	amateur	I reckon your tracking skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在追踪方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	25	34	novice	I reckon your tracking skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在追踪方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	35	39	adequate	I reckon your tracking skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在追踪方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	40	44	adequate	I trust you are adequate already, but with my tracking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在追踪方面的经验，我还是能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	45	54	competent	I trust you are competent already, but with my tracking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在追踪方面的经验，我还是能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	55	64	skilled	I trust you are skilled already, but with my tracking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在追踪方面的经验，我还是能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	65	74	talented	I trust you are talented already, but with my tracking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在追踪方面的经验，我还是能教你进一步提高这些本领。
+tracking	普通 1 / 外乡 1	75	80	expert	I trust you are expert already, but with my tracking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在追踪方面的经验，我还是能教你进一步提高这些本领。
+fishing	普通 2	0	4	unskilled	I reckon your fishing skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在捕鱼方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+fishing	普通 2	5	14	untrained	I reckon your fishing skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在捕鱼方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+fishing	普通 2	15	24	amateur	I reckon your fishing skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在捕鱼方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+fishing	普通 2	25	34	novice	I reckon your fishing skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在捕鱼方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+fishing	普通 2	35	39	adequate	I reckon your fishing skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在捕鱼方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+fishing	普通 2	40	44	adequate	I trust you are adequate already, but with my fishing experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在捕鱼方面的经验，我还是能教你进一步提高这些本领。
+fishing	普通 2	45	54	competent	I trust you are competent already, but with my fishing experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在捕鱼方面的经验，我还是能教你进一步提高这些本领。
+fishing	普通 2	55	64	skilled	I trust you are skilled already, but with my fishing experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在捕鱼方面的经验，我还是能教你进一步提高这些本领。
+fishing	普通 2	65	74	talented	I trust you are talented already, but with my fishing experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在捕鱼方面的经验，我还是能教你进一步提高这些本领。
+fishing	普通 2	75	80	expert	I trust you are expert already, but with my fishing experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在捕鱼方面的经验，我还是能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	0	4	unskilled	I reckon your bow skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在弓方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	5	14	untrained	I reckon your bow skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在弓方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	15	24	amateur	I reckon your bow skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在弓方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	25	34	novice	I reckon your bow skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在弓方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	35	39	adequate	I reckon your bow skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在弓方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	40	44	adequate	I trust you are adequate already, but with my bow experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在弓方面的经验，我还是能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	45	54	competent	I trust you are competent already, but with my bow experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在弓方面的经验，我还是能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	55	64	skilled	I trust you are skilled already, but with my bow experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在弓方面的经验，我还是能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	65	74	talented	I trust you are talented already, but with my bow experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在弓方面的经验，我还是能教你进一步提高这些本领。
+bow	普通 3 / 外乡 2	75	80	expert	I trust you are expert already, but with my bow experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在弓方面的经验，我还是能教你进一步提高这些本领。
+hideworking	普通 4	0	4	unskilled	I reckon your hideworking skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在制革方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+hideworking	普通 4	5	14	untrained	I reckon your hideworking skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在制革方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+hideworking	普通 4	15	24	amateur	I reckon your hideworking skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在制革方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+hideworking	普通 4	25	34	novice	I reckon your hideworking skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在制革方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+hideworking	普通 4	35	39	adequate	I reckon your hideworking skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在制革方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+hideworking	普通 4	40	44	adequate	I trust you are adequate already, but with my hideworking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在制革方面的经验，我还是能教你进一步提高这些本领。
+hideworking	普通 4	45	54	competent	I trust you are competent already, but with my hideworking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在制革方面的经验，我还是能教你进一步提高这些本领。
+hideworking	普通 4	55	64	skilled	I trust you are skilled already, but with my hideworking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在制革方面的经验，我还是能教你进一步提高这些本领。
+hideworking	普通 4	65	74	talented	I trust you are talented already, but with my hideworking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在制革方面的经验，我还是能教你进一步提高这些本领。
+hideworking	普通 4	75	80	expert	I trust you are expert already, but with my hideworking experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在制革方面的经验，我还是能教你进一步提高这些本领。
+herblore	普通 5	0	4	unskilled	I reckon your herblore skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在草药知识方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+herblore	普通 5	5	14	untrained	I reckon your herblore skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在草药知识方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+herblore	普通 5	15	24	amateur	I reckon your herblore skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在草药知识方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+herblore	普通 5	25	34	novice	I reckon your herblore skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在草药知识方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+herblore	普通 5	35	39	adequate	I reckon your herblore skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在草药知识方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+herblore	普通 5	40	44	adequate	I trust you are adequate already, but with my herblore experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在草药知识方面的经验，我还是能教你进一步提高这些本领。
+herblore	普通 5	45	54	competent	I trust you are competent already, but with my herblore experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在草药知识方面的经验，我还是能教你进一步提高这些本领。
+herblore	普通 5	55	64	skilled	I trust you are skilled already, but with my herblore experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在草药知识方面的经验，我还是能教你进一步提高这些本领。
+herblore	普通 5	65	74	talented	I trust you are talented already, but with my herblore experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在草药知识方面的经验，我还是能教你进一步提高这些本领。
+herblore	普通 5	75	80	expert	I trust you are expert already, but with my herblore experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在草药知识方面的经验，我还是能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	0	4	unskilled	I reckon your spear skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在长矛方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	5	14	untrained	I reckon your spear skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在长矛方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	15	24	amateur	I reckon your spear skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在长矛方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	25	34	novice	I reckon your spear skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在长矛方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	35	39	adequate	I reckon your spear skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在长矛方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	40	44	adequate	I trust you are adequate already, but with my spear experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在长矛方面的经验，我还是能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	45	54	competent	I trust you are competent already, but with my spear experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在长矛方面的经验，我还是能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	55	64	skilled	I trust you are skilled already, but with my spear experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在长矛方面的经验，我还是能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	65	74	talented	I trust you are talented already, but with my spear experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在长矛方面的经验，我还是能教你进一步提高这些本领。
+spear	普通 6 / 外乡 4	75	80	expert	I trust you are expert already, but with my spear experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在长矛方面的经验，我还是能教你进一步提高这些本领。
+stealth	外乡 0	0	4	unskilled	I reckon your stealth skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在潜行方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+stealth	外乡 0	5	14	untrained	I reckon your stealth skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在潜行方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+stealth	外乡 0	15	24	amateur	I reckon your stealth skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在潜行方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+stealth	外乡 0	25	34	novice	I reckon your stealth skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在潜行方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+stealth	外乡 0	35	39	adequate	I reckon your stealth skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在潜行方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+stealth	外乡 0	40	44	adequate	I trust you are adequate already, but with my stealth experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在潜行方面的经验，我还是能教你进一步提高这些本领。
+stealth	外乡 0	45	54	competent	I trust you are competent already, but with my stealth experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在潜行方面的经验，我还是能教你进一步提高这些本领。
+stealth	外乡 0	55	64	skilled	I trust you are skilled already, but with my stealth experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在潜行方面的经验，我还是能教你进一步提高这些本领。
+stealth	外乡 0	65	74	talented	I trust you are talented already, but with my stealth experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在潜行方面的经验，我还是能教你进一步提高这些本领。
+stealth	外乡 0	75	80	expert	I trust you are expert already, but with my stealth experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在潜行方面的经验，我还是能教你进一步提高这些本领。
+sword	外乡 3	0	4	unskilled	I reckon your sword skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在剑方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+sword	外乡 3	5	14	untrained	I reckon your sword skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在剑方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+sword	外乡 3	15	24	amateur	I reckon your sword skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在剑方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+sword	外乡 3	25	34	novice	I reckon your sword skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在剑方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+sword	外乡 3	35	39	adequate	I reckon your sword skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在剑方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+sword	外乡 3	40	44	adequate	I trust you are adequate already, but with my sword experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在剑方面的经验，我还是能教你进一步提高这些本领。
+sword	外乡 3	45	54	competent	I trust you are competent already, but with my sword experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在剑方面的经验，我还是能教你进一步提高这些本领。
+sword	外乡 3	55	64	skilled	I trust you are skilled already, but with my sword experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在剑方面的经验，我还是能教你进一步提高这些本领。
+sword	外乡 3	65	74	talented	I trust you are talented already, but with my sword experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在剑方面的经验，我还是能教你进一步提高这些本领。
+sword	外乡 3	75	80	expert	I trust you are expert already, but with my sword experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在剑方面的经验，我还是能教你进一步提高这些本领。
+knife	外乡 5	0	4	unskilled	I reckon your knife skills are of unskilled level so I could surely teach you to improve with that a bit more.	我看你在刀方面的技艺等级是毫无技艺，所以我一定能教你进一步提高这些本领。
+knife	外乡 5	5	14	untrained	I reckon your knife skills are of untrained level so I could surely teach you to improve with that a bit more.	我看你在刀方面的技艺等级是未经训练，所以我一定能教你进一步提高这些本领。
+knife	外乡 5	15	24	amateur	I reckon your knife skills are of amateur level so I could surely teach you to improve with that a bit more.	我看你在刀方面的技艺等级是业余，所以我一定能教你进一步提高这些本领。
+knife	外乡 5	25	34	novice	I reckon your knife skills are of novice level so I could surely teach you to improve with that a bit more.	我看你在刀方面的技艺等级是初学，所以我一定能教你进一步提高这些本领。
+knife	外乡 5	35	39	adequate	I reckon your knife skills are of adequate level so I could surely teach you to improve with that a bit more.	我看你在刀方面的技艺等级是尚可，所以我一定能教你进一步提高这些本领。
+knife	外乡 5	40	44	adequate	I trust you are adequate already, but with my knife experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到尚可水平，不过凭我在刀方面的经验，我还是能教你进一步提高这些本领。
+knife	外乡 5	45	54	competent	I trust you are competent already, but with my knife experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到胜任水平，不过凭我在刀方面的经验，我还是能教你进一步提高这些本领。
+knife	外乡 5	55	64	skilled	I trust you are skilled already, but with my knife experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到熟练水平，不过凭我在刀方面的经验，我还是能教你进一步提高这些本领。
+knife	外乡 5	65	74	talented	I trust you are talented already, but with my knife experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到出众水平，不过凭我在刀方面的经验，我还是能教你进一步提高这些本领。
+knife	外乡 5	75	80	expert	I trust you are expert already, but with my knife experience I could teach you to improve with that a bit more.	我知道你在这方面已经达到专家水平，不过凭我在刀方面的经验，我还是能教你进一步提高这些本领。

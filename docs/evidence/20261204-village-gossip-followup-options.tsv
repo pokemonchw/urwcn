@@ -1,0 +1,9 @@
+native_condition	format_call_or_write	native_text	chinese_text	original_operand
+类型非2、3、4、5、6、7时保留默认选项	53A30D	"%s, huh?"	"{0}，是吗？"	所选人物记录+30h姓名
+类型7	53A32C	"Alright, and where is %s then?"	"好吧，那{0}在哪里？"	所选人物记录+30h姓名
+类型3	53A34B	"I might want to talk to %s."	"我想和{0}谈谈。"	所选人物记录+30h姓名
+类型5	53A36A	"I'd like to hear what %s has to say."	"我想听听{0}有什么话要说。"	所选人物记录+30h姓名
+类型6	53A389	"Okay, but where can I find %s?"	"好吧，我在哪里能找到{0}？"	所选人物记录+30h姓名
+类型2，人物类别为0Eh，或类别为0Fh且人物记录+8h原字符串包含girl	53A3C6	"Where can I find her?"	"我在哪里能找到她？"	无
+类型2，前述人物类别与原字符串条件均不成立	53A3DE	"Where can I find him?"	"我在哪里能找到他？"	无
+类型4	53A413	"Where can I find %s then?"	"那么，我在哪里能找到{0}？"	所选人物记录+30h姓名

@@ -6,6 +6,13 @@ Status lend_hud_command(const NativeEvent& e) {
     std::vector<char> encoded;
     auto status=hud_translate(TextComponent::message_value,native_hud_language::command.c_str(),
         "hud.command",encoded);
+    if(status==Status::unavailable) {
+        std::string native;status=decode_parser_original(ptr<char>(e.arguments[0]),native);
+        if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+        if(status==Status::ok) native_component_binding::note_original_for_consumer(e,native.c_str());
+        if(status!=Status::ok) return status;
+        return lend_text(e,encoded,e.arguments[0],Scope::text);
+    }
     if(status!=Status::ok) return status;
     // F9109 compares >26; F910E retains 24 bytes and adds two dots.
     status=native_text_limit(encoded,26*8,24*8,e.arguments[2]&1u);
@@ -73,8 +80,11 @@ Status paragraph_source(const NativeEvent& e,u32 index) {
     const auto* original=ptr<char>(e.frame->edx);
     const auto source=index<2 ? message_source_lookup("hud.map",original) : message_source_bound(original);
     std::string utf8;auto status=message_project_source(source,true,utf8);
-    if(status!=Status::ok) return status;
-    std::vector<char> encoded;status=codec(layout_op::encode_native,utf8.c_str(),encoded);
+    std::vector<char> encoded;
+    if(status==Status::unavailable) {
+        status=decode_parser_original(original,utf8);
+        if(status==Status::ok) status=encode_component_original(utf8.c_str(),encoded);
+    } else if(status==Status::ok) status=codec(layout_op::encode_native,utf8.c_str(),encoded);
     if(status!=Status::ok) return status;
     // Feed complete glyph words to the existing 162300 parser. 10EFD0 owns
     // line selection, spacing, width/height measurement and both final draws.
@@ -141,7 +151,7 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
             auto prefix=same ? native_message_source::original("") : windows_messages::values.at(owner).text;
             bind_format(owner,native_message_source::concat({std::move(prefix),
                 message_source_lookup("hud.map","<indblue>informant: </indblue><infoblue>"),
-                message_source_identity(ptr<char>(e.frame->eax)),native_message_source::original("</infoblue><br>")}));
+                message_source_bound(ptr<char>(e.frame->eax)),native_message_source::original("</infoblue><br>")}));
         }
         return Status::ok;
     }
@@ -179,6 +189,10 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
             const auto source=message_source_bound(original);
             const auto key=windows_inventory::expression_key(source);
             status=resolve_display_text(TextComponent::native_message_expression,source.original.c_str(),key.c_str(),encoded);
+            if(status==Status::unavailable) {
+                std::string native;status=decode_parser_original(original,native);
+                if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+            }
         }
         if(status!=Status::ok) return status;
         render::Metrics measured{};status=metrics_at_outline(encoded.data(),0,measured);
@@ -207,6 +221,13 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
         std::vector<char> encoded;
         const auto key=windows_inventory::expression_key(source);
         auto status=resolve_display_text(TextComponent::native_message_expression,source.original.c_str(),key.c_str(),encoded);
+        if(status==Status::unavailable) {
+            std::string native;status=decode_parser_original(ptr<char>(e.arguments[0]),native);
+            if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+            if(status==Status::ok) native_component_binding::note_original_for_consumer(e,native.c_str());
+            if(status!=Status::ok) return status;
+            return lend_text(e,encoded,e.arguments[0],Scope::text);
+        }
         if(status!=Status::ok) return status;
         status=native_text_limit(encoded,24*8,23*8,e.arguments[2]&1u);
         if(status!=Status::ok) return status;

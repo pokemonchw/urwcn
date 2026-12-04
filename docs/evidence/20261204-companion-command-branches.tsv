@@ -1,0 +1,30 @@
+原入口	原条件或命令	原选项／答复	现有中文	原动作或后续
+5451A0	A	Attack	攻击	单人或原名单逐人输出 PET_PHRASE:ATTACK；原选择取消输出 !Canceled.；无目标使用 GOOF_NO_CREATURE；有效目标交 533620
+5451A0	F	Light a fire	生火	单人或原名单逐人调用 544070
+5451A0	B	Butcher and skin a carcass	分割尸体并剥皮	单人或原名单逐人调用 544F70
+5451A0	R	Roast some meat	烤一些肉	单人或原名单逐人调用 545050
+5451A0	T	Fell some trees	砍一些树	单人或原名单逐人调用 544190
+5451A0	L	Carve trunks into logs	将树干加工为原木	单人或原名单逐人调用 544290
+5451A0	O	Split trunks into boards	将树干劈成木板	单人或原名单逐人调用 544910
+5451A0	非群体且人物标志 200h 未置；S	Stay here	留在这里	5432D0 原返回值决定接受或拒绝
+5451A0	非群体且人物标志 200h 已置；S	Start following again	重新开始跟随	原状态更新后发出答复
+5451A0	人物任务首项非零；X	Stop your tasks	停止工作	原函数清除单人或原名单的任务字段并发出答复
+5451A0	原名单至少两人且当前非群体；+	Group command	群体命令	原函数重建群体指令菜单
+5451A0	原名单至少两人且当前为群体；-	Group command off	关闭群体命令	原函数重建单人指令菜单
+5451A0	非群体／群体标题	COMPANION COMMANDS / COMPANION GROUP COMMANDS	同伴命令 / 同伴群体命令	5002B0 原生菜单
+5451A0	选择停止任务 X	As you wish.	如你所愿。	单人或原名单逐人调用 4258B0
+5451A0	选择 S 且人物标志 200h 已置	Alright, let's move together again.	好，我们继续同行吧。	原状态更新后调用 4258B0
+5451A0	选择 S 且人物标志 200h 未置，5432D0 返回非零	Alright, I will stay here. But whatever you have in mind don't let it take for too long.	好，我会留在这里。不管你有什么打算，都别让我等太久。	调用 4258B0 并更新原状态
+5451A0	选择 S 且人物标志 200h 未置，5432D0 返回零	No, I won't stay here. We need to find a decent place where I can wait.	不，我不会留在这里。我们得找个像样的地方让我等。	调用 4258B0
+544070	424720(150) 返回 -2	But we have a perfectly good fire already burning.	可我们已经有一堆好好的火在烧了。	4258B0 人物说话
+544070	424720(150) 返回 -1	I'm afraid I'm unable to light a proper fire here.	恐怕我没法在这里生起一堆像样的火。	4258B0 人物说话
+544070	424720(150) 返回其他值	Ok, I'll go light a fire.	好，我去生火。	4258B0 人物说话
+544190	424720(200) 返回 -1	I will, as soon as you make sure I have proper equipment and we have proper trees around here.	只要你替我备好合适的工具，并确保附近有合适的树木，我就会动手。	4258B0 人物说话
+544190	424720(200) 返回其他值	Very well. I go fell some good, big trunks down.	好，我去砍些又好又大的树干。	随后原函数继续调用 424720 并由 4258B0 说话
+544290 / 544910	原槽及物品搜索未满足路径	I will, as soon as you make sure I have proper equipment and there are proper trunks around.	只要你替我备好合适的工具，并确保附近有合适的树干，我就会动手。	4258B0 人物说话
+544290	原槽及物品搜索进入开始削木路径	Very well. I'll start carving.	好，我开始削木头。	4258B0 人物说话
+544910	原槽及物品搜索进入开始劈木路径	Very well. I'll start splitting.	好，我开始劈木头。	4258B0 人物说话
+544F70	420530(1) 返回 0	I'm afraid there is nothing butcher here. Bring me at a carcass if there is one.	恐怕这里没有可以分割的猎物。要是有兽尸，拿来给我吧。	4258B0 人物说话
+544F70	420530(1) 返回非零	I will do my best.	我会尽力。	4258B0 人物说话
+545050	原可用槽和 421560 选择满足开始条件	Very well. I'll start roasting.	好，我开始烤肉。	4258B0 人物说话
+545050	原搜索未进入开始条件	I don't have anything to cook.	我没有可以烹饪的东西。	4258B0 人物说话

@@ -1,0 +1,13 @@
+skill_byte_min	skill_byte_max	native_rating	native_quality	native_text	chinese_text
+0	4	unskilled	decent	I'm unskilled in what I do, and my goods are of decent quality.	我的手艺等级为毫无技艺，做出的东西具有尚可的品质。
+5	14	untrained	decent	I'm untrained in what I do, and my goods are of decent quality.	我的手艺等级为未经训练，做出的东西具有尚可的品质。
+15	24	amateur	decent	I'm amateur in what I do, and my goods are of decent quality.	我的手艺等级为业余，做出的东西具有尚可的品质。
+25	34	novice	decent	I'm novice in what I do, and my goods are of decent quality.	我的手艺等级为初学，做出的东西具有尚可的品质。
+35	44	adequate	decent	I'm adequate in what I do, and my goods are of decent quality.	我的手艺等级为尚可，做出的东西具有尚可的品质。
+45	54	competent	decent	I'm competent in what I do, and my goods are of decent quality.	我的手艺等级为胜任，做出的东西具有尚可的品质。
+55	64	skilled	decent	I'm skilled in what I do, and my goods are of decent quality.	我的手艺等级为熟练，做出的东西具有尚可的品质。
+65	70	talented	decent	I'm talented in what I do, and my goods are of decent quality.	我的手艺等级为出众，做出的东西具有尚可的品质。
+71	74	talented	fine	I'm talented in what I do, and my goods are of fine quality.	我的手艺等级为出众，做出的东西具有精良的品质。
+75	84	expert	fine	I'm expert in what I do, and my goods are of fine quality.	我的手艺等级为专家，做出的东西具有精良的品质。
+85	94	master	masterwork	I'm master in what I do, and my goods are of masterwork quality.	我的手艺等级为大师，做出的东西具有杰作级的品质。
+95	255	grandmaster	masterwork	I'm grandmaster in what I do, and my goods are of masterwork quality.	我的手艺等级为宗师，做出的东西具有杰作级的品质。

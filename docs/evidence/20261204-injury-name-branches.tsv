@@ -1,0 +1,26 @@
+producer_branch	native_selector	native_address	native_text	chinese_text	scope
+4D4EF0 固定分支	10	0x5a5120	Influenza	流感	固定疾病名称；调用方仍按原状态选择
+4D4EF0 固定分支	11	0x5a512c	Plague	瘟疫	固定疾病名称；调用方仍按原状态选择
+4D4EF0 固定分支	20	0x5a5134	Nausea	恶心	固定疾病名称；调用方仍按原状态选择
+4D4EF0 固定分支	21	0x5a513c	Stomach-ache	胃痛	固定疾病名称；调用方仍按原状态选择
+4D4EF0 固定分支	23	0x5a5170	Poisoning	中毒	固定疾病名称；调用方仍按原状态选择
+4D4EF0 固定分支	24	0x5a517c	Deadly poisoning	致命中毒	固定疾病名称；调用方仍按原状态选择
+4D4EF0 固定分支	25	0x5a514c	Nausea and altered consciousness	恶心与意识异常	固定疾病名称；调用方仍按原状态选择
+4D4EF0 原始伤势表候选	4	0x5e6316	Bruise 	瘀伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	5	0x5e6348	Fracture 	骨折	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	6	0x5e637a	Crush 	压伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	7	0x5e63ac	Shallow cut 	浅割伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	8	0x5e63de	Serious cut 	严重割伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	9	0x5e6410	Deep cut 	深割伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	10	0x5e6442	Minor puncture 	轻微刺伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	11	0x5e6474	Serious puncture 	严重刺伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	12	0x5e64a6	Deep puncture 	深刺伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	13	0x5e64d8	Minor burn 	轻微烧伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	14	0x5e650a	Serious burn 	严重烧伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	15	0x5e653c	Grievous burn 	重度烧伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	16	0x5e656e	Minor frost 	轻微冻伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	17	0x5e65a0	Frostbite 	冻伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	18	0x5e65d2	Severe frostbite 	重度冻伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	19	0x5e6604	Shallow tear 	浅撕裂伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	20	0x5e6636	Serious bite 	严重咬伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右
+4D4EF0 原始伤势表候选	21	0x5e6668	Grievous bite 	重度咬伤	索引为 param_2+3*param_1；不代表所有索引组合可达，随后追加部位及可选左右

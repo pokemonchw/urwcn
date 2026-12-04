@@ -1,4 +1,7 @@
 # Original fixed inputs to the native debug message wrapper.
+DEBUG: <npc_desc> piiloutuu	调试：角色描述躲藏起来
+#Reading NPC objs - please wait...	#正在读取角色物品，请稍候……
+setnpc | select loc	设置角色 | 选择位置
 tehdään eläimen lempipaikka. rutiini vaiheessa.	正在生成动物的偏好地点。例程进行中。
 Saalistus ohi - ei löydetty koordinaatteja	觅食结束——未找到坐标
 Riista accepted	猎物已接受

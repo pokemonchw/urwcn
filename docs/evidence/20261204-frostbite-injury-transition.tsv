@@ -1,0 +1,4 @@
+native_cold_level	native_display_severity	native_injury_grade	native_injury_type	native_name_index	native_injury_name	chinese_injury_name
+2	minor	1	5	16	Minor frost 	轻微冻伤
+3	serious	2	5	17	Frostbite 	冻伤
+4	severe	3	5	18	Severe frostbite 	重度冻伤

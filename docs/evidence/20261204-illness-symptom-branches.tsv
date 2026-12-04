@@ -1,0 +1,16 @@
+native_display_call	native_condition	native_text	chinese_text
+00433088	原效果标志位 2；设置类型20后	:You are starting to feel slightly nauseous.	:你开始感到有些恶心。
+00433125	原效果标志位 40h；设置类型21后	:You feel burning sensation in your stomach.	:你感到胃里灼热。
+00433150	原效果标志位 10h；设置类型24前	:You start to feel very sick.	:你开始感到十分难受。
+004331d5	原效果标志位 20h；设置类型23前	:You start to feel nauseous and weak.	:你开始感到恶心乏力。
+004332e7	原记录类型24或26，原随机分支选择	You feel poisoning growing in your body.	你感觉体内的毒性正在加剧。
+00433358	原记录类型21，原随机分支选择且对应效果标志未置位	!Ouch! Sudden pain in your stomach drops you down on your knees.	!哎哟!腹部突然剧痛，你跪倒在地。
+00433467	原记录类型22或23、等级大于3，原随机分支选择	You feel feverish.	你感到发热。
+0046d965	原函数判断未发现类型10记录时	&A-a-a-choo! You suddenly sneeze. Maybe you are about to catch a cold.	&阿、阿、阿嚏!你突然打了个喷嚏，也许是要感冒了。
+0043338e	类型21腹痛提示后，原人物姿态字段为零	&You fall prone.	&你扑倒在地。
+00432d41	432D10 每次原调用	:You feel very sick and like you are going to throw up...	:你感到十分恶心，快要吐了……
+00432d61	432D10 的439220结果小于2	!Barf! You suddenly vomit!	!呕!你突然吐了出来!
+00432e23	432D80 随机选择进入切换且效果状态原本非零	:You suddenly feel like waking up from a dream.	:你突然觉得自己仿佛从梦中醒来。
+00432e2d	432D80 随机选择进入切换且效果状态原本非零	World around you stops moving and altering.	周围的世界不再摇动变幻。
+00432e45	432D80 随机选择进入切换且效果状态原本为零	:You feel like quickly diving into a dream-like world.	:你感觉自己迅速坠入了梦境般的世界。
+00432e4f	432D80 随机选择进入切换且效果状态原本为零	!World around you starts to move and alter its form strangely.	!周围的世界开始摇动，形状也诡异地变化。

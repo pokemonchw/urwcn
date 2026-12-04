@@ -944,6 +944,9 @@
 
 // 483E80/484000/484160/484210 select fixed reputation values, including empty.
 {"","reputation","",';'},
+// 5601C0 selects this authored title when the original reputation is empty.
+{"adventurer","reputation","adventurer",';'},
+{"Adventurer","reputation","adventurer",';'},
 {"cheater","reputation","cheater",';'},
 {"Cheater","reputation","cheater",';'},
 {"unreliable bargainer","reputation","unreliable bargainer",';'},

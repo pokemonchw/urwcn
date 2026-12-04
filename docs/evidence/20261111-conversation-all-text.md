@@ -4,6 +4,14 @@
 
 日期：2026-11-11，Asia/Shanghai。对象：Windows x86《不真实的世界》3.89.1 / Steam Build 26139145，PE SHA-256 `c6ed73642c1b1cb1f86b818c7586224398c2f0554f6114ced31bc40ff071806d`。本文代码地址为 RVA；提取清单、反汇编及反编译标识使用 VA，基址 `400000h`。
 
+2026-12-04 继续审查旧 Menu 重建发现独立待整改边界：`native_menu_component.cpp::resolve_binding` 在旧绑定的投影返回 `unavailable` 时将该状态交给 `lend/measure_row`，后者设置 `paint_result`；`native_menu_component::paint` 再返回该状态，而 `native_generic_menu_language.inc::menu` 只在状态为 OK 时清除 HUD 重绘待处理标志。由英文状态进入、且随后语言重建时旧绑定才变为不可翻译的 Menu，不能仅凭当次库存构造入口的原文处理认定该重绘已闭合。这是当前源码控制流的静态发现，不声称已经观察到闪烁；旧 Menu 自行保存和恢复页面记录本身也仍违反用户规定，位置与影响见下文。需要在确认的原生显示输入和原生缓存生命周期中处理，不能从旧 Mod 页面快照猜测完整原生行。没有修改该旧重建路径、运行游戏或测试。
+
+补充该旧 Menu 的确切位置与影响：`native_menu_model.cpp::snapshot/capture_into` 复制并持有完整原菜单头、行和文字绑定；`activate` 将保存记录写回游戏的全局菜单数据；`native_menu_component.cpp::paint` 暂存当前菜单，再把保存的页面头和行写入原地址并主动调用 `CFFB0`，随后恢复暂存内容。`native_generic_menu_language.inc::menu` 可调用该重绘。即使随后由原生函数测宽和画行，页面记录、活动实例和重绘时机仍由 Mod 管理，影响菜单显示及输入所有权，待按已确认的原生菜单和缓存生命周期整改；不能将此路径视为原生缓存或因已发布而视为合规。
+
+原生 Menu 正在正常消费时，标题、行及附注调用已有实际文字参数，`D03BB/D07FB/D0A49` 的行测宽也有实际原生记录。现仅在这些非物化调用的投影返回 `unavailable` 时，分别编码该次实际调用参数或原生行作显示和测宽；不使用 Mod 保存的旧页记录。`paint` 物化期间的旧页失败、前置绑定本身失败、页面所有权和重绘待处理状态均不因此解决。此项为静态源码调整，未运行游戏或测试。
+
+请求 `48cc4e6ef745412fa9e87e42c01b675f`、批次 `26da65dcd175433f9477f5eca4878848` 编译 Adapter 成功，事务 `96e1af1361f443448debcc0e385f28f5` 正式发布；旧件在 `回收/20261204-065114-96e1af1361f443448debcc0e385f28f5/`。完整结果、日志及回执已读取，正式与构建 Adapter SHA-256 均为 `b238d724c68ff24ab71afc24a85e17cc15775576e2b005c9e275348f3d96cbae`；未请求 Reload。
+
 用户第二张截图确认：上一批仅补齐名称、标题与聊天方式菜单，NPC 问候正文、台词选项、告别及返回项仍漏译。此前标题批次的 Applied 不能证明正文已经处理。本批沿该页全部完整文本入口追溯来源，不以截图的某一句或一个智者作为词库边界。
 
 全程仅进行原 PE、资源文件与源码的离线反编译和静态审阅；未启动、关闭、重启或操作游戏，未模拟输入，未运行测试、产物或编写测试用例、断言。正式交接仅使用用户已经授权的驻留发布事务。
@@ -58,6 +66,10 @@
 
 逐指令依据见 [完整文字及索引边界](20261111-conversation-native-boundaries.asm)。
 
+**后续审查补正：**本节是当时的实现记录，不代表当前实现符合原生 UI 所有权约束。第 1 项保存并重演整段对话输入的 `native_conversation_language.inc::accepted/rebuild` 属于待整改的独立页面重建；第 5 项 `windows_conversation_text.inc::sidebar_item_width/sidebar_item_index` 自行决定侧栏截断位置，同样待整改。消息面板的 `native_message_flow.cpp::snapshot/paint` 保存整页记录及布局状态并重演文字，`native_parent_cache_language.inc` 参与缓存重建，也均待整改。下文关于“真实输出密度”的表述尚无已确认的原生高清文字目标依据：`native_targets.cpp::promote/replace_surface` 替换及放大目标的现状不满足该要求；视口和输出尺寸调用的实际证据及边界见 [原生渲染复查](20261203-trade-suggestion-native.md)。这些问题均未因先前编译、发布或 Applied 而解决。
+
+`4F9019` 聊天标题的本次原生文字绘制现不再登记独立中心，文字绘制也不再重新按栅格宽度居中；原 `4F9006` 的度量与游戏后续坐标运算保留。此局部变更及正式发布见 [聊天标题审查](20261111-chat-ui-native.md)，不消除上一段的页面重建、缓存或高清目标待整改项。
+
 1. `1339C6/134366` 保存原来已经接受的完整英文／UTF-8 输入；中文只借给本次原 word-flow。既有按 Root、speaker、paragraph 保存的原语义输入继续用于原背景和原双方 Panel 的完整重建，未增加页面中文快照、输出行或绘制贡献。
 2. 原 `133A16/1343A6` 标量读取已支持完整 UTF-8。本批在 `133A5D/1343EC` 的原 delimiter 分类结果处，使一个完整非 ASCII 字形也成为合法词元边界。原 `ADD ESP`、`TEST`、下一字符空格判断、宽度比较、换行及行距仍执行；原字宽与游标推进接口继续消费实际完整字形度量。两个原退出点释放当前输入借用。
 3. 普通菜单消费在原 `Choose a line / reaction:` 实例的 `button_row` 绑定完整后缀。当前已开菜单在实际 `1427FA` 等待返回边界、原完整重建之前补绑定同一批原行；随后原 Menu 物化、原选择框、命中、键帽和输入循环使用这些来源。
@@ -65,19 +77,39 @@
 5. 交易侧栏八个完整文字 CALL 全部消费对应语义。`134A04` 原 `sprintf` 完成后，其仅供侧栏显示的栈上 scratch 获得中文；真实物品、数量和原 producer 不改。`134A1C` 仅把原长度比较的操作数扩展为原8单位文本格的真实字宽，原 `CMP 1Ch / JB` 自己选择是否截断。被选中的原分支在 `134A23` 把原保留26格的索引换算为完整编码字形的字节索引；两条原 `MOV` 仍负责写点号及 NUL。其间临时借用 EBP 作该真实目标索引，`134A32` 根据原 CMP 的 carry 分支状态恢复 EBP，之后原 `MOV EAX,[surface]` 继续。没有独立裁剪回调、侧栏行槽、坐标表或绘制重放。
 6. 完整重建按 `141F70` 的真实条件恢复 `134790` 侧栏：`mode=3 && trade=0`，或 `trade=2`，或 `mode∈{2,3,10,11} && trade=1`。它只消费原交易状态，不接受物品、不生成报价、不重新分派选项或等待输入。此前文档将它与 `134B60/134C70` 一并列为业务生成不准确，已在两份原记录更正。
 
-本批沿既有完整原生组件目标和真实输出密度提交字形；不增加全局 SDL／逐像素跟踪、像素与 UTF-8 贡献记录、Present 前叠字或缓存文字重放。新增来源没有 UI 坐标、裁剪矩形、样式或延后绘制身份。
+本批新增来源没有 UI 坐标、裁剪矩形、样式或延后绘制身份。原文关于真实输出密度的结论已由上面的后续审查补正。
 
 ## 既有待整改项
+
+对截图体感短状态的 HUD 来源再作静态审查：`native_component_binding.cpp` 在 `4F9910` 状态摘要调用处保存 `HudStatusSummaryInputs`，其中包括体温、饥渴、精力、布局及样式字段；`summary_source/summary_reads` 曾在正常调用和组件重建时均替换原生读取。`55F486` 的原指令读取 `0A72BD14` 体温，而 `native_component_model.cpp` 的 `hud_status_summary` 会主动重入 `4F9910`，以 `summary_paint_source` 提供保存值。该机制让 Mod 持有并重建 HUD 摘要，影响截图相关体感短状态及相邻状态的恢复，尚不符合原生 UI 管理缓存和重绘的要求；不能把 `hud.condition` 词库覆盖或成功编译当作已解决。须沿原 HUD 构造、更新及缓存恢复调用确认不依赖 Mod 摘要快照的生命周期，再整体退役相关保存、重绘和原读取替换；目前没有据此修改游戏状态或推测替代入口。该结论仅基于源码和当前 PE 静态指令，没有运行游戏或测试。
+
+该版 `4F9910` 的五处已登记直接调用分别是 `458C77`、`489804`、`4FA744`、`5035CC` 和 `5845F6`；原调用的 `ECX` 分别为 1、0、0、1、1。`5845F6` 位于 `5837B0` 体感／冻伤处理末尾，游戏自行调用状态摘要更新；`4FA744` 位于 HUD 构造过程。现有 `native_component_model.cpp:657 → native_component_calls.cpp:187` 的重建调用则固定将 `ECX` 清零，并非沿上述原调用者选择。五处指令与这些前后关系仅证明已有原生更新机会，不证明任意父缓存恢复或语言切换都能安全重入任意一处；不应把它们当成已经确认的完整重绘接口。
+
+随后仅退役正常调用的状态读取替换：`summary_source` 不再从正在执行的组件调用查找保存值，只有旧 `hud_status_summary` 重建期间才返回 `summary_paint_source`。因此普通 `4F9910` 路径中的原读取指令继续执行，`55F486` 消费游戏当次体温；旧重建仍使用摘要快照，该保存和重建整体仍待整改。此修改不新增 UI 快照、布局或状态分支，不改变游戏数据。统一队列请求 `d02b81957d984934aa5b61df3d983542`、批次 `755af5181f144984bbed2dcf5d877440` 成功编译 Adapter 并以事务 `bfaa353e2d6549e0a6b0b56c54fd0da5` 正式发布；旧件位于 `回收/20261204-044043-bfaa353e2d6549e0a6b0b56c54fd0da5/`，正式与构建 Adapter SHA-256 均为 `421f512b1aa82ef9f99c4d0e32bdcd332929bff95498dbb436cd407d9b102ce6`。已读取完整结果、日志和发布回执；编译有既存警告，未请求 Reload，没有启动游戏、运行产物或测试。
+
+`4F9F70/4FA074/4FA27E` 均是 `4F9910` 内原生状态文字绘制。`hud_native.inc::hud_translate` 对这三个 `hud_condition` 入口现在直接解析词值并借给当次原调用，不再通过 `translate → native_component_binding::note_source` 登记额外的保留文字字段；原生调用、颜色、位置及 `hud.condition` 词库不变。`native_component_binding.cpp` 的文本组件构造仅接受显式来源，因而这些入口不再单独建立对应文本组件。旧的整体 `hud_status_summary` 模型和它的重建仍存在，不能据此认为 HUD 生命周期已完成整改。统一队列请求 `97903f1da44342648bc688642545a8ee`、批次 `0aabd6bf68054d7295e92dda00e65675` 成功编译 Adapter 并以事务 `34f317bfbaed4ccf897f7d98be075aa7` 正式发布；旧件位于 `回收/20261204-044142-34f317bfbaed4ccf897f7d98be075aa7/`，正式与构建 Adapter SHA-256 均为 `6cd0e4d2f4b2e8b4a4fe5d54569419f0b6d5b3e5f4d23f4720f4a6e9b645e1c2`。已读取完整结果、日志和回执，编译有既存警告，未请求 Reload；没有启动游戏或测试。
+
+同一 `4F9910` 的角色身份文字 `4FA3F2/4FA493/4FA4D8/4FA507` 也存在多余的独立组件记录：`hud_native.inc::hud_identity_display` 原先通过 `translate` 保存民族源及姓名前缀，两处绘制钩子再次测量并以当前位置反推出中心，交给 `native_component_binding::note_center`；后者可创建保留文字和位置的 `TextBlock`。现直接解析当次民族文本，不登记身份字段、前缀或中心；宽度仍在原 `4FA493` 度量扩展点返回，由 `4FA49A..4FA4A6` 的原指令完成居中，两处原文字调用只借用当次显示字符串。民族翻译不可用时按授权保留该次完整原生姓名及民族输入；其编码和原生绘制流程继续使用同一输入。这消除了该身份文字单独登记的重建来源，不解决整体 HUD 重建、表面替换或高清目标待确认问题。静态依据见 `20261019-hud-culture-identity.md`；没有运行游戏或测试。
+
+第一批请求 `1bcc7ac5a83343a99409a67bcdc95c1d`、批次 `ac5227cf1eed407f8dfc8facd3c23dbd` 因所用文本转换函数尚未声明而编译失败，没有正式发布；修正为该处已声明的原生文本解码函数后，请求 `e2f1ebb4465e40bcac4556d4f38afe64`、批次 `e8b6cbc0909f410d84d0e60be7d03cdf` 编译 Adapter 成功，事务 `0211fb2433794ad1b219e238cb27e7c6` 正式发布。旧文件保存在 `回收/20261204-055130-0211fb2433794ad1b219e238cb27e7c6/`；构建与正式 Adapter SHA-256 均为 `1f8bacfc2efc29c80ebafe074b34304d308fe29ec1081d365365ac8fee5d039c`，消息词库未变。已读取两个批次结果与完整日志、成功批次的发布回执；有既存编译警告，未请求 Reload，没有启动游戏或测试。
+
+继续核对调用图后更正：`native_component_model::paint` 虽包含摘要重绘代码，但当前项目内没有发现对该函数的调用或地址传递，`cmake/module.def` 导出模块 API 入口与模块描述符，不导出该函数；此前将这个具体摘要绘制描述成当前必然执行的重绘路径，静态依据不足。原先五处 `4F9910` 包装钩子仍会登记摘要组件，即使其绘制代码没有已知调用者，也会保留不应由 Mod 持有的状态。现移除这五处登记、全部 17 处摘要状态读取钩子以及摘要组件的新建入口；后续钩子编号保持不变，原 HUD 直接执行其调用和读取。旧 `HudStatusSummaryInputs` 序列化结构及 `native_component_model::paint` 中的摘要分支仍留在源码，后者未发现项目内调用者，待与其余旧组件代码一并退役；不能将该局部移除推广为其他 HUD、对话或消息重建已合规。
+
+上述移除先由请求 `1f3cd0a497584fc3a34d8db217f50828`、批次 `78cd216cfce544b49370927f2543c5ac` 编译并以事务 `719d174855454d83bed970b89254e7f4` 发布；随后去掉因此产生的未使用参数警告，请求 `c1c874e39b864012878cc98fc5f2556c`、批次 `d781e0f4621c4c4d9e53c4f2e6e2111e` 成功编译并以事务 `35dd3a08e205408fa73b92ea708b0ce7` 发布。旧件分别在 `回收/20261204-044352-719d174855454d83bed970b89254e7f4/` 和 `回收/20261204-044407-35dd3a08e205408fa73b92ea708b0ce7/`；当时正式与构建 Adapter SHA-256 均为 `c4aed25e79e3cb5acb7a5bc8437836e1c834c89adb1b504b60d749b1e546886c`。完整结果、日志和发布回执均已读取，未请求 Reload；没有启动游戏、运行产物或测试。
+
+进一步从全部项目源码核对 `native_component_model::paint`：除定义与声明外没有调用或取址；同名的 `native_renderer_component_model::paint` 属于另一套仍在使用的实现，不可混同。现移除前者的整个未调用重绘函数、仅供它使用的坐标求值及动作按钮重绘辅助，以及只在该函数中置真的技能帮助重绘标志和 `E0D22` 结束钩子。技能帮助的原指令继续执行；保留仍在使用的组件准备、原解析器、状态序列化，以及另一套 renderer、消息和菜单代码。`HudStatusSummaryInputs` 的旧序列化类型仍留在源码，其他实际在用的缓存与重建仍待整改，不因删除这段未调用代码视为完成。请求 `c0e470a0d94c4b14a076fc439a3c02ff`、批次 `e19ad43fdd5747158da8fff39184f5ea` 成功编译 Adapter，并以事务 `439f5d56af7544ffa13055245b708f2a` 正式发布；旧件在 `回收/20261204-044539-439f5d56af7544ffa13055245b708f2a/`，当前正式与构建 Adapter SHA-256 均为 `64c0db36ac1621d936ebc406c688f6b4a0e023e257139aa8c4da06d3c0fe7bf1`。已读取完整结果、日志及回执，编译有既存警告；未请求 Reload，没有运行游戏或测试。
 
 这些项目仍不符合当前原生 UI 所有权要求，不能因以前编译／发布完成就视为合规：
 
 | 文件与位置 | 影响 | 状态 |
 | --- | --- | --- |
 | `native_footer_component.cpp:88` 起 | Mod 计算主菜单署名间隔及 x | 待整改，本批聊天不调用 |
-| `module.cpp::enter_component_paint`，About 按钮中心例外 | Mod 从 Panel 输入计算按钮中心 | 待整改，本批不扩展 |
+| `module.cpp::enter_component_paint`，About 按钮中心例外 | 原实现由 Mod 从 Panel 输入计算中心并改写按钮左坐标 | 已撤销，原生坐标恢复；详情见 `20261110-about-button-position.md` |
 | `native_ui_scene.cpp:12` 起 | 历史 Child/Container 集合、序列化尚未完全退役 | 待整改，本批不据其恢复对话页面 |
 | `native_renderer_component_binding.cpp:39` 起 | Owner children 及历史物化代码仍保留 | 待整改，本批不新增 renderer 子项 |
-| `windows_inventory.inc:6` 的 `native_text_limit` 及其 inventory／HUD／百科调用 | 在投影／消费者侧自行截取前缀并加点号，尚未把该索引放回对应原生截断指令 | 待整改；本批侧栏不调用它，而扩展自己的已确认原生比较／索引边界 |
+| `windows_inventory.inc:7` 的 `native_text_limit` 及其 inventory／HUD／持用装备调用 | 在投影／消费者侧自行截取前缀并加点号，尚未把该索引放回对应原生截断指令 | 待整改；侧栏不调用它。百科 `43CC8A` 的既有预览作用域已移除此调用，按原生显示输入查词；其他页面不因此合规，见 [预览来源记录](20261203-history-observation.md) |
+
+本次再按调用关系补充父缓存审查：`native_parent_cache_language.inc:214` 起的 `culture/command/positioned_command/injuries/armour/inventory` 主动重入对应页面构造，`family` 根据保存的菜单及页面输入选择这些重建；`quantity_page` 还重建数量页并恢复选择和输入提示。另有 `restore_named_parent` 在原缓存恢复前触发 HUD 或对话重建。其影响不限于对话：文化、命令、伤情、防具、物品和数量页面也有被 Mod 重建的路径，不能仅以调用了原生函数就视为由原生 UI 管理生命周期。上述实现及相关页面状态仍待整体整改；现有证据尚不能证明任意被重入的构造函数可充当原生刷新接口，也不能通过增加快照补齐旧内容。这里只记录已发现的文件、位置和影响，没有运行游戏或测试。
 
 ## 交付状态
 
@@ -111,3 +143,37 @@
 | 已归档旧 messages.tsv | `c8b670d7fc349fd346ef323da6e8d3be09a67af78f56e8e87fe537549aec6d53` |
 
 源码修改、产物编译、正式发布与当前进程兼容交接均完成。根 `urwcn_launcher.exe` 仍使用同一份正式包；无需重启，也没有建立平行修复目录。Applied 只证明兼容交接完成，未运行测试或自行验收画面。上一批标题修正的回执单独保留在 [原记录](20261111-chat-ui-native.md)。
+
+继续审阅源码时，`native_message_flow.h::Record` 的旧注释称记录不含位置，但该结构实际包含带原光标坐标的 `PaginationSeed`，且 `native_message_flow.cpp::snapshot/paint` 仍保存并重演这些记录。`native_parent_cache_language.inc` 的旧注释也未指出它会调用 Mod 管理的 HUD／对话重建，`native_footer_component.h` 未指出 `native_footer_component.cpp::paint_text` 自行计算位置，`native_targets.cpp::promote/replace_surface` 仍替换和放大原生目标。现只修正这四处源码注释，明确文件、影响及待整改状态；没有删除这些实现或宣称原生所有权、高清目标问题已经解决。注释和本审查记录不改变运行行为，本轮没有编译、发布、运行游戏或测试。
+
+继续按当前项目的实际调用图回查 renderer 旧组件：`native_renderer_component_binding::paint` 除定义和声明外没有项目调用或取址；它单独调用的 `paint_hud`、`paint_heading_copy`、`native_renderer_component_model::paint` 和 `native_hud_icons::paint` 也没有其他调用者。`cmake/module.def` 与当前正式 DLL 的导出表均只暴露模块 API 和描述符。此前将 `native_renderer_component_model::paint` 笼统称为“仍在使用”缺少调用证据，现予更正：它只由上述无已知调用者的旧入口引用。
+
+现退役该 renderer 组件重绘入口、其专用 HUD／heading 复制、图标重演、组件坐标求值和专用 marked-button 重绘钩子，以及只供这些路径使用的资源事务和调用包装；普通原生 HUD 构造、图标事件、组件文字准备和原菜单行提交仍保留。`CFE08` 和 `116EA3` 的专用钩子不再安装，原指令继续执行，其他 Hook 编号和旧状态载荷结构不变。`native_renderer_component_binding::construct_known_map` 仍有 `native_generic_menu_language` 调用，其原生地图工厂路径予以保留；`urwcn_renderer_section` 仍由原生界面调用，也予以保留。
+
+此删除仅覆盖静态调用图中没有调用者的旧重绘路径，不表示此前整页对话／消息重建、Scene 与 renderer 子项快照、主菜单页脚布局或高清目标问题已经整改；上述实际保留路径仍待处理。依据是当前源码、构建导出清单及正式 DLL 的只读导出表；没有启动游戏、注入、运行测试或创建断言。
+
+补充定位已存在的段落来源重放：`native_component_binding.cpp::observe_parser` 在通用 `562300` 入口把片段及原生构词操作写入 `builder.fragments` 和 `builder_nodes`，`restore_native_builder/parse_prepared` 随后再次调用原生重置、追加和语法操作重建段落。此状态由 Mod 而非原 UI 生命周期管理，人物查看页等调用也会经过该入口；它与本文件所列页面快照、重建和缓存问题相关，待迁回已确认的原生文本构建与缓存生命周期。当前没有删除或宣称其合规，也不以编译或正式发布代替整改；没有运行游戏或测试。
+
+源码保存后，统一队列请求 `39f38ead293b43c08d21e3c57d4572c8`、批次 `eef477a50bce4acaa4f11b338b943c92` 编译 Adapter 成功，事务 `7b2eedccfb764a319b4de00b8769a83d` 已正式发布；旧件位于 `回收/20261204-052637-7b2eedccfb764a319b4de00b8769a83d/`。正式与构建 Adapter SHA-256 均为 `f8505f05ce5198725072eefe6d20001f92825fb478ba4720153671761b307b05`，词库未改变、正式与生成词库均为 `15ee608d528b0ffc08efd5c1cf46a2b71742d3d3d3b9765088158bbd60d56fbd`。已读取请求结果、完整日志及发布回执；编译有既存警告，未请求 Reload，没有启动游戏、运行产物或测试。
+
+发布后的只读导出表仍仅有 `urwcn_get_module_api` 与 `urwcn_module_descriptor`；源码再次核对未发现已删除入口或调用包装的引用，独立地图构造及两个 `urwcn_renderer_section` 调用仍在。这是静态交付核对，不等同于运行验证或界面问题全部解决。
+
+上述 renderer 重绘入口退役后再次核对目标资源调用图：`native_targets::create_component_texture`、`create_component_surface`、`create_component_hud_target`、`destroy_component_hud_target`、`copy_hud_component` 和 `copy_cache_component` 均只由该旧链调用或互相调用，现在没有其他项目调用或取址，也不是 DLL 导出。现移除这组孤立入口及 HUD 目标结构；`make_component_texture` 的其他原生创建调用、`hud_image` 的现存 HUD 路径、地图使用的 `destroy_component_texture` 和键盘界面使用的 `destroy_component_surface` 均仍保留。原有 `promote/replace_surface` 等实际资源替换仍待整改，此删除不代表高清目标已确认或页面缓存已交还原生 UI。
+
+此项源码保存后，统一队列请求 `f1e6818b6d0e48e199af4759743aa4cd`、批次 `5a91bb1fa9ba4c5ea410dec27155cf05` 编译 Adapter 成功，事务 `f5daf942ba574a1f8e0a6c8c9f2d0c3c` 已正式发布；旧件位于 `回收/20261204-052752-f5daf942ba574a1f8e0a6c8c9f2d0c3c/`。正式和构建 Adapter SHA-256 均为 `d3890bb01ffeeaa91e11b2d26218b1ef29672dc39326cf8cb106b69c8674b6bd`，正式与生成词库均为 `15ee608d528b0ffc08efd5c1cf46a2b71742d3d3d3b9765088158bbd60d56fbd`，本次词库未变。请求结果、批次日志和发布回执记录成功，编译有既存警告；未请求 Reload，没有启动游戏、运行产物或测试。
+# 2026-12-04 HUD 速度标题与数字的独立调用
+
+当前 Windows PE 的 `4FADBB..4FAE38` 按单位设置选出完整原始标题 `Speed:   mi/h` 或 `Speed:   km/h` 并交给 `511560`；`4FAD59/4FADB6` 构造数字，`4FAEFF` 将数字单独交给 `50E260`。现有 `modules/adapter/hud_native.inc::hud_speed` 截取冒号前标题并请求翻译，`hud_speed_number` 又在数字末尾自行追加单位，改变了两次原生文字调用各自的文本内容和单位所在的原生调用。其影响是原生标题、数字的文字边界被 Mod 重组；翻译不可用时前者直接返回，不能简单借回完整原始标题，否则后者仍会再次追加单位。该实现及此失败路径待整改，需在已确认的两个原生调用中保留完整语义和原生布局，不能用新的页面快照或额外布局补救。此为静态指令和源码审查，未运行游戏。
+
+后续源码已将完整标题交给语义层：翻译 `Speed:` 后保留该原生标题自冒号后的空格与实际单位，`4FAEFF` 的数字消费者使用其自己的原始数字，不再追加单位。标题投影不可用时借回该次完整原生标题。两次调用、原数据和原生坐标仍各归游戏；现有 HUD 表面替换和页面重建问题不因此消失。未运行游戏或测试。
+
+该整改仍有待确认的排版边界：`511560:511676..511682` 使标题文字的原 `EDX=5` 变为绘制横坐标 8，`4FAEFF` 的数字横坐标是 58；原 ASCII 标题以三个空格给数字预留位置，单位随完整标题文字继续推进。中文标题及比例字体空格的实际度量可能使单位与单独绘制的数字相交；不能仅因原始空格保留便断言两次绘制在所有原生目标密度下不重叠。尚未确认能让游戏自行处理该间距的接口，不补造 Mod 坐标或空格槽；该排版风险待继续静态追踪，未运行游戏或测试。
+
+请求 `dd8d4edc57344a7f845ff71b236d36e7`、批次 `6b8b4ed6f68945cea1c929d60c0b409c` 编译 Adapter 与 Semantic，事务 `7ff95890c3524b78addc03f93820e556` 正式发布，旧件移入 `回收/20261204-064721-7ff95890c3524b78addc03f93820e556/`。完整结果、日志和回执已读取；正式与构建 Adapter SHA-256 均为 `d27e63b84a6c58410ae7b6219e5927e6c5a3255cbc7be955850cd3cde90f43cc`，Semantic 均为 `ffb4eeef97889c8e5e342078a9b7d2dff54039c23553e94cc55403b6dc19ce30`。编译有警告，包括本次改动后不再使用的 `display_units`；未请求 Reload。
+
+已移除不再使用的 `display_units` 声明与函数；原生单位字段仍供 HUD 原业务选择使用。请求 `76ed01ef1c454c7e9043af53dc069977`、批次 `ee44579f2570480b831e71f75e372a47` 编译 Adapter 成功，事务 `f73de1c8228942a1ac111e6ecce544c9` 正式发布，旧件位于 `回收/20261204-064746-f73de1c8228942a1ac111e6ecce544c9/`。完整结果、日志与回执已读取，正式／构建 Adapter SHA-256 均为 `e529326e923fc00d0cc023ad3cc898433b566e1f7f043110561b7c8198f3e6cd`；有既存警告，未请求 Reload。
+
+另有 `modules/adapter/windows_hud_map_text.inc::lend_hud_command` 和 `repeat_draw` 调用 `native_text_limit` 在 Mod 中截断文本；原调用本身已有截断条件，但当前实现仍由 Mod 计算截断，影响原生文字宽度和处理边界，待按已确认的原生接口整改。此项不因现有实现可编译而视为符合原生 UI 所有权要求。
+
+
+2026-12-04 对 `4AECB0` 人物查看页的既有刷新路径补充具体待整改项：`native_component_binding.cpp::observe_parser` 保存整页词流片段及语法操作；`native_parent_cache_language.inc::paragraph` 在 `item_wait` 收到语言切换结果后复制 `current_paragraph_source()`，调用 `replace_paragraph_builder` 重演，再重入 `4B04E5` 原页面片段及可选 `4B0698` 预览。该路径使 Mod 保存整页内容并发起重建，尽管后续调用原生测高、面板和绘制，也不符合用户指定的原生 UI 生命周期。`native_parent_cache_language.inc::paragraph` 原注释称其不含 UI 快照，现已更正；代码仍待整改，当前未确认能够代替它的游戏原生文字重建边界。问题不因词条、来源关联、编译或发布而解决。没有运行游戏或测试。

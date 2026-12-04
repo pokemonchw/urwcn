@@ -1,0 +1,8 @@
+record_index	native_reply_origin	reply_structure	known_original_options	chinese_or_handling
+0	54CBE4 → 0A8C923C	I sure did! ... forests of {0}. Down with them pitiless bunch!；{0} 来自 49B040(0)	Now how did it happen? → TALKLINE 2；Do you know who they are? → TALKLINE 4	完整句使用静态地理词法，原选项及命令见 20261204-quest-option-literal-sources.tsv
+2	54CC69..54CCD2 → 0A8CA274	三段固定叙述：迷路、晚间闻到烟、发现强盗	What they were doing? → TALKLINE 5；Did you charge them? → TALKLINE 6；Did you get to see who they are? → TALKLINE 4	完整固定原文和译文已登记；选项及附带答复沿原值
+4	54CDEC → 0A8CB2AC	They are one filthy band of {0} men ... there were {1} of them ...；{0} 原文化，{1} 原人数	原状态标记 [once]、[keep options]、[info]	完整 /v 句式；状态控制原样交给游戏
+5	54CE13..54CEAB → 0A8CBAC8	两条固定叙述加 One of them commanded me ... robbing at {0} ...；{0} 来自 49B040(0)	So, what did you do? → TALKLINE 6；What did they look like? → TALKLINE 4；I see you survived ... → TALKLINE 7	三段按原边界和静态地理词法连接
+6	54CF1E..54CF82 → 0A8CC2E4	I escaped ... {0} ... {1} ...；追加两条固定叙述，{0} 原人数、{1} 原文化	Can you tell me exactly where ...? → TALKLINE 7；And you saw them properly? → TALKLINE 4；And they attacked you? → TALKLINE 5	完整 v/t 句式及两条固定后续叙述
+7	54D0D3..54D16A → 0A8CCB00	固定逃生句、49C7D0(flags=3) 的方向距离句、49B040(flags=0) 的地区传闻句	Maybe I could try to find them. → TALKLINE 8；Okay. We better be careful ... → EXIT	完整三句与两个静态地理参数，不读当前地图
+8	54BBDF、54D24F → 0A8CD31C	If you really are up to confronting them ... {0} ...；{0} 为原姓名和原小写人物描述	Very well. Let's see how it goes. → EXIT	姓名原样保留，静态 npc 称谓唯一匹配；不可识别时原文

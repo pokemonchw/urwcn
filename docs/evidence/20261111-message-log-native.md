@@ -2,6 +2,8 @@
 
 2026-11-11，用户截图 `codex-clipboard-84ecae4d-7545-4d7d-a377-369ef6ac1c0a.png`。对象为 Windows x86《不真实的世界》3.89.1 / Steam Build 26139145；原 PE SHA-256 为 `c6ed73642c1b1cb1f86b818c7586224398c2f0554f6114ced31bc40ff071806d`。下文地址为 RVA，附带指令和调用清单使用 VA，基址 `00400000`。
 
+后续审查补正：下文“实际输出密度”只是当时的实现描述，不证明游戏提供了可供中文字形使用的原生高清目标；`native_targets.cpp::promote/replace_surface` 替换并放大软件表面的现状仍待整改。消息界面相关的 `native_message_flow.cpp::append/snapshot/paint` 保存页面文字与分页状态并重放，以及 `native_parent_cache_language.inc` 管理缓存重建，也不符合当前原生 UI 所有权要求。日志页自身的语言重建与一／二行缓存限制仍须依据当前代码及原生生命周期继续核查，不能因为下文编译或发布回执认定这些问题已解决。具体位置及反编译证据见 `20261111-conversation-all-text.md` 与 `20261203-trade-suggestion-native.md`。
+
 ## 原生来源与缺口
 
 - [页面与文件读取原指令](20261111-message-log-native.asm)、[调用指令清单](20261111-message-log-calls.tsv)均从磁盘 PE 提取，没有运行游戏。复用只读 `GameTaskDecompile.java`，在既有 `inventory3891/urw.exe` 工程以 `-readOnly -noanalysis` 提取完整 `FE2B0` 与段落组件；完整 C 和 Ghidra 日志在 `build/analysis/message-log-20261111/`，退出码0，数据库修改已丢弃。
@@ -72,3 +74,9 @@
 正式替换五件文件为 `package/modules/urwcn_adapter.dll`、`package/catalog/zh-CN/messages.tsv`、`package/profiles/urw-3.89.1-steam-26139145.json`、`package/metadata/build-hour.txt`、`package/release.json`。Adapter SHA-256 为 `00b30991882a1138d31c71b5877ca4cd2fde9e6b64a37b536eb9db48ac39d383`，词库为 `4cd0ad16e1551303adf89685c003335d71feb96d312a3bec7b0964113e195eb7`，适配为 `c2601ed2a4132d84446a006a3edc0f98ea4a76724dd049c5005c4d1f52591041`。编译小时更新为 `2026.11.11.17`。根 `urwcn_launcher.exe` 继续使用同一正式包，没有平行修复包。
 
 已通过现有驻留事务更新当前进程，无需重启。`Applied`证明兼容模块交接完成，不代替日志页的视觉验收，也不消除上节明确记录的待整改项。全过程未操作游戏、运行产物或测试。
+
+2026-12-04 继续核对日志界面的翻译失败边界：`4FE478` 的标题、`4FEA0B` 的页码格式、`4FEAF1/4FEB0A` 的翻页按钮、`4FEB38/4FEB66` 的退出和备注按钮，以及 `4FEC95` 的备注提示均进入 `windows_message_log.inc::display`。这个入口先前在词库投影确实返回 `unavailable` 时直接返回该状态；它与历史正文已经在 `windows_message_history::source` 处理翻译失败是两条不同路径。现按用户明确授权，仅对该状态解码并借用该次完整原生显示输入；带按键前缀的退出和备注按钮也保留整个原字符串，页码格式仍由原 `4010D0` 及原参数格式化。原有组件和按钮关联使用同一完整原文，不保留不可用的语义来源；分页、按钮动作、测量和绘制继续由原流程决定。其他错误状态不改变。本项没有新增页面快照或绘制重放；既有消息面板和其他界面的重建、原生高清目标仍待整改。静态依据为当前 PE 指令和源码，没有启动游戏或运行测试；编译与正式发布另记。
+
+源码保存后，统一队列请求 `921489b4ff6240a783d837e382566ae1`、批次 `5d58e3a37341468e8557530f69822868` 成功编译 Adapter，事务 `58dfd8e5dcd34d0e9d947933430daef1` 已正式发布；完整请求结果、批次日志及发布回执均已读取。旧 DLL 和发布清单位于 `回收/20261204-083345-58dfd8e5dcd34d0e9d947933430daef1/`，正式与构建 Adapter 的 SHA-256 均为 `07748021bd97808ad02d063c056c53d749e2ca2a2bfef023ce46f78a3adb4c05`。编译有既存警告，未请求 Reload；没有启动游戏或运行测试。该批只发布 Windows Adapter，不代表游戏运行中已应用，也不解决此前记录的 UI 所有权及高清目标待确认问题。
+
+再对照 `4CFAF0` 反编译及 `4FEAF1/4FEB0A` 实参：两处分别使用固定标签 `PgUp/PgDn`，动作值在 `ECX` 中分别为 `431h/439h`；该构造器先以标签调用原 `514680`，之后把动作值、位置、宽度和原 `TEXTSPOT/NOTEXTSPOT` 类型写入按钮记录。该标签没有 `.`，本次词条不可用时直接保留完整标签；退出和备注标签分别带 `ESC.`、`ENTER.`。这只说明上述构造器及两个翻页调用的静态数据流，不声称已执行输入动作或消除已有菜单／页面重建问题。

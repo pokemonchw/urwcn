@@ -1,0 +1,14 @@
+native_short	chinese_short	native_full	chinese_full	native_value_range
+Freezing to death	濒临冻死	You are freezing to death!	你快冻死了！	x ≤ 31.5
+Freezing	冻僵	You are freezing.	你冻僵了。	31.5 < x ≤ 32.5
+Numbingly cold	冷得麻木	You are numbingly cold.	你冻得麻木了。	32.5 < x ≤ 33.5
+Bitterly cold	刺骨寒冷	You feel bitterly cold.	你觉得冷得刺骨。	33.5 < x ≤ 34.5
+Cold	寒冷	You feel cold.	你觉得冷。	34.5 < x ≤ 35.5
+Chilly	有些冷	You feel chilly.	你觉得有些冷。	35.5 < x ≤ 36.0
+Cool	凉爽	You feel a bit cool.	你觉得有点凉。	36.0 < x ≤ 36.5
+Comfortably warm	温暖舒适	You feel comfortably warm.	你觉得温暖舒适。	36.5 < x ≤ 37.5
+Rather warm	颇为暖和	You are feeling rather warm.	你觉得相当暖和。	37.5 < x ≤ 38.0
+Warm	暖和	You feel warm.	你觉得暖和。	38.0 < x ≤ 38.5
+Hot	炎热	You are feeling hot.	你觉得热。	38.5 < x ≤ 39.0
+Sweaty	出汗	You are sweaty.	你出了汗。	39.0 < x ≤ 40.0
+Sweating a lot	大汗淋漓	You are sweating a lot.	你大汗淋漓。	x > 40.0

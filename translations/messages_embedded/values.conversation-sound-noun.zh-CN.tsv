@@ -1,0 +1,2 @@
+# 555130 passes the normal-sound selector "sing" directly; SND_NOUN maps it to "song".
+sound.noun	sing	鸣唱声

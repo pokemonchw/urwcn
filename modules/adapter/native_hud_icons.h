@@ -24,7 +24,6 @@ PreparedIcon prepare(Handle);
 void retain(Handle);
 void release(Handle);
 Handle snapshot(Handle,TargetSource);
-Status paint(Handle);
 void remove_owner(u64 native_owner_lifetime);
 std::vector<std::uint8_t> save();
 void restore(const void*);

@@ -111,7 +111,8 @@ bool material(const std::string& source,MessageText& output) {
                             "Tanning %s-skin","tanning %s-skin",
                             "Rinsed %s-skin","rinsed %s-skin",
                             "%s fur","%s leather","%s cut","%s fat",
-                            "%s bone","%s skull","%s tendon",
+                            "%s bone","%s skull","%s tendon","%s tooth",
+                            "%s feather","%s droppings",
                             "dried %s tendon","Dried %s tendon"}) {
         std::string argument;
         if(capture(source,pattern,argument)) {
@@ -119,6 +120,13 @@ bool material(const std::string& source,MessageText& output) {
                 output=native_message_source::format(lookup("crafted-animal-format",pattern),
                     {lookup("material.animal",argument)},{"%s"});output.original=source;return true;
             }
+            // 467A30 mode 0x63 keeps only the last word of the native
+            // "<species>-skin" name; that word can be part of a species.
+            if(std::strcmp(pattern,"%s-skin")==0)
+                for(const auto* fragment:animal_skin_fragments) if(argument==fragment) {
+                    output=native_message_source::format(lookup("crafted-animal-format",pattern),
+                        {lookup("material.word",argument)},{"%s"});output.original=source;return true;
+                }
         }
     }
     // Native 451B51 prepends a concrete tree atom to the concrete base name.
@@ -141,11 +149,29 @@ Status message_material_source(const char* original,MessageText& output) {
 }
 Status message_crafted_item_source(const unsigned char* descriptor,const char* original,MessageText& output) {
     u32 id;std::memcpy(&id,descriptor+4,sizeof(id));
-    if(id==0x19a || id==0x19b || id==0x19c || id==0x19d || id==0x19f ||
-       id==0x1a0 || id==0x1a3 || id==0x1ce || id==0x1cf ||
-       id==0x1d6 || id==0x1d7 || id==0x1f4) {
+    // 4022B0 and 4BD813 retain the source naming selector while writing
+    // "%s-flour" into a class-7, id-0x3d record. Higher selectors are
+    // subsequently replaced by 451770's native unidentified-flora branch.
+    std::string flour_material;
+    if(id==0x3d && descriptor[0]==7 && descriptor[0x93]<2 &&
+       windows_message_crafted_items::capture(message_source_utf8(original),"%s-flour",flour_material))
+        return message_material_source(original,output);
+    // 40148C constructs a straw record from the original flora descriptor.
+    std::string straw_plant;
+    if(id==0x1ad && descriptor[0]==11 && descriptor[0x93]<2 &&
+       windows_message_crafted_items::capture(message_source_utf8(original),"%s straw",straw_plant))
+        return message_material_source(original,output);
+    if(id==0x10e || id==0x146 || id==0x151 || id==0x18f || id==0x198 ||
+       id==0x19a || id==0x19b || id==0x19c || id==0x19d || id==0x19f ||
+       id==0x1a0 || id==0x1a2 || id==0x1a3 || id==0x1ce || id==0x1cf ||
+       id==0x1cd || id==0x1d6 || id==0x1d7 || id==0x1f4) {
         return message_material_source(original,output);
     }
+    // 4BF4C0 constructs class-7, id-0 eggs with the exact "%s egg" name.
+    std::string egg_species;
+    if(id==0 && descriptor[0]==7 && windows_message_crafted_items::capture(
+        message_source_utf8(original),"%s egg",egg_species))
+        return message_material_source(original,output);
     // +0x93 is the native naming selector: zero uses the base inventory;
     // one retains the supplied/generated +9 name. Flora selectors >=2 are
     // applied later by 451770 itself, after this same base-name boundary.

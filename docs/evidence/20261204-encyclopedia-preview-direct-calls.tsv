@@ -1,0 +1,10 @@
+原调用点	现有预览作用域	原主题和说明来源	当前状态
+0040F7BA	we_preview_scope_first	按当次原生参数	已有作用域；不据此断言所有主题均可翻译
+004561E0	we_preview_scope_first+2	按当次原生参数	已有作用域；不据此断言所有主题均可翻译
+004B06A3	无	角色英文描述或原 NJERPEZIT 主题；固定说明 There is more to learn about this topic.	原输入来源和候选中文已登记；显示消费者待接入
+004D7B80	we_preview_scope_first+3	按当次原生参数	3.89.1 已有作用域；不据此断言所有主题均可翻译
+004E0ECA	we_preview_scope_first+1	按当次原生参数	已有作用域；不据此断言所有主题均可翻译
+004FCAE0	无	主题 ARMOUR MATERIALS；固定说明 Coverage against specific attacks depends on the armour material.	原主题中文已有；固定说明及实际复制来源已关联；显示消费者待接入
+005005B4	we_preview_scope_first+4	按当次原生参数	3.89.1 已有作用域；不据此断言所有主题均可翻译
+005005F8	we_preview_scope_first+5	按当次原生参数	3.89.1 已有作用域；不据此断言所有主题均可翻译
+00500BE8	无	选中项非空主题，或按原条件传入 -；说明实参为空，由原预览选择摘要	显示消费者待确认；保留原主题及查找结果

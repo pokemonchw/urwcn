@@ -309,9 +309,11 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
                 break;
             case Kind::place:
                 // Finnish, named-place and out-of-world branches each mark
-                // identity explicitly. Only the English-gloss branch marks gloss.
+                // identity explicitly. The English-gloss branch consumes
+                // the complete value written by this native producer.
                 if(frame.origin==PlaceOrigin::identity)
                     frame.body=message_source_identity(original);
+                else frame.body=message_source_lookup("conversation.place",original);
                 break;
             case Kind::combined:case Kind::location:case Kind::place_display:
             case Kind::nearby:case Kind::area:case Kind::region_location:

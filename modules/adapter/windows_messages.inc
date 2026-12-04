@@ -44,7 +44,8 @@ enum Hook : u32 { capture=0xb400,borrow,restore_source,history,finish,alert_colo
     word_append,word_length,word_history_source,word_advance_source,
     tail_length,tail_history_source,tail_advance_source,word_history_target,tail_history_target };
 enum FlowHook:u32 { flow_input=0x5900,flow_accept,flow_gradient,flow_wait,
-    flow_acknowledge,flow_complete_scroll,flow_cache_cleanup,flow_scrolled,flow_clear,flow_panel };
+    flow_acknowledge,flow_complete_scroll,flow_cache_cleanup,flow_scrolled,flow_clear,flow_panel,
+    flow_clear_post };
 #include "native_message_counter_writers.inc"
 u32 generated_waits{};
 Status generated_status=Status::ok;
@@ -253,7 +254,13 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     auto scrolled=instruction(flow_scrolled,0xf6164,{0xa3,0,0,0,0});
     const auto message_y=address(at<u32>(0x61a968c));std::memcpy(scrolled.expected+1,&message_y,4);hooks.push_back(scrolled);
     auto clear=instruction(flow_clear,0xfa347,{0xc6,0x05,0,0,0,0,0});
-    const auto count=address(at<unsigned char>(0x478e0e9));std::memcpy(clear.expected+2,&count,4);hooks.push_back(clear);
+    const auto count=address(at<unsigned char>(0x478e0e9));
+    std::memcpy(clear.expected+2,&count,4);hooks.push_back(clear);
+    if(windows_build::is_3891()) {
+        auto clear=instruction(flow_clear_post,0xfa34e,{0xb9,0,0,0,0});
+        const auto next=address(at<char>(0x1aa154));
+        std::memcpy(clear.expected+1,&next,4);hooks.push_back(clear);
+    }
     hooks.push_back(native_call(flow_panel,0xfa33f,0x116270,5));
     for(u32 index=0;index<std::size(counter_writers);++index) {
         const auto& writer=counter_writers[index];
@@ -265,7 +272,7 @@ void append_hooks(std::vector<HookSpec>& hooks) {
 }
 Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     handled=(event.id>=capture && event.id<=tail_history_target) ||
-        (event.id>=flow_input && event.id<=flow_panel) ||
+        (event.id>=flow_input && event.id<=flow_clear_post) ||
         (event.id>=counter_writer_begin && event.id<counter_writer_begin+std::size(counter_writers));
     if(!handled || event.phase==NativePhase::after) return Status::ok;
     const bool painting=native_message_flow::materializing();
@@ -276,7 +283,7 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         if(!painting && !native_ui_scene::materializing() && !current_record) native_message_flow::counter_written();
         return Status::ok;
     }
-    if(event.id>=flow_input && event.id<=flow_panel) {
+    if(event.id>=flow_input && event.id<=flow_clear_post) {
         switch(event.id) {
         case flow_input:
             if(painting) {
@@ -343,11 +350,18 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
             break;
         }
         case flow_clear:
-            if(!painting && !native_ui_scene::materializing()) {
+            if(!windows_build::is_3891() && !painting && !native_ui_scene::materializing()) {
                 *at<unsigned char>(0x478e0e9)=0;
                 const auto root=native_root_component::current();
                 const auto handle=native_message_flow::clear({root,0x61A8CE4,static_cast<u32>(TextComponent::message_literal)});
                 native_ui_scene::message_constructed(handle);result.resume_rva=0xfa34e;
+            }
+            break;
+        case flow_clear_post:
+            if(!painting && !native_ui_scene::materializing() && !native_hud_language::constructing) {
+                const auto root=native_root_component::current();
+                const auto handle=native_message_flow::clear({root,0x61A8CE4,static_cast<u32>(TextComponent::message_literal)});
+                native_ui_scene::message_constructed(handle);
             }
             break;
         case flow_panel: {
@@ -356,9 +370,9 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
                 static_cast<std::int32_t>(event.frame->ecx),static_cast<std::int32_t>(event.frame->edx),
                 static_cast<std::int32_t>(event.arguments[0]),static_cast<std::int32_t>(event.arguments[1]),
                 event.arguments[3],event.arguments[4],native_component_style::capture_panel(),ptr<char>(event.arguments[2])};
-            const auto handle=native_message_flow::construct_background(
+            native_message_flow::construct_background(
                 {root,0x61A8CE4,static_cast<u32>(TextComponent::message_literal)},source);
-            const auto status=native_message_flow::paint_background(handle);result.skip_original=1;return status;
+            return Status::ok;
         }
         }
         return Status::ok;
@@ -381,18 +395,21 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         // Both languages bind the same completed English producer graph.
         // F6510 still performs its original sound/case/repeat decisions before
         // the accepted message reaches the actual display-consumer boundary.
+        const auto caller=*ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base);
         display_sources.insert_or_assign(event.frame->ebp,
-            message_source_bound(*original=='*' ? at<char>(0x61a84b8) : original));
+            windows_build::is_3891() && caller==0x175285
+                ? message_source_lookup("message.debug.quest-log",original)
+                : message_source_bound(*original=='*' ? at<char>(0x61a84b8) : original));
         display_inputs.insert_or_assign(event.frame->ebp,at<char>(0x61a84b8));
         return Status::ok;
     }
     if(event.id==borrow) {
         const auto& neutral=painting ? native_message_flow::painting_record().text :
-            native_message_flow::record(event.frame->ebp).text;
+            display_sources.at(event.frame->ebp);
         std::string projected;
         std::vector<char> encoded;
         auto status=Status::ok;
-        bool translated=false,unicode=false;
+        bool translated=false,unicode=false,original=!chinese_enabled;
         if(chinese_enabled) {
             // Retained pre-F492 records have the completed native statement
             // as a literal. Classify its confirmed display grammar here, so
@@ -401,13 +418,13 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
             const auto& source=windows_combat_declarations::literal_expression(neutral,declaration)
                 ? declaration : neutral;
             status=message_project_source(source,true,projected);
+            original=status==Status::unavailable;
             if(status==Status::ok) status=codec(layout_op::encode_native,projected.c_str(),encoded);
             translated=status==Status::ok;
         }
-        if(!translated) {
-            // The user requires failed translations to display the accepted
-            // original. F6510 has already consumed its sound field here;
-            // this same body belongs to both live and rebuilt messages.
+        if(original) {
+            // Translation-unavailable and the English mode use the accepted
+            // native body, after F6510 has consumed its sound field.
             projected.clear();
             status=decode_parser_original(at<char>(0x61a84b8),projected);
             unicode=native_name_input::requires_unicode(projected.c_str());
@@ -422,7 +439,7 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         // semantic Chinese expression retains that native syntax until this
         // exact consumer, so remove only the actually consumed sound field.
         const bool sound=painting ? native_message_flow::painting_record().sound_field :
-            native_message_flow::record(event.frame->ebp).sound_field;
+            *ptr<const char>(event.frame->esp+0x48)!='\0';
         if(translated && sound) {
             const auto* body=std::strchr(encoded.data(),'}')+1;
             encoded.erase(encoded.begin(),encoded.begin()+(body-encoded.data()));

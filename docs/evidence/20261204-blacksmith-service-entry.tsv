@@ -1,0 +1,6 @@
+native_condition	native_text	chinese_text	operand_or_action
+角色记录+23Ah原字节大于2	Bah! I don't feel like helping you on that matter, <plr_bad_name>.	呸！这事我可不想帮你，<plr_bad_name>。	561480选择LOWREP_REFUSAL资源及原标签，显示后返回
+前述条件未满足且订单状态为1或2	Sorry, but I am all too busy at the moment and can't take new orders now.	抱歉，我现在忙得很，没法再接新订单。	原固定句，显示后返回
+前述拒绝条件均未满足且角色记录+23Ah原字节非零	I surely hope I can trust you this time.	但愿这回真能信任你。	原固定句，随后继续询问
+前述拒绝条件均未满足	So what do you need?	那么，你需要什么？	原固定句，随后按订单记录建立类别选项
+前述拒绝条件均未满足	I can make you {0}.	我可以给你制作{0}。	{0}由53D2D0实际找到的八种类别及5627A0原列表构造决定，随后原函数说明技能

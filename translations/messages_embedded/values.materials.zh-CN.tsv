@@ -68,21 +68,21 @@ material.cut	forest reindeer	森林驯鹿
 material.cut	forest reindeer calf	森林驯鹿幼崽
 material.cut	forest reindeer doe	森林驯鹿（雌性）
 material.cut	forest reindeer stag	森林驯鹿（雄性）
-material.cut	forester adventurer	林地居民冒险者
-material.cut	forester blacksmith	林地居民铁匠
-material.cut	forester boy	林地居民男孩
-material.cut	forester craftsman	林地居民工匠
-material.cut	forester girl	林地居民女孩
-material.cut	forester housewife	林地居民主妇
-material.cut	forester hunter	林地居民猎人
-material.cut	forester maiden	林地居民少女
-material.cut	forester peasant	林地居民农民
-material.cut	forester robber	林地居民强盗
-material.cut	forester sage	林地居民智者
-material.cut	forester shaman	林地居民萨满
-material.cut	forester tribesman	林地居民部落男子
-material.cut	forester woman	林地居民女子
-material.cut	forester woodsman	林地居民林人
+material.cut	forester adventurer	林地居民中的冒险者
+material.cut	forester blacksmith	林地居民中的铁匠
+material.cut	forester boy	林地居民中的男孩
+material.cut	forester craftsman	林地居民中的工匠
+material.cut	forester girl	林地居民中的女孩
+material.cut	forester housewife	林地居民中的主妇
+material.cut	forester hunter	林地居民中的猎人
+material.cut	forester maiden	林地居民中的少女
+material.cut	forester peasant	林地居民中的农民
+material.cut	forester robber	林地居民中的强盗
+material.cut	forester sage	林地居民中的智者
+material.cut	forester shaman	林地居民中的萨满
+material.cut	forester tribesman	林地居民中的部落男子
+material.cut	forester woman	林地居民中的女子
+material.cut	forester woodsman	林地居民中的林人
 material.cut	fox	狐狸
 material.cut	fox cub	狐狸幼崽
 material.cut	glutton	狼獾
@@ -100,21 +100,21 @@ material.cut	hazel grouse cub	花尾榛鸡幼崽
 material.cut	horse	马
 material.cut	horse cub	马幼崽
 material.cut	human	人
-material.cut	islander adventurer	岛民冒险者
-material.cut	islander blacksmith	岛民铁匠
-material.cut	islander boy	岛民男孩
-material.cut	islander craftsman	岛民工匠
-material.cut	islander girl	岛民女孩
-material.cut	islander housewife	岛民主妇
-material.cut	islander hunter	岛民猎人
-material.cut	islander maiden	岛民少女
-material.cut	islander peasant	岛民农民
-material.cut	islander robber	岛民强盗
-material.cut	islander sage	岛民智者
-material.cut	islander shaman	岛民萨满
-material.cut	islander tribesman	岛民部落男子
-material.cut	islander woman	岛民女子
-material.cut	islander woodsman	岛民林人
+material.cut	islander adventurer	岛民中的冒险者
+material.cut	islander blacksmith	岛民中的铁匠
+material.cut	islander boy	岛民中的男孩
+material.cut	islander craftsman	岛民中的工匠
+material.cut	islander girl	岛民中的女孩
+material.cut	islander housewife	岛民中的主妇
+material.cut	islander hunter	岛民中的猎人
+material.cut	islander maiden	岛民中的少女
+material.cut	islander peasant	岛民中的农民
+material.cut	islander robber	岛民中的强盗
+material.cut	islander sage	岛民中的智者
+material.cut	islander shaman	岛民中的萨满
+material.cut	islander tribesman	岛民中的部落男子
+material.cut	islander woman	岛民中的女子
+material.cut	islander woodsman	岛民中的林人
 material.cut	kaumolais adventurer	考莫冒险者
 material.cut	kaumolais blacksmith	考莫铁匠
 material.cut	kaumolais boy	考莫男孩
@@ -204,8 +204,8 @@ material.cut	njerpez woman	涅尔佩兹女子
 material.cut	njerpez woodsman	涅尔佩兹林人
 material.cut	old driikiläis man	德里基老人
 material.cut	old foreign man	异乡老人
-material.cut	old forester man	林地居民老人
-material.cut	old islander man	岛民老人
+material.cut	old forester man	林地居民中的老人
+material.cut	old islander man	岛民中的老人
 material.cut	old kaumolais man	考莫老人
 material.cut	old kiesseläis man	基耶塞老人
 material.cut	old koivulais man	科伊武老人
@@ -216,7 +216,7 @@ material.cut	old owl-tribe man	猫头鹰部落老人
 material.cut	old reemiläis man	雷埃米老人
 material.cut	old sartolais man	萨尔托老人
 material.cut	old seal-tribe man	海豹部落老人
-material.cut	old vagabond man	流浪者老人
+material.cut	old vagabond man	流浪者中的老人
 material.cut	old wandering man	流浪的老人
 material.cut	owl-tribe adventurer	猫头鹰部落冒险者
 material.cut	owl-tribe blacksmith	猫头鹰部落铁匠
@@ -368,21 +368,21 @@ material.cut	spoiled forest reindeer	变质的森林驯鹿
 material.cut	spoiled forest reindeer calf	变质的森林驯鹿幼崽
 material.cut	spoiled forest reindeer doe	变质的森林驯鹿（雌性）
 material.cut	spoiled forest reindeer stag	变质的森林驯鹿（雄性）
-material.cut	spoiled forester adventurer	变质的林地居民冒险者
-material.cut	spoiled forester blacksmith	变质的林地居民铁匠
-material.cut	spoiled forester boy	变质的林地居民男孩
-material.cut	spoiled forester craftsman	变质的林地居民工匠
-material.cut	spoiled forester girl	变质的林地居民女孩
-material.cut	spoiled forester housewife	变质的林地居民主妇
-material.cut	spoiled forester hunter	变质的林地居民猎人
-material.cut	spoiled forester maiden	变质的林地居民少女
-material.cut	spoiled forester peasant	变质的林地居民农民
-material.cut	spoiled forester robber	变质的林地居民强盗
-material.cut	spoiled forester sage	变质的林地居民智者
-material.cut	spoiled forester shaman	变质的林地居民萨满
-material.cut	spoiled forester tribesman	变质的林地居民部落男子
-material.cut	spoiled forester woman	变质的林地居民女子
-material.cut	spoiled forester woodsman	变质的林地居民林人
+material.cut	spoiled forester adventurer	变质的林地居民中的冒险者
+material.cut	spoiled forester blacksmith	变质的林地居民中的铁匠
+material.cut	spoiled forester boy	变质的林地居民中的男孩
+material.cut	spoiled forester craftsman	变质的林地居民中的工匠
+material.cut	spoiled forester girl	变质的林地居民中的女孩
+material.cut	spoiled forester housewife	变质的林地居民中的主妇
+material.cut	spoiled forester hunter	变质的林地居民中的猎人
+material.cut	spoiled forester maiden	变质的林地居民中的少女
+material.cut	spoiled forester peasant	变质的林地居民中的农民
+material.cut	spoiled forester robber	变质的林地居民中的强盗
+material.cut	spoiled forester sage	变质的林地居民中的智者
+material.cut	spoiled forester shaman	变质的林地居民中的萨满
+material.cut	spoiled forester tribesman	变质的林地居民中的部落男子
+material.cut	spoiled forester woman	变质的林地居民中的女子
+material.cut	spoiled forester woodsman	变质的林地居民中的林人
 material.cut	spoiled fox	变质的狐狸
 material.cut	spoiled fox cub	变质的狐狸幼崽
 material.cut	spoiled glutton	变质的狼獾
@@ -400,21 +400,21 @@ material.cut	spoiled hazel grouse cub	变质的花尾榛鸡幼崽
 material.cut	spoiled horse	变质的马
 material.cut	spoiled horse cub	变质的马幼崽
 material.cut	spoiled human	变质的人
-material.cut	spoiled islander adventurer	变质的岛民冒险者
-material.cut	spoiled islander blacksmith	变质的岛民铁匠
-material.cut	spoiled islander boy	变质的岛民男孩
-material.cut	spoiled islander craftsman	变质的岛民工匠
-material.cut	spoiled islander girl	变质的岛民女孩
-material.cut	spoiled islander housewife	变质的岛民主妇
-material.cut	spoiled islander hunter	变质的岛民猎人
-material.cut	spoiled islander maiden	变质的岛民少女
-material.cut	spoiled islander peasant	变质的岛民农民
-material.cut	spoiled islander robber	变质的岛民强盗
-material.cut	spoiled islander sage	变质的岛民智者
-material.cut	spoiled islander shaman	变质的岛民萨满
-material.cut	spoiled islander tribesman	变质的岛民部落男子
-material.cut	spoiled islander woman	变质的岛民女子
-material.cut	spoiled islander woodsman	变质的岛民林人
+material.cut	spoiled islander adventurer	变质的岛民中的冒险者
+material.cut	spoiled islander blacksmith	变质的岛民中的铁匠
+material.cut	spoiled islander boy	变质的岛民中的男孩
+material.cut	spoiled islander craftsman	变质的岛民中的工匠
+material.cut	spoiled islander girl	变质的岛民中的女孩
+material.cut	spoiled islander housewife	变质的岛民中的主妇
+material.cut	spoiled islander hunter	变质的岛民中的猎人
+material.cut	spoiled islander maiden	变质的岛民中的少女
+material.cut	spoiled islander peasant	变质的岛民中的农民
+material.cut	spoiled islander robber	变质的岛民中的强盗
+material.cut	spoiled islander sage	变质的岛民中的智者
+material.cut	spoiled islander shaman	变质的岛民中的萨满
+material.cut	spoiled islander tribesman	变质的岛民中的部落男子
+material.cut	spoiled islander woman	变质的岛民中的女子
+material.cut	spoiled islander woodsman	变质的岛民中的林人
 material.cut	spoiled kaumolais adventurer	变质的考莫冒险者
 material.cut	spoiled kaumolais blacksmith	变质的考莫铁匠
 material.cut	spoiled kaumolais boy	变质的考莫男孩
@@ -504,8 +504,8 @@ material.cut	spoiled njerpez woman	变质的涅尔佩兹女子
 material.cut	spoiled njerpez woodsman	变质的涅尔佩兹林人
 material.cut	spoiled old driikiläis man	变质的德里基老人
 material.cut	spoiled old foreign man	变质的异乡老人
-material.cut	spoiled old forester man	变质的林地居民老人
-material.cut	spoiled old islander man	变质的岛民老人
+material.cut	spoiled old forester man	变质的林地居民中的老人
+material.cut	spoiled old islander man	变质的岛民中的老人
 material.cut	spoiled old kaumolais man	变质的考莫老人
 material.cut	spoiled old kiesseläis man	变质的基耶塞老人
 material.cut	spoiled old koivulais man	变质的科伊武老人
@@ -516,7 +516,7 @@ material.cut	spoiled old owl-tribe man	变质的猫头鹰部落老人
 material.cut	spoiled old reemiläis man	变质的雷埃米老人
 material.cut	spoiled old sartolais man	变质的萨尔托老人
 material.cut	spoiled old seal-tribe man	变质的海豹部落老人
-material.cut	spoiled old vagabond man	变质的流浪者老人
+material.cut	spoiled old vagabond man	变质的流浪者中的老人
 material.cut	spoiled old wandering man	变质的流浪的老人
 material.cut	spoiled owl-tribe adventurer	变质的猫头鹰部落冒险者
 material.cut	spoiled owl-tribe blacksmith	变质的猫头鹰部落铁匠
@@ -605,21 +605,21 @@ material.cut	spoiled swan	变质的天鹅
 material.cut	spoiled swan cub	变质的天鹅幼崽
 material.cut	spoiled tufted duck	变质的凤头潜鸭
 material.cut	spoiled tufted duck cub	变质的凤头潜鸭幼崽
-material.cut	spoiled vagabond adventurer	变质的流浪者冒险者
-material.cut	spoiled vagabond blacksmith	变质的流浪者铁匠
-material.cut	spoiled vagabond boy	变质的流浪者男孩
-material.cut	spoiled vagabond craftsman	变质的流浪者工匠
-material.cut	spoiled vagabond girl	变质的流浪者女孩
-material.cut	spoiled vagabond housewife	变质的流浪者主妇
-material.cut	spoiled vagabond hunter	变质的流浪者猎人
-material.cut	spoiled vagabond maiden	变质的流浪者少女
-material.cut	spoiled vagabond peasant	变质的流浪者农民
-material.cut	spoiled vagabond robber	变质的流浪者强盗
-material.cut	spoiled vagabond sage	变质的流浪者智者
-material.cut	spoiled vagabond shaman	变质的流浪者萨满
-material.cut	spoiled vagabond tribesman	变质的流浪者部落男子
-material.cut	spoiled vagabond woman	变质的流浪者女子
-material.cut	spoiled vagabond woodsman	变质的流浪者林人
+material.cut	spoiled vagabond adventurer	变质的流浪者中的冒险者
+material.cut	spoiled vagabond blacksmith	变质的流浪者中的铁匠
+material.cut	spoiled vagabond boy	变质的流浪者中的男孩
+material.cut	spoiled vagabond craftsman	变质的流浪者中的工匠
+material.cut	spoiled vagabond girl	变质的流浪者中的女孩
+material.cut	spoiled vagabond housewife	变质的流浪者中的主妇
+material.cut	spoiled vagabond hunter	变质的流浪者中的猎人
+material.cut	spoiled vagabond maiden	变质的流浪者中的少女
+material.cut	spoiled vagabond peasant	变质的流浪者中的农民
+material.cut	spoiled vagabond robber	变质的流浪者中的强盗
+material.cut	spoiled vagabond sage	变质的流浪者中的智者
+material.cut	spoiled vagabond shaman	变质的流浪者中的萨满
+material.cut	spoiled vagabond tribesman	变质的流浪者中的部落男子
+material.cut	spoiled vagabond woman	变质的流浪者中的女子
+material.cut	spoiled vagabond woodsman	变质的流浪者中的林人
 material.cut	spoiled wandering adventurer	变质的流浪的冒险者
 material.cut	spoiled wandering blacksmith	变质的流浪的铁匠
 material.cut	spoiled wandering boy	变质的流浪的男孩
@@ -651,21 +651,21 @@ material.cut	swan	天鹅
 material.cut	swan cub	天鹅幼崽
 material.cut	tufted duck	凤头潜鸭
 material.cut	tufted duck cub	凤头潜鸭幼崽
-material.cut	vagabond adventurer	流浪者冒险者
-material.cut	vagabond blacksmith	流浪者铁匠
-material.cut	vagabond boy	流浪者男孩
-material.cut	vagabond craftsman	流浪者工匠
-material.cut	vagabond girl	流浪者女孩
-material.cut	vagabond housewife	流浪者主妇
-material.cut	vagabond hunter	流浪者猎人
-material.cut	vagabond maiden	流浪者少女
-material.cut	vagabond peasant	流浪者农民
-material.cut	vagabond robber	流浪者强盗
-material.cut	vagabond sage	流浪者智者
-material.cut	vagabond shaman	流浪者萨满
-material.cut	vagabond tribesman	流浪者部落男子
-material.cut	vagabond woman	流浪者女子
-material.cut	vagabond woodsman	流浪者林人
+material.cut	vagabond adventurer	流浪者中的冒险者
+material.cut	vagabond blacksmith	流浪者中的铁匠
+material.cut	vagabond boy	流浪者中的男孩
+material.cut	vagabond craftsman	流浪者中的工匠
+material.cut	vagabond girl	流浪者中的女孩
+material.cut	vagabond housewife	流浪者中的主妇
+material.cut	vagabond hunter	流浪者中的猎人
+material.cut	vagabond maiden	流浪者中的少女
+material.cut	vagabond peasant	流浪者中的农民
+material.cut	vagabond robber	流浪者中的强盗
+material.cut	vagabond sage	流浪者中的智者
+material.cut	vagabond shaman	流浪者中的萨满
+material.cut	vagabond tribesman	流浪者中的部落男子
+material.cut	vagabond woman	流浪者中的女子
+material.cut	vagabond woodsman	流浪者中的林人
 material.cut	wandering adventurer	流浪的冒险者
 material.cut	wandering blacksmith	流浪的铁匠
 material.cut	wandering boy	流浪的男孩
@@ -760,21 +760,21 @@ material.cut-native	forest reindeer	森林驯鹿
 material.cut-native	forest reindeer calf	森林驯鹿幼崽
 material.cut-native	forest reindeer doe	森林驯鹿（雌性）
 material.cut-native	forest reindeer stag	森林驯鹿（雄性）
-material.cut-native	forester adventurer	林地居民冒险者
-material.cut-native	forester blacksmith	林地居民铁匠
-material.cut-native	forester boy	林地居民男孩
-material.cut-native	forester craftsman	林地居民工匠
-material.cut-native	forester girl	林地居民女孩
-material.cut-native	forester housewife	林地居民主妇
-material.cut-native	forester hunter	林地居民猎人
-material.cut-native	forester maiden	林地居民少女
-material.cut-native	forester peasant	林地居民农民
-material.cut-native	forester robber	林地居民强盗
-material.cut-native	forester sage	林地居民智者
-material.cut-native	forester shaman	林地居民萨满
-material.cut-native	forester tribesman	林地居民部落男子
-material.cut-native	forester woman	林地居民女子
-material.cut-native	forester woodsman	林地居民林人
+material.cut-native	forester adventurer	林地居民中的冒险者
+material.cut-native	forester blacksmith	林地居民中的铁匠
+material.cut-native	forester boy	林地居民中的男孩
+material.cut-native	forester craftsman	林地居民中的工匠
+material.cut-native	forester girl	林地居民中的女孩
+material.cut-native	forester housewife	林地居民中的主妇
+material.cut-native	forester hunter	林地居民中的猎人
+material.cut-native	forester maiden	林地居民中的少女
+material.cut-native	forester peasant	林地居民中的农民
+material.cut-native	forester robber	林地居民中的强盗
+material.cut-native	forester sage	林地居民中的智者
+material.cut-native	forester shaman	林地居民中的萨满
+material.cut-native	forester tribesman	林地居民中的部落男子
+material.cut-native	forester woman	林地居民中的女子
+material.cut-native	forester woodsman	林地居民中的林人
 material.cut-native	fox cubton	狐狸幼崽
 material.cut-native	foxtematon	狐狸
 material.cut-native	glutton cub	狼獾幼崽
@@ -792,21 +792,21 @@ material.cut-native	hazel grouse cub	花尾榛鸡幼崽
 material.cut-native	horse cubn	马幼崽
 material.cut-native	horsematon	马
 material.cut-native	humanmaton	人
-material.cut-native	islander adventurer	岛民冒险者
-material.cut-native	islander blacksmith	岛民铁匠
-material.cut-native	islander boy	岛民男孩
-material.cut-native	islander craftsman	岛民工匠
-material.cut-native	islander girl	岛民女孩
-material.cut-native	islander housewife	岛民主妇
-material.cut-native	islander hunter	岛民猎人
-material.cut-native	islander maiden	岛民少女
-material.cut-native	islander peasant	岛民农民
-material.cut-native	islander robber	岛民强盗
-material.cut-native	islander sage	岛民智者
-material.cut-native	islander shaman	岛民萨满
-material.cut-native	islander tribesman	岛民部落男子
-material.cut-native	islander woman	岛民女子
-material.cut-native	islander woodsman	岛民林人
+material.cut-native	islander adventurer	岛民中的冒险者
+material.cut-native	islander blacksmith	岛民中的铁匠
+material.cut-native	islander boy	岛民中的男孩
+material.cut-native	islander craftsman	岛民中的工匠
+material.cut-native	islander girl	岛民中的女孩
+material.cut-native	islander housewife	岛民中的主妇
+material.cut-native	islander hunter	岛民中的猎人
+material.cut-native	islander maiden	岛民中的少女
+material.cut-native	islander peasant	岛民中的农民
+material.cut-native	islander robber	岛民中的强盗
+material.cut-native	islander sage	岛民中的智者
+material.cut-native	islander shaman	岛民中的萨满
+material.cut-native	islander tribesman	岛民中的部落男子
+material.cut-native	islander woman	岛民中的女子
+material.cut-native	islander woodsman	岛民中的林人
 material.cut-native	kaumolais adventurer	考莫冒险者
 material.cut-native	kaumolais blacksmith	考莫铁匠
 material.cut-native	kaumolais boy	考莫男孩
@@ -896,8 +896,8 @@ material.cut-native	njerpez woman	涅尔佩兹女子
 material.cut-native	njerpez woodsman	涅尔佩兹林人
 material.cut-native	old driikiläis man	德里基老人
 material.cut-native	old foreign man	异乡老人
-material.cut-native	old forester man	林地居民老人
-material.cut-native	old islander man	岛民老人
+material.cut-native	old forester man	林地居民中的老人
+material.cut-native	old islander man	岛民中的老人
 material.cut-native	old kaumolais man	考莫老人
 material.cut-native	old kiesseläis man	基耶塞老人
 material.cut-native	old koivulais man	科伊武老人
@@ -908,7 +908,7 @@ material.cut-native	old owl-tribe man	猫头鹰部落老人
 material.cut-native	old reemiläis man	雷埃米老人
 material.cut-native	old sartolais man	萨尔托老人
 material.cut-native	old seal-tribe man	海豹部落老人
-material.cut-native	old vagabond man	流浪者老人
+material.cut-native	old vagabond man	流浪者中的老人
 material.cut-native	old wandering man	流浪的老人
 material.cut-native	owl-tribe adventurer	猫头鹰部落冒险者
 material.cut-native	owl-tribe blacksmith	猫头鹰部落铁匠
@@ -1060,21 +1060,21 @@ material.cut-native	spoiled forest reindeer	变质的森林驯鹿
 material.cut-native	spoiled forest reindeer calf	变质的森林驯鹿幼崽
 material.cut-native	spoiled forest reindeer doe	变质的森林驯鹿（雌性）
 material.cut-native	spoiled forest reindeer stag	变质的森林驯鹿（雄性）
-material.cut-native	spoiled forester adventurer	变质的林地居民冒险者
-material.cut-native	spoiled forester blacksmith	变质的林地居民铁匠
-material.cut-native	spoiled forester boy	变质的林地居民男孩
-material.cut-native	spoiled forester craftsman	变质的林地居民工匠
-material.cut-native	spoiled forester girl	变质的林地居民女孩
-material.cut-native	spoiled forester housewife	变质的林地居民主妇
-material.cut-native	spoiled forester hunter	变质的林地居民猎人
-material.cut-native	spoiled forester maiden	变质的林地居民少女
-material.cut-native	spoiled forester peasant	变质的林地居民农民
-material.cut-native	spoiled forester robber	变质的林地居民强盗
-material.cut-native	spoiled forester sage	变质的林地居民智者
-material.cut-native	spoiled forester shaman	变质的林地居民萨满
-material.cut-native	spoiled forester tribesman	变质的林地居民部落男子
-material.cut-native	spoiled forester woman	变质的林地居民女子
-material.cut-native	spoiled forester woodsman	变质的林地居民林人
+material.cut-native	spoiled forester adventurer	变质的林地居民中的冒险者
+material.cut-native	spoiled forester blacksmith	变质的林地居民中的铁匠
+material.cut-native	spoiled forester boy	变质的林地居民中的男孩
+material.cut-native	spoiled forester craftsman	变质的林地居民中的工匠
+material.cut-native	spoiled forester girl	变质的林地居民中的女孩
+material.cut-native	spoiled forester housewife	变质的林地居民中的主妇
+material.cut-native	spoiled forester hunter	变质的林地居民中的猎人
+material.cut-native	spoiled forester maiden	变质的林地居民中的少女
+material.cut-native	spoiled forester peasant	变质的林地居民中的农民
+material.cut-native	spoiled forester robber	变质的林地居民中的强盗
+material.cut-native	spoiled forester sage	变质的林地居民中的智者
+material.cut-native	spoiled forester shaman	变质的林地居民中的萨满
+material.cut-native	spoiled forester tribesman	变质的林地居民中的部落男子
+material.cut-native	spoiled forester woman	变质的林地居民中的女子
+material.cut-native	spoiled forester woodsman	变质的林地居民中的林人
 material.cut-native	spoiled fox	变质的狐狸
 material.cut-native	spoiled fox cub	变质的狐狸幼崽
 material.cut-native	spoiled glutton	变质的狼獾
@@ -1092,21 +1092,21 @@ material.cut-native	spoiled hazel grouse cub	变质的花尾榛鸡幼崽
 material.cut-native	spoiled horse	变质的马
 material.cut-native	spoiled horse cub	变质的马幼崽
 material.cut-native	spoiled human	变质的人
-material.cut-native	spoiled islander adventurer	变质的岛民冒险者
-material.cut-native	spoiled islander blacksmith	变质的岛民铁匠
-material.cut-native	spoiled islander boy	变质的岛民男孩
-material.cut-native	spoiled islander craftsman	变质的岛民工匠
-material.cut-native	spoiled islander girl	变质的岛民女孩
-material.cut-native	spoiled islander housewife	变质的岛民主妇
-material.cut-native	spoiled islander hunter	变质的岛民猎人
-material.cut-native	spoiled islander maiden	变质的岛民少女
-material.cut-native	spoiled islander peasant	变质的岛民农民
-material.cut-native	spoiled islander robber	变质的岛民强盗
-material.cut-native	spoiled islander sage	变质的岛民智者
-material.cut-native	spoiled islander shaman	变质的岛民萨满
-material.cut-native	spoiled islander tribesman	变质的岛民部落男子
-material.cut-native	spoiled islander woman	变质的岛民女子
-material.cut-native	spoiled islander woodsman	变质的岛民林人
+material.cut-native	spoiled islander adventurer	变质的岛民中的冒险者
+material.cut-native	spoiled islander blacksmith	变质的岛民中的铁匠
+material.cut-native	spoiled islander boy	变质的岛民中的男孩
+material.cut-native	spoiled islander craftsman	变质的岛民中的工匠
+material.cut-native	spoiled islander girl	变质的岛民中的女孩
+material.cut-native	spoiled islander housewife	变质的岛民中的主妇
+material.cut-native	spoiled islander hunter	变质的岛民中的猎人
+material.cut-native	spoiled islander maiden	变质的岛民中的少女
+material.cut-native	spoiled islander peasant	变质的岛民中的农民
+material.cut-native	spoiled islander robber	变质的岛民中的强盗
+material.cut-native	spoiled islander sage	变质的岛民中的智者
+material.cut-native	spoiled islander shaman	变质的岛民中的萨满
+material.cut-native	spoiled islander tribesman	变质的岛民中的部落男子
+material.cut-native	spoiled islander woman	变质的岛民中的女子
+material.cut-native	spoiled islander woodsman	变质的岛民中的林人
 material.cut-native	spoiled kaumolais adventurer	变质的考莫冒险者
 material.cut-native	spoiled kaumolais blacksmith	变质的考莫铁匠
 material.cut-native	spoiled kaumolais boy	变质的考莫男孩
@@ -1196,8 +1196,8 @@ material.cut-native	spoiled njerpez woman	变质的涅尔佩兹女子
 material.cut-native	spoiled njerpez woodsman	变质的涅尔佩兹林人
 material.cut-native	spoiled old driikiläis man	变质的德里基老人
 material.cut-native	spoiled old foreign man	变质的异乡老人
-material.cut-native	spoiled old forester man	变质的林地居民老人
-material.cut-native	spoiled old islander man	变质的岛民老人
+material.cut-native	spoiled old forester man	变质的林地居民中的老人
+material.cut-native	spoiled old islander man	变质的岛民中的老人
 material.cut-native	spoiled old kaumolais man	变质的考莫老人
 material.cut-native	spoiled old kiesseläis man	变质的基耶塞老人
 material.cut-native	spoiled old koivulais man	变质的科伊武老人
@@ -1208,7 +1208,7 @@ material.cut-native	spoiled old owl-tribe man	变质的猫头鹰部落老人
 material.cut-native	spoiled old reemiläis man	变质的雷埃米老人
 material.cut-native	spoiled old sartolais man	变质的萨尔托老人
 material.cut-native	spoiled old seal-tribe man	变质的海豹部落老人
-material.cut-native	spoiled old vagabond man	变质的流浪者老人
+material.cut-native	spoiled old vagabond man	变质的流浪者中的老人
 material.cut-native	spoiled old wandering man	变质的流浪的老人
 material.cut-native	spoiled owl-tribe adventurer	变质的猫头鹰部落冒险者
 material.cut-native	spoiled owl-tribe blacksmith	变质的猫头鹰部落铁匠
@@ -1297,21 +1297,21 @@ material.cut-native	spoiled swan	变质的天鹅
 material.cut-native	spoiled swan cub	变质的天鹅幼崽
 material.cut-native	spoiled tufted duck	变质的凤头潜鸭
 material.cut-native	spoiled tufted duck cub	变质的凤头潜鸭幼崽
-material.cut-native	spoiled vagabond adventurer	变质的流浪者冒险者
-material.cut-native	spoiled vagabond blacksmith	变质的流浪者铁匠
-material.cut-native	spoiled vagabond boy	变质的流浪者男孩
-material.cut-native	spoiled vagabond craftsman	变质的流浪者工匠
-material.cut-native	spoiled vagabond girl	变质的流浪者女孩
-material.cut-native	spoiled vagabond housewife	变质的流浪者主妇
-material.cut-native	spoiled vagabond hunter	变质的流浪者猎人
-material.cut-native	spoiled vagabond maiden	变质的流浪者少女
-material.cut-native	spoiled vagabond peasant	变质的流浪者农民
-material.cut-native	spoiled vagabond robber	变质的流浪者强盗
-material.cut-native	spoiled vagabond sage	变质的流浪者智者
-material.cut-native	spoiled vagabond shaman	变质的流浪者萨满
-material.cut-native	spoiled vagabond tribesman	变质的流浪者部落男子
-material.cut-native	spoiled vagabond woman	变质的流浪者女子
-material.cut-native	spoiled vagabond woodsman	变质的流浪者林人
+material.cut-native	spoiled vagabond adventurer	变质的流浪者中的冒险者
+material.cut-native	spoiled vagabond blacksmith	变质的流浪者中的铁匠
+material.cut-native	spoiled vagabond boy	变质的流浪者中的男孩
+material.cut-native	spoiled vagabond craftsman	变质的流浪者中的工匠
+material.cut-native	spoiled vagabond girl	变质的流浪者中的女孩
+material.cut-native	spoiled vagabond housewife	变质的流浪者中的主妇
+material.cut-native	spoiled vagabond hunter	变质的流浪者中的猎人
+material.cut-native	spoiled vagabond maiden	变质的流浪者中的少女
+material.cut-native	spoiled vagabond peasant	变质的流浪者中的农民
+material.cut-native	spoiled vagabond robber	变质的流浪者中的强盗
+material.cut-native	spoiled vagabond sage	变质的流浪者中的智者
+material.cut-native	spoiled vagabond shaman	变质的流浪者中的萨满
+material.cut-native	spoiled vagabond tribesman	变质的流浪者中的部落男子
+material.cut-native	spoiled vagabond woman	变质的流浪者中的女子
+material.cut-native	spoiled vagabond woodsman	变质的流浪者中的林人
 material.cut-native	spoiled wandering adventurer	变质的流浪的冒险者
 material.cut-native	spoiled wandering blacksmith	变质的流浪的铁匠
 material.cut-native	spoiled wandering boy	变质的流浪的男孩
@@ -1343,21 +1343,21 @@ material.cut-native	swan cubon	天鹅幼崽
 material.cut-native	swanematon	天鹅
 material.cut-native	tufted duck	凤头潜鸭
 material.cut-native	tufted duck cub	凤头潜鸭幼崽
-material.cut-native	vagabond adventurer	流浪者冒险者
-material.cut-native	vagabond blacksmith	流浪者铁匠
-material.cut-native	vagabond boy	流浪者男孩
-material.cut-native	vagabond craftsman	流浪者工匠
-material.cut-native	vagabond girl	流浪者女孩
-material.cut-native	vagabond housewife	流浪者主妇
-material.cut-native	vagabond hunter	流浪者猎人
-material.cut-native	vagabond maiden	流浪者少女
-material.cut-native	vagabond peasant	流浪者农民
-material.cut-native	vagabond robber	流浪者强盗
-material.cut-native	vagabond sage	流浪者智者
-material.cut-native	vagabond shaman	流浪者萨满
-material.cut-native	vagabond tribesman	流浪者部落男子
-material.cut-native	vagabond woman	流浪者女子
-material.cut-native	vagabond woodsman	流浪者林人
+material.cut-native	vagabond adventurer	流浪者中的冒险者
+material.cut-native	vagabond blacksmith	流浪者中的铁匠
+material.cut-native	vagabond boy	流浪者中的男孩
+material.cut-native	vagabond craftsman	流浪者中的工匠
+material.cut-native	vagabond girl	流浪者中的女孩
+material.cut-native	vagabond housewife	流浪者中的主妇
+material.cut-native	vagabond hunter	流浪者中的猎人
+material.cut-native	vagabond maiden	流浪者中的少女
+material.cut-native	vagabond peasant	流浪者中的农民
+material.cut-native	vagabond robber	流浪者中的强盗
+material.cut-native	vagabond sage	流浪者中的智者
+material.cut-native	vagabond shaman	流浪者中的萨满
+material.cut-native	vagabond tribesman	流浪者中的部落男子
+material.cut-native	vagabond woman	流浪者中的女子
+material.cut-native	vagabond woodsman	流浪者中的林人
 material.cut-native	wandering adventurer	流浪的冒险者
 material.cut-native	wandering blacksmith	流浪的铁匠
 material.cut-native	wandering boy	流浪的男孩
@@ -1577,39 +1577,39 @@ material.field	forest reindeer doe	森林驯鹿（雌性）
 material.field	Forest reindeer doe	森林驯鹿（雌性）
 material.field	forest reindeer stag	森林驯鹿（雄性）
 material.field	Forest reindeer stag	森林驯鹿（雄性）
-material.field	forester adventurer	林地居民冒险者
-material.field	Forester adventurer	林地居民冒险者
-material.field	Forester blacksmith	林地居民铁匠
-material.field	forester blacksmith	林地居民铁匠
-material.field	forester boy	林地居民男孩
-material.field	Forester boy	林地居民男孩
-material.field	forester craftsman	林地居民工匠
-material.field	Forester craftsman	林地居民工匠
-material.field	Forester girl	林地居民女孩
-material.field	forester girl	林地居民女孩
-material.field	forester Housewife	林地居民主妇
-material.field	forester housewife	林地居民主妇
-material.field	Forester Housewife	林地居民主妇
-material.field	forester hunter	林地居民猎人
-material.field	Forester hunter	林地居民猎人
-material.field	forester Maiden	林地居民少女
-material.field	forester maiden	林地居民少女
-material.field	Forester Maiden	林地居民少女
-material.field	Forester peasant	林地居民农民
-material.field	forester peasant	林地居民农民
-material.field	forester robber	林地居民强盗
-material.field	Forester robber	林地居民强盗
-material.field	Forester sage	林地居民智者
-material.field	forester sage	林地居民智者
-material.field	forester shaman	林地居民萨满
-material.field	Forester shaman	林地居民萨满
-material.field	forester tribesman	林地居民部落男子
-material.field	Forester tribesman	林地居民部落男子
-material.field	Forester Woman	林地居民女子
-material.field	forester woman	林地居民女子
-material.field	forester Woman	林地居民女子
-material.field	Forester woodsman	林地居民林人
-material.field	forester woodsman	林地居民林人
+material.field	forester adventurer	林地居民中的冒险者
+material.field	Forester adventurer	林地居民中的冒险者
+material.field	Forester blacksmith	林地居民中的铁匠
+material.field	forester blacksmith	林地居民中的铁匠
+material.field	forester boy	林地居民中的男孩
+material.field	Forester boy	林地居民中的男孩
+material.field	forester craftsman	林地居民中的工匠
+material.field	Forester craftsman	林地居民中的工匠
+material.field	Forester girl	林地居民中的女孩
+material.field	forester girl	林地居民中的女孩
+material.field	forester Housewife	林地居民中的主妇
+material.field	forester housewife	林地居民中的主妇
+material.field	Forester Housewife	林地居民中的主妇
+material.field	forester hunter	林地居民中的猎人
+material.field	Forester hunter	林地居民中的猎人
+material.field	forester Maiden	林地居民中的少女
+material.field	forester maiden	林地居民中的少女
+material.field	Forester Maiden	林地居民中的少女
+material.field	Forester peasant	林地居民中的农民
+material.field	forester peasant	林地居民中的农民
+material.field	forester robber	林地居民中的强盗
+material.field	Forester robber	林地居民中的强盗
+material.field	Forester sage	林地居民中的智者
+material.field	forester sage	林地居民中的智者
+material.field	forester shaman	林地居民中的萨满
+material.field	Forester shaman	林地居民中的萨满
+material.field	forester tribesman	林地居民中的部落男子
+material.field	Forester tribesman	林地居民中的部落男子
+material.field	Forester Woman	林地居民中的女子
+material.field	forester woman	林地居民中的女子
+material.field	forester Woman	林地居民中的女子
+material.field	Forester woodsman	林地居民中的林人
+material.field	forester woodsman	林地居民中的林人
 material.field	fox	狐狸
 material.field	Fox	狐狸
 material.field	fox cub	狐狸幼崽
@@ -1652,39 +1652,39 @@ material.field	horse cub	马幼崽
 material.field	Horse cub	马幼崽
 material.field	human	人
 material.field	Human	人
-material.field	islander adventurer	岛民冒险者
-material.field	Islander adventurer	岛民冒险者
-material.field	Islander blacksmith	岛民铁匠
-material.field	islander blacksmith	岛民铁匠
-material.field	Islander boy	岛民男孩
-material.field	islander boy	岛民男孩
-material.field	Islander craftsman	岛民工匠
-material.field	islander craftsman	岛民工匠
-material.field	Islander girl	岛民女孩
-material.field	islander girl	岛民女孩
-material.field	Islander Housewife	岛民主妇
-material.field	islander housewife	岛民主妇
-material.field	islander Housewife	岛民主妇
-material.field	Islander hunter	岛民猎人
-material.field	islander hunter	岛民猎人
-material.field	islander Maiden	岛民少女
-material.field	islander maiden	岛民少女
-material.field	Islander Maiden	岛民少女
-material.field	islander peasant	岛民农民
-material.field	Islander peasant	岛民农民
-material.field	Islander robber	岛民强盗
-material.field	islander robber	岛民强盗
-material.field	Islander sage	岛民智者
-material.field	islander sage	岛民智者
-material.field	Islander shaman	岛民萨满
-material.field	islander shaman	岛民萨满
-material.field	islander tribesman	岛民部落男子
-material.field	Islander tribesman	岛民部落男子
-material.field	islander Woman	岛民女子
-material.field	islander woman	岛民女子
-material.field	Islander Woman	岛民女子
-material.field	Islander woodsman	岛民林人
-material.field	islander woodsman	岛民林人
+material.field	islander adventurer	岛民中的冒险者
+material.field	Islander adventurer	岛民中的冒险者
+material.field	Islander blacksmith	岛民中的铁匠
+material.field	islander blacksmith	岛民中的铁匠
+material.field	Islander boy	岛民中的男孩
+material.field	islander boy	岛民中的男孩
+material.field	Islander craftsman	岛民中的工匠
+material.field	islander craftsman	岛民中的工匠
+material.field	Islander girl	岛民中的女孩
+material.field	islander girl	岛民中的女孩
+material.field	Islander Housewife	岛民中的主妇
+material.field	islander housewife	岛民中的主妇
+material.field	islander Housewife	岛民中的主妇
+material.field	Islander hunter	岛民中的猎人
+material.field	islander hunter	岛民中的猎人
+material.field	islander Maiden	岛民中的少女
+material.field	islander maiden	岛民中的少女
+material.field	Islander Maiden	岛民中的少女
+material.field	islander peasant	岛民中的农民
+material.field	Islander peasant	岛民中的农民
+material.field	Islander robber	岛民中的强盗
+material.field	islander robber	岛民中的强盗
+material.field	Islander sage	岛民中的智者
+material.field	islander sage	岛民中的智者
+material.field	Islander shaman	岛民中的萨满
+material.field	islander shaman	岛民中的萨满
+material.field	islander tribesman	岛民中的部落男子
+material.field	Islander tribesman	岛民中的部落男子
+material.field	islander Woman	岛民中的女子
+material.field	islander woman	岛民中的女子
+material.field	Islander Woman	岛民中的女子
+material.field	Islander woodsman	岛民中的林人
+material.field	islander woodsman	岛民中的林人
 material.field	Kaumolais adventurer	考莫冒险者
 material.field	kaumolais adventurer	考莫冒险者
 material.field	Kaumolais blacksmith	考莫铁匠
@@ -1904,10 +1904,10 @@ material.field	Old driikiläis man	德里基老人
 material.field	old driikiläis man	德里基老人
 material.field	old foreign man	异乡老人
 material.field	Old foreign man	异乡老人
-material.field	old forester man	林地居民老人
-material.field	Old forester man	林地居民老人
-material.field	Old islander man	岛民老人
-material.field	old islander man	岛民老人
+material.field	old forester man	林地居民中的老人
+material.field	Old forester man	林地居民中的老人
+material.field	Old islander man	岛民中的老人
+material.field	old islander man	岛民中的老人
 material.field	Old kaumolais man	考莫老人
 material.field	old kaumolais man	考莫老人
 material.field	old kiesseläis man	基耶塞老人
@@ -1930,8 +1930,8 @@ material.field	old sartolais man	萨尔托老人
 material.field	Old sartolais man	萨尔托老人
 material.field	old seal-tribe man	海豹部落老人
 material.field	Old seal-tribe man	海豹部落老人
-material.field	old vagabond man	流浪者老人
-material.field	Old vagabond man	流浪者老人
+material.field	old vagabond man	流浪者中的老人
+material.field	Old vagabond man	流浪者中的老人
 material.field	old wandering man	流浪的老人
 material.field	Old wandering man	流浪的老人
 material.field	Owl-tribe adventurer	猫头鹰部落冒险者
@@ -2159,39 +2159,39 @@ material.field	Turnip	芜菁
 material.field	ukko's mushroom	乌科菇
 material.field	Ukko's mushroom	乌科菇
 material.field	unknown	未知材料
-material.field	Vagabond adventurer	流浪者冒险者
-material.field	vagabond adventurer	流浪者冒险者
-material.field	vagabond blacksmith	流浪者铁匠
-material.field	Vagabond blacksmith	流浪者铁匠
-material.field	Vagabond boy	流浪者男孩
-material.field	vagabond boy	流浪者男孩
-material.field	Vagabond craftsman	流浪者工匠
-material.field	vagabond craftsman	流浪者工匠
-material.field	Vagabond girl	流浪者女孩
-material.field	vagabond girl	流浪者女孩
-material.field	vagabond Housewife	流浪者主妇
-material.field	vagabond housewife	流浪者主妇
-material.field	Vagabond Housewife	流浪者主妇
-material.field	vagabond hunter	流浪者猎人
-material.field	Vagabond hunter	流浪者猎人
-material.field	Vagabond Maiden	流浪者少女
-material.field	vagabond maiden	流浪者少女
-material.field	vagabond Maiden	流浪者少女
-material.field	Vagabond peasant	流浪者农民
-material.field	vagabond peasant	流浪者农民
-material.field	vagabond robber	流浪者强盗
-material.field	Vagabond robber	流浪者强盗
-material.field	Vagabond sage	流浪者智者
-material.field	vagabond sage	流浪者智者
-material.field	vagabond shaman	流浪者萨满
-material.field	Vagabond shaman	流浪者萨满
-material.field	Vagabond tribesman	流浪者部落男子
-material.field	vagabond tribesman	流浪者部落男子
-material.field	Vagabond Woman	流浪者女子
-material.field	vagabond woman	流浪者女子
-material.field	vagabond Woman	流浪者女子
-material.field	Vagabond woodsman	流浪者林人
-material.field	vagabond woodsman	流浪者林人
+material.field	Vagabond adventurer	流浪者中的冒险者
+material.field	vagabond adventurer	流浪者中的冒险者
+material.field	vagabond blacksmith	流浪者中的铁匠
+material.field	Vagabond blacksmith	流浪者中的铁匠
+material.field	Vagabond boy	流浪者中的男孩
+material.field	vagabond boy	流浪者中的男孩
+material.field	Vagabond craftsman	流浪者中的工匠
+material.field	vagabond craftsman	流浪者中的工匠
+material.field	Vagabond girl	流浪者中的女孩
+material.field	vagabond girl	流浪者中的女孩
+material.field	vagabond Housewife	流浪者中的主妇
+material.field	vagabond housewife	流浪者中的主妇
+material.field	Vagabond Housewife	流浪者中的主妇
+material.field	vagabond hunter	流浪者中的猎人
+material.field	Vagabond hunter	流浪者中的猎人
+material.field	Vagabond Maiden	流浪者中的少女
+material.field	vagabond maiden	流浪者中的少女
+material.field	vagabond Maiden	流浪者中的少女
+material.field	Vagabond peasant	流浪者中的农民
+material.field	vagabond peasant	流浪者中的农民
+material.field	vagabond robber	流浪者中的强盗
+material.field	Vagabond robber	流浪者中的强盗
+material.field	Vagabond sage	流浪者中的智者
+material.field	vagabond sage	流浪者中的智者
+material.field	vagabond shaman	流浪者中的萨满
+material.field	Vagabond shaman	流浪者中的萨满
+material.field	Vagabond tribesman	流浪者中的部落男子
+material.field	vagabond tribesman	流浪者中的部落男子
+material.field	Vagabond Woman	流浪者中的女子
+material.field	vagabond woman	流浪者中的女子
+material.field	vagabond Woman	流浪者中的女子
+material.field	Vagabond woodsman	流浪者中的林人
+material.field	vagabond woodsman	流浪者中的林人
 material.field	wandering adventurer	流浪的冒险者
 material.field	Wandering adventurer	流浪的冒险者
 material.field	wandering blacksmith	流浪的铁匠

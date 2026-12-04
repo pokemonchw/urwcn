@@ -1,0 +1,6 @@
+native_severity	native_condition	native_message	chinese_message
+0	未进入该部位的原计算，或原中间量 ≤ 5	不选择该部位的受寒／冻伤消息	无
+1	5 < 原中间量 ≤ 10；或原后续条件覆盖为 1	!Your %s feels cold.	你的{部位}感到寒冷。
+2	10 < 原中间量 ≤ 30，且未被后续条件覆盖	:You feel a minor frostbite in your %s.	你的{部位}感到轻微冻伤。
+3	30 < 原中间量 ≤ 45，且未被后续条件覆盖	:You feel a serious frostbite in your %s.	你的{部位}感到严重冻伤。
+4	原中间量 > 45，且未被后续条件覆盖	:You feel a severe frostbite in your %s.	你的{部位}感到重度冻伤。

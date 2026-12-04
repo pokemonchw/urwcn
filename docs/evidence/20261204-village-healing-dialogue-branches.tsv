@@ -1,0 +1,5 @@
+native_condition	native_text	chinese_text	origin
+选择 [HEALING]；0A6248B4 小于 3	Bah! I don't feel like helping you on that matter, <plr_bad_name>.	呸！这事我可不想帮你，<plr_bad_name>。	53ED80 → 53D820 → 53BD20；561480 选择 LOWREP_REFUSAL，53BD79 显示
+选择 [HEALING]；0A6248B4 至少 3	carefully examines your condition and starts treating your wounds and ailments.	仔细检查你的身体状况，开始医治你的伤口和病痛。	53BD20 返回 0；53D834 进入原动作显示
+随后处理原 20 个伤病槽	无额外固定正文	原状态值、随机选择及字段写入由游戏执行	53D820 的 20 次循环
+治疗完成	I've done the best I can for you. The time will show how well I succeeded. Try to rest now.	我已经尽力医治了。效果究竟怎样，要过些时日才知道。现在尽量休息吧。	53D8E6..53D8F0

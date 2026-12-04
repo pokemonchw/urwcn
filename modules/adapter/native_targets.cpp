@@ -27,6 +27,10 @@ namespace {
 using namespace render;
 using Scale=scoped::SurfaceScale;
 std::uintptr_t base{};
+// The existing promote/replace_surface path below substitutes and enlarges
+// native targets without a confirmed native high-density text boundary. It
+// remains pending correction under the user's UI ownership requirement; see
+// 20261111-conversation-all-text.md and 20261203-trade-suggestion-native.md.
 Scale canvas{800,600,800,600};
 // 103A30 constructs each help surface and uploads it synchronously, with no
 // input wait between these two confirmed boundaries. Only its constructor
@@ -352,11 +356,6 @@ struct Record { u32 handle; Scale scale; };
 struct SurfaceRecord {u32 handle;SurfaceSource source;};
 }
 
-u32 create_component_texture(u32 renderer,u32 format,std::int32_t access,
-    std::int32_t width,std::int32_t height) {
-    return address(make_component_texture(reinterpret_cast<Renderer*>(static_cast<std::uintptr_t>(renderer)),
-        format,access,width,height));
-}
 void destroy_component_texture(u32 texture) {
     destroy_texture(reinterpret_cast<Texture*>(static_cast<std::uintptr_t>(texture)));
 }
@@ -374,14 +373,6 @@ Status component_texture_source(u32 texture,TextureSource& source) {
 }
 SurfaceSource component_surface_source(const void* surface) {
     return surface_sources.find(const_cast<Surface*>(static_cast<const Surface*>(surface)))->second;
-}
-u32 create_component_surface(const SurfaceSource& source) {
-    if(output_scale()!=Status::ok) return 0;
-    const auto extent=scoped::physical_rect({0,0,source.width,source.height},&canvas);
-    auto* surface=api.CreateRGBSurface(source.flags,extent.w,extent.h,source.depth,
-        source.red_mask,source.green_mask,source.blue_mask,source.alpha_mask);
-    if(surface) {surfaces.emplace(surface,canvas);surface_sources.emplace(surface,source);}
-    return address(surface);
 }
 void destroy_component_surface(u32 surface) {
     free_surface(reinterpret_cast<Surface*>(static_cast<std::uintptr_t>(surface)));
@@ -407,38 +398,6 @@ Status promote_text_field(u32& surface,u32& renderer) {
     free_surface(original);
     surface=address(replacement);renderer=address(replacement_renderer);
     return Status::ok;
-}
-Status create_component_hud_target(const SurfaceSource& source,HudTarget& target) {
-    target.surface=create_component_surface(source);
-    if(!target.surface) return Status::failed;
-    auto* surface=reinterpret_cast<Surface*>(static_cast<std::uintptr_t>(target.surface));
-    if(api.SetSurfaceRLE(surface,1)!=0) {destroy_component_surface(target.surface);return Status::failed;}
-    auto* renderer=create_software_renderer(surface);
-    if(!renderer) {destroy_component_surface(target.surface);return Status::failed;}
-    target.renderer=address(renderer);
-    Texture* direction{};Texture* marker{};
-    if(hud_image(renderer,windows_build::rdata_rva(0x1ACAB8),direction)!=Status::ok ||
-        hud_image(renderer,windows_build::rdata_rva(0x1ACAD0),marker)!=Status::ok) {
-        api.DestroyRenderer(renderer);destroy_component_surface(target.surface);return Status::failed;
-    }
-    target.direction=address(direction);target.marker=address(marker);return Status::ok;
-}
-void destroy_component_hud_target(const HudTarget& target) {
-    api.DestroyRenderer(reinterpret_cast<Renderer*>(static_cast<std::uintptr_t>(target.renderer)));
-    destroy_component_surface(target.surface);
-}
-Status copy_hud_component(u32 surface) {
-    // FB202..FB239 obtains this complete native output rectangle from these
-    // four fields. Native SDL owns clipping and the actual surface transfer.
-    Rect destination{global<std::int32_t>(0x619F974),global<std::int32_t>(0x619F978),
-        global<std::int32_t>(0x619F97C),global<std::int32_t>(0x619F980)};
-    return copy_cache_component(surface,nullptr,&destination);
-}
-Status copy_cache_component(u32 surface,const Rect* source,Rect* destination) {
-    auto* input=reinterpret_cast<Surface*>(static_cast<std::uintptr_t>(surface));
-    auto* output=global<Surface*>(0x61BBB10);
-    return scoped::blit(api,input,source,scale(input),output,destination,scale(output),false)==0
-        ? Status::ok : Status::failed;
 }
 Status initialize(std::uintptr_t image_base,HMODULE sdl) {
     base=image_base;

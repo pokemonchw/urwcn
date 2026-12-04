@@ -10,10 +10,10 @@ message.history.numeric-diagnostic	 #{0} puuha on 0	 #{0}的活动为0
 message.history.numeric-diagnostic	 >A_BONUS:{0} D_BONUS:{1}	 >攻击方加值：{0}；防御方加值：{1}
 message.history.numeric-diagnostic	 >A_PEN:{0} D_PEN:{1}	 >攻击方惩罚：{0}；防御方惩罚：{1}
 message.history.numeric-diagnostic	 >DEFENDER HANDPENALTY:{0}	 >防御方手部惩罚：{0}
-message.history.numeric-diagnostic	 >EML A: {0} -- EML B: {1}	 >有效技能等级；A:{0}；B:{1}
+message.history.numeric-diagnostic	 >EML A: {0} -- EML B: {1}	 >有效技能等级；甲：{0}；乙：{1}
 message.history.numeric-diagnostic	 >EML_sync A_PEN:{0} D_PEN:{1}	 >有效技能同步；攻击方惩罚：{0}；防御方惩罚：{1}
 message.history.numeric-diagnostic	 >HANDPENALTY:{0}	 >手部惩罚：{0}
-message.history.numeric-diagnostic	 >ML A: {0} (-{1}) -- ML B: {2} (-{3})	 >技能等级；A:{0}（-{1}）；B:{2}（-{3}）
+message.history.numeric-diagnostic	 >ML A: {0} (-{1}) -- ML B: {2} (-{3})	 >技能等级；甲：{0}（-{1}）；乙：{2}（-{3}）
 message.history.numeric-diagnostic	 >OUTNUMBERED BY {0} NPCs	 >敌方非玩家角色多出{0}人
 message.history.numeric-diagnostic	 >PEN muutos: {0}	 >惩罚值变化：{0}
 message.history.numeric-diagnostic	 >WPMOD: A:{0} D:{1} = {2}	 >武器修正；攻击方：{0}；防御方：{1}；结果：{2}
@@ -28,16 +28,16 @@ message.history.numeric-diagnostic	 Ansa spawn rnd: {0} To {1},{2}	 陷阱生成
 message.history.numeric-diagnostic	 Ansa spawn rnd: {0} to {1},{2}	 陷阱生成随机值：{0}；位置：{1},{2}
 message.history.numeric-diagnostic	 Ansakelpoisia: {0}	 适合设陷阱的数量：{0}
 message.history.numeric-diagnostic	 Aseta_heitetty_esine {0},{1} - {2}	 设置投掷物：{0},{1}；物品：{2}
-message.history.numeric-diagnostic	 Aste: {0} F:{1} S:{2} E:{3} B:{4} IP:{5}	 程度：{0}；F:{1}；S:{2}；E:{3}；B:{4}；IP:{5}
-message.history.numeric-diagnostic	 Att ca:{0} Block ca:{1}	 攻击方ca：{0}；格挡方ca：{1}
-message.history.numeric-diagnostic	 Att ca:{0} block ca:{1}	 攻击方ca：{0}；格挡方ca：{1}
+message.history.numeric-diagnostic	 Aste: {0} F:{1} S:{2} E:{3} B:{4} IP:{5}	 程度：{0}；失手判定值：{1}；踉跄判定值：{2}；休克判定值：{3}；出血等级：{4}；伤情点数：{5}
+message.history.numeric-diagnostic	 Att ca:{0} Block ca:{1}	 攻击接触面积：{0}；格挡接触面积：{1}
+message.history.numeric-diagnostic	 Att ca:{0} block ca:{1}	 攻击接触面积：{0}；格挡接触面积：{1}
 message.history.numeric-diagnostic	 Build_pause ({0},{1}) - mc: {2}	 暂停建造（{0},{1}）；地图对象：{2}
 message.history.numeric-diagnostic	 C_area({0}) vs. Item_area({1}) = {2}% destroyed	 接触面积{0}与物品面积{1}相比，损坏比例：{2}%
 message.history.numeric-diagnostic	 Calc time to fell: {0} ({1}-{2})	 计算后的伐木时间：{0}（{1}-{2}）
 message.history.numeric-diagnostic	 Claim - IsoX,Y: {0},{1} [{2},{3},{4},{5}]	 认领；大地图坐标：{0},{1}［{2},{3},{4},{5}］
 message.history.numeric-diagnostic	 Craftquality tulos: {0}	 制作质量结果：{0}
-message.history.numeric-diagnostic	 Craftquality: ML:{0} Success:{1} SI:{2}	 制作质量；技能等级：{0}；成功值：{1}；SI:{2}
-message.history.numeric-diagnostic	 Craftquality: ML:{0} success:{1} SI:{2}	 制作质量；技能等级：{0}；成功值：{1}；SI:{2}
+message.history.numeric-diagnostic	 Craftquality: ML:{0} Success:{1} SI:{2}	 制作质量；技能等级：{0}；成功值：{1}；技能索引：{2}
+message.history.numeric-diagnostic	 Craftquality: ML:{0} success:{1} SI:{2}	 制作质量；技能等级：{0}；成功值：{1}；技能索引：{2}
 message.history.numeric-diagnostic	 Cre #{0} vs plr: {1}	 生物#{0}对玩家：{1}
 message.history.numeric-diagnostic	 Creature_swap() PlayerX,Y: {0},{1}	 生物转移；玩家坐标：{0},{1}
 message.history.numeric-diagnostic	 Crust break check {0},{1} icemm: {2} Wt:{3} Holds:{4}	 雪壳破裂检查：{0},{1}；厚度毫米：{2}；重量：{3}；承重：{4}
@@ -53,7 +53,7 @@ message.history.numeric-diagnostic	 Debt forgiven - everdebt now {0} (debt level
 message.history.numeric-diagnostic	 Debtitem got og.Coordinates {0},{1}	 债务物品取得原坐标：{0},{1}
 message.history.numeric-diagnostic	 DoQuestForNPC failed to generate quest #{0} for npc #{1}	 为非玩家角色生成任务失败；任务#{0}，角色#{1}
 message.history.numeric-diagnostic	 DoQuestForNPC generated quest #{0} for npc #{1}	 已为非玩家角色生成任务；任务#{0}，角色#{1}
-message.history.numeric-diagnostic	 EML A: {0} -- EML B: {1}	 有效技能等级；A:{0}；B:{1}
+message.history.numeric-diagnostic	 EML A: {0} -- EML B: {1}	 有效技能等级；甲：{0}；乙：{1}
 message.history.numeric-diagnostic	 Ennen unta: Vatsa: {0} Energia: {1}	 入睡前；胃中食物：{0}；能量：{1}
 message.history.numeric-diagnostic	 Exh: {0}	 精疲力竭程度：{0}
 message.history.numeric-diagnostic	 Extra: {0}  Set_Day (smoke): {1}	 额外属性：{0}；烟熏起始日期：{1}
@@ -80,8 +80,8 @@ message.history.numeric-diagnostic	 Id: {0} Maara: {1} Paino: {2}	 编号：{0}�
 message.history.numeric-diagnostic	 Ikä päivinä: {0}	 天数：{0}
 message.history.numeric-diagnostic	 Jaljen COUNT: {0}	 踪迹计数：{0}
 message.history.numeric-diagnostic	 Jaljen vahvuus: {0}	 踪迹强度：{0}
-message.history.numeric-diagnostic	 KE = {0} FPA = {1}	 动能：{0}；FPA：{1}
-message.history.numeric-diagnostic	 KE = {0} FPA ont target = {1}	 动能：{0}；目标FPA：{1}
+message.history.numeric-diagnostic	 KE = {0} FPA = {1}	 动能：{0}；攻击单位面积动能：{1}
+message.history.numeric-diagnostic	 KE = {0} FPA ont target = {1}	 动能：{0}；目标单位面积动能：{1}
 message.history.numeric-diagnostic	 KE after velocity ({0}): {1}	 速度修正（{0}）后的动能：{1}
 message.history.numeric-diagnostic	 KE: {0}	 动能：{0}
 message.history.numeric-diagnostic	 Kayttolista #{0} - kaytetty:	 使用列表#{0}，已使用：
@@ -110,7 +110,7 @@ message.history.numeric-diagnostic	 Lämminpoikketettu lämpötila: {0}	 温暖�
 message.history.numeric-diagnostic	 MISSILE olento_osuma - NewImpact: {0} (OGI {1}+KE {2} / 2)	 投射物命中生物；新冲击：{0}（原始冲击{1} + 动能{2} / 2）
 message.history.numeric-diagnostic	 MISSILE olento_osuma - OGImpact: {0}	 投射物命中生物；原始冲击：{0}
 message.history.numeric-diagnostic	 MOVEDODGE: {0}	 移动闪避值：{0}
-message.history.numeric-diagnostic	 MULTIGAP: {0} OGLAATU: {1} ALENNUS: {2}	 MULTIGAP：{0}；原始质量：{1}；减值：{2}
+message.history.numeric-diagnostic	 MULTIGAP: {0} OGLAATU: {1} ALENNUS: {2}	 质量差阈值：{0}；原始质量：{1}；质量降低标记：{2}
 message.history.numeric-diagnostic	 Maara: {0} Paino: {1}	 数量：{0}；重量：{1}
 message.history.numeric-diagnostic	 Maarakoklaatu: {0} TULOS: {1}	 数量总质量：{0}；结果：{1}
 message.history.numeric-diagnostic	 Maaratapa (laskuri nyt: {0}) Maarakoklaatu:{1}	 按数量计算（当前计数：{0}）；数量总质量：{1}
@@ -131,7 +131,7 @@ message.history.numeric-diagnostic	 Missile_success:{0} Accuracy:{1}	 投射成�
 message.history.numeric-diagnostic	 Missile_success:{0} accuracy:{1}	 投射成功值：{0}；精度：{1}
 message.history.numeric-diagnostic	 Monesko vuoden päivä nyt: {0} - kasvin istutuspäivä: {1}	 今天是本年的第{0}天；植物种下的日期：第{1}天
 message.history.numeric-diagnostic	 MoveTransport {0} -> {1},{2}	 移动运输工具{0} → {1},{2}
-message.history.numeric-diagnostic	 MslHit VC:{0} m/2 KE:{1}	 投射物命中；VC:{0}米/2；动能：{1}
+message.history.numeric-diagnostic	 MslHit VC:{0} m/2 KE:{1}	 投射物命中；速度：{0}米/2；动能：{1}
 message.history.numeric-diagnostic	 NO NewQuestsAllowed - day interval - last quest: {0} Now {1}	 不允许新任务：时间间隔不足；上次任务在第{0}天，现在是第{1}天
 message.history.numeric-diagnostic	 NO NewQuestsAllowed - not played enough, days played {0}	 不允许新任务：游玩天数不足；已游玩{0}天
 message.history.numeric-diagnostic	 NPC #{0} uusi pakopaikka={1},{2}	 非玩家角色#{0}的新逃跑地点：{1},{2}
@@ -194,8 +194,8 @@ message.history.numeric-diagnostic	 Start_invsearch laatu:{0} Hyvyys:{1}	 开始
 message.history.numeric-diagnostic	 Start_invsearch laatu:{0} hyvyys:{1}	 开始搜索物品栏；质量：{0}；适用程度：{1}
 message.history.numeric-diagnostic	 Strikeimpact {0} maxdices: {1}	 打击冲击：{0}；最大骰数：{1}
 message.history.numeric-diagnostic	 T: {0} D: {1}	 类型：{0}；数据：{1}
-message.history.numeric-diagnostic	 TKRAJA: {0} ({1}) MATRAJA: {2} ({3}) Laatu:{4}->{5}	 TK阈值：{0}（{1}）；材料阈值：{2}（{3}）；质量：{4}→{5}
-message.history.numeric-diagnostic	 TRUEFPA:{0} -- HITFPA:{1} BLOCKFPA:{2}	 实际FPA：{0}；命中FPA：{1}；格挡FPA：{2}
+message.history.numeric-diagnostic	 TKRAJA: {0} ({1}) MATRAJA: {2} ({3}) Laatu:{4}->{5}	 工具限制标记：{0}（等级上限：{1}）；材料限制标记：{2}（等级上限：{3}）；质量：{4}→{5}
+message.history.numeric-diagnostic	 TRUEFPA:{0} -- HITFPA:{1} BLOCKFPA:{2}	 平均单位面积动能：{0}；攻击单位面积动能：{1}；格挡单位面积动能：{2}
 message.history.numeric-diagnostic	 TYOAIKA_mod: {0} -> {1}	 工作时间修正：{0} → {1}
 message.history.numeric-diagnostic	 TYPE:{0} DATA:{1} Extra:{2} Set_Day:{3} (Spent:{4}, Left:{5})	 类型：{0}；数据：{1}；额外属性：{2}；设置日期：{3}（已用：{4}；剩余：{5}）
 message.history.numeric-diagnostic	 TYPE:{0} DATA:{1} Extra:{2} Set_Day:{3} (Spent:{4}, left:{5})	 类型：{0}；数据：{1}；额外属性：{2}；设置日期：{3}（已用：{4}；剩余：{5}）
@@ -226,15 +226,15 @@ message.history.numeric-diagnostic	 Viimeksi poltettu määrä: {0}	 上次燃�
 message.history.numeric-diagnostic	 Vilmaint | gap: {0} | pop: {1} | lastday: {2}	 村庄维护；间隔：{0}；人口：{1}；上次日期：{2}
 message.history.numeric-diagnostic	 Viocheck: {0}/{1}	 暴力检查：{0}/{1}
 message.history.numeric-diagnostic	 ZonePenalty: {0}	 部位惩罚：{0}
-message.history.numeric-diagnostic	 [AD:{0}]	 ［AD:{0}］
-message.history.numeric-diagnostic	 [BD:{0}]	 ［BD:{0}］
+message.history.numeric-diagnostic	 [AD:{0}]	 ［攻击侧接触比例：{0}%］
+message.history.numeric-diagnostic	 [BD:{0}]	 ［格挡侧接触比例：{0}%］
 message.history.numeric-diagnostic	 {0} Times exceed, {1} contact pct	 超出{0}倍；接触比例：{1}
 message.history.numeric-diagnostic	 {0} times exceed, {1} contact pct	 超出{0}倍；接触比例：{1}
 message.history.numeric-diagnostic	60 Minute embers: {0}	余烬60分钟值：{0}
-message.history.numeric-diagnostic	A/D: {0}/{1}	A/D：{0}/{1}
-message.history.numeric-diagnostic	A/D:{0}/{1}	A/D：{0}/{1}
-message.history.numeric-diagnostic	A: {0} B: {1}	a：{0}；b：{1}
-message.history.numeric-diagnostic	A: {0} b: {1}	a：{0}；b：{1}
+message.history.numeric-diagnostic	A/D: {0}/{1}	攻击等级：{0}；防御等级：{1}
+message.history.numeric-diagnostic	A/D:{0}/{1}	攻击等级：{0}；防御等级：{1}
+message.history.numeric-diagnostic	A: {0} B: {1}	甲：{0}；乙：{1}
+message.history.numeric-diagnostic	A: {0} b: {1}	甲：{0}；乙：{1}
 message.history.numeric-diagnostic	ACTUAL_MOBILITY: {0}	实际行动能力：{0}
 message.history.numeric-diagnostic	After rumble globVilID {0}	变动后的全局村庄编号：{0}
 message.history.numeric-diagnostic	Aikahyppy {0}	时间跳跃：{0}
@@ -242,7 +242,7 @@ message.history.numeric-diagnostic	Alltime: {0}	总时间：{0}
 message.history.numeric-diagnostic	Ansan asetuksen laatu: {0}	陷阱布设质量：{0}
 message.history.numeric-diagnostic	Avgtemp: {0} Avgrain {1}	平均温度：{0}；平均降水：{1}
 message.history.numeric-diagnostic	Avgtemp: {0} avgrain {1}	平均温度：{0}；平均降水：{1}
-message.history.numeric-diagnostic	B:{0} E:{1} T:{2} P:{3} S:{4} FF:{5}	B:{0}；E:{1}；T:{2}；P:{3}；S:{4}；FF:{5}
+message.history.numeric-diagnostic	B:{0} E:{1} T:{2} P:{3} S:{4} FF:{5}	钝击防护：{0}；刃击防护：{1}；撕裂防护：{2}；刺击防护：{3}；挤压防护：{4}；防寒值：{5}
 message.history.numeric-diagnostic	Bear teeth: {0}	熊牙：{0}
 message.history.numeric-diagnostic	Canreach: {0}	可到达：{0}
 message.history.numeric-diagnostic	Cave {0},{1}	洞穴：{0},{1}
@@ -268,8 +268,8 @@ message.history.numeric-diagnostic	Dead: {0} Alive: {1} met: {2}	死亡：{0}；
 message.history.numeric-diagnostic	Dead: {0} alive: {1} Met: {2}	死亡：{0}；存活：{1}；见过：{2}
 message.history.numeric-diagnostic	Dead: {0} alive: {1} met: {2}	死亡：{0}；存活：{1}；见过：{2}
 message.history.numeric-diagnostic	Dodge_ML({0}): {1}	闪避技能等级（{0}）：{1}
-message.history.numeric-diagnostic	EMBARGO nfs: {0} Reset: {1}	禁运；nfs：{0}；重置：{1}
-message.history.numeric-diagnostic	EMBARGO nfs: {0} reset: {1}	禁运；nfs：{0}；重置：{1}
+message.history.numeric-diagnostic	EMBARGO nfs: {0} Reset: {1}	禁运；禁售标记：{0}；重置：{1}
+message.history.numeric-diagnostic	EMBARGO nfs: {0} reset: {1}	禁运；禁售标记：{0}；重置：{1}
 message.history.numeric-diagnostic	Energiavaranto: {0}	能量储备：{0}
 message.history.numeric-diagnostic	Entries: {0} Wandering: {1} Static: {2}	记录数：{0}；游荡：{1}；静止：{2}
 message.history.numeric-diagnostic	Entries: {0} Wandering: {1} static: {2}	记录数：{0}；游荡：{1}；静止：{2}
@@ -278,7 +278,7 @@ message.history.numeric-diagnostic	Entries: {0} wandering: {1} static: {2}	记�
 message.history.numeric-diagnostic	Esinehinta: {0} (= {1} rahaa)	物品价格：{0}（相当于{1}货币）
 message.history.numeric-diagnostic	Everdebt: {0} generosity: {1}	累计债务：{0}；慷慨程度：{1}
 message.history.numeric-diagnostic	Fert data: {0}	肥料数据：{0}
-message.history.numeric-diagnostic	Float: {0}	float：{0}
+message.history.numeric-diagnostic	Float: {0}	浮点数：{0}
 message.history.numeric-diagnostic	Found isox,isoy zoommap: {0},{1}	找到大地图坐标对应的局部地图：{0},{1}
 message.history.numeric-diagnostic	Freezeitems: {0} Item_in_process: {1} Traps: {2} Carcass: {3}	冰冻物品：{0}；制作中物品：{1}；陷阱：{2}；尸体：{3}
 message.history.numeric-diagnostic	Freezeitems: {0} Item_in_process: {1} Traps: {2} carcass: {3}	冰冻物品：{0}；制作中物品：{1}；陷阱：{2}；尸体：{3}
@@ -304,7 +304,7 @@ message.history.numeric-diagnostic	Growing plants: {0} wintering plants: {1} har
 message.history.numeric-diagnostic	Hoitobit {0} jo päällä.	治疗标记{0}已经生效。
 message.history.numeric-diagnostic	Huonelämpö: {0}	室温：{0}
 message.history.numeric-diagnostic	Important: {0}	重要程度：{0}
-message.history.numeric-diagnostic	Int: {0} - unsigned int: {1} - Uint32: {2} - Uint16: {3} - Sint16: {4} - short int: {5} - char: {6}	int：{0}；unsigned int：{1}；Uint32：{2}；Uint16：{3}；Sint16：{4}；short int：{5}；char：{6}
+message.history.numeric-diagnostic	Int: {0} - unsigned int: {1} - Uint32: {2} - Uint16: {3} - Sint16: {4} - short int: {5} - char: {6}	整数：{0}；无符号整数：{1}；无符号32位整数：{2}；无符号16位整数：{3}；有符号16位整数：{4}；短整数：{5}；字符数值：{6}
 message.history.numeric-diagnostic	Inv {0}	物品栏：{0}
 message.history.numeric-diagnostic	Island {0},{1}	岛屿：{0},{1}
 message.history.numeric-diagnostic	Isokartta_saari: {0}	大地图岛屿：{0}
@@ -350,10 +350,10 @@ message.history.numeric-diagnostic	Nodmg {0}	无伤害：{0}
 message.history.numeric-diagnostic	Nopee={0}	速度：{0}
 message.history.numeric-diagnostic	Obj: {0}	对象：{0}
 message.history.numeric-diagnostic	Octype: {0}	物品类别：{0}
-message.history.numeric-diagnostic	Og: 60 CF muutos: {0}	原值60；CF变化：{0}
-message.history.numeric-diagnostic	Og: 60 CS muutos: {0}	原值60；CS变化：{0}
-message.history.numeric-diagnostic	Og: 60 MF muutos: {0}	原值60；MF变化：{0}
-message.history.numeric-diagnostic	Og: 60 MS muutos: {0}	原值60；MS变化：{0}
+message.history.numeric-diagnostic	Og: 60 CF muutos: {0}	原值60；大失败变化：{0}
+message.history.numeric-diagnostic	Og: 60 CS muutos: {0}	原值60；大成功变化：{0}
+message.history.numeric-diagnostic	Og: 60 MF muutos: {0}	原值60；一般失败变化：{0}
+message.history.numeric-diagnostic	Og: 60 MS muutos: {0}	原值60；一般成功变化：{0}
 message.history.numeric-diagnostic	Oikeakasi: {0} Vasen: {1} Jompikumpi: {2}	右手：{0}；左手：{1}；任一只手：{2}
 message.history.numeric-diagnostic	On this map! {0},{1}. 	就在这张地图上!{0},{1}。
 message.history.numeric-diagnostic	Onko_taistelutilanne: {0}	是否处于战斗：{0}
@@ -386,9 +386,9 @@ message.history.numeric-diagnostic	Robber {0},{1} extra {2} count {3}	强盗：{
 message.history.numeric-diagnostic	Rods {0}+{1} = {2}	杆：{0}+{1} = {2}
 message.history.numeric-diagnostic	SPECIAL: {0} Sailio: {1}	特殊值：{0}；容器：{1}
 message.history.numeric-diagnostic	SPECIAL_STATUS: {0}	特殊状态：{0}
-message.history.numeric-diagnostic	Sa now: {0} Sa next: {1}	当前sa：{0}；下一sa：{1}
-message.history.numeric-diagnostic	Sa now: {0} sa next: {1}	当前sa：{0}；下一sa：{1}
-message.history.numeric-diagnostic	Sailio TYPE: {0} SYMBOL: {1} ESINE: {2} B,E,P: {3},{4},{5} Neste: {6}	容器类型：{0}；符号：{1}；物品：{2}；B,E,P：{3},{4},{5}；液体：{6}
+message.history.numeric-diagnostic	Sa now: {0} Sa next: {1}	当前太阳高度角：{0}；下一时刻太阳高度角：{1}
+message.history.numeric-diagnostic	Sa now: {0} sa next: {1}	当前太阳高度角：{0}；下一时刻太阳高度角：{1}
+message.history.numeric-diagnostic	Sailio TYPE: {0} SYMBOL: {1} ESINE: {2} B,E,P: {3},{4},{5} Neste: {6}	容器类型：{0}；符号：{1}；物品：{2}；钝击防护：{3}；刃击防护：{4}；刺击防护：{5}；液体：{6}
 message.history.numeric-diagnostic	Sailio max_wt: {0}	容器最大承重：{0}
 message.history.numeric-diagnostic	Sailio palautuu, ESINE {0}	容器返回；物品：{0}
 message.history.numeric-diagnostic	Sailiokohta nyt slot #{0} item {1} * {2}	容器当前在槽位#{0}；物品：{1} × {2}
@@ -427,7 +427,7 @@ message.history.numeric-diagnostic	Suolampi: {0}	沼泽池塘：{0}
 message.history.numeric-diagnostic	Sup {0},{1}	超自然坐标：{0},{1}
 message.history.numeric-diagnostic	Supercounter: {0}	超自然计数：{0}
 message.history.numeric-diagnostic	Suspicion: {0}	怀疑程度：{0}
-message.history.numeric-diagnostic	T:{0} D:{1} C:{2}	T:{0}；D:{1}；C:{2}
+message.history.numeric-diagnostic	T:{0} D:{1} C:{2}	类型：{0}；数据：{1}；数量：{2}
 message.history.numeric-diagnostic	TRES {0},{1}!	宝藏：{0},{1}!
 message.history.numeric-diagnostic	Temp: {0} Rain: {1} Raintype: {2} Wndspeed: {3}	温度：{0}；降水：{1}；降水类型：{2}；风速：{3}
 message.history.numeric-diagnostic	Temp: {0} Rain: {1} Raintype: {2} wndspeed: {3}	温度：{0}；降水：{1}；降水类型：{2}；风速：{3}
@@ -444,7 +444,7 @@ message.history.numeric-diagnostic	This map entries: {0}	本地图记录数：{0
 message.history.numeric-diagnostic	Tiledist: {0} Minutedist: {1}	地图格距离：{0}；分钟距离：{1}
 message.history.numeric-diagnostic	Tiledist: {0} minutedist: {1}	地图格距离：{0}；分钟距离：{1}
 message.history.numeric-diagnostic	Time left: {0}	剩余时间：{0}
-message.history.numeric-diagnostic	Uint32: {0} Sint32: {1}	Uint32：{0}；Sint32：{1}
+message.history.numeric-diagnostic	Uint32: {0} Sint32: {1}	无符号32位整数：{0}；有符号32位整数：{1}
 message.history.numeric-diagnostic	Un_id: {0}	独立编号：{0}
 message.history.numeric-diagnostic	Uusi Arvo: {0}	新值：{0}
 message.history.numeric-diagnostic	Vanha Arvo: {0}	旧值：{0}
@@ -458,8 +458,8 @@ message.history.numeric-diagnostic	Viim x,y: {0},{1}	上次坐标：{0},{1}
 message.history.numeric-diagnostic	Vil: {0}	村庄：{0}
 message.history.numeric-diagnostic	Village {0}	村庄：{0}
 message.history.numeric-diagnostic	Violence: {0}	暴力行为：{0}
-message.history.numeric-diagnostic	W: {0} Now: {1}	W：{0}；当前：{1}
-message.history.numeric-diagnostic	W: {0} now: {1}	W：{0}；当前：{1}
+message.history.numeric-diagnostic	W: {0} Now: {1}	调试视野开关：{0}；当前：{1}
+message.history.numeric-diagnostic	W: {0} now: {1}	调试视野开关：{0}；当前：{1}
 message.history.numeric-diagnostic	WPMOD: A:{0} D:{1} = {2}	武器修正；攻击方：{0}；防御方：{1}；结果：{2}
 message.history.numeric-diagnostic	Warning! {0} Streams closed!	警告：关闭了{0}个流!
 message.history.numeric-diagnostic	Warning! {0} streams closed!	警告：关闭了{0}个流!
@@ -475,8 +475,8 @@ message.history.numeric-diagnostic	ZoomExtras used: {0} / {1}	已使用的局部
 message.history.numeric-diagnostic	Zoomextra {0}	局部地图附加记录：{0}
 message.history.numeric-diagnostic	Zx,zy:{0},{1} Zrx,zry:{2},{3}	局部坐标：{0},{1}；局部记录坐标：{2},{3}
 message.history.numeric-diagnostic	Zx,zy:{0},{1} zrx,zry:{2},{3}	局部坐标：{0},{1}；局部记录坐标：{2},{3}
-message.history.numeric-diagnostic	[DEBUG_INFO] sotu: {0} Quest: {1}	［调试信息］sotu：{0}；任务：{1}
-message.history.numeric-diagnostic	[DEBUG_INFO] sotu: {0} quest: {1}	［调试信息］sotu：{0}；任务：{1}
+message.history.numeric-diagnostic	[DEBUG_INFO] sotu: {0} Quest: {1}	［调试信息］身份编号：{0}；任务：{1}
+message.history.numeric-diagnostic	[DEBUG_INFO] sotu: {0} quest: {1}	［调试信息］身份编号：{0}；任务：{1}
 message.history.numeric-diagnostic	{0} FORESTCOVER TRACKS {1},{2} Activity: {3} COUNT: {4}	{0}；森林覆盖踪迹：{1},{2}；活动：{3}；计数：{4}
 message.history.numeric-diagnostic	{0} Maps read - please wait...	已读取{0}张地图，请稍候……
 message.history.numeric-diagnostic	{0} Menepaikkaan: {1},{2}	{0}前往地点：{1},{2}

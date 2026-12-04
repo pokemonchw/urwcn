@@ -1,0 +1,17 @@
+native_source	native_condition	native_text	formal_chinese	consumer
+55FF80	x < 200	Starving	饥饿难耐	4F9F70
+55FF80	200 ≤ x < 700	Malnourished	营养不良	4F9F70
+55FF80	700 ≤ x < 1200	Insufficient	营养不足	4F9F70
+55FF80	1200 ≤ x < 1700	Scarce	营养匮乏	4F9F70
+55FF80	1700 ≤ x < 2200	Temperate	营养适中	4F9F70
+55FF80	2200 ≤ x < 2700	Good	营养良好	4F9F70
+55FF80	2700 ≤ x ≤ 3200	Nourished	营养充足	4F9F70
+55FF80	3200 < x ≤ 3700	Well-fed	饮食充足	4F9F70
+55FF80	x > 3700	Abundant	营养充裕	4F9F70
+4FA0A2/4FA190	y < 500	Vigorous	精力充沛	4FA27E
+4FA0A2/4FA190	500 ≤ y < 1000	Lively	精神饱满	4FA27E
+4FA0A2/4FA190	1000 ≤ y < 1300	A bit tired	略感疲倦	4FA27E
+4FA0A2/4FA190	1300 ≤ y < 1600	Tired	疲倦	4FA27E
+4FA0A2/4FA190	1600 ≤ y < 1800	Weary	疲惫	4FA27E
+4FA0A2/4FA190	1800 ≤ y < 2000	Extremely tired	极度疲惫	4FA27E
+4FA0A2/4FA190	y ≥ 2000	Ready to drop	筋疲力尽	4FA27E

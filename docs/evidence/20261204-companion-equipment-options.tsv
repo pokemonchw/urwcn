@@ -1,0 +1,6 @@
+native_condition	native_text	chinese_text	native_command	evidence
+535E80 返回0；原人物记录20个标志字节均未置04h	"I will give you what need. Here..."	"你需要的东西，我给你。来……"	[DELIVER]	53B640..53B6B1
+535E80 返回0；原人物记录20个标志字节均未置04h	"Forget about it. I've changed my mind."	"算了，我改主意了。"	[RECRUIT CLEAR]	53B6B9..53B6C3
+535E80 返回0；上述20个标志字节至少一个置04h	"So take this..."	"那就收下这个……"	[DELIVER]	53B640..53B6D6
+535E80 返回0；上述20个标志字节至少一个置04h	"Nah, I've changed my mind. Now give my items back."	"不，我改主意了。把我的东西还给我。"	[RETURN LOANED]	53B6DE..53B6E8
+535E80 返回非零	无新增选项	无新增选项	无	53B695..53B69C,53B6F6

@@ -1,0 +1,13 @@
+native_order	native_comparison	native_text	chinese_text
+1	>0.9	almost all	几乎全部
+2	≤0.9	close to all	接近全部
+3	≤0.8	more than two thirds	超过三分之二
+4	≤0.7	two thirds	三分之二
+5	≤0.6	more than half	超过一半
+6	≤0.5	about a half	大约一半
+7	≤0.4	less than half	不到一半
+8	≤0.3	one third	三分之一
+9	≤0.2	one fifth	五分之一
+10	≤0.15	about one tenth	大约十分之一
+11	≤0.1	just a little	一点点
+12	≤0.05	very, very little	极少一部分

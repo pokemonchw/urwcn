@@ -1,0 +1,8 @@
+native_call	native_type	native_name	chinese_name	grade_argument	scope
+43307B	20	Nausea	恶心	5	原固定疾病分支
+433118	21	Stomach-ache	胃痛	5	原固定疾病分支
+433181	24	Deadly poisoning	致命中毒	2	原固定疾病分支
+4331E4	23	Poisoning	中毒	4	原固定疾病分支
+46D974	10	Influenza	流感	5	原固定疾病分支
+52940F	23	Poisoning	中毒	原战斗计算值	原固定疾病分支
+5845DF	6 → 5	Minor frost / Frostbite / Severe frostbite	轻微冻伤 / 冻伤 / 重度冻伤	所选冷感程度减1	伤型6经原跳转表映射为5；等级1–3

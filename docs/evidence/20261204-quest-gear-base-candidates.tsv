@@ -1,0 +1,15 @@
+native_class	record_indices	native_skill_field	prototype_id_u32	prototype_name_selector_93	prototype_flags_8c	prototype_quality_a5	lower_base_name	plural_arrow_spelling	item_key	formal_chinese
+knife	249	KNIFE	0	0	00000080	0	stone knife		stone knife	石刀
+knife	250,251,252	KNIFE	0	0	00000002	0	knife		knife	刀
+knife	253	KNIFE	150	0	00000002	0	small knife		small knife	小刀
+knife	254	KNIFE	151	0	00000002	0	broad knife		broad knife	宽刃刀
+knife	255	KNIFE	152	0	00000002	0	hunting knife		hunting knife	猎刀
+knife	256	KNIFE	155	0	00000002	0	fisher's knife		fisher's knife	渔刀
+knife	257	KNIFE	154	0	00000002	0	kaumolais knife		kaumolais knife	考莫刀
+knife	258	KNIFE	153	0	00000002	0	northern knife		northern knife	北方刀
+knife	259	KNIFE	0	0	00000002	0	skramasaksi		skramasaksi	萨克斯长刀
+arrow	302,303,304,305	BOW	0	0	00000000	0	arrow	arrows	arrow	箭
+arrow	311	BOW	0	0	00000000	0	blunt arrow	blunt arrows	blunt arrow	钝头箭
+arrow	312	BOW	0	0	00000000	0	broadhead arrow	broadhead arrows	broadhead arrow	宽刃箭
+arrow	313	BOW	0	0	00000000	0	stone tipped arrow	stone tipped arrows	stone tipped arrow	石镞箭
+arrow	314	BOW	0	0	00000000	0	bone tipped arrow	bone tipped arrows	bone tipped arrow	骨镞箭

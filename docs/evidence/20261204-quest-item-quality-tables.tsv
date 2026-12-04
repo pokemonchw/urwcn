@@ -1,0 +1,46 @@
+record_type_condition	pointer_table	quality_argument	original	formal_chinese	native_producer
+1 and +8=6	0058F038	1	curved	弯曲的	451510
+1 and +8=6	0058F038	2	rough	粗糙的	451510
+1 and +8=6	0058F038	3	decent	尚可的	451510
+1 and +8=6	0058F038	4	fine	精良的	451510
+1 and +8=6	0058F038	5	superior	上乘的	451510
+1 and +8!=6	0058EFE8	1	crude	粗制的	451510
+1 and +8!=6	0058EFE8	2	rough	粗糙的	451510
+1 and +8!=6	0058EFE8	3	decent	尚可的	451510
+1 and +8!=6	0058EFE8	4	fine	精良的	451510
+1 and +8!=6	0058EFE8	5	masterwork	杰作级的	451510
+2	0058F010	1	crude	粗制的	451510
+2	0058F010	2	rough	粗糙的	451510
+2	0058F010	3	decent	尚可的	451510
+2	0058F010	4	fine	精良的	451510
+2	0058F010	5	masterwork	杰作级的	451510
+3	0058F04C	1	leaky	漏水的	451510
+3	0058F04C	2	rough	粗糙的	451510
+3	0058F04C	3	decent	尚可的	451510
+3	0058F04C	4	fine	精良的	451510
+3	0058F04C	5	beautiful	精美的	451510
+4	0058F024	1	poor	低劣的	451510
+4	0058F024	2	inferior	劣质的	451510
+4	0058F024	3	decent	尚可的	451510
+4	0058F024	4	fine	精良的	451510
+4	0058F024	5	perfect	完美的	451510
+5	0058EFFC	1	ragged	破烂的	451510
+5	0058EFFC	2	harsh	粗硬的	451510
+5	0058EFFC	3	decent	尚可的	451510
+5	0058EFFC	4	fine	精良的	451510
+5	0058EFFC	5	superior	上乘的	451510
+6	0058F024	1	poor	低劣的	451510
+6	0058F024	2	inferior	劣质的	451510
+6	0058F024	3	decent	尚可的	451510
+6	0058F024	4	fine	精良的	451510
+6	0058F024	5	perfect	完美的	451510
+7	0058EFD4	1	awful	难吃的	451510
+7	0058EFD4	2	bland	寡淡的	451510
+7	0058EFD4	3	decent	尚可的	451510
+7	0058EFD4	4	tasty	可口的	451510
+7	0058EFD4	5	delicious	美味的	451510
+other	0058F024	1	poor	低劣的	451510
+other	0058F024	2	inferior	劣质的	451510
+other	0058F024	3	decent	尚可的	451510
+other	0058F024	4	fine	精良的	451510
+other	0058F024	5	perfect	完美的	451510

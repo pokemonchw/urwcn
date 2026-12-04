@@ -40,7 +40,6 @@ bool accepting_widget{};
 u32 working_widget_phase{};
 const WidgetInput* widget_input{};
 u32 widget_phase{};
-u32 display_units() {return widget_input ? widget_input->units : *at<u32>(0xA2D0AF4);}
 enum WidgetHook:u32 {
     widget_mode=0x5291,widget_hide,widget_fallen,widget_action,widget_hiding,
     widget_direction_label,widget_units,widget_ratio,widget_query_second,

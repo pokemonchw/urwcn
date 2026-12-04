@@ -59,7 +59,7 @@
 | `modules/adapter/native_footer_component.cpp` 的署名间距、`module.cpp::enter_component_paint` 的 About 按钮中心例外 | 既有 Mod 排版仍影响原生所有权，待整改，本轮不调用或扩展 |
 | `modules/adapter/windows_inventory.inc::native_text_limit` | 既有消费者侧截取／点号逻辑影响原生截断所有权，待整改；本轮纪念页不使用 |
 | `translations/build-message-catalog.ps1::Read-LiteralBytes` | 既有全量生成器仍使用旧版绝对文字地址，3.89.1映射待整改；本轮使用只更新本轮命名空间的纪念页生成器 |
-| `translations/messages_embedded/values.calendar.zh-CN.tsv:27` 起及 `windows_message_calendar.inc::moon_call` | 旧 moon 词值列出公历月份，与 `15E910` 实际 MONTH_NAME 资源不符，影响该旧消息来源的月相翻译，待整改；本轮纪念页使用实际13个月名及65种完整月相，不使用错误条目 |
+| `translations/messages_embedded/values.calendar.zh-CN.tsv:27` 起及 `windows_message_calendar.inc::moon_call` | 原记录：旧 moon 词值列出公历月份，与 `15E910` 实际 MONTH_NAME 资源不符。2026-12-03 已将该消息来源改接实际13个月名及65种完整月相的 `memorial.form.M`；旧词值保留，但当前消息生产者不再使用。详见 `20261203-message-calendar-native.md`。 |
 
 ## 编译与正式发布
 

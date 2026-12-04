@@ -1,4 +1,6 @@
 // Complete debug messages passed directly to 4F6510 by the listed producers.
+// 4D8CAB emits the selected 32-bit herbal flag sequence without separators.
+{"Yrttibitfield: {0}","q",'h',"0","message.history.diagnostic"},
 {"Ansan asetuksen laatu: {0}","V",'h',"0","message.history.diagnostic"},
 {"Yrttivaikutus #{0} - {1}","V$",'h',"01","message.history.diagnostic"},
 {"Itemruoan_Tarve: Ruoka = {0} kcal/lbs -> massun vetoisuus {1} Tarve: {2}","VVV",'h',"012","message.history.diagnostic"},

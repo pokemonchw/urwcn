@@ -32,3 +32,5 @@
 这些限制已直接写入 AGENTS.md 和现行设计正文。修改前原件保存在回收目录，没有覆盖或删除历史材料。
 
 本次只修改文档，没有修改业务源码、编译、发布 DLL、启动游戏或运行测试。当前正式版卡顿及违规渲染机制仍待代码整改。
+
+2026-12-04 复查项目入口 `README.md`：原概述把缓存交由游戏管理及消息区“原生分页”表述为当前实现，容易掩盖 `native_conversation_language.inc::accepted/rebuild` 保存并重建整段对话、`native_message_flow.cpp::append/snapshot/paint` 保存并重放页面及分页状态、`native_parent_cache_language.inc` 参与缓存重建的实际状况。已将原生 UI 所有权表述改为项目要求，并在消息区段落明确列出尚未整改的页面快照和分页重放；原生高清文字目标未确认也在入口处标明。具体静态证据和待整改代码仍见 `20261111-conversation-all-text.md` 与 `20261203-trade-suggestion-native.md`；本次文档更正不改变程序或正式交付文件。

@@ -392,7 +392,7 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
             } else if(event.id==treatment_method_copy) {
                 source=ptr<char>(event.frame->ecx);destination=frame-0xd8;
             } else if(event.id>=treatment_result_first) destination=frame-0x4d8;
-            auto value=event.id==physical_hurt_copy ? message_source_template("format.005a5fb0",source) : message_source_bound(source);
+            auto value=event.id==physical_hurt_copy ? message_source_lookup("physical-condition",source) : message_source_bound(source);
             message_bind_copy(ptr<char>(destination),source,std::move(value));
         }
         return Status::ok;

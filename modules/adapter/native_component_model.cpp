@@ -16,8 +16,6 @@ struct Version { u32 references;Component component; };
 std::map<Handle,Version> models;
 std::map<SourceKey,Handle> current_sources;
 std::vector<SourceBinding> bindings;
-const HudStatusSummaryInputs* summary_paint_source{};
-bool skill_help_painting{};
 
 struct Writer {
     std::vector<std::uint8_t> bytes;
@@ -242,22 +240,6 @@ Handle upsert(Component component) {
     current_sources.emplace(key,handle);
     return handle;
 }
-std::int32_t value(const LayoutValue& input,std::int32_t text_width=0) {
-    using Evaluate=std::int32_t (*)(const LayoutValue&,std::int32_t);
-    static const Evaluate evaluators[]{
-        [](const LayoutValue& v,std::int32_t){return v.input;},
-        [](const LayoutValue& v,std::int32_t){return *reinterpret_cast<const std::int32_t*>(base+v.rva);},
-        [](const LayoutValue& v,std::int32_t width){return v.input-width/2;},
-        [](const LayoutValue& v,std::int32_t width){return *reinterpret_cast<const std::int32_t*>(base+v.rva)-width/2;},
-        [](const LayoutValue& v,std::int32_t width){return v.input-width;},
-        [](const LayoutValue& v,std::int32_t width){return *reinterpret_cast<const std::int32_t*>(base+v.rva)-width;}
-    };
-    return evaluators[static_cast<u32>(input.source)](input,text_width);
-}
-bool measured(const LayoutValue& input) {
-    return input.source==LayoutSource::center_input || input.source==LayoutSource::center_native_i32 ||
-        input.source==LayoutSource::right_input || input.source==LayoutSource::right_native_i32;
-}
 u32 outline(const Component& component) {
     switch(component.kind) {
     case Kind::panel:case Kind::legacy_panel:case Kind::native_heading_band:
@@ -278,50 +260,12 @@ u32 outline(const Component& component) {
 Status resolve_text(const TextSource& text,const PaintServices& services,std::vector<char>& encoded) {
     return native_text_resource::resolve_source(text,services.resolve,services.encode_original,encoded);
 }
-u32 action_row(u32 action) {
-    // This method consumes the action of an already constructed row in the
-    // selected, live Menu owner. The producer's unique native action is its
-    // identity; output positions and construction order are not identities.
-    u32 index=0;
-    while(*reinterpret_cast<const u32*>(base+0x5F4EF10+
-        index*native_menu_model::row_stride+0xC8)!=action) ++index;
-    return index;
-}
-void paint_action(const ActionButtonInputs& input,const TextSource& source,const char* label) {
-    const auto previous=native_menu_model::active();
-    if(previous) native_menu_model::retain(previous);
-    native_menu_model::activate(input.menu);
-    auto& count=*reinterpret_cast<u32*>(base+0x5F54A34);
-    auto& duplicate_mode=*reinterpret_cast<u32*>(base+0x5F549B0);
-    auto& suffix_color=*reinterpret_cast<u32*>(base+0x5F54A30);
-    auto& suffix_outline=*reinterpret_cast<u32*>(base+0x5F54A9C);
-    const auto total=count;
-    const auto previous_mode=duplicate_mode;
-    const auto previous_color=suffix_color,previous_outline=suffix_outline;
-    const auto row=input.locator==ActionLocator::native_row ? input.row_id : action_row(input.action);
-    count=row;
-    duplicate_mode=input.locator==ActionLocator::native_row ? 1u : 0u;
-    suffix_color=input.style.suffix_color;suffix_outline=input.style.suffix_outline;
-    // The row being updated is outside CFAF0's [0,count) duplicate scan. Its
-    // complete native write branch therefore replaces that same row and owns
-    // both current-language dimensions and input/hit fields.
-    const native_component_calls::ActionButtonCall call{static_cast<u32>(base+0xCFAF0),
-        input.action,value(input.origin.x),value(input.origin.y),label};
-    native_component_calls::urwcn_component_action_button(&call);
-    count=total;duplicate_mode=previous_mode;suffix_color=previous_color;suffix_outline=previous_outline;
-    native_menu_component::commit_row(input.menu,row,source);
-    native_menu_model::capture_into(input.menu);
-    if(previous) {
-        native_menu_model::activate(previous);native_menu_model::release(previous);
-    } else native_menu_model::deactivate();
-}
+
 }
 
 void initialize(std::uintptr_t image_base) {
     base=image_base;next_handle=1;models.clear();current_sources.clear();bindings.clear();
     native_component_style::initialize(image_base);
-    summary_paint_source=nullptr;
-    skill_help_painting=false;
 }
 void push_source(u64 token,SourceKey key,const TextSource& text) { bindings.push_back({token,key,text}); }
 void pop_source(u64 token) {
@@ -387,9 +331,6 @@ Handle update_hud_status_bar(SourceKey source,std::int32_t amount,std::int32_t m
     input.display=HudStatusValue::bar;input.amount=amount;input.maximum=maximum;
     return upsert(std::move(component));
 }
-Handle upsert_hud_status_summary(SourceKey source,const HudStatusSummaryInputs& inputs) {
-    return upsert({source,Kind::hud_status_summary,inputs,native_text_resource::original_text(""),{}});
-}
 Handle upsert_skill_info(SourceKey source,const SkillInfoInputs& inputs) {
     return upsert({source,Kind::skill_info,inputs,native_text_resource::original_text(""),{}});
 }
@@ -399,8 +340,6 @@ Handle upsert_skill_options(SourceKey source,const SkillOptionsInputs& inputs) {
 Handle upsert_skill_help(SourceKey source,const SkillHelpInputs& inputs,const ParagraphSource& paragraph) {
     return upsert({source,Kind::skill_help,inputs,native_text_resource::original_text(""),paragraph});
 }
-bool painting_skill_help() { return skill_help_painting; }
-const HudStatusSummaryInputs* painting_hud_status_summary() {return summary_paint_source;}
 u32 menu_owner(Handle handle) {
     const auto& component=get(handle);
     return component.kind==Kind::action_button ? std::get<ActionButtonInputs>(component.inputs).menu : 0;
@@ -505,185 +444,6 @@ Status prepare(Handle handle,const PaintServices& services,PreparedText& prepare
         }
         return status;
     }
-    return Status::ok;
-}
-Status paint(Handle handle,const PaintServices& services) {
-    PreparedText prepared;
-    auto status=prepare(handle,services,prepared);
-    if(status!=Status::ok) return status;
-    const auto& component=get(handle);
-    services.enter(handle,component.kind,outline(component));
-    using namespace native_component_calls;
-    switch(component.kind) {
-    case Kind::panel: {
-        const auto& input=std::get<PanelInputs>(component.inputs);
-        const native_component_style::PanelScope style(input.style);
-        const PanelCall call{static_cast<u32>(base+0x116270),value(input.origin.x),value(input.origin.y),
-            value(input.width),value(input.height),prepared.fragments.front().data(),input.flags,input.color};
-        urwcn_component_panel(&call);break;
-    }
-    case Kind::legacy_panel: {
-        const auto& input=std::get<LegacyPanelInputs>(component.inputs);
-        const native_component_style::PanelScope style(input.style);
-        const LegacyPanelCall call{static_cast<u32>(base+0x115E70),value(input.origin.x),value(input.origin.y),
-            value(input.width),value(input.height),prepared.fragments.front().data(),input.flags};
-        urwcn_component_legacy_panel(&call);break;
-    }
-    case Kind::button: {
-        const auto& input=std::get<ButtonInputs>(component.inputs);
-        const native_component_style::ButtonScope style(input.style);
-        const ButtonCall call{static_cast<u32>(base+0x114680),value(input.origin.x),value(input.origin.y),
-            prepared.fragments.front().data()};
-        urwcn_component_button(&call);break;
-    }
-    case Kind::paragraph: {
-        parse_prepared_paragraph(component.paragraph,prepared.fragments);
-        const auto& input=std::get<ParagraphInputs>(component.inputs);
-        const NativeParagraphCall call{static_cast<u32>(base+0x10EB40),value(input.origin.x),value(input.origin.y),
-            value(input.width),value(input.height),input.color,input.outline};
-        urwcn_draw_native_paragraph(&call);break;
-    }
-    case Kind::centered_text: {
-        const auto& input=std::get<CenteredTextInputs>(component.inputs);
-        const CenteredTextCall call{static_cast<u32>(base+0x10E910),value(input.origin.x),value(input.origin.y),
-            value(input.width),prepared.fragments.front().data(),input.color,input.outline};
-        urwcn_component_centered_text(&call);break;
-    }
-    case Kind::text_block: {
-        const auto& input=std::get<TextBlockInputs>(component.inputs);
-        std::int32_t width{};
-        if(measured(input.anchor.x)) {
-            status=services.measure(prepared.fragments.front().data(),width);
-            if(status!=Status::ok) { services.leave(handle,component.kind);return status; }
-        }
-        const TextBlockCall call{static_cast<u32>(base+0x10E5A0),value(input.anchor.x,width),value(input.anchor.y),
-            prepared.fragments.front().data(),input.color,input.outline};
-        urwcn_component_text_block(&call);break;
-    }
-    case Kind::statistic_label: {
-        const auto& input=std::get<StatisticLabelInputs>(component.inputs);
-        const StatisticLabelCall call{static_cast<u32>(base+0xE10F0),value(input.y),
-            prepared.fragments.front().data(),input.value};
-        urwcn_component_statistic_label(&call);break;
-    }
-    case Kind::action_button: {
-        const auto& input=std::get<ActionButtonInputs>(component.inputs);
-        paint_action(input,component.text,prepared.fragments.front().data());break;
-    }
-    case Kind::native_heading_band:case Kind::native_identity_heading: {
-        const auto& input=std::get<NativeHeadingInputs>(component.inputs);
-        const native_component_style::PanelScope style(input.style);
-        const NativeHeadingCall call{static_cast<u32>(base+
-            (component.kind==Kind::native_heading_band?0xF8F80:0xF9030)),prepared.fragments.front().data()};
-        urwcn_component_native_heading(&call);break;
-    }
-    case Kind::compound_hint: {
-        const auto& input=std::get<CompoundHintInputs>(component.inputs);
-        const native_component_style::ButtonScope style(input.style);
-        const CompoundHintCall call{static_cast<u32>(base+0x10E720),value(input.origin.x),value(input.origin.y),
-            prepared.fragments.front().data(),input.color};
-        urwcn_component_compound_hint(&call);break;
-    }
-    case Kind::title_strip: {
-        const auto& input=std::get<TitleStripInputs>(component.inputs);
-        const native_component_style::PanelScope style(input.style);
-        const TitleStripCall call{static_cast<u32>(base+0x1157B0),value(input.origin.x),value(input.origin.y),
-            value(input.width),prepared.fragments.front().data(),input.mode};
-        urwcn_component_title_strip(&call);break;
-    }
-    case Kind::scale_ruler: {
-        const auto& input=std::get<ScaleRulerInputs>(component.inputs);
-        const ScaleRulerCall call{static_cast<u32>(base+0x8FE90),value(input.origin.x),value(input.origin.y),
-            value(input.line_length),prepared.fragments.front().data()};
-        urwcn_component_scale_ruler(&call);break;
-    }
-    case Kind::world_map: {
-        const auto& input=std::get<WorldMapInputs>(component.inputs);
-        auto& large=*reinterpret_cast<std::uint8_t*>(base+0x2F7FD3);const auto previous=large;
-        large=static_cast<std::uint8_t>(input.large_tiles);
-        const WorldMapCall call{static_cast<u32>(base+0x605B0),input.world_x,input.world_y,input.step,input.mode};
-        urwcn_component_world_map(&call);large=previous;break;
-    }
-    case Kind::world_map_marker: {
-        const auto& input=std::get<WorldMapMarkerInputs>(component.inputs);
-        const u32 fields[]{0x1E2C10,0x1E2C14,0xEFA84C,0x14FBC58};
-        const std::int32_t values[]{input.selected_x,input.selected_y,input.view_x,input.view_y};
-        std::int32_t previous[4];
-        for(u32 i=0;i<4;++i) {auto& value=*reinterpret_cast<std::int32_t*>(base+fields[i]);previous[i]=value;value=values[i];}
-        const WorldMapMarkerCall call{static_cast<u32>(base+0x60360),input.step};
-        urwcn_component_world_map_marker(&call);
-        for(u32 i=0;i<4;++i) *reinterpret_cast<std::int32_t*>(base+fields[i])=previous[i];
-        break;
-    }
-    case Kind::world_map_controls: {
-        const auto& input=std::get<WorldMapControlsInputs>(component.inputs);
-        auto& step=*reinterpret_cast<std::uint8_t*>(base+0x2EEC17);const auto previous_step=step;
-        auto& color=*reinterpret_cast<u32*>(base+0xA211068);const auto previous_color=color;
-        step=static_cast<std::uint8_t>(input.step);color=input.color;
-        const NoArgumentCall call{static_cast<u32>(base+0x60450)};urwcn_component_no_argument(&call);
-        step=previous_step;color=previous_color;break;
-    }
-    case Kind::hud_status_cell: {
-        const auto& input=std::get<HudStatusCellInputs>(component.inputs);
-        auto& frame=*reinterpret_cast<u32*>(base+0x61BBCEC);const auto previous_frame=frame;
-        auto& shade=*reinterpret_cast<u32*>(base+0xA1C0EBC);const auto previous_shade=shade;
-        frame=input.frame_color;shade=input.shade_color;
-        const HudStatusCellCall call{static_cast<u32>(base+0xF8E20),input.column,input.row,
-            prepared.fragments[0].data(),prepared.fragments[1].data(),input.label_color,input.native_record};
-        urwcn_component_hud_status_cell(&call);frame=previous_frame;shade=previous_shade;
-        // The complete constructor has just published this record's native
-        // geometry. Updates consume those actual original fields, not a Mod
-        // layout or a saved old-language final text position.
-        const auto x=*reinterpret_cast<const std::int32_t*>(base+0xA3FF21C+input.native_record*4u);
-        const auto y=*reinterpret_cast<const std::int32_t*>(base+0xA40EB30+input.native_record*4u);
-        if(input.display==HudStatusValue::text) {
-            const CompoundHintCall update{static_cast<u32>(base+0xFEE50),x,y,
-                prepared.fragments[2].data(),input.value_color};
-            urwcn_component_compound_hint(&update);
-        } else if(input.display==HudStatusValue::bar) {
-            const HudStatusBarCall update{static_cast<u32>(base+0xFEF00),x,y,input.amount,input.maximum};
-            urwcn_component_hud_status_bar(&update);
-        }
-        break;
-    }
-    case Kind::hud_status_summary: {
-        const auto& input=std::get<HudStatusSummaryInputs>(component.inputs);
-        const native_component_style::PanelScope panel(input.panel);
-        auto& frame=*reinterpret_cast<u32*>(base+0x61BBCEC);const auto previous_frame=frame;
-        auto& shade=*reinterpret_cast<u32*>(base+0xA1C0EBC);const auto previous_shade=shade;
-        frame=input.frame_color;shade=input.shade_color;summary_paint_source=&input;
-        // Original mode zero is this UI object's complete constructor; mode
-        // one is its ordinary update phase. Reconstruct the complete object.
-        const NoArgumentCall call{static_cast<u32>(base+0xF9910)};urwcn_component_no_argument(&call);
-        summary_paint_source=nullptr;frame=previous_frame;shade=previous_shade;break;
-    }
-    case Kind::skill_info: {
-        const auto& input=std::get<SkillInfoInputs>(component.inputs);
-        const SkillInfoCall call{static_cast<u32>(base+0xE03D0),value(input.y),input.skill};
-        urwcn_component_skill_info(&call);break;
-    }
-    case Kind::skill_options: {
-        const auto& input=std::get<SkillOptionsInputs>(component.inputs);
-        const native_component_style::PanelScope panel(input.panel);
-        const NoArgumentCall call{static_cast<u32>(base+0x11D20)};
-        urwcn_component_no_argument(&call);break;
-    }
-    case Kind::skill_help: {
-        parse_prepared_paragraph(component.paragraph,prepared.fragments);
-        const auto& input=std::get<SkillHelpInputs>(component.inputs);
-        const native_component_style::PanelScope panel(input.panel);
-        // The native fragment measures the current paragraph, builds its
-        // frame from that result and draws the body in the same invocation.
-        // Its confirmed end hook returns after both caller-cleaned stacks.
-        const NoArgumentCall call{static_cast<u32>(base+0xE0CA9)};
-        skill_help_painting=true;
-        urwcn_component_skill_help(&call);
-        skill_help_painting=false;break;
-    }
-    }
-    services.leave(handle,component.kind);
-    if(component.kind==Kind::skill_options || component.kind==Kind::skill_help)
-        return services.restore_parser();
     return Status::ok;
 }
 std::vector<std::uint8_t> save() {

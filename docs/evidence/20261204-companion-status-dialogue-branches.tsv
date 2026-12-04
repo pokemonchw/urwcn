@@ -1,0 +1,13 @@
+native_condition	native_text	chinese_text	origin
+参数为 0、人物 +86h 非零且 +2ECh bit 0 置位	I am hungry. It's your duty to provide me with enough food.	我饿了。给我提供足够的食物，是你的责任。	540B20；原状态更新仍由游戏执行
+参数为 0、人物 +86h 非零且 +2ECh bit 1 置位	I am starving. Some food needs to come my way, and soon!	我快饿死了，得赶紧给我弄点吃的！	540B20；显示后原函数递增 +23Ah
+前述条件进入后，人物 +23Ah 为 1	You must remember that we are still companions.	你得记住，我们仍然是同伴。	540B20
+前述条件进入后，人物 +23Ah 为 2	I warn you not neglect me again or I will head elsewhere.	我警告你，别再不管我，否则我就另找去处。	540B20
+前述条件进入后，原条件处理后人物 +23Ah 大于 2	This was the final straw of your ignorance.；Our paths will separate now!	你的冷落已经让我忍无可忍。；我们的路就此分开吧！	540B20；原函数设置离队状态并清除 +86h
+人物 +2ECh bit 2 未置	无期限或离队答复	直接返回；前述参数 0 的消息如已发生仍保留	540B20
+人物 +2ECh bit 2 置位且 +86h 为零、bit 8 未置	Now it's time for me to go back home. I won't be {0} any longer.	现在我该回家了，不会再{0}了。	540C82 取得 55EDD0 的四种原活动
+人物 +2ECh bit 2 置位且 +86h 为零、bit 8 置位	You don't seem to be able to escort me where I wanted. I will continue on my own now.	看来你没办法把我护送到目的地。我现在要独自继续走了。	原固定句覆盖前述缓冲；原函数调用 4ABF70
+人物 +2ECh bit 2 置位且 +86h 非零、bit 8 未置	I will be {0} {1} more. Then it's time for me to go back home.	我还会{0}{1}，然后就该回家了。	55EDD0 实际活动及 561B00 的 TIMESPAN_DAY 实际时长
+人物 +2ECh bit 2 置位且 +86h 非零、bit 8 置位	If we don't get where I wanted within {0} I think I have to continue on my own.	如果再过{0}还到不了我要去的地方，我想就只能独自继续走了。	原函数使用 TIMESPAN_DAY 并覆盖前述缓冲
+期限句之后，人物 +86h 为 1 且 bit 8 未置；原装备估值已足够	I'm happy to leave with my current equipment. If you let me keep it now my services are paid for.	带着现在这些装备离开，我已经满意了。只要让我把它们留下，就算付清了我的工钱。	540B20 原装备估值比较
+期限句之后，人物 +86h 为 1 且 bit 8 未置；原装备估值不足	I'm not happy to leave with my current equipment. I expect you to hand out some decent goods to pay for my services. Let's settle this today.；What I have now is；{0}；to make me happy.	只带着现在这些装备离开，我可不满意。我希望你拿些像样的货物支付工钱。我们今天就把这事结清吧。；我现在拿到的东西：；{0}；，这还不能让我满意。	5386C0 实际报价评价，游戏继续执行原欠账状态更新

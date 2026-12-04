@@ -1,0 +1,17 @@
+producer	native_condition	native_fragment	native_live	chinese_live	native_history	chinese_history
+饥饿	0–80	（空）	（无消息）	（无消息）	（无消息）	（无消息）
+饥饿	81–120	a bit hungry	&You are a bit hungry.	&你有点饿。	You are a bit hungry.	你有点饿。
+饥饿	121–160	getting hungry	&You are getting hungry.	&你开始饿了。	You are getting hungry.	你开始饿了。
+饥饿	161–200	hungry	&You are hungry.	&你饿了。	You are hungry.	你饿了。
+饥饿	201–225	very hungry	&You are very hungry!	&你很饿！	You are very hungry!	你很饿！
+饥饿	226–255，能量字段无符号值≥1000	hungry as a bear	&You are hungry as a bear!	&你饥肠辘辘！	You are hungry as a bear!	你饥肠辘辘！
+饥饿	226–255，能量字段无符号值700–999	famished	&You are famished!	&你饿得发慌！	You are famished!	你饿得发慌！
+饥饿	226–255，能量字段无符号值200–699	desperately hungry	&You are desperately hungry!	&你饥饿难耐！	You are desperately hungry!	你饥饿难耐！
+饥饿	226–255，能量字段无符号值<200	starving	&You are starving!	&你濒临饿死！	You are starving!	你快饿死了！
+口渴	≤700	（空）	（无消息）	（无消息）	（无消息）	（无消息）
+口渴	701–1500	a bit thirsty.	&You are a bit thirsty.	&你有点渴。	You are a bit thirsty.	你有点渴。
+口渴	1501–2300	thirsty.	&You are thirsty.	&你口渴了。	You are thirsty.	你口渴了。
+口渴	2301–2700	very thirsty.	&You are very thirsty.	&你很渴。	You are very thirsty.	你很渴。
+口渴	2701–3500	craving for water!	&You are craving for water!	&你急切地想喝水！	You are craving for water!	你急切地想喝水！
+口渴	3501–5000	in serious need of water!	&You are in serious need of water!	&你严重缺水！	You are in serious need of water!	你严重缺水！
+口渴	>5000	dying of thirst!	&You are dying of thirst!	&你快要渴死了！	You are dying of thirst!	你快渴死了！

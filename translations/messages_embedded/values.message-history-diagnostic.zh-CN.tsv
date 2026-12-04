@@ -6,6 +6,7 @@ message.history.diagnostic	Energiavaranto: {0}	能量储备：{0}
 message.history.diagnostic	Vatsa: {0}	胃中食物：{0}
 message.history.diagnostic	Sailio max_wt: {0}	容器最大承重：{0}
 message.history.diagnostic	Yhteisravintoesine perlbs price: {0}	混合食物每磅价格：{0}
+message.history.diagnostic	Yrttibitfield: {0}	草药位字段：{0}
 message.history.diagnostic	 Yrttihoitotarve: {0}	 所需草药治疗：{0}
 message.history.diagnostic	 Yrttihoito: {0}	 草药治疗：{0}
 message.history.diagnostic	 ItemInProcess ({0}) {1},{2} D:{3} C:{4}	 制作中的物品{0}；{1},{2}；D:{3}；C:{4}
@@ -45,8 +46,9 @@ message.history.diagnostic	 Materiaali: {0} - {1} - {2}	 材料：{0}；{1}；{2
 message.history.diagnostic	 Skill: {0} Itemmatskill: {1}	 技能：{0}；物品材料技能：{1}
 message.history.diagnostic	There's a blacksmith in a village {0}	{0}的一个村庄里有铁匠
 message.history.diagnostic	There's a sage in a village {0}	{0}的一个村庄里有智者
-message.history.diagnostic	It's {0}.	就在{0}。
-message.history.diagnostic	There's a treasure {0} {1}	{1}{0}有一处宝藏
+message.history.diagnostic	It's {0}.	{0}。
+message.history.diagnostic	{0} {0} ({1}) ()	{0} {0}（{1}）（）
+message.history.diagnostic	There's a treasure {0} {1}	{1}，{0}有一处宝藏
 message.history.diagnostic	The treasure is {0}, {1}. It's said to be {2}.	宝藏{0}，{1}。据说里面是{2}。
 message.history.diagnostic	on a small {0} island	在一座{0}小岛上
 message.history.diagnostic	within a deep chasm in the {0}	在{0}的一处深邃裂谷内
@@ -66,7 +68,7 @@ message.history.diagnostic	--- {0} {1} {2},{3}	--- {0} {1} {2},{3}
 message.history.diagnostic	Ocdescr: {0}	物品描述字段：{0}
 message.history.diagnostic	Ekuvaus: {0}	物品描述：{0}
 message.history.diagnostic	Sailio: {0} (#{1}) (ESINE {2})	容器：{0}（#{1}）（物品 {2}）
-message.history.diagnostic	TYPE: {0} SYMBOL: {1} ({2}) ESINE: {3} B,E,P,FF: {4},{5},{6},{7} Neste: {8}	类型：{0}；符号：{1}（{2}）；物品：{3}；B,E,P,FF：{4},{5},{6},{7}；液体：{8}
+message.history.diagnostic	TYPE: {0} SYMBOL: {1} ({2}) ESINE: {3} B,E,P,FF: {4},{5},{6},{7} Neste: {8}	类型：{0}；符号：{1}（{2}）；物品：{3}；钝击防护：{4}；刃击防护：{5}；刺击防护：{6}；防寒值：{7}；液体：{8}
 message.history.diagnostic	TILEGFX:{0}	图块图形：{0}
 message.history.diagnostic	{0} * {1} - tee uniikki.	{0} × {1}——创建独一无二的物品。
 message.history.diagnostic	{0},{1} (Nyt {2},{3}) {4}	{0},{1}（现在 {2},{3}）{4}
@@ -99,6 +101,10 @@ message.history	 Tehdään eläimen lempipaikka. Rutiini vaiheessa.	 正在生�
 message.history	 Saalistus ohi - ei löydetty koordinaatteja	 觅食结束——未找到坐标
 message.history	 Riista accepted	 猎物已接受
 message.history	 Riista not accepted	 猎物未接受
+message.history	 Prone modifier: Attacker +20	 倒地修正：攻击方 +20
+message.history	 prone modifier: Attacker +20	 倒地修正：攻击方 +20
+message.history	 Prone modifier: Defender +20	 倒地修正：防御方 +20
+message.history	 prone modifier: Defender +20	 倒地修正：防御方 +20
 message.history	 Ei ruokavaliota	 没有饮食信息
 item	unknown	未知
 skill	SHOOT	射击
@@ -108,7 +114,7 @@ skill	COMMON	通用
 message.history.diagnostic	 Kutupaikkaa ({0}) loytyy: {1},{2}	 发现{0}的产卵地点：{1},{2}
 message.history.diagnostic	 {0} isantakasvi: {1}	 {0}的寄主植物：{1}
 message.history.diagnostic	 Move data#{0} {1} -> {2},{3}	 移动数据#{0}；{1} → {2},{3}
-message.history.diagnostic	 Wp {0} strikes with ca {1} vlc: {2}	 武器{0}打击；ca：{1}；速度：{2}
+message.history.diagnostic	 Wp {0} strikes with ca {1} vlc: {2}	 武器{0}打击；接触面积：{1}；速度：{2}
 message.history.diagnostic	 Käyttöesine: {0}	 使用物品：{0}
 message.history.diagnostic	 Paras_tarvike {0}-hyvyys: {1}	 最佳材料{0}的适用程度：{1}
 message.history.diagnostic	 #{0} (Act:{1}) Jaadyta: {2}	 #{0}（活动：{1}）冻结：{2}

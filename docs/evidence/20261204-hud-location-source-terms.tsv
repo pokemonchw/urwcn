@@ -1,0 +1,95 @@
+原来源	槽位	原词	正式词库中文
+地形初始化	24	Alder	桤木
+地形初始化	29	ant nest	蚁巢
+地形初始化	26	Aspen	山杨
+地形初始化	28	Bench	长凳
+地形初始化	39	Big rock	大岩石
+地形初始化	10	Birch	桦树
+地形初始化	237	Bushes	灌木丛
+地形初始化	30	Camp	营地
+地形初始化	60	Cave	洞穴
+地形初始化	96	Cave floor	洞穴地面
+地形初始化	81	Cellar	地窖
+地形初始化	93	Cliff	悬崖
+地形初始化	15	Coniferous forest	针叶林
+地形初始化	254	Door	门
+地形初始化	188	Eastern wall	东墙
+地形初始化	144	Eastern wall of a kota	科塔帐篷东壁
+地形初始化	42	Fence	围栏
+地形初始化	44	Fence gate	围栏门
+地形初始化	251	Field	田地
+地形初始化	4	Fireplace	火塘
+地形初始化	176	Ford	浅滩渡口
+地形初始化	210	Fortified village	设防村落
+地形初始化	41	Framework	建筑框架
+地形初始化	250	Ground	地面
+地形初始化	16	Grove	阔叶树林
+地形初始化	238	Heathland	石南荒地
+地形初始化	20	High cliff	高悬崖
+地形初始化	91	Hill	丘陵
+地形初始化	95	Inside of a building	建筑内部
+地形初始化	40	Inside of a kota	科塔帐篷内部
+地形初始化	43	Kota doorway	科塔帐篷入口
+地形初始化	3	Lichenous pine forest	地衣松林
+地形初始化	94	Mountain	山地
+地形初始化	191	North-east corner	东北墙角
+地形初始化	139	North-east corner of a kota	科塔帐篷东北角
+地形初始化	218	North-west corner	西北墙角
+地形初始化	138	North-west corner of a kota	科塔帐篷西北角
+地形初始化	196	Northern wall	北墙
+地形初始化	142	Northern wall of a kota	科塔帐篷北壁
+地形初始化	22	Open door	敞开的门
+地形初始化	233	Open mire	开阔泥沼
+地形初始化	47	Pasture	牧场
+地形初始化	18	Pine	松树
+地形初始化	236	Pine mire	松林泥沼
+地形初始化	21	pit	坑
+地形初始化	14	post spruce	细长云杉
+地形初始化	82	Prepared soil	整好的土地
+地形初始化	177	Rapids	急流
+地形初始化	178	River	河流
+地形初始化	46	Road	道路
+地形初始化	8	Rowan	花楸
+地形初始化	5	Sauna stove	桑拿炉
+地形初始化	180	Sea	海
+地形初始化	86	Settlement	聚落
+地形初始化	31	Shelter	庇护所
+地形初始化	23	Shutter	窗板
+地形初始化	19	Sleeping bunk	卧铺
+地形初始化	217	South-east corner	东南墙角
+地形初始化	141	South-east corner of a kota	科塔帐篷东南角
+地形初始化	192	South-west corner	西南墙角
+地形初始化	140	South-west corner of a kota	科塔帐篷西南角
+地形初始化	208	Southern wall	南墙
+地形初始化	143	Southern wall of a kota	科塔帐篷南壁
+地形初始化	248	Spring	泉水
+地形初始化	13	Spruce	云杉
+地形初始化	235	Spruce mire	云杉泥沼
+地形初始化	58	Surface of the Earth	地表
+地形初始化	240	Table	桌子
+地形初始化	228	Thicket	灌木密林
+地形初始化	239	Village	村落
+地形初始化	176	Water	水域
+地形初始化	200	Western wall	西墙
+地形初始化	136	Western wall of a kota	科塔帐篷西壁
+地形初始化	11	Young birch	桦树幼树
+地形初始化	17	Young pine	松树幼树
+地形初始化	12	Young spruce	云杉幼树
+地形特殊返回	0	Your settlement	你的聚落
+地形特殊返回	1	Small lake	小湖
+地形特殊返回	2	Lake	湖泊
+地形特殊返回	3		
+族属表	0	kaumolais	考莫
+族属表	1	driikiläis	德里基
+族属表	2	kiesseläis	基耶塞
+族属表	3	reemiläis	雷埃米
+族属表	4	sartolais	萨尔托
+族属表	5	islander	岛民
+族属表	6	koivulais	科伊武
+族属表	7	kuikka-tribe	潜鸟部落
+族属表	8	owl-tribe	猫头鹰部落
+族属表	9	seal-tribe	海豹部落
+族属表	10	vagabond	流浪者
+族属表	11	njerpez	涅尔佩兹
+族属表	12	foreign	异乡
+族属表	13	forester	林地居民

@@ -1,0 +1,16 @@
+creature.profile.format	%s	%s
+creature.profile.format	<red>%s<black><br>	<red>%s<black><br>
+creature.profile.format	<red>%s<black>	<red>%s<black>
+creature.profile.format	%s,	%s，
+creature.shield-position	on left side	在左侧
+creature.shield-position	in center	在中央
+creature.shield-position	high	举高
+creature.profile.ui	There is more to learn about this topic.	有关这个主题，还有更多内容可了解。
+creature.leg-subject	You are	你
+creature.leg-subject	he is	他
+creature.leg-subject	she is	她
+creature.leg-subject	it is	它
+creature.profile.markup	.	。
+creature.profile.markup	.<br>	。<br>
+creature.profile.markup	.<br><br>	。<br><br>
+creature.profile.markup	<black>.	<black>。

@@ -10,6 +10,8 @@ namespace windows_message_items {
 void observe_value(u32,u32,const char*,const MessageText&);
 void prepare_input(u32,u32,const char*);
 void observe_status(u32,u32,Status);
+bool quantity_ancestor();
+bool refusal_name_ancestor();
 }
 
 namespace windows_message_values {
@@ -18,7 +20,7 @@ enum class Kind : u32 { quality,tree,direction,plural,singular,indefinite,defini
     lowercase,npc,identity,bodypart,time,quantity,injury,hunger,thirst,trap,
     work,work_item,construction,activity,activity_copy,silhouette,burntime,
     temperature,encounter,spell,profile,corpse_size,corpse_damage,corpse_age,corpse_injury,
-    corpse,corpse_burn,craft,comma_list,list_add,count_list,treatment,flora,helper_list,bowstring,proper,injury_label,track_age,or_list };
+    corpse,corpse_burn,craft,comma_list,list_add,count_list,treatment,flora,helper_list,bowstring,proper,injury_label,track_age,or_list,debug_generated_name };
 struct Site {u32 site,target;Kind kind;};
 // GENERATED_NATIVE_VALUE_SITES
 const Site sites[]={
@@ -475,8 +477,10 @@ const Site sites[]={
     {0x13d206,0x15eff0,Kind::plural},
     {0x13d213,0x162bd0,Kind::indefinite},
     {0x13e7dd,0x199b0,Kind::time},
+    {0x13e824,0x19810,Kind::time},
     {0x1403e8,0x163190,Kind::activity},
     {0x1407c8,0x162bd0,Kind::indefinite},
+    {0x1414e5,0xd4020,Kind::lowercase},
     {0x141533,0x15eff0,Kind::plural},
     {0x142f0c,0xad4f0,Kind::npc},
     {0x142f15,0xadbc0,Kind::corpse_size},
@@ -551,6 +555,11 @@ const Site sites[]={
     {0x184434,0xd4600,Kind::bodypart},
     {0x1844a8,0xd4600,Kind::bodypart},
     {0x184532,0xd4600,Kind::bodypart},
+    {0x175407,0xc1bf0,Kind::debug_generated_name},
+    {0x175447,0xc1bf0,Kind::debug_generated_name},
+    {0xaf342,0xd4020,Kind::lowercase},
+    {0xaf58a,0xd4020,Kind::lowercase},
+    {0xaf7a2,0xd4020,Kind::lowercase},
 };
 struct Value {u32 site,producer,owner;std::string domain,original;MessageText text;};
 struct Part {MessageText text;bool comma;};
@@ -561,6 +570,7 @@ struct Pending {
 };
 std::vector<Pending> pending;
 std::vector<std::vector<Value>> tags;
+constexpr u32 debug_name_missing=0xce82;
 const char* producer_domain(u32 producer) {
     switch(producer) {
     case 0x51770:case 0x52640:case 0x1070f0:case 0x40b20:return "item";
@@ -571,13 +581,14 @@ const char* producer_domain(u32 producer) {
     case 0xd4600:return "bodypart";
     case 0x15eba0:return "direction";
     case 0x15fd00:case 0x15fe60:return "status";
-    case 0x199b0:case 0x19610:return "time";
+    case 0x19810:case 0x199b0:case 0x19610:return "time";
     case 0x4b2f0:case 0x4b800:return "unit";
     case 0xd71b0:return "injury";
     case 0x5340:return "trap";
     case 0x1018e0:case 0x101790:return "work";
     case 0x163190:case 0x163840:return "activity";
-    case 0x15e4d0:case 0x15f450:return "temperature";
+    case 0x15e4d0:return "water.temperature";
+    case 0x15f450:return "temperature";
     case 0xe7ef0:return "spell";
     case 0xadbc0:case 0xae480:case 0xae680:case 0xd6f00:case 0xd450:case 0xae750:return "corpse";
     default:return "bound";
@@ -620,11 +631,30 @@ MessageText npc_source(const Pending& call,u32 site) {
     const auto* description=reinterpret_cast<const char*>(creature+8);
     const auto* proper_name=reinterpret_cast<const char*>(creature+0x30);
     const auto proper=[&] {
-        if(site==0x51efd || site==0x51f25)
-            // These two AD4F0 results enter 451770's suffix, whose complete
-            // native item name subsequently passes through 4D4020.
-            return native_message_source::concat({native_message_source::original(
-                windows_conversation_sources::native_lowercase_actor(proper_name))});
+        const bool corpse=site==0xadd57 &&
+            std::any_of(pending.begin(),pending.end(),[](const Pending& parent) {return parent.kind==Kind::corpse;});
+        const bool corpse_in_quantity=corpse && windows_message_items::quantity_ancestor();
+        if(site==0x51efd || site==0x51f25 || corpse_in_quantity) {
+            // These AD4F0 results enter an item name that subsequently
+            // passes through 4D4020 before its quantity name is returned.
+            auto native=windows_conversation_sources::native_lowercase_actor_bytes(proper_name);
+            auto name=native_message_source::original(message_source_utf8(native.c_str()));
+            name.key="trade-item-animal-bytes.native";
+            name.syntax.push_back(std::move(native));
+            return native_message_source::concat({std::move(name)});
+        }
+        if(corpse && windows_message_items::refusal_name_ancestor()) {
+            auto name=message_source_identity(proper_name);
+            name.key="trade-item-animal-bytes.native";
+            name.syntax.emplace_back(proper_name);
+            return name;
+        }
+        if(site==0x142f0c) {
+            auto name=message_source_identity(proper_name);
+            name.key="trade-item-animal-bytes.native";
+            name.syntax.emplace_back(proper_name);
+            return name;
+        }
         return message_source_identity(proper_name);
     };
     if(flags&1) return message_source_lookup("npc",category==1 ? "human":description);
@@ -635,7 +665,9 @@ MessageText npc_source(const Pending& call,u32 site) {
                 ? "calf" : species==0x265 || species==0x266 || species==0x267 ? "piglet"
                 : species==0x268 ? "lamb" : species==0x26a ? "puppy" : "cub";
             const auto name=message_source_lookup("npc",young);
-            if(species==0x265 || species==0x266 || species==0x267 || species==0x268) text=name;
+            if(species==0x26a && std::strcmp(description,"Dog")==0)
+                text=message_source_lookup("npc","dog puppy");
+            else if(species==0x265 || species==0x266 || species==0x267 || species==0x268) text=name;
             else text=pattern("npc","%s %s",{text,name});
         } else if(gender&1) {
             if(species==0x294) text=pattern("npc","bull %s",{text});
@@ -725,7 +757,7 @@ const char* transform_domain(u32 site) {
     case 0x58452:case 0x9f972:case 0xa35fd:case 0xdabac:
     case 0x11bb2e:case 0x11bc90:case 0x17d182:return "posture";
     case 0x83fd0:case 0x8412f:case 0x841e6:case 0x842c0:
-    case 0x1607a0:case 0x1607d2:return "reputation";
+    case 0x1407c8:case 0x1607a0:case 0x1607d2:return "reputation";
     case 0x123a56:return "skill";
     case 0x1638b3:return "activity";
     default:return "bound";
@@ -746,11 +778,31 @@ u32 physical_call_site(u32 legacy_site) {
 void append_hooks(std::vector<HookSpec>& hooks) {
     // Keep sites[] as semantic source identities, including transform_domain's
     // BC7A9 descriptor case; only the four confirmed physical CALL sites move.
-    for(u32 i=0;i<sizeof(sites)/sizeof(sites[0]);++i)
+    for(u32 i=0;i<sizeof(sites)/sizeof(sites[0]);++i) {
+        if(sites[i].kind==Kind::debug_generated_name && !windows_build::is_3891()) continue;
+        if(!windows_build::is_3891() &&
+           (sites[i].site==0xaf342 || sites[i].site==0xaf58a || sites[i].site==0xaf7a2)) continue;
+        // 4E2E63 is owned by the map annotation consumer in 3.89.1. Its
+        // 4AE3F0 result is already bound at the inner 4AE444 copy boundary.
+        if(windows_build::is_3891() && sites[i].site==0xe2e63) continue;
         hooks.push_back(native_name_input::native_call(first_hook+i,physical_call_site(sites[i].site),sites[i].target,0));
+    }
+    if(windows_build::is_3891()) {
+        hooks.push_back(native_name_input::native_call(debug_name_missing,0xc1d43,0x10d0,3));
+    }
     append_builder_hooks(hooks);
 }
 Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
+    if(event.id==debug_name_missing) {
+        handled=true;
+        if(event.phase==NativePhase::before) {
+            const auto caller=*ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base);
+            if(caller==0x17540c || caller==0x17544c) {
+                pending.back().detail=message_source_identity(ptr<const char>(event.arguments[2]));
+            }
+        }
+        return Status::ok;
+    }
     const auto builder_status=dispatch_builder(event,handled);if(handled) return builder_status;
     handled=event.id>=first_hook && event.id<first_hook+sizeof(sites)/sizeof(sites[0]);
     if(!handled) return Status::ok;
@@ -761,7 +813,11 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
            kind==Kind::definite || kind==Kind::lowercase) {
             const auto* input=ptr<char>(call.ecx);
             windows_message_items::prepare_input(site.site,site.target,input);call.input=input;
-            if((kind==Kind::plural || kind==Kind::singular) && call.input.find('/')!=std::string::npos)
+            const bool order_name=site.site==0x13d070 || site.site==0x13d178 || site.site==0x13d206;
+            auto bound=order_name ? message_source_bound(input) : MessageText{};
+            if(order_name && bound.kind==native_message_source::Kind::unavailable)
+                call.text=std::move(bound);
+            else if((kind==Kind::plural || kind==Kind::singular) && call.input.find('/')!=std::string::npos)
                 call.text=message_source_lookup("grammar",input);
             else if(std::strcmp(transform_domain(site.site),"item")==0)
                 // Every site in this exact group passes descriptor +9, as
@@ -776,8 +832,10 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     }
     auto& call=pending.back();
     if(call.source_status!=Status::ok) {
-        const auto status=call.source_status;pending.pop_back();
-        windows_message_items::observe_status(site.site,site.target,status);return status;
+        const auto status=call.source_status;
+        windows_message_items::observe_status(site.site,site.target,status);
+        if(status!=Status::unavailable) {pending.pop_back();return status;}
+        call.text=native_message_source::unavailable(message_source_utf8(ptr<char>(event.frame->eax)));
     }
     if((kind==Kind::work || kind==Kind::construction) && event.frame->eax==0) {pending.pop_back();return Status::ok;}
     if(kind==Kind::list_add) {pending.pop_back();return Status::ok;}
@@ -789,6 +847,11 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     case Kind::direction:call.text=message_source_lookup("direction",original);break;
     case Kind::npc:call.text=npc_source(call,site.site);break;
     case Kind::proper:call.text=message_source_identity(original);break;
+    case Kind::debug_generated_name:
+        call.text=call.detail.original.empty() ? message_source_identity(original) :
+            native_message_source::format(message_source_lookup("debug.generated-name","{0} notfound"),
+                {std::move(call.detail)},{"{0}"});
+        break;
     case Kind::track_age:call.text=message_source_lookup("track-age",original);break;
     case Kind::identity:call.text=identity_source(call,original);break;
     case Kind::bodypart:call.text=source("bound",original);break;
@@ -801,7 +864,7 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
         if(call.input=="compound") {
             MessageText part;
             for(const auto& child:call.children) if(child.producer==0xd4600) part=child.text;
-            call.text=pattern("injury","%sin %s",{call.text,native_message_source::concat({call.detail,part})});
+            call.text=pattern("injury","%sin %s",{call.text,injury_bodypart(call.detail,part)});
         } else call.text=message_source_lookup("injury",original);
         break;
     }
@@ -816,14 +879,24 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     case Kind::activity:call.text=message_source_lookup("activity",original);break;
     case Kind::activity_copy:case Kind::work_item:case Kind::silhouette:case Kind::construction:
         call.text=source("bound",original);break;
-    case Kind::temperature:call.text=message_source_lookup("temperature",original);break;
+    case Kind::temperature:
+        call.text=message_source_lookup(site.target==0x15e4d0 ? "water.temperature" : "temperature",original);
+        break;
     case Kind::spell:call.text=message_source_lookup("spell",original);break;
     case Kind::corpse_size:call.text=source("bound",original);break;
     case Kind::corpse_damage:case Kind::corpse_injury:
         call.text=*original ? message_source_template(call.input.c_str(),original):native_message_source::original("");break;
     case Kind::corpse_age:case Kind::corpse_burn:
         call.text=*original ? message_source_lookup("corpse",original):native_message_source::original("");break;
-    case Kind::profile:if(call.input!="normal" && call.input!="normalized") call.text=source("bound",original);break;
+    case Kind::profile:
+        if(call.input!="normal" && call.input!="normalized") call.text=source("bound",original);
+        else if(windows_build::is_3891()) {
+            // 562300/561E90/50EB40 can transform punctuation and control
+            // records inside an actual custom name before returning it.
+            const auto actual=message_source_utf8(original);
+            if(call.text.original!=actual) call.text=native_message_source::unavailable(actual);
+        }
+        break;
     case Kind::craft:if(call.input!="list") call.text=source("bound",original);break;
     case Kind::treatment:call.text=message_source_lookup("treatment",original);break;
     case Kind::flora:call.text=source("bound",original);break;
@@ -846,6 +919,10 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
         kind==Kind::indefinite || kind==Kind::definite || kind==Kind::lowercase || kind==Kind::encounter;
     auto text=transformed ? native_message_source::concat({call.text}):call.text;
     text.original=message_source_utf8(original);
+    if(kind==Kind::lowercase && (site.site==0x525a3 || site.site==0x52aae)) {
+        text.key="trade-item-lowercase.native";
+        text.syntax={call.input,std::string(original)};
+    }
     // 405340 immediately copies either lowercased item or activity to EDI,
     // then returns that original English buffer to its native caller.
     if(site.site==0x539f || site.site==0x53cc)

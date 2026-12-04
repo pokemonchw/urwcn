@@ -75,11 +75,18 @@ Status windows_culture_text(const std::string& key,std::vector<char>& encoded) {
     const CodecRequest encoding{utf8.data()};
     return service_text(ModuleId::layout,layout_op::encode_native,&encoding,sizeof(encoding),encoded);
 }
-Status resolve_encyclopedia_preview_summary(const char* key,std::vector<char>& encoded) {
-    const auto status=windows_culture_text(key,encoded);
-    // 3CC16/3CC25 impose the native 92-cell synopsis bound before showtext.
-    const auto cells=*at<unsigned char>(0x3CC18);
-    return status==Status::ok ? native_text_limit(encoded,cells*8,cells*8,1) : status;
+Status resolve_encyclopedia_preview_summary(const char* original,const char* domain,std::vector<char>& encoded) {
+    // 43CC8A receives the actual result after the game's own 92-byte cut and
+    // punctuation branch. Match that input together with its selected topic.
+    std::string native;
+    auto status=decode_parser_original(original,native);
+    if(status!=Status::ok) return status;
+    if(!chinese_enabled) return encode_component_original(native.c_str(),encoded);
+    const TextRequest request{TextComponent::message_value,native.c_str(),domain};
+    std::vector<char> translated;
+    status=service_text(ModuleId::semantic,text_op::translate,&request,sizeof(request),translated);
+    if(status==Status::unavailable) return encode_component_original(native.c_str(),encoded);
+    return status==Status::ok ? codec(layout_op::encode_native,translated.data(),encoded) : status;
 }
 Status initialize_windows_encyclopedia() {
     struct Link { const char* name;const char* key; };
@@ -572,9 +579,9 @@ Status dispatch_windows_encyclopedia(const NativeEvent& e,DispatchResult& result
         return Status::ok;
     case we_preview_summary:
         if(windows_encyclopedia_preview) {
-            const auto key=std::string("topic.")+windows_encyclopedia_preview->key+".summary";
+            const auto key=std::string("encyclopedia.preview.")+windows_encyclopedia_preview->key;
             std::vector<char> encoded;
-            const auto status=translate(TextComponent::encyclopedia_preview_summary,ptr<char>(e.arguments[0]),key.c_str(),encoded);
+            const auto status=resolve_encyclopedia_preview_summary(ptr<char>(e.arguments[0]),key.c_str(),encoded);
             if(status!=Status::ok)return status;
             return lend_text(e,encoded,e.arguments[0],Scope::text,e.arguments[2]);
         }

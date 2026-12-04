@@ -79,7 +79,11 @@ Status resolve_binding(const native_menu_model::TextBinding& binding,std::vector
 Status lend(const NativeEvent& event,const native_menu_model::TextBinding& binding,
     u32& argument,Consumer consumer) {
     std::vector<char> encoded;
-    const auto status=resolve_binding(binding,encoded);
+    auto status=resolve_binding(binding,encoded);
+    if(status==Status::unavailable && !painting) {
+        std::string original;status=decode_original(pointer<const char>(argument),original);
+        if(status==Status::ok) status=encode_original(original.c_str(),encoded);
+    }
     if(status!=Status::ok) {
         paint_result=status;
         return status;
@@ -93,10 +97,17 @@ Status lend(const NativeEvent& event,const native_menu_model::TextBinding& bindi
 }
 Status measure_row(u32 index,std::int32_t& width) {
     std::vector<char> encoded;
-    const auto status=resolve_binding(native_menu_model::row(source_handle(),index),encoded);
+    const auto& binding=native_menu_model::row(source_handle(),index);
+    auto status=resolve_binding(binding,encoded);
+    std::string original;
+    const char* measure_original=binding.source.original.c_str();
+    if(status==Status::unavailable && !painting) {
+        status=decode_original(reinterpret_cast<const char*>(base+rows_rva+index*native_menu_model::row_stride),original);
+        if(status==Status::ok) status=encode_original(original.c_str(),encoded);
+        measure_original=original.c_str();
+    }
     if(status!=Status::ok) {paint_result=status;return status;}
-    const auto& source=native_menu_model::row(source_handle(),index).source;
-    const auto measured=measure(encoded.data(),source.original.c_str(),width);
+    const auto measured=measure(encoded.data(),measure_original,width);
     if(measured!=Status::ok) paint_result=measured;
     return measured;
 }

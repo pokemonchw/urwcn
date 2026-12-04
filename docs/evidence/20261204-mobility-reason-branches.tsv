@@ -1,0 +1,15 @@
+branch	native_text	chinese_text	native_source_or_condition
+原因	being wounded	受伤	原 523410 选择
+原因	being fatigued	疲劳	原 523410 选择
+原因	being fatigued from carrying excess load	负重过多引起的疲劳	原 523410 选择
+原因	suffering starvation	饥饿	原 523410 选择
+原因	the load you are carrying	身上的负重	原 523410 选择
+原因结构	due to %s	，原因是%s	原单原因格式
+原因结构	mostly due to %s	，主要原因是%s	原主因格式
+原因结构	due to %s and %s	，原因是%s和%s	原两原因格式
+原因结构	due to %s and %s - plus other penalties	，原因是%s和%s，以及其他不利因素	原附加不利因素格式
+原因结构			原未选择原因时为空串
+实时消息	!You are not able move ahead %s!	!无法向前移动%s！	4A13F9；当次原因
+实时消息	!You can't run any longer %s!	!无法继续奔跑%s！	4A14FC；当次原因
+历史空原因	You are not able move ahead !	你无法继续前进！	保留原句空格
+历史空原因	You can't run any longer !	你再也跑不动了！	保留原句空格

@@ -1,0 +1,3 @@
+native_condition	native_call	native_text	chinese_text	native_operands
+输入不大于4	004d6c0f	:You safely fall a few feet.	:你安全地落下了几英尺。	无
+输入大于4	004d6c95→004d6c9d	!You fall %d meters and get your %s knocked on the way down!	!你跌落了%d米，落下时撞伤了%s!	整数为原输入除以3后与2比较取较大值；部位来自4D4800→4D4600

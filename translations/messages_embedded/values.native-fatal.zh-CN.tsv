@@ -1,0 +1,19 @@
+fatal.screen	ini_skills.txt missing	缺少 ini_skills.txt
+fatal.screen	ERROR! Couldn't write CONSTANT.OBJ	错误！无法写入 CONSTANT.OBJ
+fatal.screen	ERROR! Couldn't write CONSTANT.OBJ?	错误！无法写入 CONSTANT.OBJ？
+fatal.screen	COULDN'T _TMKDIR CHARDIR!	无法通过 _TMKDIR 创建 CHARDIR！
+fatal.screen	Failed to save character!	保存角色失败！
+fatal.screen	UrW couldn't open linedist.arr	不真实的世界无法打开 linedist.arr
+fatal.screen	UrW couldn't open characterpath/WORLD.DAT	不真实的世界无法打开 characterpath/WORLD.DAT
+fatal.screen	Could not create ANCESTORS folder!	无法创建 ANCESTORS 文件夹！
+fatal.screen	Wrong character file specified as a command-line parameter.	命令行指定的角色文件不正确。
+fatal.screen	Couldn't open object data!	无法打开物品数据！
+fatal.screen	Can't migrate! This savegame needs a remedy. Report the issue at forums or by e-mail.	无法迁移！此存档需要修复，请在论坛或通过电子邮件报告问题。
+fatal.screen	Thank you for playing UnReal World.	感谢游玩《不真实的世界》。
+fatal.screen	For latest news & updates visit UrW homepage:	最新消息与更新，请访问不真实的世界官网：
+fatal.screen	www.unrealworld.fi	www.unrealworld.fi
+fatal.screen	Press a key ... 	按任意键……
+fatal.screen.form	{0} open error!	无法打开文件：{0}
+fatal.screen.form	{0} couldn't be opened!	无法打开文件：{0}
+fatal.screen.form	{0} missing!	缺少文件：{0}
+fatal.screen.form	Could not create {0} folder!	无法创建文件夹：{0}

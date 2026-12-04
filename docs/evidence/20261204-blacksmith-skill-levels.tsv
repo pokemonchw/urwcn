@@ -1,0 +1,12 @@
+native_level_index	skill_byte_min	skill_byte_max	native_rating	chinese_rating
+0	0	4	unskilled	毫无技艺
+1	5	14	untrained	未经训练
+2	15	24	amateur	业余
+3	25	34	novice	初学
+4	35	44	adequate	尚可
+5	45	54	competent	胜任
+6	55	64	skilled	熟练
+7	65	74	talented	出众
+8	75	84	expert	专家
+9	85	94	master	大师
+10	95	255	grandmaster	宗师

@@ -1,0 +1,100 @@
+item	alder bark	桤树皮
+item	Alder bark	桤树皮
+item	aspen bark	山杨树皮
+item	Aspen bark	山杨树皮
+item	birch-bark	桦树皮
+item	Birch-bark	桦树皮
+item	pine bark	松树皮
+item	Pine bark	松树皮
+item	rowan bark	花楸树皮
+item	Rowan bark	花楸树皮
+item	spruce bark	云杉树皮
+item	Spruce bark	云杉树皮
+item	sinew fibre	筋腱纤维
+item	Sinew fibre	筋腱纤维
+crafted-name-format	%s fibre	%s纤维
+crafted-name-format	%s-flour	%s粉
+crafted-name-format	%s straw	%s秸秆
+crafted-name-format	%s egg	%s蛋
+crafted-name-format	%s sapling	%s树苗
+crafted-name-format	%s yarn	%s纱线
+crafted-name-format	%s cloth	%s布
+item	alder bark chunk	桤树皮块
+item	Alder bark chunk	桤树皮块
+item	aspen bark chunk	山杨树皮块
+item	Aspen bark chunk	山杨树皮块
+item	birch bark chunk	桦树皮块
+item	Birch bark chunk	桦树皮块
+item	pine bark chunk	松树皮块
+item	Pine bark chunk	松树皮块
+item	rowan bark chunk	花楸树皮块
+item	Rowan bark chunk	花楸树皮块
+item	spruce bark chunk	云杉树皮块
+item	Spruce bark chunk	云杉树皮块
+item	bronze comb	青铜梳
+item	Bronze comb	青铜梳
+item	bronze pendant	青铜吊坠
+item	Bronze pendant	青铜吊坠
+item	Strip of garment	衣物布条
+item	strip of garment	衣物布条
+item	Wedge of Ukko	乌科之楔
+item	wedge of ukko	乌科之楔
+item	Wedge of ukko	乌科之楔
+item	broken arrow	断箭
+item	Broken arrow	断箭
+item	broken axe haft	断裂的斧柄
+item	Broken axe haft	断裂的斧柄
+item	broken haft	断裂的柄
+item	Broken haft	断裂的柄
+item	broken javelin	断裂的标枪
+item	Broken javelin	断裂的标枪
+item	broken shovel haft	断裂的铲柄
+item	Broken shovel haft	断裂的铲柄
+item	broken spear haft	断裂的矛柄
+item	Broken spear haft	断裂的矛柄
+item	broken wooden shovel	断裂的木铲
+item	Broken wooden shovel	断裂的木铲
+item	linen yarn	亚麻纱线
+item	Linen yarn	亚麻纱线
+item	sinew yarn	筋腱纱线
+item	Sinew yarn	筋腱纱线
+item	wool	羊毛
+item	Wool	羊毛
+item	wool yarn	羊毛纱线
+item	Wool yarn	羊毛纱线
+item	embroidered nettle shirt	刺绣荨麻布衬衫
+item	Embroidered nettle shirt	刺绣荨麻布衬衫
+item	Ihmeyrtti	神奇草药
+item	ihmeyrtti	神奇草药
+item	Molotov blend	莫洛托夫混合物
+item	molotov blend	莫洛托夫混合物
+item	All Healing herbal blend	万灵草药配方
+item	all healing herbal blend	万灵草药配方
+item	All healing herbal blend	万灵草药配方
+item	elk antler	驼鹿角
+item	Elk antler	驼鹿角
+item	reindeer antler	驯鹿角
+item	Reindeer antler	驯鹿角
+item	Hare's paw	野兔脚
+item	hare's paw	野兔脚
+crafted-material	all	全部
+crafted-material	All	全部
+crafted-material	bark	树皮
+crafted-material	Bark	树皮
+crafted-material	blend	混合物
+crafted-material	Blend	混合物
+crafted-material	chunk	块
+crafted-material	Chunk	块
+crafted-material	garment	衣物
+crafted-material	Garment	衣物
+crafted-material	molotov	莫洛托夫
+crafted-material	Molotov	莫洛托夫
+crafted-material	strip	条
+crafted-material	Strip	条
+crafted-material	ukko	乌科
+crafted-material	Ukko	乌科
+crafted-material	wedge	楔
+crafted-material	Wedge	楔
+item	 (%sleash)	（%s牵绳）
+item	 (tied to %s	（拴在%s上
+npc	%sthe %s	%s%s

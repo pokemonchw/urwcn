@@ -6,9 +6,10 @@ namespace urwcn::adapter::native_footer_component {
 using Handle=u32;
 using native_text_resource::SourceKey;
 using native_text_resource::TextSource;
-// These are references to the actual native footer constructors, not copies
-// of their output. The native Panel and image supply the layout dependency;
-// the production paragraph supplies its original color and outline inputs.
+// The existing footer source retains text and component inputs; its paint
+// implementation also calculates spacing and placement. This independent
+// Mod layout is pending correction under the native UI ownership requirement;
+// see 20261111-conversation-all-text.md.
 struct Source {
     SourceKey source;
     native_component_model::Handle panel,production;

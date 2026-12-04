@@ -28,6 +28,7 @@ void note_source(const TextRequest&);
 void bind_source(const NativeEvent&,const TextSource&);
 void note_source_for_consumer(const NativeEvent&,TextComponent);
 void note_original_for_consumer(const NativeEvent&,const char* original);
+void note_original_field(const NativeEvent&,TextComponent,const char* original);
 void note_prefix(const NativeEvent&,const char* original_utf8_prefix);
 void note_suffix(const NativeEvent&,const char* original_utf8_suffix);
 void note_center(const NativeEvent&,std::int32_t original_native_center_operand);
@@ -61,6 +62,10 @@ void end_parser_owner();
 // Nested text calls only measure/paint; do not create coordinate components.
 void begin_native_owner();
 void end_native_owner();
+// Preserve the parser's native operation and immediate text substitution
+// without recording its inputs as a separate paragraph for reconstruction.
+void begin_native_parser_without_recording();
+void end_native_parser_without_recording();
 bool has_paragraph_builder();
 void clear_paragraph_builder();
 Status restore_paragraph_builder();

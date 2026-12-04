@@ -39,7 +39,19 @@ void capture_copy(const Site& site,const NativeEvent& event,const MessageText& t
 }
 void prepare_chain_call(Pending& call,const Site& site,const NativeEvent&) {
     if(call.kind==Kind::list_add || call.kind==Kind::comma_list || call.kind==Kind::or_list) {
-        call.input=ptr<char>(call.ecx);call.text=source("bound",ptr<char>(call.ecx));
+        call.input=ptr<char>(call.ecx);
+        // 4DC790 passes its selected arm/hand injury literals directly to
+        // 562E30; they are physical-condition values, not message literals.
+        if(windows_build::is_3891() && site.site==0xaedf2)
+            call.text=message_source_lookup("creature.mood",ptr<char>(call.ecx));
+        else if(windows_build::is_3891() && site.site==0xaeef2)
+            call.text=message_source_lookup("status",ptr<char>(call.ecx));
+        else if(windows_build::is_3891() && site.site==0xaf059)
+            call.text=message_source_template("OVERALL_FATIGUE",ptr<char>(call.ecx));
+        else if(site.site==0xdc961 || site.site==0xdca74 ||
+           site.site==0xdcad1 || site.site==0xdcbb9)
+            call.text=message_source_lookup("physical-condition",ptr<char>(call.ecx));
+        else call.text=source("bound",ptr<char>(call.ecx));
     }
 }
 void collect_list_parts(const MessageText& text,std::vector<MessageText>& parts) {
@@ -61,15 +73,28 @@ MessageText comma_list_source(const Pending& call,const char* original) {
         if(i) result.push_back(list_separator(i+1==parts.size() ? (call.kind==Kind::or_list ? " or ":" and "):", "));
         result.push_back(parts[i]);
     }
-    auto text=native_message_source::concat(std::move(result));text.original=message_source_utf8(original);return text;
+    auto text=native_message_source::concat(std::move(result));
+    const auto actual=message_source_utf8(original);
+    return text.original==actual ? text : native_message_source::unavailable(actual);
 }
 void selected_part(Pending& call,u32 site,const char* original) {
     auto text=site==0xae35b && std::strcmp(original,"(diving)")==0 ?
         message_source_lookup("corpse",original):source("bound",original);
+    // 4ADBC0 formats the selected size as "%s "; 562300 consumes
+    // its trailing space as the boundary before the next native word.
+    if(windows_build::is_3891() && site==0xae315 && text.kind==native_message_source::Kind::format &&
+       text.children.front().original=="%s ") {
+        auto size=std::move(text.children[1]);text=std::move(size);
+    }
     const auto length=std::strlen(original);const bool comma=length && original[length-1]==',';
     if(comma) {
-        // Both recovered producers append a comma through these exact formats.
-        if(site==0x40e5a)
+        // A named animal's 4AD4F0(flags=4) result can itself end in the
+        // player's comma: 561E90 treats it as the last word's punctuation.
+        if(windows_build::is_3891() && site==0xae32e && text.kind==native_message_source::Kind::format &&
+           text.children.front().original=="%s called %s") {
+            text.children[2].original.pop_back();text.original.pop_back();
+        // The remaining recovered producers append commas through these formats.
+        } else if(site==0x40e5a)
             text=native_message_source::format(message_source_lookup("list","%u %s"),
                 {text.children[1],text.children[2]},{"%u","%s"});
         else text=text.children[1];

@@ -1,0 +1,8 @@
+native_selector	native_key	native_mask	native_text	chinese_text
+1	B	02h	Stop the wound from bleeding	给伤口止血
+2	A	04h	Apply a compress to the wound	给伤口敷上敷料
+3	C	08h	Clean the wound	清洗伤口
+4	D	10h	Dress the wound	包扎伤口
+5	S	20h	Splint the fractured bone	用夹板固定骨折
+6	W	40h	Warm up the injured body part	给受伤部位保暖
+其余值	无	无	Treat the wound	处理伤口

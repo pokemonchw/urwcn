@@ -26,6 +26,18 @@ foreach($row in $rows | Where-Object domain -CEQ 'material.animal' | Sort-Object
     $output.Add('    '+(Quote $row.source)+',')
 }
 $output.Add('};')
+$animalNames=[Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+$materialWords=[Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+foreach($row in $rows | Where-Object domain -CEQ 'material.animal') {[void]$animalNames.Add($row.source)}
+foreach($row in $rows | Where-Object domain -CEQ 'material.word') {[void]$materialWords.Add($row.source)}
+$fragments=[Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+foreach($animal in $animalNames) {
+    $last=$animal.Substring($animal.LastIndexOf(' ')+1)
+    if(!$animalNames.Contains($last) -and $materialWords.Contains($last)) {[void]$fragments.Add($last)}
+}
+$output.Add('constexpr const char* animal_skin_fragments[]{')
+foreach($fragment in $fragments | Sort-Object -CaseSensitive) {$output.Add('    '+(Quote $fragment)+',')}
+$output.Add('};')
 $output.Add('constexpr const char* trees[]{')
 foreach($row in $rows | Where-Object domain -CEQ 'tree' | Sort-Object source -CaseSensitive -Unique) {
     $output.Add('    '+(Quote $row.source)+',')

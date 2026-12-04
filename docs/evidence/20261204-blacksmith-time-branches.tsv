@@ -1,0 +1,55 @@
+producer	native_condition	native_result	chinese_or_operand	native_evidence
+419810	输入小于15	shortly	很快	41983A..419865
+419810	输入15至39	in half an hour	半小时后	419866..41988B
+419810	输入40至69	in an hour	一小时后	41988C..4198C9
+419810	输入70至120	in a few hours	几小时后	4198CA..4198CD及419984..4199A8
+419810	输入121至1300	by {0}	到{0}时；{0}由55F8E0按原时钟及输入产生	4198D3..4198D9及419925..419983
+419810	输入至少1301且整数除以1440不大于1	tomorrow	明天	4198DB..4198F1及41991E..419923
+419810	输入至少1301且整数除以1440大于1	after {0}	{0}后；{0}由55EB50选择TIMESPAN_DAY资源	4198DB..41991D
+419810	入口初值；每条整数路径在返回前覆盖	some day	不是此函数可见返回分支	419820..41983A及全部返回路径
+4199B0	日期字段为零且时间字段为零	some day	某天	4199C0..4199E9及419A1D..419A26
+4199B0	日期字段非零且日期差为1	tomorrow	明天；直接返回原字符串	4199D6..419A09
+4199B0	日期字段非零且日期差不为1、时间字段为零	after {0} days	{0}天后；{0}为原日期差	4199EB..419A26
+4199B0	日期字段为零或日期差不为1；时间字段非零且时间差小于15	shortly	很快；覆盖此前缓冲	419A1D..419A84
+4199B0	日期字段为零或日期差不为1；时间字段非零且时间差15至39	in half an hour	半小时后；覆盖此前缓冲	419A85..419AAB
+4199B0	日期字段为零或日期差不为1；时间字段非零且时间差40至69	in an hour	一小时后；覆盖此前缓冲	419AAC..419AEA
+4199B0	日期字段为零或日期差不为1；时间字段非零且时间差70至120	in a few hours	几小时后；覆盖此前缓冲	419AEB..419AEE及419BA2..419BB1
+4199B0	日期字段为零或日期差不为1；时间字段非零且时间差121至1300	by {0}	到{0}时；{0}由55F8E0按原时钟及时间差产生	419AF4..419AFA及419B42..419BA1
+4199B0	日期字段为零或日期差不为1；时间字段非零且时间差至少1301、整数除以1440不大于1	tomorrow	明天	419AFC..419B12及419B3B..419B40
+4199B0	日期字段为零或日期差不为1；时间字段非零且时间差至少1301、整数除以1440大于1	after {0} days	{0}天后；{0}为原整数商	419AFC..419B3A
+55F8E0	索引1	After midnight	午夜后	0055f8e0.c的原switch
+55F8E0	索引2或3	Small hours	凌晨	0055f8e0.c的原switch
+55F8E0	索引4至6	Early morning	清晨	0055f8e0.c的原switch
+55F8E0	索引7或8	Morning	上午	0055f8e0.c的原switch
+55F8E0	索引9或10	Late morning	上午晚些时候	0055f8e0.c的原switch
+55F8E0	索引11或12	Noon	正午	0055f8e0.c的原switch
+55F8E0	索引13	Early afternoon	午后	0055f8e0.c的原switch
+55F8E0	索引14	Afternoon	下午	0055f8e0.c的原switch
+55F8E0	索引15或16	Late afternoon	下午晚些时候	0055f8e0.c的原switch
+55F8E0	索引17或18	Early evening	傍晚	0055f8e0.c的原switch
+55F8E0	索引19	Evening	晚上	0055f8e0.c的原switch
+55F8E0	索引20或21	Late evening	晚间	0055f8e0.c的原switch
+55F8E0	索引22	Night	夜里	0055f8e0.c的原switch
+55F8E0	索引23	Late night	深夜	0055f8e0.c的原switch
+55F8E0	其他索引	Midnight	午夜	0055f8e0.c的原switch默认分支
+TIMESPAN_DAY	原资源选择器 1	a day	一天	urw_defs.txt:62；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 2	two days	两天	urw_defs.txt:63；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 3	few days	几天	urw_defs.txt:64；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 4	half a week	半周	urw_defs.txt:65；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 5	half a week	半周	urw_defs.txt:66；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 ?	a week	一周	urw_defs.txt:67；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 1?	two weeks	两周	urw_defs.txt:68；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 2?	couple of weeks	两三周	urw_defs.txt:69；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 3?	a month	一个月	urw_defs.txt:70；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 4?	over a month	一个多月	urw_defs.txt:71；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 5?	nearly two months	将近两个月	urw_defs.txt:72；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 6?	few months	几个月	urw_defs.txt:73；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 7?	couple of months	两三个月	urw_defs.txt:74；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 ??	several months	好几个月	urw_defs.txt:75；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 1??	many months	许多个月	urw_defs.txt:76；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 2??	half a year	半年	urw_defs.txt:77；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 3??	a year	一年	urw_defs.txt:78；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 4??	over a year	一年多	urw_defs.txt:79；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 5??	nearly two years	将近两年	urw_defs.txt:80；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 6??	few years	几年	urw_defs.txt:81；选择由561B00决定
+TIMESPAN_DAY	原资源选择器 *	unknown time	未知时长	urw_defs.txt:82；选择由561B00决定

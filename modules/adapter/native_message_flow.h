@@ -22,8 +22,10 @@ struct PanelSource {
     native_component_style::PanelStyle style;
     std::string native_title;
 };
-// F6510's accepted, original English producer expressions. These are message
-// records, never rendered words, translated output, positions or pixel data.
+// F6510's accepted input and semantic expression are retained together with
+// pagination cursor state. snapshot/paint replays these records for a page;
+// that Mod-owned reconstruction violates the current native UI ownership
+// requirement and remains pending removal. See 20261111-conversation-all-text.md.
 struct Record {
     u64 identity;
     std::string native_input,english;

@@ -1,7 +1,8 @@
 // Windows 3.89.1 FE2B0 reads msglog.txt and owns its 70 native records,
 // pagination, paragraphs, Menu and note editor. No translated rows are saved.
 namespace windows_message_log {
-enum Hook:u32 { panel=0x18B00,counter_format,exit_button,note_button,note_prompt,
+enum Hook:u32 { panel=0x18B00,counter_format,exit_button,note_button,note_prompt,debug_metadata,
+    previous_page,next_page,
     body=native_generic_menu_language::history_append,
     paragraph=native_generic_menu_language::history_paragraph,
     record_width=native_generic_menu_language::history_line_width,
@@ -16,6 +17,9 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(call(exit_button,0xFEB38,0xCFAF0,2));
     hooks.push_back(call(note_button,0xFEB66,0xCFAF0,2));
     hooks.push_back(call(note_prompt,0xFEC95,0x10E5A0,3));
+    hooks.push_back(call(debug_metadata,0xFE957,0x162300,0));
+    hooks.push_back(call(previous_page,0xFEAF1,0xCFAF0,2));
+    hooks.push_back(call(next_page,0xFEB0A,0xCFAF0,2));
 }
 
 native_text_resource::TextSource source(const char* original,const char* domain) {
@@ -28,16 +32,25 @@ Status display(const NativeEvent& e,u32& destination,Scope scope) {
     const auto* suffix=button ? std::strchr(original,'.')+1 : original;
     auto text=source(suffix,"message.log.ui");
     if(button) text.prefix.assign(original,suffix);
+    std::vector<char> encoded;
+    if(chinese_enabled) {
+        auto status=native_text_resource::resolve_source(text,resolve_display_text,
+            encode_component_original,encoded);
+        if(status==Status::unavailable) {
+            // Keep the complete native input, including a button's key prefix.
+            std::string native;
+            status=decode_parser_original(original,native);
+            if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+            if(status==Status::ok) text=native_text_resource::original_text(native.c_str());
+        }
+        if(status!=Status::ok) return status;
+    }
     native_component_binding::bind_source(e,text);
     if(button) native_menu_component::bind_constructor_row(e.token,text);
-    if(!chinese_enabled) return Status::ok;
-    std::vector<char> encoded;
-    const auto status=native_text_resource::resolve_source(text,resolve_display_text,
-        encode_component_original,encoded);
-    return status==Status::ok ? lend_text(e,encoded,destination,scope) : status;
+    return chinese_enabled ? lend_text(e,encoded,destination,scope) : Status::ok;
 }
 Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
-    handled=windows_build::is_3891() && ((e.id>=panel && e.id<=note_prompt) ||
+    handled=windows_build::is_3891() && ((e.id>=panel && e.id<=next_page) ||
         e.id==body || e.id==paragraph || e.id==record_width || e.id==counter_draw);
     if(!handled) return Status::ok;
     if(e.id==record_width) {
@@ -58,8 +71,19 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
         result.skip_original=1;
         return Status::ok;
     }
-    if(e.id==body) {
-        if(e.phase==NativePhase::after) return Status::ok;
+    if(e.id==body || e.id==debug_metadata) {
+        if(e.phase==NativePhase::after) {
+            native_component_binding::end_native_parser_without_recording();
+            return Status::ok;
+        }
+        if(e.id==body) native_component_binding::clear_paragraph_builder();
+        native_component_binding::begin_native_parser_without_recording();
+        if(e.id==debug_metadata) {
+            const auto* original=ptr<const char>(e.frame->edx);
+            native_component_binding::bind_source(e,windows_inventory::expression(
+                original,windows_messages::values.at(e.frame->edx).text));
+            return Status::ok;
+        }
         std::string original;
         const auto status=decode_parser_original(ptr<const char>(e.frame->edx),original);
         if(status==Status::ok)
@@ -80,7 +104,7 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
     if(e.id==paragraph) {begin(e,Scope::paragraph,e.arguments[3]);return Status::ok;}
     if(e.id==counter_draw) {begin(e,Scope::text,e.arguments[2]);return Status::ok;}
     auto& destination=e.arguments[e.id==panel ? 2 :
-        e.id==exit_button || e.id==note_button ? 1 : 0];
+        e.id==exit_button || e.id==note_button || e.id==previous_page || e.id==next_page ? 1 : 0];
     return display(e,destination,e.id==panel ? Scope::titled_panel :
         e.id==note_prompt ? Scope::text : Scope::setup_exit);
 }

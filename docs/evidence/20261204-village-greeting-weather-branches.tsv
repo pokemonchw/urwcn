@@ -1,0 +1,12 @@
+native_stage	native_choice	native_text	chinese_text
+问候	随机0	Not too bad.	还不错。
+问候	随机1	Can't complain.	没什么可抱怨的。
+问候	随机2	Quite alright.	相当不错。
+问候	随机3	Pretty well.	挺不错的。
+问候	随机4	Just fine.	挺好的。
+问候	随机5	Mustn't grumble.	也没什么好埋怨的。
+问候	随机6	Been worse.	还过得去。
+儿童后句	人物类别0Fh	That's what the adults tell me.	大人们都是这么告诉我的。
+天气闲谈	随机0	What weather we've been having!	最近这天气可真够折腾的！
+天气闲谈	随机1	Some weather we've had.	最近这天气啊。
+天气闲谈	随机2	Days go by.	日子就这样一天天过去。

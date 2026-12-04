@@ -1,0 +1,57 @@
+call_va	source_instruction_va	edx_source_instruction	literal_at_immediate
+4AED57	4AED4E	lea edx,[esp+0xffb8]	
+4AED63	4AED5C	mov edx,0x594164	.<br>
+4AF0EF	4AF0E6	lea edx,[esp+0xffb8]	
+4AF0FD	4AF0F4	lea edx,[esp+0x308]	
+4AF109	4AF102	mov edx,0x594204	.<br><br>
+4AF165	4AF15C	lea edx,[esp+0xffb8]	
+4AF252	4AF249	lea edx,[esp+0xffb8]	
+4AF25E	4AF257	mov edx,0x59416c	<br>
+4AF30C	4AF303	lea edx,[esp+0xffb8]	
+4AF34B	4AF347	mov edx,eax	
+4AF39A	4AF393	mov edx,0x59285c	.
+4AF415	4AF40C	lea edx,[esp+0x103b8]	
+4AF421	4AF41A	mov edx,0x5a0680	<red>
+4AF42F	4AF426	lea edx,[esp+0xffb8]	
+4AF43B	4AF434	mov edx,0x5a0688	<black>.
+4AF44B	4AF444	mov edx,0x5a0694	<br><br>
+4AF47C	4AF475	mov edx,0x5a06a0	<blue>
+4AF4A0	4AF49C	mov edx,esi	
+4AF4AC	4AF4A5	mov edx,0x5a06b8	<black>
+4AF593	4AF58F	mov edx,eax	
+4AF5E2	4AF5DB	mov edx,0x594204	.<br><br>
+4AF685	4AF67E	mov edx,0x5a06a0	<blue>
+4AF6A9	4AF6A5	mov edx,esi	
+4AF6B5	4AF6AE	mov edx,0x5a06b8	<black>
+4AF7AB	4AF7A7	mov edx,eax	
+4AF80B	4AF804	mov edx,0x594164	.<br>
+4AF824	4AF81D	mov edx,0x5a0694	<br><br>
+4AF8D4	4AF8C1	lea edx,[esp+0xffb8]	
+4AFA59	4AFA50	lea edx,[esp+0xffb8]	
+4AFB3A	4AFB31	lea edx,[esp+0xffc8]	
+4AFB75	4AFB6C	lea edx,[esp+0xffb8]	
+4AFBED	4AFBE4	lea edx,[esp+0xffb8]	
+4AFC19	4AFC10	lea edx,[esp+0xffc8]	
+4AFC4A	4AFC41	lea edx,[esp+0xffb8]	
+4AFCA4	4AFC9B	lea edx,[esp+0xffd0]	
+4AFCDA	4AFCD1	lea edx,[esp+0xffb8]	
+4AFDC9	4AFDC0	lea edx,[esp+0xffb8]	
+4AFE18	4AFE0F	lea edx,[esp+0xffb8]	
+4AFE57	4AFE4E	lea edx,[esp+0xffb8]	
+4AFF32	4AFF29	lea edx,[esp+0xffd0]	
+4AFFB1	4AFFA8	lea edx,[esp+0xffb8]	
+4B0004	4AFFFB	lea edx,[esp+0xffd0]	
+4B002F	4B0026	lea edx,[esp+0xffb8]	
+4B0073	4B006A	lea edx,[esp+0xffd0]	
+4B00AE	4B00A5	lea edx,[esp+0xffb8]	
+4B012F	4B0126	lea edx,[esp+0xffb8]	
+4B016E	4B0165	lea edx,[esp+0xffb8]	
+4B0199	4B0190	lea edx,[esp+0xffb8]	
+4B031A	4B0311	lea edx,[esp+0xffb8]	
+4B0361	4B0358	lea edx,[esp+0xffc8]	
+4B039A	4B0391	lea edx,[esp+0xffb8]	
+4B03C6	4B03BD	lea edx,[esp+0xffc8]	
+4B03F6	4B03ED	lea edx,[esp+0xffd8]	
+4B0426	4B041D	lea edx,[esp+0xffe8]	
+4B0461	4B0458	lea edx,[esp+0xffb8]	
+4B049F	4B0496	lea edx,[esp+0xffb8]	

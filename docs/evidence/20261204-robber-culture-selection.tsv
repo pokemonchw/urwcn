@@ -1,0 +1,15 @@
+giver_index	giver_native	task_entry	random_selector	returned_indices_in_selector_order	returned_native_in_selector_order	giver_people_chinese	returned_men_chinese_in_selector_order
+0	kaumolais	还须满足人物和其他任务条件	0..1	10,8	vagabond,owl-tribe	考莫人	流浪者男子,猫头鹰部落男子
+1	driikiläis	还须满足人物和其他任务条件	0..3	10,5,4,6	vagabond,islander,sartolais,koivulais	德里基人	流浪者男子,岛民男子,萨尔托男子,科伊武男子
+2	kiesseläis	还须满足人物和其他任务条件	0..3	10,0,6,3	vagabond,kaumolais,koivulais,reemiläis	基耶塞人	流浪者男子,考莫男子,科伊武男子,雷埃米男子
+3	reemiläis	还须满足人物和其他任务条件	0..1	10,6	vagabond,koivulais	雷埃米人	流浪者男子,科伊武男子
+4	sartolais	还须满足人物和其他任务条件	0..3	10,1,9,6	vagabond,driikiläis,seal-tribe,koivulais	萨尔托人	流浪者男子,德里基男子,海豹部落男子,科伊武男子
+5	islander	还须满足人物和其他任务条件	0..1	10,1	vagabond,driikiläis	岛民	流浪者男子,德里基男子
+6	koivulais	还须满足人物和其他任务条件	0..2	10,1,4	vagabond,driikiläis,sartolais	科伊武人	流浪者男子,德里基男子,萨尔托男子
+7	kuikka-tribe	还须满足人物和其他任务条件	0..1	10,8	vagabond,owl-tribe	潜鸟部落的人	流浪者男子,猫头鹰部落男子
+8	owl-tribe	还须满足人物和其他任务条件	0..2	10,0,7	vagabond,kaumolais,kuikka-tribe	猫头鹰部落的人	流浪者男子,考莫男子,潜鸟部落男子
+9	seal-tribe	还须满足人物和其他任务条件	0..1	10,4	vagabond,sartolais	海豹部落的人	流浪者男子,萨尔托男子
+10	vagabond	拒绝此族属	无对应分支，返回初始值10	10	vagabond	流浪者	流浪者男子
+11	njerpez	还须满足人物和其他任务条件	无对应分支，返回初始值10	10	vagabond	涅尔佩兹人	流浪者男子
+12	foreign	还须满足人物和其他任务条件	无对应分支，返回初始值10	10	vagabond	外族人	流浪者男子
+13	forester	拒绝此族属	无对应分支，返回初始值10	10	vagabond	森林居民	流浪者男子

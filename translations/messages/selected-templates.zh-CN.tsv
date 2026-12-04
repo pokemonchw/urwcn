@@ -315,9 +315,9 @@ urw_combat.txt	589	NPC_ATTACKS	*	branch	!<attacker_desc> attacks <defender_defde
 urw_combat.txt	595	NPC_CALMS_DOWN	*	branch	<npc_desc> calms down.	<npc_desc>平静下来了。
 urw_combat.txt	601	CANT_SEE_ATTACKER		plain	!You've been attacked from out of sight!	!你遭到了视野之外的攻击！
 urw_combat.txt	605	RISE	PC	branch	&You get back on your feet.	&你重新站了起来。
-urw_combat.txt	606	RISE	*	branch	<npc_desc> rises back on [PP_GEN:<who>] feet.	<npc_desc>重新用[PP_GEN:<who>]双脚站了起来。
+urw_combat.txt	606	RISE	*	branch	<npc_desc> rises back on [PP_GEN:<who>] feet.	<npc_desc>用[PP_GEN:<who>]脚重新站了起来。
 urw_combat.txt	609	RISE_FAILURE	PC	branch	&You try but fail to get back on your feet!	&你试着站起来，却没成功！
-urw_combat.txt	610	RISE_FAILURE	*	branch	<npc_desc> struggles to get back on [PP_GEN:<npc>] feet.	<npc_desc>挣扎着想用[PP_GEN:<npc>]双脚站起来。
+urw_combat.txt	610	RISE_FAILURE	*	branch	<npc_desc> struggles to get back on [PP_GEN:<npc>] feet.	<npc_desc>挣扎着想用[PP_GEN:<npc>]脚站起来。
 urw_combat.txt	614	LEG_INJURY	LOW	branch	walking lame	步履不稳
 urw_combat.txt	615	LEG_INJURY	MED	branch	limping	跛行
 urw_combat.txt	616	LEG_INJURY	HIGH	branch	crippled	腿脚残伤
@@ -773,7 +773,7 @@ urw_msg.txt	986	WEAR_DOUBLE		plain	!You cannot wear double <item>.	!你不能同
 urw_msg.txt	991	WEAR_SIMILAR		plain	!You cannot wear <item> over %s already being worn.	!你已经穿戴着%s，不能再在外面穿戴<item>。
 urw_msg.txt	994	WEAR_OK	PC	branch	+You are now wearing <item_ind>.	+你现在穿戴着<item_ind>。
 urw_msg.txt	995	WEAR_OK	*	branch	<npc_desc> wears <fullitem>.	<npc_desc>穿戴着<fullitem>。
-urw_msg.txt	1002	PHYSREQ_CANT		plain	&With %s, you are in no condition to %s!	&你正%s，没法%s！
+urw_msg.txt	1002	PHYSREQ_CANT		plain	&With %s, you are in no condition to %s!	&由于%s，你的身体状况无法%s！
 urw_msg.txt	1006	PHYSREQ_STANCE		plain	&To %s, first you need to get on your feet.	&要%s，得先站起来。
 urw_msg.txt	1010	CANT_WIELD_INJURED	1	branch	&You can't wield anything with your badly injured right hand!	&你的右手伤势严重，拿不了任何东西！
 urw_msg.txt	1011	CANT_WIELD_INJURED	2	branch	&You can't wield anything with your badly injured left hand!	&你的左手伤势严重，拿不了任何东西！

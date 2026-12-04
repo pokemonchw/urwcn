@@ -40,6 +40,13 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
     switch(event.id) {
     case herbal:source=message_source_value("herbal.effect",native);break;
     case plant:source=message_source_value("item",native);break;
+    case bits32:
+    case bits16:
+        // The original debug writer prefixes the two native bit strings with
+        // "a " and "b " respectively; every following digit remains native.
+        source=native_message_source::concat({
+            message_source_lookup("debug.label",event.id==bits32?"a ":"b "),
+            message_source_identity(native+2)});break;
     case protection:
         // 57C420/57C42E write the five-byte literal "prot:"; the three
         // following loops append only 0/1 digits and native separators.

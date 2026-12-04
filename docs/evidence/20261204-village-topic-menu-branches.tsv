@@ -1,0 +1,14 @@
+native_condition	native_text	chinese_text	original_command	evidence
+第一次 4AA240 返回零	I am listening...	我在听……		535AB2..535AC4
+第一次 4AA240 返回零；人物类别 0Dh；0A72B18C 大于零；0A6248B4 字节至少 3	I could try to help you with those injuries.	你这些伤，我可以试着帮忙医治。		535AC9..535AF5
+第一次 4AA240 返回零；人物类别 0Dh；0A72B18C 大于零	"Please, do heal me."	“请帮我治伤吧。”	[HEALING]	535AC9..535B04
+第一次 4AA240 返回零；人物类型 245h；0A6248B4 字节至少 3	If you're in a need of metalworks feel free to ask.	需要锻造金属器物的话，尽管开口。		535B12..535B32
+第一次 4AA240 返回零；人物类型 245h	"I would like to order some metalworks from you."	“我想向你订做一些金属器物。”	[ASK BLACKSMITH SERVICES]	535B12..535B41
+第一次 4AA240 返回零	"I'm going hunting and could use your company."	“我要去狩猎，希望你能结伴同行。”	[RECRUIT HUNTING]	535B49..535B53
+第一次 4AA240 返回零	"I'd like to hire a helping hand. Interested?"	“我想雇个帮手，有兴趣吗？”	[RECRUIT WORK]	535B5B..535B65
+第一次 4AA240 返回零	"Do you want to go for a longish adventure with me?"	“你想和我一起去长途冒险吗？”	[RECRUIT ADVENTURE]	535B6D..535B77
+第二次 4AA240 非零	调用 540B20，参数 1	原同行状态及相应选项由该函数决定		535B85..535B95
+无前述附加条件	"I'm curious about your weapon skills?"	“我想了解一下你的武器本领。”	[ASK WEAPON SKILLS]	535B9A..535BA4
+无前述附加条件	"I'm curious about your skills and expertise?"	“我想了解一下你的技艺和专长。”	[ASK SKILLS]	535BAC..535BB6
+人物资格条件成立且人物类别不为 0Dh	"Is there a sage here?"	“这里有智者吗？”	[LOOKING FOR SAGE]	535BC4..535C1A
+人物资格条件成立且人物类型不为 245h	"Is there a blacksmith here?"	“这里有铁匠吗？”	[LOOKING FOR BLACKSMITH]	535BC4..535C44

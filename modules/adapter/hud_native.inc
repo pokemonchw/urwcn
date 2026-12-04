@@ -1,8 +1,8 @@
 // Included inside the adapter's anonymous namespace. This file contains only
 // confirmed native call identities and synchronous text/measurement adapters.
 // No HUD coordinates, persistent fields or drawing replay are stored.
-namespace native_hud_language {u32 display_units();}
 Status bind_hud_location(const NativeEvent&);
+Status bind_hud_place_gloss(const NativeEvent&);
 Status lend_hud_command(const NativeEvent&);
 enum HudHook : u32 {
     hud_surface_first=0x6000,
@@ -37,18 +37,34 @@ constexpr HudSurfaceCall hud_center_calls[]{
 
 Status hud_translate(TextComponent component,const char* original,const char* value,
                      std::vector<char>& encoded) {
-    // Native proper names may contain the same Western bytes as the confirmed
-    // profile names. Convert only this borrowed display string to Unicode.
+    // 490270 supplies a complete quoted native gloss and the corresponding
+    // actual place name. Decode both at the same native text boundary.
     std::string utf8;
-    for(auto* p=reinterpret_cast<const unsigned char*>(original);*p;++p) append_utf8(utf8,*p);
+    auto status=decode_parser_original(original,utf8);
+    if(status!=Status::ok) return status;
     std::string value_utf8;
-    if(value) for(auto* p=reinterpret_cast<const unsigned char*>(value);*p;++p) append_utf8(value_utf8,*p);
-    return translate(component,utf8.c_str(),value ? value_utf8.c_str() : nullptr,encoded);
+    if(value) {
+        status=decode_parser_original(value,value_utf8);
+        if(status!=Status::ok) return status;
+    }
+    // F9910 owns the three condition draws. Lend their translation to the
+    // current native call without registering another retained text field.
+    return component==TextComponent::hud_condition ?
+        resolve_display_text(component,utf8.c_str(),value ? value_utf8.c_str() : nullptr,encoded) :
+        translate(component,utf8.c_str(),value ? value_utf8.c_str() : nullptr,encoded);
 }
 Status hud_lend(const NativeEvent& e,TextComponent component,u32 argument,Scope scope,
                 const char* value=nullptr,u32 outline=0) {
     std::vector<char> encoded;
-    const auto status=hud_translate(component,ptr<char>(e.arguments[argument]),value,encoded);
+    auto status=hud_translate(component,ptr<char>(e.arguments[argument]),value,encoded);
+    // Each of these calls consumes this complete native display input.
+    if(status==Status::unavailable) {
+        std::string native;
+        status=decode_parser_original(ptr<char>(e.arguments[argument]),native);
+        if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+        if(status==Status::ok && component!=TextComponent::hud_condition)
+            native_component_binding::note_original_for_consumer(e,native.c_str());
+    }
     if(status!=Status::ok) return status;
     return lend_text(e,encoded,e.arguments[argument],scope,outline);
 }
@@ -69,7 +85,7 @@ Status hud_draw_renderer(const NativeEvent& e) {
 Status hud_scale_metrics(const char* encoded,render::Metrics& measured) {
     return metrics_at_outline(encoded,1,measured); // 08FF1E pushes shadow=1.
 }
-Status hud_identity_display(const NativeEvent& e,const char* original,std::vector<char>& encoded) {
+Status hud_identity_display(const char* original,std::vector<char>& encoded) {
     // FA3F2 formats "%s %s" from Plr.name and Plr.inhabitant. Choose_Name
     // excludes spaces in names; tribe suffixes themselves include "of ".
     // choose_culture stores the culture ID at Plr+0xD. Borrow display text only.
@@ -77,15 +93,17 @@ Status hud_identity_display(const NativeEvent& e,const char* original,std::vecto
     const std::string name(original,separator);
     const auto component=static_cast<TextComponent>(static_cast<u32>(TextComponent::profile_culture_0)+
         *at<unsigned char>(0xA32A6F5));
-    std::string original_culture,original_name;
+    std::string original_culture;
     auto status=decode_parser_original(separator+1,original_culture);
     if(status!=Status::ok) return status;
-    status=decode_parser_original(name.c_str(),original_name);
-    if(status!=Status::ok) return status;
     std::vector<char> culture;
-    status=translate(component,original_culture.c_str(),nullptr,culture);
+    status=resolve_display_text(component,original_culture.c_str(),nullptr,culture);
+    if(status==Status::unavailable) {
+        std::string native;
+        status=decode_parser_original(original,native);
+        return status==Status::ok ? encode_component_original(native.c_str(),encoded) : status;
+    }
     if(status!=Status::ok) return status;
-    native_component_binding::note_prefix(e,(original_name+" ").c_str());
     status=native_name_input::display(name.c_str(),encoded);
     if(status!=Status::ok) return status;
     encoded.back()=' ';
@@ -123,6 +141,8 @@ Status dispatch_hud(const NativeEvent& e,DispatchResult& result,bool& handled) {
     if(e.id>=hud_center_first && e.id<hud_center_first+std::size(hud_center_calls)) {
         const auto component=hud_center_calls[e.id-hud_center_first].component;
         if(component==TextComponent::world_location) return bind_hud_location(e);
+        if(component==TextComponent::world_place_gloss && windows_build::is_3891())
+            return bind_hud_place_gloss(e);
         const auto* name=component==TextComponent::world_place_gloss ? ptr<char>(e.frame->ebp-0x278) : nullptr;
         return hud_lend(e,component,1,Scope::hud_centered,name,e.arguments[3]);
     }
@@ -191,6 +211,12 @@ Status dispatch_hud(const NativeEvent& e,DispatchResult& result,bool& handled) {
         auto* original=ptr<char>(e.frame->ebp-0x70);
         std::vector<char> encoded;
         auto status=hud_translate(TextComponent::world_scale,original,nullptr,encoded);
+        if(status==Status::unavailable) {
+            std::string native;status=decode_parser_original(original,native);
+            if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+            if(status==Status::ok)
+                native_component_binding::note_original_field(e,TextComponent::world_scale,native.c_str());
+        }
         if(status!=Status::ok) return status;
         std::memcpy(original,encoded.data(),encoded.size());
         render::Metrics width{};
@@ -214,7 +240,7 @@ Status dispatch_hud(const NativeEvent& e,DispatchResult& result,bool& handled) {
         const auto* original=ptr<char>(e.frame->ebp-0x408);
         const native_name_input::UnicodeMeasure unicode(original);
         std::vector<char> encoded;
-        auto status=hud_identity_display(e,original,encoded);
+        auto status=hud_identity_display(original,encoded);
         if(status!=Status::ok) return status;
         render::Metrics measured{};
         status=metrics_at_outline(encoded.data(),1,measured);
@@ -227,21 +253,21 @@ Status dispatch_hud(const NativeEvent& e,DispatchResult& result,bool& handled) {
     }
     case hud_identity_draw_first: case hud_identity_draw_second: {
         std::vector<char> encoded;
-        auto status=hud_identity_display(e,ptr<char>(e.arguments[0]),encoded);
+        auto status=hud_identity_display(ptr<char>(e.arguments[0]),encoded);
         if(status!=Status::ok) return status;
-        render::Metrics measured{};
-        status=metrics_at_outline(encoded.data(),e.arguments[2]&1u,measured);
-        if(status!=Status::ok) return status;
-        native_component_binding::note_center(e,static_cast<std::int32_t>(e.frame->ecx)+measured.logical_width/2);
         return lend_text(e,encoded,e.arguments[0],Scope::text);
     }
     case hud_target_entry:
         return native_targets::promote_hud();
     case hud_speed: {
-        const std::string original=ptr<char>(e.arguments[2]);
-        const auto heading=original.substr(0,original.find(':')+1);
+        const auto* original=ptr<char>(e.arguments[2]);
         std::vector<char> encoded;
-        const auto status=hud_translate(TextComponent::hud_speed,heading.c_str(),nullptr,encoded);
+        auto status=hud_translate(TextComponent::hud_speed,original,nullptr,encoded);
+        if(status==Status::unavailable) {
+            std::string native;status=decode_parser_original(original,native);
+            if(status==Status::ok) status=encode_component_original(native.c_str(),encoded);
+            if(status==Status::ok) native_component_binding::note_original_for_consumer(e,native.c_str());
+        }
         if(status!=Status::ok) return status;
         return lend_text(e,encoded,e.arguments[2],Scope::hud_renderer);
     }
@@ -253,14 +279,12 @@ Status dispatch_hud(const NativeEvent& e,DispatchResult& result,bool& handled) {
         if(in(Scope::hud_renderer)) begin(e,Scope::hud_renderer_text,e.arguments[3]&1u);
         return Status::ok;
     case hud_speed_number: {
-        // FAD59/FADB6 already formatted the selected metric/imperial speed.
-        // FAE38 supplies the heading alone; this native numeric draw consumes
-        // the same value with its unit. Its coordinates and native color stay.
-        std::string value=ptr<char>(e.arguments[1]);
-        value+=native_hud_language::display_units() ? " km/h" : " mi/h";
-        native_component_binding::note_original_for_consumer(e,value.c_str());
+        // FAD59/FADB6 formatted this numeric input; the unit remains in the
+        // complete title consumed by the separate FAE38 native call.
+        const auto* value=ptr<char>(e.arguments[1]);
+        native_component_binding::note_original_for_consumer(e,value);
         std::vector<char> encoded;
-        const auto status=codec(layout_op::encode_native,value.c_str(),encoded);
+        const auto status=codec(layout_op::encode_native,value,encoded);
         if(status!=Status::ok) return status;
         return lend_text(e,encoded,e.arguments[1],Scope::hud_renderer_text,e.arguments[3]&1u);
     }

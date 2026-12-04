@@ -1,0 +1,5 @@
+native_condition	native_text	chinese_text	operand_or_action
+原记录类别与玩家所选类别匹配且数量小于2	"I'd like to have {0}, please."	"我想订做{0}，只要一件。"	{0}来自该记录名称及原562BD0冠词；命令为[BLACKSMITH ORDER:实际索引]
+原记录类别与玩家所选类别匹配且数量至少2	"I'd like some {0}, please."	"请给我一些{0}。"	{0}来自该记录名称及原55EFF0复数；命令为[BLACKSMITH ORDER:实际索引]
+类别记录遍历结束	I can make you {0}.	我可以给你制作{0}。	{0}来自实际匹配记录的原列表与5627A0；空列表和溢出按原函数决定
+类别记录遍历结束	"Umm, actually I need something else."	"嗯，其实我需要别的东西。"	原命令[ASK BLACKSMITH SERVICES]

@@ -1,0 +1,245 @@
+domain	source	target	native_source
+item	pine bark chunk	松树皮块	518760/4BE870/4BEB50
+item	Pine bark chunk	松树皮块	518760/4BE870/4BEB50
+item	birch-bark strip	桦树皮条	518760/4BE870/4BEB50
+item	Birch-bark strip	桦树皮条	518760/4BE870/4BEB50
+item	birch-bark	桦树皮	518760/4BE870/4BEB50
+item	Birch-bark	桦树皮	518760/4BE870/4BEB50
+item	alder bark	桤树皮	518760/4BE870/4BEB50
+item	Alder bark	桤树皮	518760/4BE870/4BEB50
+item	aspen bark	山杨树皮	518760/4BE870/4BEB50
+item	Aspen bark	山杨树皮	518760/4BE870/4BEB50
+item	rowan bark	花楸树皮	518760/4BE870/4BEB50
+item	Rowan bark	花楸树皮	518760/4BE870/4BEB50
+message.history.tool	{0}{1}	{0}{1}	461CF0
+message.history.tool	The {0} is {1} tool here	在这里，{0}是{1}的工具	461CF0
+message.history.tool	the {0} is {1} tool here	在这里，{0}是{1}的工具	461CF0
+message.history.tool	For one step that {0} is {1} tool	在其中一个步骤中，{0}是{1}的工具	461CF0
+message.history.tool	for one step that {0} is {1} tool	在其中一个步骤中，{0}是{1}的工具	461CF0
+message.history.tool	The {0} is used	使用{0}	461CF0
+message.history.tool	the {0} is used	使用{0}	461CF0
+message.history.tool	 but suffers from {0} quality.	，但{0}品质影响了它的表现。	461CF0
+message.history.tool	 and its {0} quality certainly helps.	，{0}品质也确实有所帮助。	461CF0
+message.history.tool	 and, what is worse, of {0} quality.	，更糟的是，它的品质还是{0}。	461CF0
+message.history.tool	 even though its {0} quality counts.	，不过{0}品质仍有所帮助。	461CF0
+tool-suitability	a very unhandy	极不顺手	58E444[0..5]
+tool-suitability	an awkward	不太顺手	58E444[0..5]
+tool-suitability	a tolerable	勉强适用	58E444[0..5]
+tool-suitability	a satisfactory	相当适用	58E444[0..5]
+tool-suitability	the right	恰好适用	58E444[0..5]
+tool-suitability			58E444[0..5]
+item.quality	crude	粗制的	451510 seven native tables, five values each
+item.quality	rough	粗糙的	451510 seven native tables, five values each
+item.quality	decent	尚可的	451510 seven native tables, five values each
+item.quality	fine	精良的	451510 seven native tables, five values each
+item.quality	masterwork	杰作级的	451510 seven native tables, five values each
+item.quality	awful	难吃的	451510 seven native tables, five values each
+item.quality	bland	寡淡的	451510 seven native tables, five values each
+item.quality	tasty	可口的	451510 seven native tables, five values each
+item.quality	delicious	美味的	451510 seven native tables, five values each
+item.quality	leaky	漏水的	451510 seven native tables, five values each
+item.quality	beautiful	精美的	451510 seven native tables, five values each
+item.quality	ragged	破烂的	451510 seven native tables, five values each
+item.quality	harsh	粗硬的	451510 seven native tables, five values each
+item.quality	superior	上乘的	451510 seven native tables, five values each
+item.quality	poor	低劣的	451510 seven native tables, five values each
+item.quality	inferior	劣质的	451510 seven native tables, five values each
+item.quality	perfect	完美的	451510 seven native tables, five values each
+item.quality	curved	弯曲的	451510 seven native tables, five values each
+cold.body	Your skull feels cold.	你的头颅感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your skull.	你的头颅感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your skull.	你的头颅感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your skull.	你的头颅感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your eye feels cold.	你的眼睛感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your eye.	你的眼睛感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your eye.	你的眼睛感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your eye.	你的眼睛感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your face feels cold.	你的面部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your face.	你的面部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your face.	你的面部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your face.	你的面部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your neck feels cold.	你的颈部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your neck.	你的颈部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your neck.	你的颈部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your neck.	你的颈部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your shoulder feels cold.	你的肩部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your shoulder.	你的肩部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your shoulder.	你的肩部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your shoulder.	你的肩部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your upper arm feels cold.	你的上臂感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your upper arm.	你的上臂感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your upper arm.	你的上臂感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your upper arm.	你的上臂感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your elbow feels cold.	你的肘部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your elbow.	你的肘部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your elbow.	你的肘部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your elbow.	你的肘部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your forearm feels cold.	你的前臂感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your forearm.	你的前臂感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your forearm.	你的前臂感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your forearm.	你的前臂感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your foreleg feels cold.	你的前腿感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your foreleg.	你的前腿感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your foreleg.	你的前腿感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your foreleg.	你的前腿感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your hand feels cold.	你的手感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your hand.	你的手感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your hand.	你的手感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your hand.	你的手感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your paw feels cold.	你的爪掌感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your paw.	你的爪掌感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your paw.	你的爪掌感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your paw.	你的爪掌感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your thorax feels cold.	你的胸部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your thorax.	你的胸部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your thorax.	你的胸部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your thorax.	你的胸部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your abdomen feels cold.	你的腹部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your abdomen.	你的腹部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your abdomen.	你的腹部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your abdomen.	你的腹部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your hip feels cold.	你的髋部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your hip.	你的髋部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your hip.	你的髋部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your hip.	你的髋部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your groin feels cold.	你的腹股沟感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your groin.	你的腹股沟感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your groin.	你的腹股沟感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your groin.	你的腹股沟感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your thigh feels cold.	你的大腿感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your thigh.	你的大腿感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your thigh.	你的大腿感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your thigh.	你的大腿感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your knee feels cold.	你的膝部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your knee.	你的膝部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your knee.	你的膝部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your knee.	你的膝部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your calf feels cold.	你的小腿感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your calf.	你的小腿感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your calf.	你的小腿感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your calf.	你的小腿感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your shank feels cold.	你的胫部感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your shank.	你的胫部感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your shank.	你的胫部感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your shank.	你的胫部感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your foot feels cold.	你的脚感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your foot.	你的脚感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your foot.	你的脚感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your foot.	你的脚感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your hindleg feels cold.	你的后腿感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your hindleg.	你的后腿感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your hindleg.	你的后腿感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your hindleg.	你的后腿感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your hoof feels cold.	你的蹄子感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your hoof.	你的蹄子感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your hoof.	你的蹄子感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your hoof.	你的蹄子感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your tail feels cold.	你的尾巴感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your tail.	你的尾巴感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your tail.	你的尾巴感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your tail.	你的尾巴感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	Your wing feels cold.	你的翅膀感到寒冷。	5837B0/55F450/4D4600
+cold.body	You feel a minor frostbite in your wing.	你的翅膀感到轻微冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a serious frostbite in your wing.	你的翅膀感到严重冻伤。	5837B0/55F450/4D4600
+cold.body	You feel a severe frostbite in your wing.	你的翅膀感到重度冻伤。	5837B0/55F450/4D4600
+cold.body	You are freezing to death!	你快冻死了！	5837B0/55F450/4D4600
+cold.body	You are freezing.	你冻僵了。	5837B0/55F450/4D4600
+cold.body	You are numbingly cold.	你冻得麻木了。	5837B0/55F450/4D4600
+cold.body	You feel bitterly cold.	你觉得冷得刺骨。	5837B0/55F450/4D4600
+cold.body	You feel cold.	你觉得冷。	5837B0/55F450/4D4600
+cold.body	You feel chilly.	你觉得有些冷。	5837B0/55F450/4D4600
+cold.body	You feel a bit cool.	你觉得有点凉。	5837B0/55F450/4D4600
+cold.body	You feel comfortably warm.	你觉得温暖舒适。	5837B0/55F450/4D4600
+cold.body	You are feeling rather warm.	你觉得相当暖和。	5837B0/55F450/4D4600
+cold.body	You feel warm.	你觉得暖和。	5837B0/55F450/4D4600
+cold.body	You are feeling hot.	你觉得热。	5837B0/55F450/4D4600
+cold.body	You are sweaty.	你汗流浃背。	5837B0/55F450/4D4600
+cold.body	You are sweating a lot.	你大汗淋漓。	5837B0/55F450/4D4600
+menu.title	BIRCH-BARK PEELING OPTIONS	剥取桦树皮选项	518760
+menu.label	Peel in long strips	剥成长条	518760
+menu.label	Harvest as sheets	剥取整片树皮	518760
+handcraft.work.activity	HARVESTING BARK	剥取树皮	518760
+craft-requirement	Knife for peeling bark	剥树皮用的刀	518760
+native.template.005ad008	!The bark has already been harvested from that tree.	!那棵树的树皮已经采过了。	embedded legacy VA 005ad008
+native.template.005ad040	!Bark can be harvested only from birch, alder, aspen, rowan or pine trees.	!只有桦树、桤木、山杨、花楸和松树可以采集树皮。	embedded legacy VA 005ad040
+native.template.005ad0d8	_The best season for harvesting bark is early summer.	_采集树皮的最佳时节是初夏。	embedded legacy VA 005ad0d8
+native.template.005ad148	?Birch-bark can be harvested either as long, narrow strips or as sheets.	?桦树皮既可以剥成长而窄的条，也可以整片剥下。	embedded legacy VA 005ad148
+native.template.005acfd4	!That's only a %s and doesn't provide proper bark.	!那只是一株%s，无法提供合用的树皮。	embedded legacy VA 005acfd4
+native.template.005ad090	!It is not possible to peel bark from a %s at this time of the year.	!每年这个时候无法从%s上剥取树皮。	embedded legacy VA 005ad090
+native.template.005ad1f0	+You managed to harvest %s from this tree.	+你成功从这棵树上采集到了%s。	embedded legacy VA 005ad1f0
+message.history.form	You managed to harvest {0} from this tree.	你成功从这棵树上采集到了{0}。	518F00/518F0F
+native.format	Kelpoisuus:%s	适用性：%s	00461cf0/00461efa
+native.format	%s kätevyys: %d%% = %d  laatu: %d	%s的顺手程度：%d%% = %d；品质：%d	00461cf0/004620fe
+native.format	the %s	%s	00461cf0/004621e6
+native.format	%s is %s tool here	这里%s是一件%s的工具	00461cf0/00462208
+native.format	For one step that %s is %s tool	在其中一个步骤中，%s是%s的工具	00461cf0/00462249
+native.format	%s is used	使用%s	00461cf0/004622c0
+native.format	 but suffers from %s quality.	，但%s品质影响了它的表现。	00461cf0/004622eb
+native.format	 and its %s quality certainly helps.	，%s品质也确实有所帮助。	00461cf0/0046230a
+native.format	 and, what is worse, of %s quality.	，更糟的是，它的品质还是%s。	00461cf0/00462379
+native.format	 even though its %s quality counts.	，不过%s品质仍有所帮助。	00461cf0/00462398
+native.format	!%s	!%s	00461cf0/004624cf
+native.format	use: %d%% maxqua: %d	使用率：%d%%；最高质量：%d	00461cf0/0046266e
+native.format	? %s	? %s	00461cf0/0046269a
+native.literal	!The bark has already been harvested from that tree.	!那棵树的树皮已经采过了。	00518760/0051894c
+native.literal	!Bark can be harvested only from birch, alder, aspen, rowan or pine trees.	!只有桦树、桤木、山杨、花楸和松树可以采集树皮。	00518760/00518998
+native.format	!It is not possible to peel bark from a %s at this time of the year.	!每年这个时候无法从%s上剥取树皮。	00518760/005189d0
+native.literal	_The best season for harvesting bark is early summer.	_采集树皮的最佳时节是初夏。	00518760/005189ea
+native.format	!That's only a %s and doesn't provide proper bark.	!那只是一株%s，无法提供合用的树皮。	00518760/00518a1f
+native.literal	?Birch-bark can be harvested either as long, narrow strips or as sheets.	?桦树皮既可以剥成长而窄的条，也可以整片剥下。	00518760/00518b89
+native.format	+You managed to harvest %s from this tree.	+你成功从这棵树上采集到了%s。	00518760/00518efa
+native.literal	!There's no proper tree to work with!	!没有适合加工的树!	00518760/00518f67
+native.format	Vaikuttava lämpötila: %.2f	有效温度：%.2f	005837b0/0058389b
+native.format	PALELTUMAKOHTAOLETUS %s	默认冻伤部位：%s	005837b0/00583ad8
+native.format	kylmapoikkeama: %d	低温偏差：%d	005837b0/00583b4d
+native.format	Kylmäpoikkeutettu lämpötila: %d	寒冷修正后的温度：%d	005837b0/00583bbe
+native.format	Lämminpoikketettu lämpötila: %d	温暖修正后的温度：%d	005837b0/00583c64
+native.format	maxrise balance: %.2f bodymod %.2f	最大升温平衡：%.2f；身体修正：%.2f	005837b0/00583fef
+native.format	maxrise: %.2f	最大升温：%.2f	005837b0/0058402f
+native.format	PLR_Lampotila: %d bodytemp_mod: %.2f	玩家体温：%d；体温修正：%.2f	005837b0/0058406e
+native.format	%d -> %d	%d → %d	005837b0/005840fe
+native.format	:%s	:%s	005837b0/005842d5
+native.format	ARVOTTU PALELTUMAKOHTA: %s - %d	随机选出的冻伤部位：%s；%d	005837b0/00584444
+native.format	!Your %s feels cold.	!你的%s感到寒冷。	005837b0/005844b5
+frost-severity	minor	轻微	005837b0/0058451a
+frost-severity	serious	严重	005837b0/00584506
+frost-severity	severe	重度	005837b0/005844e7
+native.format	:You feel a %s frostbite in your %s.	:你感到%s程度的冻伤，位于%s。	005837b0/00584544
+temperature	You feel warm.	你觉得暖和。	0055f450/0055f491
+temperature	Freezing to death	濒临冻死	0055f450/0055f4d7
+temperature	You are freezing to death!	你快冻死了！	0055f450/0055f4ea
+temperature	Freezing	冻僵	0055f450/0055f531
+temperature	You are freezing.	你冻僵了。	0055f450/0055f54a
+temperature	Numbingly cold	冻得麻木	0055f450/0055f57a
+temperature	You are numbingly cold.	你冻得麻木了。	0055f450/0055f5a5
+temperature	Bitterly cold	刺骨寒冷	0055f450/0055f5d8
+temperature	You feel bitterly cold.	你觉得冷得刺骨。	0055f450/0055f5fb
+temperature	Cold	寒冷	0055f450/0055f629
+temperature	You feel cold.	你觉得冷。	0055f450/0055f645
+temperature	Chilly	有些冷	0055f450/0055f67e
+temperature	You feel chilly.	你觉得有些冷。	0055f450/0055f6a4
+temperature	Cool	凉爽	0055f450/0055f6c9
+temperature	You feel a bit cool.	你觉得有点凉。	0055f450/0055f6e5
+temperature	Comfortably warm	温暖舒适	0055f450/0055f717
+temperature	You feel comfortably warm.	你觉得温暖舒适。	0055f450/0055f729
+temperature	Rather warm	较暖	0055f450/0055f76d
+temperature	You are feeling rather warm.	你觉得相当暖和。	0055f450/0055f786
+temperature	Warm	温暖	0055f450/0055f7c8
+temperature	Hot	炎热	0055f450/0055f809
+temperature	You are feeling hot.	你觉得热。	0055f450/0055f81c
+temperature	Sweaty	汗流浃背	0055f450/0055f84e
+temperature	You are sweaty.	你汗流浃背。	0055f450/0055f875
+temperature	Sweating a lot	大汗淋漓	0055f450/0055f88a
+temperature	You are sweating a lot.	你大汗淋漓。	0055f450/0055f8be
+native.literal	_Only weapons, armours and clothes can be examined.	_只有武器、护甲和衣物可以检视。	00448ef0/00448f69
+native.format	+%s	+%s	00448ef0/004490be
+target_help	target_help.title	选择目标	4F7820/5188BC
+target_help	target_help.mouse	用鼠标点击目标位置，或	4F7820/5188BC
+target_help	target_help.cursor	用图示方向键／数字键移动光标来选择目标。	4F7820/5188BC
+target_help	target_help.exit	ESC.退出	4F7820/5188BC
+target_help	target_help.select	ENTER.选择	4F7820/5188BC
+target_help	target_help.creature.next	下一个生物，或 	4F7820/5188BC
+target_help	target_help.creature.previous	上一个生物	4F7820/5188BC
+target_help	target_help.action_keys	可使用图示的方向键／数字键选择方向，也可用鼠标点击位置。	4F7820/5188BC
+target_help	target_help.heading.tree to peel bark from	选择要剥皮的树	4F7820/5188BC
+target_help	target_help.prompt.select tree to peel bark from	请选择要剥皮的树。	4F7820/5188BC

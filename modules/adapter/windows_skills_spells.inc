@@ -116,11 +116,6 @@ Status dispatch_windows_skills(const NativeEvent& e,DispatchResult& result,bool&
         // The common binding owns these complete native widgets, including
         // their numeric values, meters, frames and display-only children.
         return Status::ok;
-    case ws_help_end:
-        if(native_component_model::painting_skill_help())
-            result.resume_rva=static_cast<u32>(reinterpret_cast<std::uintptr_t>(
-                native_component_calls::urwcn_component_fragment_return)-host->image_base);
-        return Status::ok;
     case ws_remaining:
         return windows_skill_lend(e,TextComponent::skills_text,"remaining",e.arguments[0],Scope::text);
     case ws_improve:case ws_degrade:
@@ -161,7 +156,8 @@ Status dispatch_windows_skills(const NativeEvent& e,DispatchResult& result,bool&
         }
         return Status::ok;
     case ws_heading_text:
-        if(in(Scope::titled_panel) || native_name_input::contains_display(ptr<char>(e.arguments[0]))) return centered_text(e);
+        if(in(Scope::titled_panel) || native_name_input::contains_display(ptr<char>(e.arguments[0])))
+            begin(e,Scope::text,e.arguments[2]);
         return Status::ok;
     case wm_heading:
         return windows_skill_lend(e,TextComponent::spells_text,"title",e.frame->edx,Scope::allocation);
@@ -180,11 +176,19 @@ Status dispatch_windows_skills(const NativeEvent& e,DispatchResult& result,bool&
     case wm_footer_scope:
         // 3CD20 draws the page footer synchronously and registers its F1 row.
         begin(e,Scope::spells_footer);return Status::ok;
-    case wm_footer_title:case wm_footer_summary:
+    case wm_footer_title:
         if(in(Scope::spells_footer))
             return windows_skill_lend(e,TextComponent::spells_text,
-                e.id==wm_footer_title ? "footer.title" : "footer.summary",
-                e.arguments[1],Scope::hud_renderer_text,false,false,e.arguments[3]&1u);
+                "footer.title",e.arguments[1],Scope::hud_renderer_text,false,false,e.arguments[3]&1u);
+        return Status::ok;
+    case wm_footer_summary:
+        if(in(Scope::spells_footer)) {
+            std::vector<char> encoded;
+            const auto status=resolve_encyclopedia_preview_summary(ptr<char>(e.arguments[1]),
+                "encyclopedia.preview.encyclopedia_953",encoded);
+            return status==Status::ok ? lend_text(e,encoded,e.arguments[1],
+                Scope::hud_renderer_text,e.arguments[3]&1u) : status;
+        }
         return Status::ok;
     case wm_footer_button:
         if(in(Scope::spells_footer))
@@ -222,11 +226,6 @@ void append_windows_skills_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(call(ws_info,0xE0746,0xE03D0,1));
     hooks.push_back(call(ws_options,0xE0E2A,0x11D20,0));
     hooks.push_back(call(ws_options_update,0x1213D,0x11D20,0));
-    auto help_end=inline_hook(ws_help_end,0xE0D22,
-        {0xC7,0x05,0,0,0,0,0x01,0,0,0});
-    const auto explicit_rows=address(at<void>(0x5F549B0));
-    std::memcpy(help_end.expected+2,&explicit_rows,4);
-    hooks.push_back(help_end);
     constexpr u32 confirmations[]{0x121F5,0x12205,0x12220,0x12239};
     for(u32 i=0;i<std::size(confirmations);++i)
         hooks.push_back(call(ws_confirm_first+i,confirmations[i],i ? 0xCF990 : 0xCF790,i ? 0 : 5));

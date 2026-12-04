@@ -8,16 +8,45 @@ bool word(const std::string&,char,native_message_source::Text&);
 namespace windows_message_history {
 using namespace windows_conversation_sources;
 const Form history_forms[]{
+#include "windows_message_history_tool_forms.inc"
 #include "windows_message_history_resource_forms.inc"
 #include "windows_message_history_eating_forms.inc"
 #include "windows_message_history_diagnostic_forms.inc"
 #include "windows_message_history_numeric_diagnostics.inc"
+#include "windows_message_history_creature_prototype_forms.inc"
+#include "windows_message_history_village_encounter_forms.inc"
     // 425720/4258B0 insert the actual utterance into the selected resource.
     {"{0} says: \"{1}\"","c#",'h',"01","message.history.speech.form"},
     {"{0} shouts: \"{1}\"","c#",'h',"01","message.history.speech.form"},
     {"You hear someone uttering: \"{0}\"","#",'h',"0","message.history.speech.form"},
     {"You hear someone shouting: \"{0}\"","#",'h',"0","message.history.speech.form"},
     {"I need some equipment to {0}.","A",'#',"0","message.history.form"},
+    // 577C2C..577C55 print selected chat resources directly in the native
+    // diagnostic dispatcher, without the NPC speech wrapper.
+    {"And just what did you {0} think of offering?",";",'h',"0","conversation.form.t.t"},
+    {"So let's barter! What have you got to offer, {0}?","]",'h',"0","conversation.form.t.p"},
+    {"My pleasure to start trading with {0}.","*",'h',"0","conversation.form.t.t"},
+    {"I'm pleasantly surprised. Maybe you are not {0} after all.","*",'h',"0","conversation.form.t.t"},
+    {"Thank you, {0}. That was generous.","]",'h',"0","conversation.form.t.p"},
+    {"Many thanks, {0}! You are not only {1}, but generous too.","]*",'h',"01","conversation.form.t.pt"},
+    {"You {0} need to pay your debt right now!",";",'h',"0","conversation.form.t.t"},
+    {"a {0}",";",'*',"0","conversation.lexical.article"},
+    {"an {0}",";",'*',"0","conversation.lexical.article"},
+    // Standalone 49B040/49C300 diagnostic results after F6510 casing.
+    {"Near {0}","?",'h',"0","message.history.geography"},
+    {"Border location of {0}{1} area right next to {2} in the {3}","?{{?",'h',"0132","message.history.geography"},
+    // 561480's missing-key and empty-selection texts contain the actual
+    // resource identifier; 48B480 prints the entered search and found name.
+    {"I haven't been taught to talk about {0}.","n",'h',"0","conversation.form.t.n"},
+    {"I can't talk about {0}.","n",'h',"0","conversation.form.t.n"},
+    {"Looking for {0}","n",'h',"0","message.history.proper-input"},
+    {"Name: {0}","n",'h',"0","message.history.proper-input"},
+    {"ERROR: {0} is missing!","n",'h',"0","message.history.proper-input"},
+    // 57BABD prints the 4AE3F0 result and the record's +8 description,
+    // followed by the integer and the +30 name. With an empty name and
+    // identical recorded descriptions, both operands are the same known
+    // NPC word; the repeated placeholder retains that native structure.
+    {"{0} {0} ({1}) ()","!V",'h',"001","message.history.diagnostic"},
 #include "windows_message_history_combat_fragments.inc"
     // 526F70 assembles native attack, trajectory, conjunction and defense
     // fragments before the complete narrative reaches 4FDCB0.
@@ -40,6 +69,12 @@ const Form history_forms[]{
     {"It will be flowering after {0}. :It's withering and will die in {1}.","++",'h',"01","message.history.form"},
     {"It's too early for planting {0}. Try again after {1}.","i+",'h',"01","message.history.form"},
     {"What do you want to call {0}?","c",'h',"0","message.history.form"},
+    {" Light a {0}","i",'h',"0","message.history.form"},
+    // 56C9A6/56CA35 prepend the selected weapon slot to the actual
+    // descriptor name; F6510 removes the leading color marker.
+    {"1st weapon: {0}","i",'h',"0","message.history.form"},
+    {"2nd weapon: {0}","i",'h',"0","message.history.form"},
+    {" {0} - {1} PORTIONS","$q",'h',"01","message.history.form"},
     {"ANIMAL COMMANDS: {0}: {1}","cm",'h',"01","message.history.form"},
     {"ANIMAL GROUP COMMANDS: {0}","m",'h',"0","message.history.form"},
     {"{0} {1}.","cs",'h',"01","message.history.form"},
@@ -85,11 +120,18 @@ const Form history_forms[]{
     {"Worn out {0} of {1} breaks apart!","ic",'h',"10","message.history.form"},
     {"Your worn out {0} breaks apart!","i",'h',"0","message.history.form"},
     {"There is {0} here and you take a closer look at this area.","g",'h',"0","message.history.form"},
+    {"There is {0} here and you encounter something.","g",'h',"0","message.history.form"},
+    {"There is {0} here and ","g",'h',"0","message.history.form"},
     {"You don't have anything to {0}.","A",'h',"0","message.history.form"},
     // 4D6C95 records the selected fall distance and 4D4600 BODYPART.
     {"You fall {0} meters and get your {1} knocked on the way down!","qB",'h',"01","message.history.form"},
     // 406D49 obtains the affected 4D4600 body part before 406D5B.
     {"Your {0} gets hurt!","B",'h',"0","message.history.form"},
+    // PET_PHRASE's four native selectors expand npc_desc before F6510.
+    {"\"Eat now, {0}.\"","c",'h',"0","message.history.form"},
+    {"\"Attack, {0}, attack!\"","c",'h',"0","message.history.form"},
+    {"\"Stay there, {0}.\"","c",'h',"0","message.history.form"},
+    {"\"Come {0} come!\"","c",'h',"0","message.history.form"},
     // 410106 reports the actual unresolved native skill identifier.
     {"Bug! Couldn't resolve {0}-skill. Report!","n",'h',"0","message.history.form"},
     // 4DCCB9 copies the selected physical requirement and arm/hand result.
@@ -102,6 +144,7 @@ const Form history_forms[]{
     // Direct F6510 messages with 4076C0/407730/494BC0 terrain operands.
     {"That's not possible because the ground is {0}!","g",'h',"0","message.history.form"},
     {"Placing {0} there is either too far or incorrectly aligned from the framework center!","g",'h',"0","message.history.form"},
+    {"You successfully deconstructed the {0}.","g",'h',"0","message.history.form"},
     {"It is not possible to peel bark from a {0} at this time of the year.","g",'h',"0","message.history.form"},
     {"That's only a {0} and doesn't provide proper bark.","g",'h',"0","message.history.form"},
     {"That's only a {0} and doesn't provide proper branches.","g",'h',"0","message.history.form"},
@@ -300,6 +343,9 @@ const Form history_forms[]{
     {"You use the lit {0} nearby to start the fire.","i",'h',"0","message.history.form"},
     // 56736F records the original unmodified item name for burnt-out lights.
     {"Your {0} has burnt out and can't be lighted.","i",'h',"0","message.history.form"},
+    // 4F6F40 combines the actual item with the caller's fixed message parts.
+    {"Gathering {0}...","i",'h',"0","message.history.form"},
+    {"To shove your {0} ahead you must have sesta or paddle wielded!","i",'h',"0","message.history.form"},
     // 567920 combines 567880's age, the recorded subject and motion,
     // and one of the three native direction/mixed-track suffixes.
     {"Here you notice {0} {1} {2} leading {3}.","abed",'h',"0123","message.history.form"},
@@ -319,6 +365,7 @@ const Form history_forms[]{
     {"a {0}","p",'p',"0","message.history.form"},
     {"an {0}","p",'p',"0","message.history.form"},
     {"marked location - \"{0}\"","n",'p',"0","message.history.form"},
+    {"Freezeitem: {0} * {1} [extrach: {2}]","iVV",'p',"012","message.history.form"},
     {"{0} shaped figure in the distance","c",'p',"0","message.history.form"},
     {"{0} set to catch fish","i",'p',"0","message.history.form"},
     {"{0} (being prepared)","i",'p',"0","message.history.form"},
@@ -333,6 +380,7 @@ const Form history_forms[]{
     // For multiple objects 507F99 sends each bare description through
     // 4F6F70, which preserves the original initial case in the history.
     {"marked location - \"{0}\"","n",'w',"0","message.history.form"},
+    {"Freezeitem: {0} * {1} [extrach: {2}]","iVV",'w',"012","message.history.form"},
     {"{0} shaped figure in the distance","c",'w',"0","message.history.form"},
     {"{0} set to catch fish","i",'w',"0","message.history.form"},
     {"{0} (being prepared)","i",'w',"0","message.history.form"},
@@ -426,6 +474,9 @@ const Form history_forms[]{
     // 419610/4199B0 supply native duration and completion-time expressions.
     {"This fire will burn {0}.","T",'h',"0","message.history.form"},
     {"This process should be complete {0}.","T",'h',"0","message.history.form"},
+    // 51F832 stores this custom time format in the native tanning record;
+    // 441624 substitutes the same 4199B0 time as the default process line.
+    {"This step is complete {0}. After that, continue tanning the skin until the whole process is finished off.","T",'h',"0","message.history.form"},
     // 563840 selects 563190's action or its native "do that" value.
     {"I need some equipment to {0}.","A",'h',"0","message.history.form"},
     // 4D71B0 joins an injury type, side, body part and optional bleeding.
@@ -439,6 +490,13 @@ const Form history_forms[]{
     {"Your {0} eases a bit.","I",'h',"0","message.history.form"},
     {"Your {0} is getting much better.","I",'h',"0","message.history.form"},
     {"You don't suffer from {0} anymore.","I",'h',"0","message.history.form"},
+    // 4D7CB0 appends one of these two original tails to 4D4EF0's
+    // injury or disease description; F6510 removes its :@ controls.
+    {"{0} has fully healed!","I",'h',"0","message.history.form"},
+    {"{0} seems to ease and go away!","I",'h',"0","message.history.form"},
+    // 521DA4 records the same 587AB0 forecast used by conversation.
+    {"During the day the temperature will be {0} During the night the temperature will be {1}","<<",'h',"01","conversation.form.t.ww"},
+    {"During the night the temperature will be {0} Tomorrow the temperature will be {1}","<<",'h',"01","conversation.form.t.ww"},
     {"{0} in {1}","DJ",'I',"10","message.history.form"},
     {"{0} (bleeding)","I",'I',"0","message.history.form"},
     {"left {0}","B",'J',"0","message.history.form"},
@@ -468,6 +526,13 @@ const Form history_forms[]{
 #include "windows_message_history_item_forms.inc"
     // 100846 formats the selected native title and row, then 1008A2
     // removes the pipe annotation before F6510 writes the English body.
+    // 52ECA5/52ED76/52EE47 construct a defense option from the original
+    // item descriptor; 52F0D8 supplies this exact title to 5002B0.
+    {"Defense Maneuver: Block with {0}","i",'h',"0","message.history.form"},
+    {"Defense Maneuver: Counterstrike with {0}","i",'h',"0","message.history.form"},
+    // 4431A8/44326E append the native 440330 count to the recipe name
+    // before 4FFF30/4FFD60 creates the selected menu row.
+    {"{0} ({1} pieces)","OV",'O',"01","message.history.form"},
     {"{0}: {1}","MO",'h',"01","message.history.form"},
     // 507F42, PICK_UP:PC and CARRY_TOO_HEAVY:PC. Item operands use the
     // same complete recorded-name grammar as retained combat declarations.
@@ -521,17 +586,25 @@ const Form history_forms[]{
     {"Female {0}","c",'c',"0","conversation.lexical.npc"},
     {"{0} called {1}","cn",'c',"01","message.history.form"},
     {"{0} the {1}","nc",'c',"01","conversation.lexical.npc"},
+    // 54F2E1 and 54BBxx write the recorded name and lowercase NPC description.
+    {"{0}, the {1}","n!",'c',"01","conversation.form.c.nC"},
     // AD4F0 also emits a bare proper name. The record itself is the source;
     // a renamed/departed animal's old name need not occur in today's actors.
     {"{0}","n",'c',"0","message.history.form"}
 };
 const Lexeme history_words[]{
+    {"animal","conversation.form","animal",'c'},
+    // Sided eyes use the same exact native operands as the injury producers.
+    {"left eye","injury.side-body","left eye",'J'},
+    {"right eye","injury.side-body","right eye",'J'},
+#include "windows_message_history_tool_words.inc"
 #include "windows_message_history_diagnostic_words.inc"
 #include "windows_message_history_treasure_words.inc"
 #include "windows_message_history_speech_words.inc"
 #include "windows_message_history_words.inc"
 #include "windows_message_history_menu_words.inc"
 #include "windows_message_history_craft_words.inc"
+#include "windows_message_history_recipe_title_words.inc"
 #include "windows_message_history_bodypart_words.inc"
 #include "windows_message_history_action_words.inc"
 #include "windows_message_history_injury_words.inc"
@@ -668,6 +741,7 @@ bool parse_history(const std::string&,char,Text&);
 // Historical speech, geography and identity descriptions use the recorded
 // text and static native grammar, never the current actor or world state.
 bool history_static_conversation(const std::string& input,char kind,Text& output) {
+    if(kind=='.' || kind=='/') return windows_conversation_sources::culture_people(input,kind,output);
     if(kind=='n' || kind=='a') {output=native_message_source::original(input);return true;}
     if(kind=='v') return windows_conversation_sources::domain(input,kind,output);
     if(kind=='c' || kind=='C') return parse_history(input,'c',output);
@@ -681,7 +755,11 @@ bool history_static_conversation(const std::string& input,char kind,Text& output
         }
     const auto word=data.words.find(input);
     if(word!=data.words.end()) for(const auto* lexeme:word->second)
-        if(accepts(kind,lexeme->kind)) {
+        if(kind=='j' ? std::strcmp(lexeme->domain,"skill")==0 :
+           kind=='O' ? std::strcmp(lexeme->domain,"activity")==0 :
+           kind=='R' ? std::strcmp(lexeme->domain,"treasure")==0 :
+           kind=='H' ? std::strcmp(lexeme->domain,"terrain")==0 :
+           kind=='Q' ? std::strcmp(lexeme->domain,"sound.noun")==0 : accepts(kind,lexeme->kind)) {
             output=native_message_source::lookup(TextComponent::message_value,lexeme->key,lexeme->domain);return true;
         }
     for(const auto& rule:data.rules) {
@@ -697,6 +775,24 @@ bool history_static_conversation(const std::string& input,char kind,Text& output
             output.children.push_back(values[index]);
         }
         return true;
+    }
+    // 48E420 combines both outputs of 4A8F50. A named-region record
+    // produces the same original name in both positions; the historical
+    // record contains those two copies, but no region index.
+    if(kind=='g' || kind=='L') {
+        static const Rule named_region{"{0} \"{0}\"","n",'g',"00",
+            "message.history.geography",{""," \"","\""},{0,0}};
+        std::vector<std::string> operands(1);std::vector<Text> values;
+        if(match(named_region,input,0,0,operands,values,history_static_conversation)) {
+            output={};output.kind=native_message_source::Kind::format;output.original=input;
+            output.children.push_back(native_message_source::lookup(
+                TextComponent::message_value,named_region.source,named_region.domain));
+            for(const auto position:named_region.order) {
+                output.syntax.push_back("{"+std::string(1,position)+"}");
+                output.children.push_back(values[static_cast<std::size_t>(position-'0')]);
+            }
+            return true;
+        }
     }
     if(kind=='t') for(const auto* piece:append_pieces) {
         const std::string atom(piece);
@@ -716,9 +812,130 @@ bool history_static_conversation(const std::string& input,char kind,Text& output
     }
     return false;
 }
+bool robber_quest_reply(const std::string& input,Text& output) {
+    // 54D0D3..54D16A appends these three native sentences into TALKLINE 7.
+    // Resolve its two saved geography operands with the static history
+    // grammar, never with the current map or quest state.
+    static const Rule rule{
+        "I was lost in the woods when I met them and then ran for my life without watching scenery. "
+        "But if I think about it, I guess it might have been {0}."
+        "I'm sure they aren't stupid to have stayed there for a long time. Tresspassers have brought us rumors from every corner of {1} so they are on the move a lot.",
+        "gg",'t',"01","conversation.form.t.gg",
+        {"I was lost in the woods when I met them and then ran for my life without watching scenery. But if I think about it, I guess it might have been ",
+         ".I'm sure they aren't stupid to have stayed there for a long time. Tresspassers have brought us rumors from every corner of ",
+         " so they are on the move a lot."},{0,1}};
+    std::vector<std::string> operands(2);std::vector<Text> values;
+    if(!match(rule,input,0,0,operands,values,history_static_conversation)) return false;
+    output=native_message_source::format(message_source_lookup(rule.domain.c_str(),rule.source.c_str()),
+        std::move(values),{"{0}","{1}"});
+    return true;
+}
+bool robber_quest_actor(const std::string& text,char,Text& result) {
+    const std::string separator=", the ";
+    const auto& words=windows_conversation_sources::grammar().words;
+    bool found=false;
+    for(auto position=text.find(separator);position!=std::string::npos;
+        position=text.find(separator,position+separator.size())) {
+        const auto word=words.find(text.substr(position+separator.size()));
+        if(word==words.end()) continue;
+        for(const auto* lexeme:word->second) {
+            if(std::strcmp(lexeme->domain,"npc")!=0) continue;
+            if(found) return false;
+            result=native_message_source::format(message_source_lookup("conversation.form.c.nC","{0}, the {1}"),
+                {native_message_source::original(text.substr(0,position)),
+                 native_message_source::lookup(TextComponent::message_value,lexeme->key,lexeme->domain)},
+                {"{0}","{1}"});
+            found=true;
+        }
+    }
+    return found;
+}
+bool robber_quest_contact(const std::string& input,Text& output) {
+    // 54BBDF writes the actual proper name and lowercase actor description
+    // as "%s, the %s"; 54D24F saves it in TALKLINE 8.
+    static const Rule rule{
+        "If you really are up to confronting them you should talk to {0} about it. These ruthless bandits need to be chased away from our lands - and soon!",
+        "c",'t',"0","conversation.form.t.c",
+        {"If you really are up to confronting them you should talk to ",
+         " about it. These ruthless bandits need to be chased away from our lands - and soon!"},{0}};
+    std::vector<std::string> operands(1);std::vector<Text> values;
+    if(!match(rule,input,0,0,operands,values,robber_quest_actor)) return false;
+    output=native_message_source::format(message_source_lookup(rule.domain.c_str(),rule.source.c_str()),
+        std::move(values),{"{0}"});
+    return true;
+}
+bool robber_quest_activity(const std::string& input,Text& output) {
+    // 54C0F0 saves the 49B040(0) region and the selected actor's +30h name
+    // in the quest giver's reply. Resolve only its recorded text.
+    static const Rule rule{
+        "They move around {0} and can be lurking anywhere out there now. Sneaky forest robbers! Every sighting of them seems to come from a bit different location. First it was trespassing wanderers who told us having been robbed on their way, but now our {1} has met them too!",
+        "gn",'t',"01","conversation.form.t.gn",
+        {"They move around ",
+         " and can be lurking anywhere out there now. Sneaky forest robbers! Every sighting of them seems to come from a bit different location. First it was trespassing wanderers who told us having been robbed on their way, but now our ",
+         " has met them too!"},{0,1}};
+    std::vector<std::string> operands(2);std::vector<Text> values;
+    if(!match(rule,input,0,0,operands,values,history_static_conversation)) return false;
+    output=native_message_source::format(message_source_lookup(rule.domain.c_str(),rule.source.c_str()),
+        std::move(values),{"{0}","{1}"});
+    return true;
+}
+bool robber_quest_witness(const std::string& input,Text& output) {
+    // 54C362 saves the selected actor's name and 54BBDF's name/description
+    // in the quest giver's reply; neither is looked up in the current actors.
+    static const Rule rule{
+        "{0} was out in the woods and stumbled into them by accident. He was lucky to get away alive as they didn't hesitate to attack. You really should go talk to {1} and ask him the whole story.",
+        "nc",'t',"01","conversation.form.t.nc",
+        {"", " was out in the woods and stumbled into them by accident. He was lucky to get away alive as they didn't hesitate to attack. You really should go talk to ",
+         " and ask him the whole story."},{0,1}};
+    const auto resolve=[](const std::string& text,char kind,Text& result) {
+        return kind=='n' ? history_static_conversation(text,kind,result) : robber_quest_actor(text,kind,result);
+    };
+    std::vector<std::string> operands(2);std::vector<Text> values;
+    if(!match(rule,input,0,0,operands,values,resolve)) return false;
+    output=native_message_source::format(message_source_lookup(rule.domain.c_str(),rule.source.c_str()),
+        std::move(values),{"{0}","{1}"});
+    return true;
+}
+bool robber_quest_region(const std::string& input,bool robbery,Text& output) {
+    // TALKLINE 0 is one formatted sentence; TALKLINE 5 appends the latter
+    // formatted sentence to two exact native fragments. Both use 49B040(0).
+    static const std::string first=
+        "As soon as they noticed me they grabbed their blades and stepped forward. ";
+    static const std::string second=
+        "Only then I realized having faced the danger and looking at these rumoured robbers with my own eyes. ";
+    static const Rule sighting{
+        "I sure did! And I was lucky it didn't end up to be the last time for me to roam in forests of {0}. Down with them pitiless bunch!",
+        "g",'t',"0","conversation.form.t.g",
+        {"I sure did! And I was lucky it didn't end up to be the last time for me to roam in forests of ",
+         ". Down with them pitiless bunch!"},{0}};
+    static const Rule encounter{
+        first+second+"One of them commanded me to hand over my belongings and others joked about robbing at {0} getting boringly easy.",
+        "g",'t',"0","conversation.form.t.g",
+        {first+second+"One of them commanded me to hand over my belongings and others joked about robbing at ",
+         " getting boringly easy."},{0}};
+    const auto& rule=robbery?encounter:sighting;
+    std::vector<std::string> operands(1);std::vector<Text> values;
+    if(!match(rule,input,0,0,operands,values,history_static_conversation)) return false;
+    if(!robbery) {
+        output=native_message_source::format(message_source_lookup(rule.domain.c_str(),rule.source.c_str()),
+            std::move(values),{"{0}"});
+    } else {
+        auto final=native_message_source::format(message_source_lookup("conversation.form.t.g",
+            "One of them commanded me to hand over my belongings and others joked about robbing at {0} getting boringly easy."),
+            std::move(values),{"{0}"});
+        output=native_message_source::concat({message_source_lookup("conversation.form",first.c_str()),
+            message_source_lookup("conversation.form",second.c_str()),std::move(final)});
+    }
+    return true;
+}
 bool parse_history(const std::string& input,char kind,Text& output) {
+    if(kind=='.' || kind=='/') return windows_conversation_sources::culture_people(input,kind,output);
     if(kind=='n') {output=native_message_source::original(input);return true;}
+    // 49C300's two area operands are the actual terrain names from 4076C0,
+    // even when the same spelling also exists as a generated-place lexeme.
+    if(kind=='{') return history_static_conversation(input,'H',output);
     if(kind=='?') return history_static_conversation(input,'g',output);
+    if(kind=='<') return history_static_conversation(input,'w',output);
     if(kind=='>') return history_static_conversation(input,'k',output);
     if(kind==']') return history_static_conversation(input,'p',output);
     if(kind=='i') return windows_combat_declarations::lexical(input,kind,output);
@@ -735,7 +952,7 @@ bool parse_history(const std::string& input,char kind,Text& output) {
     if(kind=='V') return windows_conversation_sources::domain(input,'v',output);
     if(kind=='d') return windows_combat_declarations::word(input,'d',output);
     if(kind=='q') {
-        // The original requirement index/count conversions emit decimal digits.
+        // Native requirement indices and the herbal flag sequence contain digits.
         if(input.empty() || input.find_first_not_of("0123456789")!=std::string::npos) return false;
         output=native_message_source::original(input);return true;
     }
@@ -746,6 +963,7 @@ bool parse_history(const std::string& input,char kind,Text& output) {
             (kind=='w' && lexeme->kind=='p') ||
             (kind=='O' && std::strcmp(lexeme->domain,"activity")==0) ||
             (kind=='j' && std::strcmp(lexeme->domain,"skill")==0) ||
+            (kind=='!' && std::strcmp(lexeme->domain,"npc")==0) ||
             (kind=='E' && std::strcmp(lexeme->domain,"quest.title")==0) ||
             (kind=='N' && std::strcmp(lexeme->domain,"quest.need")==0) ||
             (kind=='S' && std::strcmp(lexeme->domain,"geography.snow")==0) ||
@@ -772,15 +990,63 @@ bool parse_history(const std::string& input,char kind,Text& output) {
     // 4E9C00 also generates the actual native conversation sentences used by
     // NPC_SAYS, including its already catalogued constructed phrases.
     if(kind=='#') return history_static_conversation(input,'t',output);
+    if(kind=='h' && !input.empty()) {
+        // The six 56FE30 date diagnostics print 48A310's complete date.
+        // F6510 capitalizes its first ASCII letter before logging; the native
+        // date grammar itself is recorded with its original lowercase prefix.
+        auto date=input;
+        if(date[0]>='A' && date[0]<='Z') date[0]=static_cast<char>(date[0]-'A'+'a');
+        if(history_static_conversation(date,'D',output)) {output.original=input;return true;}
+    }
     // 4432AB can use the selected base item rather than a glossary label.
     if(kind=='O') return windows_combat_declarations::lexical(input,'i',output);
     return false;
 }
 native_text_resource::TextSource source(const char* original) {
     const auto english=message_source_utf8(original);
+    const auto expression=[&](const Text& value) {
+        if(chinese_enabled) {
+            std::string translated;
+            if(message_project_source(value,true,translated)==Status::unavailable)
+                return native_text_resource::original_text(english.c_str());
+        }
+        return windows_inventory::expression(original,value);
+    };
     Text text;
-    if(windows_combat_declarations::parse(english,text)) return windows_inventory::expression(original,text);
-    if(parse_history(english,'h',text)) return windows_inventory::expression(original,text);
+    if(windows_combat_declarations::parse(english,text)) return expression(text);
+    if(parse_history(english,'h',text)) return expression(text);
+    // A standalone 48E4F0 location may start with the repeated name from
+    // 48E420. F6510 capitalizes the record's first ASCII letter; retain both
+    // observed spellings and accept precisely that native transformation.
+    static const Rule capitalized_named_region{"{0} \"{1}\"","nn",'L',"01",
+        "conversation.lexical.geography.format",{""," \"","\""},{0,1}};
+    std::vector<std::string> operands(2);std::vector<Text> values;
+    if(match(capitalized_named_region,english,0,0,operands,values,history_static_conversation)) {
+        auto first=operands[1];
+        for(auto& letter:first) {
+            if(letter>='a' && letter<='z') letter=static_cast<char>(letter-'a'+'A');
+            break;
+        }
+        if(operands[0]==first) {
+            text={};text.kind=native_message_source::Kind::format;text.original=english;
+            text.children.push_back(native_message_source::lookup(TextComponent::message_value,
+                capitalized_named_region.source,capitalized_named_region.domain));
+            for(const auto position:capitalized_named_region.order) {
+                text.syntax.push_back("{"+std::string(1,position)+"}");
+                text.children.push_back(values[static_cast<std::size_t>(position-'0')]);
+            }
+            return expression(text);
+        }
+    }
+    // 56FE30 also prints the complete 49C7D0/49B040/55EC00 and 48E4F0
+    // geographic results directly. Their grammar contains only the native
+    // extracted geographic words and structured location formats.
+    if(history_static_conversation(english,'L',text)) return expression(text);
+    if(chinese_enabled) {
+        std::string translated;
+        if(windows_messages::lookup(TextComponent::message_value,english.c_str(),"message.history",translated)==Status::unavailable)
+            return native_text_resource::original_text(english.c_str());
+    }
     return native_text_resource::from_request({TextComponent::message_value,english.c_str(),"message.history"});
 }
 }
