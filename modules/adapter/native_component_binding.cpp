@@ -635,6 +635,11 @@ Status finish_event(const NativeEvent& event,DispatchResult&,Status native_dispa
     // again and overwrite that translated argument before the native CALL.
     if(hook.site_rva==0xF5BA9 && hook.target_rva==0x114680)
         return Status::ok;
+    // 490270 consumes the complete quoted place gloss already lent by
+    // bind_hud_place_gloss. Keep its native centered-text/cache lifetime;
+    // another retained component would replace it with begin_event's English.
+    if(windows_build::is_3891() && hook.site_rva==0x90270 && hook.target_rva==0x10E910)
+        return Status::ok;
     // These conversation titles use the confirmed native Panel/Heading calls.
     // Their native owner manages the resulting UI; do not retain a second
     // component or page snapshot.
