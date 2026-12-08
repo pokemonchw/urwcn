@@ -101,7 +101,17 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
     // These actual component calls paint immediately into the native target.
     // Do not register their positions as another set of redraw components.
     native_component_binding::begin_native_owner();
-    if(e.id==paragraph) {begin(e,Scope::paragraph,e.arguments[3]);return Status::ok;}
+    if(e.id==paragraph) {
+        if(!chinese_enabled) {
+            // FE710/FE724 select (first record + row) modulo 70. At FE9BB,
+            // eight arguments and the CALL return address precede those locals.
+            const auto first=*ptr<const u32>(e.frame->esp+0x48);
+            const auto row=*ptr<const u32>(e.frame->esp+0x64);
+            const auto* record=at<const char>(0x61A9DB0)+((first+row)%70)*0x400;
+            if(native_name_input::contains_utf8(record)) begin(e,Scope::profile_identity_unicode);
+        }
+        begin(e,Scope::paragraph,e.arguments[3]);return Status::ok;
+    }
     if(e.id==counter_draw) {begin(e,Scope::text,e.arguments[2]);return Status::ok;}
     auto& destination=e.arguments[e.id==panel ? 2 :
         e.id==exit_button || e.id==note_button || e.id==previous_page || e.id==next_page ? 1 : 0];

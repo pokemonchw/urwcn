@@ -1,10 +1,14 @@
-// The remaining actual getst callers: one history-search field and twenty-one
+// The remaining actual getst callers: a message-log note and twenty-one
 // HUD command/name fields. Accepted input values belong to the logical prompt;
 // no UI position, native frame or drawing contribution is retained.
 namespace native_text_edit_language {
 using Root=native_root_component::RootRevision;
 using Flow=native_message_flow::Handle;
 enum Hook:u32 { entry=0x52C0,initial_clear,initial_branch,input,finished,flags,history_end,affirmative_end };
+constexpr u32 keyword_caller=0x3E58E,note_caller=0xFECD6;
+bool uses_unicode_input(u32 caller) {
+    return windows_build::is_3891() && (caller==keyword_caller || caller==note_caller);
+}
 enum class Construction {none,completed,origin,history,affirmative};
 Construction constructing{};
 struct Value {u32 color,capacity;std::string original;};
@@ -149,7 +153,7 @@ Status hud() {
 }
 Status redraw(const NativeEvent& event,DispatchResult& result,bool& handled,u32 caller) {
     const auto flip=*at<u32>(0x61BBA5C);*at<u32>(0x61BBA5C)=1;
-    const auto status=caller==0xFECD6 ? history(event) : hud();
+    const auto status=caller==note_caller ? history(event) : hud();
     if(status==Status::ok) {
         // Reuse getst's own complete setup on the real suspended frame. Its
         // current capacity/color enter unchanged; its native cursor inputs and
@@ -168,11 +172,10 @@ Status redraw(const NativeEvent& event,DispatchResult& result,bool& handled,u32 
 }
 Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     handled=false;
-    // 3E589's real getst frame owns the encyclopedia keyword buffer. The
-    // existing input CALL also identifies a frame suspended before hot reload.
-    if(event.id==input && windows_build::is_3891() &&
-       *ptr<const u32>(event.frame->ebp+4)==host->image_base+0x3E58E)
-        native_name_input::activate_keyword();
+    // The existing input CALL also identifies a getst frame that was already
+    // waiting when the Adapter was reloaded.
+    if(event.id==input && uses_unicode_input(*ptr<const u32>(event.frame->ebp+4)-host->image_base))
+        native_name_input::activate_getst();
     // The existing Full name_text hook owns this shared CALL and its After
     // scope retirement. Run this narrow semantic callback before Full, then
     // let Full continue its ordinary Unicode scope on the resulting input.
@@ -193,9 +196,10 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     }
     if(event.id==native_full_language::name_input_result &&
        event.phase!=NativePhase::after && event.frame->eax==static_cast<u32>(-2) &&
+       !native_name_input::state.committed &&
        native_language_redraw::pending(native_language_redraw::View::hud)) {
         const auto caller=accepted_caller(event);
-        if(hud_caller(caller) || caller==0xFECD6) return redraw(event,result,handled,caller);
+        if(hud_caller(caller) || caller==note_caller) return redraw(event,result,handled,caller);
     }
     if(event.id==native_name_input::edit_dispatch && constructing==Construction::completed) {
         result.resume_rva=0x10F924;handled=true;return Status::ok;
@@ -206,7 +210,7 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     case entry:
         if(constructing==Construction::none) {
             const auto caller=accepted_caller(event);
-            if(windows_build::is_3891() && caller==0x3E58E) native_name_input::activate_keyword();
+            if(uses_unicode_input(caller)) native_name_input::activate_getst();
             editing.active=hud_caller(caller);
             if(editing.active) {
                 prune();const auto root=native_root_component::current();const auto current=flow(root);
@@ -232,8 +236,8 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         if(constructing==Construction::completed) {event.frame->eax=13;result.skip_original=1;}
         break;
     case finished:
-        if(windows_build::is_3891() && *ptr<const u32>(event.frame->ebp+4)==host->image_base+0x3E58E)
-            native_name_input::finish_keyword();
+        if(uses_unicode_input(*ptr<const u32>(event.frame->ebp+4)-host->image_base))
+            native_name_input::finish_getst();
         if(constructing==Construction::none && editing.active) {
             sources.find(editing.root)->second.prompts.find(editing.prompt)->second.values.push_back(
                 {editing.color,editing.capacity,editing.shown});

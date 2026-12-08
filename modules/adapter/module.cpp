@@ -1564,6 +1564,7 @@ bool quest_tag_source(const char*,MessageText&);
 #include "windows_message_late_sources.inc"
 #include "windows_inventory.inc"
 #include "windows_profile_age.inc"
+#include "windows_text_parse.inc"
 #include "windows_conversation_sources.inc"
 #include "windows_message_history.inc"
 #include "windows_combat_declarations.inc"

@@ -20,6 +20,9 @@ const Form forms[]{
 const Lexeme lexemes[]{
 #include "windows_message_bark_lexemes.inc"
 #include "windows_conversation_lexemes.inc"
+// The same complete utterances reach 425720/4258B0 live and FE2B0 later.
+// Resolve their confirmed npc.speech identity before compound-item rules.
+#include "windows_message_history_speech_words.inc"
 };
 const char* append_pieces[]{
 #include "windows_conversation_appends.inc"
@@ -73,7 +76,16 @@ bool culture_people(const std::string& input,char kind,Text& output) {
     }
     return false;
 }
-bool parse_impl(const std::string&,char,Text&,bool);
+bool parse_uncached(const std::string&,char,Text&,bool);
+bool parse_impl(const std::string& input,char kind,Text& output,bool quest_tags) {
+    windows_text_parse::ParseSession session;
+    const auto domain=quest_tags ? windows_text_parse::ParseDomain::quest_conversation :
+        windows_text_parse::ParseDomain::live_conversation;
+    return session.resolve(domain,input,kind,output,
+        [quest_tags](const std::string& value,char value_kind,Text& text) {
+            return parse_uncached(value,value_kind,text,quest_tags);
+        });
+}
 bool parse(const std::string& input,char kind,Text& output) {
     return parse_impl(input,kind,output,false);
 }
@@ -154,7 +166,7 @@ bool match(const Rule& rule,const std::string& input,std::size_t slot,std::size_
     }
     return false;
 }
-bool parse_impl(const std::string& input,char kind,Text& output,bool quest_tags) {
+bool parse_uncached(const std::string& input,char kind,Text& output,bool quest_tags) {
     if(input.empty()) {output=native_message_source::original("");return true;}
     if(kind=='.' || kind=='/') return culture_people(input,kind,output);
     // plr_identity's native proper-name branch is precisely this game field.

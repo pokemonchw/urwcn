@@ -1,4 +1,4 @@
-// Windows native Choose_Name/animal-name/encyclopedia getst, map text field and key_event boundaries. This file is
+// Windows native getst, map text field and key_event boundaries. This file is
 // included after codec()/metrics(); it owns no UI layout or drawing cache.
 // Static instructions: docs/evidence/20261019-windows-chinese-input.md and
 // docs/evidence/20261110-map-marker-chinese-input.md and
@@ -11,7 +11,7 @@ enum Hook : u32 {
     showtext_copy,renshowtext_copy,renderer_showtext_copy,
     marker_edit=0x5410,marker_cursor,marker_finished,marker_extent,animal_scope
 };
-// active: 1 = character/animal name getst, 2 = map-marker ring editor, 3 = encyclopedia/getst.
+// active: 1 = name getst, 2 = map-marker editor, 3 = encyclopedia or message-log getst.
 struct State { u32 active{},committed{}; };
 State state{};
 bool getst_active() { return state.active==1 || state.active==3; }
@@ -192,12 +192,12 @@ void activate_marker() {
     state={2,0};
     if(translation_available) api.StartTextInput();
 }
-void activate_keyword() {
+void activate_getst() {
     if(state.active==3) return;
     state={3,0};
     if(translation_available) api.StartTextInput();
 }
-void finish_keyword() {
+void finish_getst() {
     state={};
     if(translation_available) api.StopTextInput();
 }

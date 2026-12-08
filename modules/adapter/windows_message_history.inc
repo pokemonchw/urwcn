@@ -7,38 +7,8 @@ bool word(const std::string&,char,native_message_source::Text&);
 }
 namespace windows_message_history {
 using namespace windows_conversation_sources;
-enum class ParseDomain { history,conversation,item };
-struct ParseResult { bool matched;Text text; };
-using ParseKey=std::pair<ParseDomain,std::pair<char,std::string>>;
-using ParseMemo=std::map<ParseKey,ParseResult>;
-struct ParseSession;
-thread_local ParseSession* current_parse{};
-// A completed (domain, kind, original input) has the same semantic result
-// throughout one synchronous recorded-text parse. In particular, each of the
-// four native "{0} {1}" item productions must share its operand results.
-// This memo owns no translated output, UI identity, position or cache pixels,
-// and its root releases every entry before the native text call returns.
-struct ParseSession {
-    ParseMemo local;
-    ParseSession* previous;
-    ParseMemo* memo;
-    ParseSession():previous(current_parse),memo(previous?previous->memo:&local) {current_parse=this;}
-    ~ParseSession() {current_parse=previous;}
-    template<class Parser>
-    bool resolve(ParseDomain domain,const std::string& input,char kind,Text& output,Parser parser) {
-        const ParseKey key{domain,{kind,input}};
-        const auto found=memo->find(key);
-        if(found!=memo->end()) {
-            if(found->second.matched) output=found->second.text;
-            return found->second.matched;
-        }
-        Text text;
-        const bool matched=parser(input,kind,text);
-        const auto entry=memo->emplace(key,ParseResult{matched,std::move(text)}).first;
-        if(matched) output=entry->second.text;
-        return matched;
-    }
-};
+using windows_text_parse::ParseDomain;
+using windows_text_parse::ParseSession;
 const Form history_forms[]{
 #include "windows_message_history_tool_forms.inc"
 #include "windows_message_history_resource_forms.inc"
@@ -1045,8 +1015,10 @@ bool parse_history_impl(const std::string& input,char kind,Text& output) {
     return false;
 }
 native_text_resource::TextSource source(const char* original) {
-    ParseSession session;
     const auto english=message_source_utf8(original);
+    // FED1E formats an authored note as "-- %s" before the native log write.
+    if(english.compare(0,3,"-- ")==0) return native_text_resource::original_text(english.c_str());
+    ParseSession session;
     const auto expression=[&](const Text& value) {
         if(chinese_enabled) {
             std::string translated;

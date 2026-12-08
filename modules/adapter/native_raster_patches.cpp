@@ -76,6 +76,7 @@ std::uintptr_t urwcn_nr_gradient_columns{},urwcn_nr_gradient_next_row{};
 std::uintptr_t urwcn_nr_resume_gradient_row{},urwcn_nr_resume_gradient_shade{};
 std::uintptr_t urwcn_nr_resume_gradient_read_x{},urwcn_nr_resume_gradient_read_y{};
 std::uintptr_t urwcn_nr_resume_gradient_write_x{},urwcn_nr_resume_gradient_write_y{};
+std::uintptr_t urwcn_nr_gradient_map_colors{},urwcn_nr_gradient_compare_colors{};
 
 // Whole native functions: ECX/EDX are coordinates, stack arguments remain
 // caller-cleaned. Pixel/line/glyph have no consumed return value. Read returns
@@ -160,18 +161,16 @@ URWCN_NR_HELPER void __cdecl urwcn_nr_read_fc98f(Registers* registers) {
     // pixels + (pitch/4)*364 + 0xA70 samples (668,91); flags feed FC996 JZ.
     registers->edi=read_pixel(register_target(registers->esi),668,91);
 }
-// These helpers only extend the actual F6510 gradient's loop operands. The
-// original F68D5 read, color comparisons, F69C7 write and SDL lock/unlock run
-// unchanged, once per physical pixel. No Mod pixel scan or retained draw data.
+// F6510 owns both the gradient and its native pixel reads and writes.
+// ESP+0Ch/+20h are unused local slots for the two horizontal edges.
 URWCN_NR_HELPER void __cdecl urwcn_nr_gradient_begin(Registers* registers) {
     const auto* surface=*bindings.main_surface;
+    auto* stack=reinterpret_cast<u32*>(registers->saved_esp+4);
+    const auto& rect=*bindings.message_rectangle;
+    stack[0x0c/4]=gradient_edge(rect.x+5,surface->w,800);
+    stack[0x20/4]=gradient_last(rect.x+rect.w-5,surface->w,800);
     registers->ebx=gradient_edge(static_cast<int>(registers->ebx),surface->h,600);
     registers->eax=gradient_last(static_cast<int>(registers->eax),surface->h,600);
-}
-URWCN_NR_HELPER void __cdecl urwcn_nr_gradient_row(Registers* registers) {
-    const auto* surface=*bindings.main_surface;
-    registers->edi=gradient_edge(static_cast<int>(registers->edx)+5,surface->w,800);
-    registers->eax=gradient_last(static_cast<int>(registers->eax+registers->edx),surface->w,800);
 }
 URWCN_NR_HELPER void __cdecl urwcn_nr_gradient_shade(Registers* registers) {
     const auto* surface=*bindings.main_surface;
@@ -180,9 +179,6 @@ URWCN_NR_HELPER void __cdecl urwcn_nr_gradient_shade(Registers* registers) {
     const auto logical_y=static_cast<int>(((std::uint64_t(registers->ebx)*2+1)*600-1)/
                                         (std::uint64_t(surface->h)*2));
     registers->eax=logical_y-bindings.message_rectangle->y-4;
-}
-URWCN_NR_HELPER void __cdecl urwcn_nr_gradient_column_end(Registers* registers) {
-    registers->eax=gradient_last(static_cast<int>(registers->eax),(*bindings.main_surface)->w,800);
 }
 URWCN_NR_HELPER void __cdecl urwcn_nr_gradient_row_end(Registers* registers) {
     registers->eax=gradient_last(static_cast<int>(registers->eax),(*bindings.main_surface)->h,600);
@@ -239,7 +235,7 @@ URWCN_NR_ENTRY void urwcn_nr_entry_gradient_begin() {
                          "1: jmp *_urwcn_nr_gradient_end\n\t");
 }
 URWCN_NR_ENTRY void urwcn_nr_entry_gradient_row() {
-    __asm__ __volatile__(URWCN_NR_ENTER(urwcn_nr_gradient_row)
+    __asm__ __volatile__("movl 0x0c(%esp),%edi\n\tmovl 0x20(%esp),%eax\n\t"
                          "jmp *_urwcn_nr_resume_gradient_row\n\t");
 }
 URWCN_NR_ENTRY void urwcn_nr_entry_gradient_shade() {
@@ -247,10 +243,27 @@ URWCN_NR_ENTRY void urwcn_nr_entry_gradient_shade() {
                          "cltd\n\tjmp *_urwcn_nr_resume_gradient_shade\n\t");
 }
 URWCN_NR_ENTRY void urwcn_nr_entry_gradient_column_end() {
-    __asm__ __volatile__(URWCN_NR_ENTER(urwcn_nr_gradient_column_end)
+    __asm__ __volatile__("movl 0x20(%esp),%eax\n\t"
                          "cmpl %eax,%edi\n\tjbe 1f\n\t"
                          "jmp *_urwcn_nr_gradient_next_row\n\t"
                          "1: jmp *_urwcn_nr_gradient_columns\n\t");
+}
+URWCN_NR_ENTRY void urwcn_nr_entry_gradient_colors() {
+    // The first column runs the original clamp and both SDL_MapRGB calls.
+    // Further columns use the same packed row tint (+28h) and background
+    // (+1Ch). The read pixel at +18h still goes to the native comparisons.
+    __asm__ __volatile__(
+        "cmpl 0x0c(%esp),%edi\n\tjne 1f\n\t"
+        "movl $0,0x28(%esp)\n\tjmp *_urwcn_nr_gradient_map_colors\n\t"
+        "1: movl 0x1c(%esp),%eax\n\tmovl 0x18(%esp),%esi\n\t"
+        "jmp *_urwcn_nr_gradient_compare_colors\n\t");
+}
+URWCN_NR_ENTRY void urwcn_nr_entry_gradient_color_result() {
+    // At F696B both MapRGB argument lists are still on the stack. The
+    // first-column clamp has finished using the red channel at row +1Ch.
+    __asm__ __volatile__(
+        "movl %eax,0x3c(%esp)\n\tmovl 0x38(%esp),%esi\n\taddl $0x20,%esp\n\t"
+        "jmp *_urwcn_nr_gradient_compare_colors\n\t");
 }
 URWCN_NR_ENTRY void urwcn_nr_entry_gradient_row_end() {
     __asm__ __volatile__(URWCN_NR_ENTER(urwcn_nr_gradient_row_end)
@@ -309,6 +322,8 @@ Patch patches[]={
     {0xF6845,5,0,urwcn_nr_entry_gradient_shade,{0x8B,0x44,0x24,0x30,0x99}},
     {0xF6889,6,0,urwcn_nr_entry_gradient_read_x,{0x81,0xFF,0x20,0x03,0,0}},
     {0xF6899,6,0,urwcn_nr_entry_gradient_read_y,{0x81,0xFB,0x58,0x02,0,0}},
+    {0xF68F0,8,0,urwcn_nr_entry_gradient_colors,{0xC7,0x44,0x24,0x28,0,0,0,0}},
+    {0xF696B,7,0,urwcn_nr_entry_gradient_color_result,{0x8B,0x74,0x24,0x38,0x83,0xC4,0x20}},
     {0xF6984,6,0,urwcn_nr_entry_gradient_write_x,{0x81,0xFF,0x20,0x03,0,0}},
     {0xF698C,6,0,urwcn_nr_entry_gradient_write_y,{0x81,0xFB,0x58,0x02,0,0}},
     {0xF69F6,8,0,urwcn_nr_entry_gradient_column_end,{0x3B,0xF8,0x0F,0x86,0x72,0xFE,0xFF,0xFF}},
@@ -401,6 +416,8 @@ Status install_raster_patches(std::uintptr_t image_base,HMODULE sdl) {
     urwcn_nr_resume_gradient_read_y=image_base+0xF689F;
     urwcn_nr_resume_gradient_write_x=image_base+0xF698A;
     urwcn_nr_resume_gradient_write_y=image_base+0xF6992;
+    urwcn_nr_gradient_map_colors=image_base+0xF68F8;
+    urwcn_nr_gradient_compare_colors=image_base+0xF6972;
     installed_image=image_base;
     return write_all(true)?Status::ok:Status::failed;
 }
