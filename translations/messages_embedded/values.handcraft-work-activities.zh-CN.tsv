@@ -32,6 +32,7 @@ handcraft.work.activity	ARROWMAKING	制作箭矢
 handcraft.work.activity	ARROWS	箭矢
 handcraft.work.activity	ASK FOR DIRECTIONS	问路
 handcraft.work.activity	ASK HELP/COMPANY	请求帮助或结伴
+handcraft.work.activity	ATTACHING THE HOOK	安装鱼钩
 handcraft.work.activity	ATTACK	攻击
 handcraft.work.activity	ATTACK (ALL)	全部攻击
 handcraft.work.activity	AXE HAFT	斧柄
@@ -168,6 +169,7 @@ handcraft.work.activity	DECONSTRUCT SOMETHING	拆解
 handcraft.work.activity	DECONSTRUCTING	拆除
 handcraft.work.activity	DEFENSE MANEUVERS	防御动作
 handcraft.work.activity	DELIVER AN ITEM	交付物品
+handcraft.work.activity	DIGGING	挖坑
 handcraft.work.activity	DISASSEMBLE A TRAP CONSTRUCTION	拆除陷阱
 handcraft.work.activity	DISASSEMBLING THE TRAP	拆解陷阱
 handcraft.work.activity	DO THAT	这样做
@@ -201,6 +203,7 @@ handcraft.work.activity	FELLING A TREE	砍树
 handcraft.work.activity	FENCE	围栏
 handcraft.work.activity	FENCE GATE	围栏门
 handcraft.work.activity	FILL WITH WATER, OR MILK INTO	盛水或挤奶入容器
+handcraft.work.activity	FILLING UP THE PIT	填坑
 handcraft.work.activity	FIREPLACE	火塘
 handcraft.work.activity	FIREWOOD	柴火
 handcraft.work.activity	FISH RECIPES	鱼类食谱
@@ -328,6 +331,7 @@ handcraft.work.activity	LINGONBERRIES	越橘
 handcraft.work.activity	LINGONBERRY	越橘
 handcraft.work.activity	LINGONBERRY SHRUB	越橘灌木
 handcraft.work.activity	LIPPO	抄网
+handcraft.work.activity	LOADING THE CROSSBOW	给弩上弦
 handcraft.work.activity	LOG	截木
 handcraft.work.activity	LONG MAIL COWL	加长锁子甲头颈罩
 handcraft.work.activity	LONG MAIL HAUBERK	加长锁子甲长身甲
@@ -353,6 +357,7 @@ handcraft.work.activity	MEAT RECIPES	肉类食谱
 handcraft.work.activity	MEAT SOUP	肉汤
 handcraft.work.activity	MEAT STEW	炖肉
 handcraft.work.activity	MILK	奶
+handcraft.work.activity	MILKING	挤奶
 handcraft.work.activity	MILKWEED	乳草
 handcraft.work.activity	MILKWEED LEAVES	乳草叶
 handcraft.work.activity	MILKWEED ROOT	乳草根
@@ -425,10 +430,13 @@ handcraft.work.activity	RASPBERRY BUSH	覆盆子灌木
 handcraft.work.activity	RE-TRIGGERING THE TRAP	重新设置陷阱
 handcraft.work.activity	REDLEGGER MUSHROOM	红脚菇
 handcraft.work.activity	REMOVE A HAFT	拆下柄杆
+handcraft.work.activity	REMOVE TEETH FROM A SKULL	从头骨上取牙齿
 handcraft.work.activity	REMOVE THE AXE HAFT	拆下斧柄
 handcraft.work.activity	REMOVE THE HAFT	拆下柄杆
 handcraft.work.activity	REMOVE THE SHOVEL HAFT	拆下铲柄
 handcraft.work.activity	REMOVE THE SPEAR HAFT	拆下矛柄
+handcraft.work.activity	REMOVING TEETH FROM A SKULL	从头骨上取牙齿
+handcraft.work.activity	REMOVING THE HOOK	卸下鱼钩
 handcraft.work.activity	REPAIR WORN-OUT CLOTHES	修补破旧衣物
 handcraft.work.activity	REPAIR WORN-OUT NET	修补破旧渔网
 handcraft.work.activity	REPAIRING	修补
@@ -557,6 +565,7 @@ handcraft.work.activity	STOP YOUR TASKS	停止工作
 handcraft.work.activity	STRAWBERRIES	草莓
 handcraft.work.activity	STRAWBERRY	草莓
 handcraft.work.activity	STRAWBERRY SHRUB	草莓丛
+handcraft.work.activity	STRINGING THE BOW	给弓装上弓弦
 handcraft.work.activity	TABLE	桌子
 handcraft.work.activity	TAKE OFF	脱下
 handcraft.work.activity	TALK TO SOMEONE	交谈
@@ -590,6 +599,8 @@ handcraft.work.activity	UNDERGARMENT	贴身长衣
 handcraft.work.activity	UNDERSHIRT	贴身衬衣
 handcraft.work.activity	UNPACK AN ANIMAL	卸下动物驮载的货物
 handcraft.work.activity	UNPAID	未付款
+handcraft.work.activity	UNSTRINGING THE BOW	卸下弓弦
+handcraft.work.activity	USING VASTA	用桑拿桦枝束轻拍身体
 handcraft.work.activity	UTILITY ARTICLES	日用器具
 handcraft.work.activity	VALUABLES	贵重物品
 handcraft.work.activity	VASTA	桑拿桦枝束

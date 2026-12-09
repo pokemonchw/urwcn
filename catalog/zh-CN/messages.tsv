@@ -33876,6 +33876,7 @@ message.value.handcraft.work.activity.4152524f574d414b494e47	制作箭矢
 message.value.handcraft.work.activity.4152524f5753	箭矢
 message.value.handcraft.work.activity.41534b20464f5220444952454354494f4e53	问路
 message.value.handcraft.work.activity.41534b2048454c502f434f4d50414e59	请求帮助或结伴
+message.value.handcraft.work.activity.415454414348494e472054484520484f4f4b	安装鱼钩
 message.value.handcraft.work.activity.41545441434b	攻击
 message.value.handcraft.work.activity.41545441434b2028414c4c29	全部攻击
 message.value.handcraft.work.activity.4158452048414654	斧柄
@@ -34012,6 +34013,7 @@ message.value.handcraft.work.activity.4445434f4e53545255435420534f4d455448494e47
 message.value.handcraft.work.activity.4445434f4e535452554354494e47	拆除
 message.value.handcraft.work.activity.444546454e5345204d414e455556455253	防御动作
 message.value.handcraft.work.activity.44454c4956455220414e204954454d	交付物品
+message.value.handcraft.work.activity.44494747494e47	挖坑
 message.value.handcraft.work.activity.444953415353454d424c452041205452415020434f4e535452554354494f4e	拆除陷阱
 message.value.handcraft.work.activity.444953415353454d424c494e47205448452054524150	拆解陷阱
 message.value.handcraft.work.activity.444f2054484154	这样做
@@ -34045,6 +34047,7 @@ message.value.handcraft.work.activity.46454c4c494e4720412054524545	砍树
 message.value.handcraft.work.activity.46454e4345	围栏
 message.value.handcraft.work.activity.46454e43452047415445	围栏门
 message.value.handcraft.work.activity.46494c4c20574954482057415445522c204f52204d494c4b20494e544f	盛水或挤奶入容器
+message.value.handcraft.work.activity.46494c4c494e472055502054484520504954	填坑
 message.value.handcraft.work.activity.46495245504c414345	火塘
 message.value.handcraft.work.activity.46495245574f4f44	柴火
 message.value.handcraft.work.activity.464953482052454349504553	鱼类食谱
@@ -34172,6 +34175,7 @@ message.value.handcraft.work.activity.4c494e474f4e42455252494553	越橘
 message.value.handcraft.work.activity.4c494e474f4e4245525259	越橘
 message.value.handcraft.work.activity.4c494e474f4e4245525259205348525542	越橘灌木
 message.value.handcraft.work.activity.4c4950504f	抄网
+message.value.handcraft.work.activity.4c4f4144494e47205448452043524f5353424f57	给弩上弦
 message.value.handcraft.work.activity.4c4f47	截木
 message.value.handcraft.work.activity.4c4f4e47204d41494c20434f574c	加长锁子甲头颈罩
 message.value.handcraft.work.activity.4c4f4e47204d41494c204841554245524b	加长锁子甲长身甲
@@ -34197,6 +34201,7 @@ message.value.handcraft.work.activity.4d4541542052454349504553	肉类食谱
 message.value.handcraft.work.activity.4d45415420534f5550	肉汤
 message.value.handcraft.work.activity.4d4541542053544557	炖肉
 message.value.handcraft.work.activity.4d494c4b	奶
+message.value.handcraft.work.activity.4d494c4b494e47	挤奶
 message.value.handcraft.work.activity.4d494c4b57454544	乳草
 message.value.handcraft.work.activity.4d494c4b57454544204c4541564553	乳草叶
 message.value.handcraft.work.activity.4d494c4b5745454420524f4f54	乳草根
@@ -34269,10 +34274,13 @@ message.value.handcraft.work.activity.5241535042455252592042555348	覆盆子灌�
 message.value.handcraft.work.activity.52452d54524947474552494e47205448452054524150	重新设置陷阱
 message.value.handcraft.work.activity.5245444c4547474552204d555348524f4f4d	红脚菇
 message.value.handcraft.work.activity.52454d4f564520412048414654	拆下柄杆
+message.value.handcraft.work.activity.52454d4f56452054454554482046524f4d204120534b554c4c	从头骨上取牙齿
 message.value.handcraft.work.activity.52454d4f564520544845204158452048414654	拆下斧柄
 message.value.handcraft.work.activity.52454d4f5645205448452048414654	拆下柄杆
 message.value.handcraft.work.activity.52454d4f5645205448452053484f56454c2048414654	拆下铲柄
 message.value.handcraft.work.activity.52454d4f5645205448452053504541522048414654	拆下矛柄
+message.value.handcraft.work.activity.52454d4f56494e472054454554482046524f4d204120534b554c4c	从头骨上取牙齿
+message.value.handcraft.work.activity.52454d4f56494e472054484520484f4f4b	卸下鱼钩
 message.value.handcraft.work.activity.52455041495220574f524e2d4f555420434c4f54484553	修补破旧衣物
 message.value.handcraft.work.activity.52455041495220574f524e2d4f5554204e4554	修补破旧渔网
 message.value.handcraft.work.activity.524550414952494e47	修补
@@ -34401,6 +34409,7 @@ message.value.handcraft.work.activity.53544f5020594f5552205441534b53	停止工�
 message.value.handcraft.work.activity.535452415742455252494553	草莓
 message.value.handcraft.work.activity.53545241574245525259	草莓
 message.value.handcraft.work.activity.53545241574245525259205348525542	草莓丛
+message.value.handcraft.work.activity.535452494e47494e472054484520424f57	给弓装上弓弦
 message.value.handcraft.work.activity.5441424c45	桌子
 message.value.handcraft.work.activity.54414b45204f4646	脱下
 message.value.handcraft.work.activity.54414c4b20544f20534f4d454f4e45	交谈
@@ -34434,6 +34443,8 @@ message.value.handcraft.work.activity.554e4445524741524d454e54	贴身长衣
 message.value.handcraft.work.activity.554e4445525348495254	贴身衬衣
 message.value.handcraft.work.activity.554e5041434b20414e20414e494d414c	卸下动物驮载的货物
 message.value.handcraft.work.activity.554e50414944	未付款
+message.value.handcraft.work.activity.554e535452494e47494e472054484520424f57	卸下弓弦
+message.value.handcraft.work.activity.5553494e47205641535441	用桑拿桦枝束轻拍身体
 message.value.handcraft.work.activity.5554494c4954592041525449434c4553	日用器具
 message.value.handcraft.work.activity.56414c5541424c4553	贵重物品
 message.value.handcraft.work.activity.5641535441	桑拿桦枝束

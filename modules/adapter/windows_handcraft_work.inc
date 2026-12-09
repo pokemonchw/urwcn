@@ -56,6 +56,21 @@ MessageText activity(const char* original) {
             {message_source_lookup("handcraft.work.item",original+std::strlen(repair))},{"%s"});
     return message_source_lookup("handcraft.work.activity",original);
 }
+MessageText requirement_activity(const NativeEvent& e,const char* original) {
+    const auto base=static_cast<u32>(host->image_base);
+    const auto caller=*ptr<const u32>(e.frame->ebp+4)-base;
+    if(caller==0x6B9E9 || caller==0x6BA0A) {
+        // Both collection redraws are inside 46B760. 56740C passes the
+        // already-bound "light a %s" in its own EBP-70h; borrow that source
+        // while 464730 paints its uppercase display copy.
+        const auto collection_frame=*ptr<const u32>(e.frame->ebp);
+        if(*ptr<const u32>(collection_frame+4)==base+0x167411) {
+            const auto light_frame=*ptr<const u32>(collection_frame);
+            return message_source_bound(ptr<const char>(light_frame-0x70));
+        }
+    }
+    return activity(original);
+}
 Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
     const bool text=e.id>=text_first && e.id<text_first+std::size(texts);
     handled=windows_build::is_3891() && (text || e.id==words || e.id==paragraph);
@@ -83,7 +98,7 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
         source=native_message_source::format(message_source_lookup("handcraft.work.format","%s ..."),
             {activity(heading.c_str())},{"%s"});break;
     }
-    case Source::activity:source=activity(original);break;
+    case Source::activity:source=requirement_activity(e,original);break;
     case Source::effort:source=message_source_lookup("handcraft.work.effort",original);break;
     case Source::duration:source=duration(original);break;
     case Source::requirement:source=message_source_bound(original);break;
