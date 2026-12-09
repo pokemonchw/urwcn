@@ -201,7 +201,7 @@ Status dispatch_windows_creation(const NativeEvent& e,DispatchResult& result,boo
             std::strcmp(ptr<char>(e.arguments[1]),"A.TUTORIAL GAME COURSE")==0 ? "name.tutorial" : "name.wild",
             e.arguments[1],CreationKind::button);
     case creation_word_space:
-        if(in(Scope::creature_paragraph)) return windows_creature_view::paragraph_space(e,result);
+        if(in(Scope::cjk_paragraph)) return native_cjk_words::word_space(e,result);
         if(contains_display(ptr<char>(e.frame->ebp-0x404))) result.skip_original=1;
         return Status::ok;
     case setup_exit_width:

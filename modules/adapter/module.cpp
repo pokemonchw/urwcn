@@ -121,7 +121,7 @@ enum class Scope : u32 {
     known_map_control_first=0x108,known_map_help=0x10E,wounds_help=0x10F,
     known_map_dialog_control_first=0x110,
     wounds_frame=0x118,hud_condition=0x119,
-    armour_frame=0x11A,armour_button,armour_preview,creature_preview,creature_list_item,creature_paragraph,
+    armour_frame=0x11A,armour_button,armour_preview,creature_preview,creature_list_item,cjk_paragraph,herblore_effect,
     message_pending=0x200, message_body=0x201
 };
 struct Active {
@@ -558,6 +558,76 @@ Status paragraph_capacity(const char* encoded) {
     }
     return Status::ok;
 }
+namespace native_cjk_words {
+bool ideograph(u32 scalar) {
+    return (scalar>=0x3400 && scalar<=0x9FFF) ||
+        (scalar>=0xF900 && scalar<=0xFAFF) || (scalar>=0x20000 && scalar<=0x323AF);
+}
+bool closing_punctuation(u32 scalar) {
+    switch(scalar) {
+    case 0x2019:case 0x201D:case 0x3001:case 0x3002:case 0xFF01:case 0xFF09:
+    case 0xFF0C:case 0xFF1A:case 0xFF1B:case 0xFF1F:return true;
+    default:return false;
+    }
+}
+std::string breakable_words(const std::vector<u32>& text) {
+    // Supply word boundaries to 562300. Keep punctuation on the preceding
+    // word and keep Latin names, including accented letters, together.
+    std::string words;
+    bool previous_ideograph=false;
+    for(const auto scalar:text) {
+        const bool current_ideograph=ideograph(scalar);
+        if(!words.empty() && words.back()!=' ' && words.back()!='>' && words.back()!=',' &&
+           scalar!=' ' && scalar!='<' && scalar!=',' && !closing_punctuation(scalar) &&
+           (previous_ideograph || current_ideograph)) words+=' ';
+        append_utf8(words,scalar);
+        previous_ideograph=current_ideograph || closing_punctuation(scalar);
+    }
+    return words;
+}
+
+Status word_space(const NativeEvent& e,DispatchResult& result) {
+    const auto* word=ptr<const char>(e.frame->ebp-0x404);
+    if(!contains_display(word)) return Status::ok;
+    std::vector<char> utf8;
+    const auto status=codec(layout_op::decode_native,word,utf8);
+    if(status!=Status::ok) return status;
+    std::vector<u32> scalars;
+    if(!decode_utf8(utf8.data(),utf8.size()-1,scalars)) return Status::invalid;
+    result.skip_original=std::any_of(scalars.begin(),scalars.end(),[](u32 scalar) {
+        return ideograph(scalar) || closing_punctuation(scalar);
+    });
+    return Status::ok;
+}
+
+char* last_word() {
+    // After 562300 appends an item ending in a comma, the counter points to
+    // the next free 0x82-byte word record.
+    const auto index=*at<u32>(0xA225314)-1;
+    return at<char>(0xA225318)+index*0x82;
+}
+
+Status finish_list(std::vector<char*>& records,const char* join_word) {
+    const auto separators=std::move(records);
+    records.clear();
+    if(separators.empty()) return Status::ok;
+    std::vector<char> comma,conjunction;
+    auto status=encode_component_original("，",comma);
+    if(status==Status::ok) status=encode_component_original(join_word,conjunction);
+    if(status!=Status::ok) return status;
+    for(auto* record:separators) {
+        const std::string_view word(record);
+        // 561E90 has already chosen the last and penultimate separators.
+        // A removed comma stays removed. Untranslated words and commas that
+        // came from names are outside this set of native record addresses.
+        if(word.ends_with(',')) std::memcpy(record+word.size()-1,comma.data(),comma.size());
+        else if(word.ends_with(" and"))
+            std::memcpy(record+word.size()-4,conjunction.data(),conjunction.size());
+    }
+    return Status::ok;
+}
+}
+
 Status append(const NativeEvent& e,TextComponent component) {
     const char* original=ptr<char>(e.frame->edx);
     std::string original_utf8;
@@ -1298,7 +1368,6 @@ HookSpec inline_hook(u32 id,u32 site,std::initializer_list<unsigned char> bytes)
 }
 #include "hud_native.inc"
 #include "windows_profile_extras.inc"
-namespace windows_creature_view { Status paragraph_space(const NativeEvent&,DispatchResult&); }
 #include "windows_creation.inc"
 #include "windows_skills_spells.inc"
 namespace windows_armour { Status heading(const NativeEvent&);Status preview_text(const NativeEvent&); }
@@ -1592,6 +1661,7 @@ bool quest_tag_source(const char*,MessageText&);
 #include "windows_message_log.inc"
 #include "windows_handcraft_work.inc"
 #include "windows_creature_view.inc"
+#include "windows_herblore.inc"
 
 Status bind_hud_place_gloss(const NativeEvent& e) {
     const auto* original=ptr<char>(e.arguments[1]);
@@ -1658,7 +1728,7 @@ Status dispatch_windows_messages(const NativeEvent& event,DispatchResult& result
             windows_wielded::dispatch,windows_hud_map_text::dispatch,windows_wounds::dispatch,windows_armour::dispatch,
             windows_conversation_text::dispatch,windows_memorial::dispatch,windows_game_tasks::dispatch,
             windows_message_log::dispatch,windows_combat_help::dispatch,windows_handcraft_work::dispatch,
-            windows_creature_view::dispatch}) {
+            windows_creature_view::dispatch,windows_herblore::dispatch}) {
         const auto status=dispatch(event,result,handled);
         if(handled) return status;
     }
@@ -1701,6 +1771,7 @@ void append_windows_message_hooks(std::vector<HookSpec>& hooks) {
     windows_message_log::append_hooks(hooks);
     windows_handcraft_work::append_hooks(hooks);
     windows_creature_view::append_hooks(hooks);
+    windows_herblore::append_hooks(hooks);
 }
 std::vector<unsigned char> save_windows_message_state() {
     std::vector<unsigned char> state;

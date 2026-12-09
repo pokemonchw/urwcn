@@ -61,47 +61,6 @@ Status lend(const NativeEvent& e,u32& argument,const MessageText& source,Scope s
     return status==Status::ok ? lend_text(e,encoded,argument,scope) : status;
 }
 
-bool ideograph(u32 scalar) {
-    return (scalar>=0x3400 && scalar<=0x9FFF) ||
-        (scalar>=0xF900 && scalar<=0xFAFF) || (scalar>=0x20000 && scalar<=0x323AF);
-}
-bool closing_punctuation(u32 scalar) {
-    switch(scalar) {
-    case 0x2019:case 0x201D:case 0x3001:case 0x3002:case 0xFF01:case 0xFF09:
-    case 0xFF0C:case 0xFF1A:case 0xFF1B:case 0xFF1F:return true;
-    default:return false;
-    }
-}
-std::string breakable_words(const std::vector<u32>& text) {
-    // Supply word boundaries to 562300. Keep punctuation on the preceding
-    // word and keep Latin names, including accented letters, together.
-    std::string words;
-    bool previous_ideograph=false;
-    for(const auto scalar:text) {
-        const bool current_ideograph=ideograph(scalar);
-        if(!words.empty() && words.back()!=' ' && words.back()!='>' && words.back()!=',' &&
-           scalar!=' ' && scalar!='<' && scalar!=',' && !closing_punctuation(scalar) &&
-           (previous_ideograph || current_ideograph)) words+=' ';
-        append_utf8(words,scalar);
-        previous_ideograph=current_ideograph || closing_punctuation(scalar);
-    }
-    return words;
-}
-
-Status paragraph_space(const NativeEvent& e,DispatchResult& result) {
-    const auto* word=ptr<const char>(e.frame->ebp-0x404);
-    if(!contains_display(word)) return Status::ok;
-    std::vector<char> utf8;
-    const auto status=codec(layout_op::decode_native,word,utf8);
-    if(status!=Status::ok) return status;
-    std::vector<u32> scalars;
-    if(!decode_utf8(utf8.data(),utf8.size()-1,scalars)) return Status::invalid;
-    result.skip_original=std::any_of(scalars.begin(),scalars.end(),[](u32 scalar) {
-        return ideograph(scalar) || closing_punctuation(scalar);
-    });
-    return Status::ok;
-}
-
 Status append(const NativeEvent& e,Input input) {
     const auto* original=ptr<const char>(e.frame->edx);
     // The wearing/carrying resource is uppercased in place. Its selected
@@ -121,7 +80,7 @@ Status append(const NativeEvent& e,Input input) {
     if(translated) {
         std::vector<u32> scalars;
         if(!decode_utf8(text.data(),text.size(),scalars)) return Status::invalid;
-        text=breakable_words(scalars);
+        text=native_cjk_words::breakable_words(scalars);
         // 561E90 counts a comma only at the end of a word. Keep this
         // separator on the actual last word, including after a CJK glyph.
         if(separator) text.push_back(',');
@@ -134,26 +93,6 @@ Status append(const NativeEvent& e,Input input) {
         if(status!=Status::ok) return status;
     }
     return lend_text(e,encoded,e.frame->edx,separator ? Scope::creature_list_item : Scope::allocation);
-}
-
-Status finish_list() {
-    const auto separators=std::move(list_separators);
-    list_separators.clear();
-    if(separators.empty()) return Status::ok;
-    std::vector<char> comma,conjunction;
-    auto status=encode_component_original("，",comma);
-    if(status==Status::ok) status=encode_component_original("和",conjunction);
-    if(status!=Status::ok) return status;
-    for(auto* record:separators) {
-        const std::string_view word(record);
-        // 561E90 has already chosen the last and penultimate separators.
-        // A removed comma stays removed. Untranslated words and commas that
-        // came from names are outside this set of native record addresses.
-        if(word.ends_with(',')) std::memcpy(record+word.size()-1,comma.data(),comma.size());
-        else if(word.ends_with(" and"))
-            std::memcpy(record+word.size()-4,conjunction.data(),conjunction.size());
-    }
-    return Status::ok;
 }
 
 Status preview_text(const NativeEvent& e) {
@@ -191,13 +130,8 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
     if(word || heading || join) {
         if(e.phase==NativePhase::after) {
             native_component_binding::end_native_parser_without_recording();
-            if(join) return finish_list();
-            if(in(Scope::creature_list_item)) {
-                // 562300 leaves the counter on the next record for nonempty
-                // input ending in a comma, after advancing past that word.
-                const auto index=*at<u32>(0xA225314)-1;
-                list_separators.push_back(at<char>(0xA225318)+index*0x82);
-            }
+            if(join) return native_cjk_words::finish_list(list_separators,"和");
+            if(in(Scope::creature_list_item)) list_separators.push_back(native_cjk_words::last_word());
             return Status::ok;
         }
         native_component_binding::begin_native_parser_without_recording();
@@ -216,7 +150,7 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
         return lend(e,e.arguments[2],message_source_lookup("npc",
             ptr<const char>(e.arguments[2])),Scope::titled_panel);
     else {
-        begin(e,Scope::creature_paragraph);
+        begin(e,Scope::cjk_paragraph);
         begin(e,Scope::paragraph,e.arguments[3]);
     }
     return Status::ok;

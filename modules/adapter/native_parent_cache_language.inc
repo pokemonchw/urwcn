@@ -12,14 +12,12 @@ Status game_parent() {
         native_conversation_language::rebuild() : native_hud_language::rebuild();
 }
 enum class Construction { none,culture,command,positioned_command,injuries,armour,inventory,
-    herb_paragraph,course_reward,quantity,quantity_bounded,
+    course_reward,quantity,quantity_bounded,
     quantity_prompt,quantity_bounded_prompt };
 Construction constructing{};
 bool restoring_positioned_background{};
 bool restoring_first_background{};
 u32 preview{},armour_page{},inventory_body{},inventory_preview{},command_menu{};
-const native_component_model::ParagraphSource* paragraph_source{};
-Status paragraph_status{};
 bool restoring_first_hud() {return restoring_first_background;}
 void restore_first_hud() {
     restoring_first_background=true;
@@ -36,7 +34,8 @@ enum Hook:u32 {
     armour_entry,armour_music,armour_page_input,armour_input,armour_result,
     inventory_entry,inventory_menu,inventory_rows_done,inventory_count,
     inventory_input,inventory_result,command_storage,positioned_storage,course_restore,positioned_upload,
-    // The former creature wait and fragment IDs remain reserved.
+    // The former creature and herb wait IDs remain reserved. Herblore uses
+    // the two existing paragraph boundary IDs for its native construction.
     item_wait,herb_wait,item_paragraph_entry,item_paragraph_finished,item_preview_finished,
     herb_paragraph_body,herb_paragraph_finished,
     reward_entry,reward_input,reward_result,
@@ -99,9 +98,6 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     std::memcpy(positioned_saved.expected+1,&rows,4);hooks.push_back(positioned_saved);
     hooks.push_back(call(course_restore,0x11126,0x10C690,0));
     hooks.push_back(call(positioned_upload,0x10C77A,0x10B770,3));
-    hooks.push_back(call(herb_wait,0x3AB42,0xD3BF0,0));
-    hooks.push_back(inline_hook(herb_paragraph_body,0x3A71B,{0x8D,0x95,0xF8,0xF7,0xFF,0xFF}));
-    hooks.push_back(inline_hook(herb_paragraph_finished,0x3AB2B,{0x6A,1,0x56,0x68,0x2C,1,0,0}));
     auto reward=inline_hook(reward_entry,0x15D2D4,{0x68,0,0,0,0});
     const auto directory=address(at<void>(0xA383C90));
     std::memcpy(reward.expected+1,&directory,4);hooks.push_back(reward);
@@ -126,7 +122,6 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(call(emote_restore,0x134E9B,0x10C690,0));
     hooks.push_back(call(chat_restore,0x14281A,0x10C690,0));
     hooks.push_back(call(item_parent_restore,0xB070D,0x10C690,0));
-    hooks.push_back(call(herb_parent_restore,0x3AB5A,0x10C690,0));
     hooks.push_back(call(inventory_parent_restore,0x56A14,0x10C690,0));
     hooks.push_back(call(positioned_parent_restore,0x100D43,0x10C690,0));
 }
@@ -176,9 +171,6 @@ extern "C" __attribute__((naked)) void URWCN_CALL urwcn_parent_inventory(const I
         "pushl 20(%esi)\n\tpushl 16(%esi)\n\tpushl 12(%esi)\n\tpushl 8(%esi)\n\t"
         "call *(%ebx)\n\taddl $28,%esp\n\t"
         "popl %esi\n\tpopl %ebx\n\tret\n\t");
-}
-extern "C" __attribute__((naked)) void URWCN_CALL urwcn_parent_paragraph_return() {
-    __asm__ __volatile__("addl $16,%esp\n\tret\n\t");
 }
 u32 continuation(const void* target) {
     return static_cast<u32>(reinterpret_cast<std::uintptr_t>(target)-host->image_base);
@@ -339,38 +331,6 @@ Status restore_course_parent(const NativeEvent& event) {
     *at<u32>(0x61BBA5C)=flip;
     return status;
 }
-Status herb_paragraph() {
-    // Pending UI-ownership violation: this retains the herb page's parser inputs
-    // and grammar, then replays them for an independently initiated redraw.
-    // See 20261111-conversation-all-text.md and 20261203-history-observation.md.
-    const auto source=native_component_binding::current_paragraph_source();
-    const auto name=address(at<void>(0x194370));
-    const auto slot=named_slot(ptr<const char>(name));
-    const auto current_root=native_root_component::current();
-    const auto flip=*at<u32>(0x61BBA5C);
-    *at<u32>(0x61BBA5C)=1;
-    native_root_component::activate(native_ui_scene::saved_background(slot));
-    reinterpret_cast<void (__fastcall *)(u32)>(host->image_base+0x10C690)(name);
-    auto status=game_parent();
-    if(status==Status::ok)
-        status=native_component_binding::replace_paragraph_builder(source);
-    if(status==Status::ok) {
-        paragraph_source=&source;paragraph_status=Status::ok;
-        reinterpret_cast<void (__fastcall *)(u32,u32)>(host->image_base+0x10C540)(name,0);
-        constructing=Construction::herb_paragraph;
-        // Execute the original MOV EBX input and parser reset, then the
-        // confirmed gate consumes the same accepted neutral paragraph.
-        const native_component_calls::NoArgumentCall body{address(at<void>(0x3A711))};
-        native_component_calls::urwcn_component_skill_help(&body);
-        constructing=Construction::none;paragraph_source=nullptr;
-        status=paragraph_status;
-    }
-    native_root_component::activate(current_root);
-    *at<u32>(0x61BBA5C)=flip;
-    if(status!=Status::ok) return status;
-    reinterpret_cast<void (URWCN_CALL *)()>(host->image_base+0x10B720)();
-    return Status::ok;
-}
 Status course_reward(u32 selected) {
     auto status=game_parent();
     if(status!=Status::ok) return status;
@@ -515,13 +475,6 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         if(status==Status::ok) upper_commands_painting=true;
         return status;
     }
-    if(event.id==herb_wait) {
-        handled=true;
-        if(event.phase==NativePhase::after && event.frame->eax==static_cast<u32>(-2) &&
-           native_language_redraw::pending(native_language_redraw::View::hud))
-            return herb_paragraph();
-        return Status::ok;
-    }
     if(event.phase==NativePhase::after) return Status::ok;
     if(event.id==native_full_language::name_input_result &&
        event.frame->eax==static_cast<u32>(-2) &&
@@ -554,6 +507,7 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     }
     if(event.id>=stats_restore && event.id<=positioned_parent_restore) {
         handled=true;
+        if(event.id==herb_parent_restore) return Status::ok;
         if(event.id==emote_restore || event.id==chat_restore)
             return restore_named_parent(event,native_conversation_language::rebuild);
         return restore_hud_named(event);
@@ -565,12 +519,6 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     if(event.id==positioned_upload && restoring_positioned_background) {
         result.skip_original=1;handled=true;return Status::ok;
     }
-    if(event.id==herb_paragraph_body && constructing==Construction::herb_paragraph) {
-        paragraph_status=native_component_binding::replace_paragraph_builder(*paragraph_source);
-        result.resume_rva=0x3AAB7;
-    }
-    if(event.id==herb_paragraph_finished && constructing==Construction::herb_paragraph)
-        result.resume_rva=continuation(reinterpret_cast<const void*>(urwcn_parent_paragraph_return));
     if(event.id==reward_entry && constructing==Construction::course_reward) result.resume_rva=0x15D390;
     if(event.id==reward_input && constructing==Construction::course_reward) {
         reinterpret_cast<void (URWCN_CALL *)()>(host->image_base+0xCFFB0)();

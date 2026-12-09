@@ -1,0 +1,16 @@
+domain	source	target
+herblore.ui	HERBLORE INFORMATION	草药信息
+herblore.ui	.<br>	。<br>
+herblore.ui	.<br><br>	。<br><br>
+herblore.ui	<red>It is not edible.<black><br><br>	<red>不可食用。<black><br><br>
+herblore.ui	<red>It is not edible raw.<black><br><br>	<red>不可生食。<black><br><br>
+herblore.ui	It is edible.<br><br>	可以食用。<br><br>
+herblore.ui	<blue>When eaten raw<black>it	<blue>生食时<black>，
+herblore.ui	<blue>When consumed in any form<black>it	<blue>无论以何种方式服用<black>，
+herblore.ui	<blue>Unless boiled separately, <black>it	<blue>如果未单独煮过<black>，
+herblore.ui	<blue>When boiled<black>it	<blue>煮过后<black>，
+herblore.ui	<blue>When applied topically<black>it	<blue>外敷时<black>，
+herblore.ui	tietomaara: %d/%d<br><br>	已辨识药效：%d/%d<br><br>
+herblore.ui	<green>It's completely known to you.<black><br>	<green>你已完全了解它。<black><br>
+herblore.ui	<red>There's still more to learn.</red><br>	<red>你还有些特性尚未摸清。</red><br>
+herblore.ui	<red>You're not confident in recognizing it in all occasions.</red><br>	<red>你还没有把握在任何情况下都认出它。</red><br>
