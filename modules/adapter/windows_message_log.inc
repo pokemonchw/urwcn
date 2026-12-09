@@ -2,11 +2,42 @@
 // pagination, paragraphs, Menu and note editor. No translated rows are saved.
 namespace windows_message_log {
 enum Hook:u32 { panel=0x18B00,counter_format,exit_button,note_button,note_prompt,debug_metadata,
-    previous_page,next_page,
+    previous_page,next_page,read_page,open_note,close_log,
     body=native_generic_menu_language::history_append,
     paragraph=native_generic_menu_language::history_paragraph,
     record_width=native_generic_menu_language::history_line_width,
     counter_draw=native_generic_menu_language::history_footer };
+
+constexpr u32 record_count=70,record_bytes=0x400;
+bool waiting{};
+
+const char* record(u32 index) {
+    return at<const char>(0x61A9DB0)+index*record_bytes;
+}
+
+void begin_wait(const NativeEvent& event) {
+    if(!chinese_enabled) return;
+    std::vector<std::string> records;
+    const auto last=*ptr<const u32>(event.frame->esp+0x18);
+    const auto* numbers=at<const u32>(0x61A9AA0);
+    // FE66A receives the native end of the page. Queue the newest retained
+    // records first, then the preceding native ring records.
+    for(u32 offset=0;offset<record_count;++offset) {
+        const auto index=(last+record_count-offset)%record_count;
+        if(numbers[index]) records.push_back(message_source_utf8(record(index)));
+    }
+    windows_message_log_translation::service->submit(records);
+    waiting=true;
+}
+
+bool ready() {
+    return waiting && chinese_enabled && windows_message_log_translation::service->ready();
+}
+
+std::string displayed(const char* native) {
+    auto original=message_source_utf8(native);
+    return chinese_enabled ? windows_message_log_translation::service->display(std::move(original)) : original;
+}
 
 void append_hooks(std::vector<HookSpec>& hooks) {
     if(!windows_build::is_3891()) return;
@@ -20,6 +51,13 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(call(debug_metadata,0xFE957,0x162300,0));
     hooks.push_back(call(previous_page,0xFEAF1,0xCFAF0,2));
     hooks.push_back(call(next_page,0xFEB0A,0xCFAF0,2));
+    auto read=inline_hook(read_page,0xFE320,{0x68,0,0,0,0});
+    const auto directory=address(at<void>(0xA383C90));
+    std::memcpy(read.expected+1,&directory,4);hooks.push_back(read);
+    auto edit=inline_hook(open_note,0xFEBCB,{0xA1,0,0,0,0});
+    const auto surface=address(at<void>(0x61BBB10));
+    std::memcpy(edit.expected+1,&surface,4);hooks.push_back(edit);
+    hooks.push_back(call(close_log,0xFEDDA,0x10D420,0));
 }
 
 native_text_resource::TextSource source(const char* original,const char* domain) {
@@ -50,9 +88,18 @@ Status display(const NativeEvent& e,u32& destination,Scope scope) {
     return chinese_enabled ? lend_text(e,encoded,destination,scope) : Status::ok;
 }
 Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
-    handled=windows_build::is_3891() && ((e.id>=panel && e.id<=next_page) ||
+    handled=windows_build::is_3891() && ((e.id>=panel && e.id<=close_log) ||
         e.id==body || e.id==paragraph || e.id==record_width || e.id==counter_draw);
     if(!handled) return Status::ok;
+    if(e.id==read_page) {
+        waiting=false;
+        if(chinese_enabled) windows_message_log_translation::service->begin_page();
+        return Status::ok;
+    }
+    if(e.id==open_note || e.id==close_log) {
+        waiting=false;
+        return Status::ok;
+    }
     if(e.id==record_width) {
         if(e.phase==NativePhase::after) return Status::ok;
         // FE5C0 copies this exact English input into the native ring record.
@@ -61,8 +108,7 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
         const auto* original=ptr<const char>(e.frame->esp+0x950);
         const native_name_input::UnicodeMeasure unicode(original);
         std::vector<char> encoded;
-        auto status=native_text_resource::resolve_source(windows_message_history::source(original),
-            resolve_display_text,encode_component_original,encoded);
+        auto status=encode_component_original(displayed(original).c_str(),encoded);
         if(status!=Status::ok) return status;
         render::Metrics measured{};status=metrics_at_outline(encoded.data(),0,measured);
         if(status!=Status::ok) return status;
@@ -84,11 +130,9 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
                 original,windows_messages::values.at(e.frame->edx).text));
             return Status::ok;
         }
-        std::string original;
-        const auto status=decode_parser_original(ptr<const char>(e.frame->edx),original);
-        if(status==Status::ok)
-            native_component_binding::bind_source(e,windows_message_history::source(original.c_str()));
-        return status;
+        const auto text=displayed(ptr<const char>(e.frame->edx));
+        native_component_binding::bind_source(e,native_text_resource::original_text(text.c_str()));
+        return Status::ok;
     }
     if(e.id==counter_format) {
         if(e.phase==NativePhase::after) return Status::ok;
@@ -107,8 +151,8 @@ Status dispatch(const NativeEvent& e,DispatchResult& result,bool& handled) {
             // eight arguments and the CALL return address precede those locals.
             const auto first=*ptr<const u32>(e.frame->esp+0x48);
             const auto row=*ptr<const u32>(e.frame->esp+0x64);
-            const auto* record=at<const char>(0x61A9DB0)+((first+row)%70)*0x400;
-            if(native_name_input::contains_utf8(record)) begin(e,Scope::profile_identity_unicode);
+            if(native_name_input::contains_utf8(record((first+row)%record_count)))
+                begin(e,Scope::profile_identity_unicode);
         }
         begin(e,Scope::paragraph,e.arguments[3]);return Status::ok;
     }

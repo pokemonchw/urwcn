@@ -8,6 +8,7 @@ std::uintptr_t base{};
 const HostApi* host{};
 MenuRebuild rebuild_menu{};
 State state{};
+bool native_history{},history_input_pending{};
 constexpr u32 native_menu_input_result=0x5100;
 constexpr u32 setup_input_result=0x5101,setup_initialization=0x5102;
 constexpr u32 ancestors_input_result=0x5103,ancestors_capacity=0x5104,
@@ -20,7 +21,10 @@ constexpr u32 ancestors_rebuilding=1,setup_rebuilding=2,profile_rebuilding=3,cul
 constexpr u32 phase_mask=0xFF,selection_shift=8;
 bool rebuilding_profile() {return (state.rebuilding&phase_mask)==profile_rebuilding;}
 }
-void initialize(const HostApi* api,MenuRebuild menu) {host=api;base=api->image_base;rebuild_menu=menu;state={};}
+void initialize(const HostApi* api,MenuRebuild menu,bool history) {
+    host=api;base=api->image_base;rebuild_menu=menu;state={};
+    native_history=history;history_input_pending=false;
+}
 void request(bool main_menu) {
     state.pending=menu_selection_pending|ancestors_pending|input_exit_pending|setup_pending|profile_pending|culture_pending;
     for(const auto view:{View::about,View::credits,View::creation,View::scenario_selection,
@@ -33,11 +37,12 @@ void request(bool main_menu) {
 }
 bool pending(View view) {return (state.pending&(1u<<static_cast<u32>(view)))!=0;}
 void completed(View view) {state.pending&=~((1u<<static_cast<u32>(view))|input_exit_pending);}
-bool input_return(u32 caller_return_rva) {
+bool input_return(u32 caller_return_rva,bool history_ready) {
     // D1C8E's PollEvent and D1CF8's WaitEvent feed the same D1D69 boundary.
     // Keep this decision with the saved/reloadable native reconstruction state.
-    return (state.pending&input_exit_pending) &&
-        (caller_return_rva==0xD1C94 || caller_return_rva==0xD1CFA);
+    if(caller_return_rva!=0xD1C94 && caller_return_rva!=0xD1CFA) return false;
+    history_input_pending|=history_ready;
+    return (state.pending&input_exit_pending) || history_input_pending;
 }
 void append_hooks(std::vector<HookSpec>& hooks) {
     // This is the common D1120 input protocol, shared by every native Menu.
@@ -144,7 +149,8 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     if(event.id==native_event_result) {
         // D1D01 has cleared the original event type after SDL returned zero.
         // D2083 is D1C00's existing balanced non-key return (-2).
-        if((state.pending&input_exit_pending) && *reinterpret_cast<const u32*>(base+0x5F555F8)==0) {
+        if(((state.pending&input_exit_pending) || history_input_pending) &&
+           *reinterpret_cast<const u32*>(base+0x5F555F8)==0) {
             state.pending&=~input_exit_pending;result.resume_rva=0xD2083;
         }
         return Status::ok;
@@ -198,6 +204,16 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     native_menu_component::input_returned();
     if(event.frame->eax==static_cast<u32>(-2)) state.pending&=~input_exit_pending;
     if(event.frame->eax==static_cast<u32>(-2)) {
+        if(native_history && *reinterpret_cast<const u32*>(event.frame->ebp+4)==base+0xFEB7C &&
+           (history_input_pending || pending(View::hud))) {
+            history_input_pending=false;
+            completed(View::hud);
+            state.pending&=~menu_selection_pending;
+            // D19B3 returns through the real Menu epilogue. FEB94 keeps
+            // the selected button and FE320 rebuilds the same native page.
+            result.resume_rva=0xD19B3;
+            return Status::ok;
+        }
         auto selection=*reinterpret_cast<const u32*>(base+0x5F54AB0);
         bool rebuilt{};
         const auto status=rebuild_menu(event,rebuilt,selection);

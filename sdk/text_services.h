@@ -119,7 +119,7 @@ enum class TextComponent : std::uint32_t {
     hud_wielded_item_text = 0x10208, hud_wielded_shield_text = 0x10209
 };
 namespace text_op { constexpr std::uint32_t translate = 1; }
-namespace catalog_op { constexpr std::uint32_t lookup = 1, repertoire = 2; }
+namespace catalog_op { constexpr std::uint32_t lookup = 1, repertoire = 2, message_entries = 3; }
 namespace layout_op { constexpr std::uint32_t decode = 1, encode_native = 2, decode_native = 3; }
 
 // Pointers are borrowed only for this synchronous service invocation.

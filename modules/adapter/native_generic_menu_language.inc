@@ -5,6 +5,7 @@ namespace windows_inventory {
 native_text_resource::TextSource expression(const char*,const MessageText&,TextComponent);
 Status consume_source(const NativeEvent&,const native_text_resource::TextSource&,u32,Scope);
 }
+namespace windows_message_log { void begin_wait(const NativeEvent&); }
 namespace native_generic_menu_language {
 using View=native_language_redraw::View;
 enum class Construction {none,query,history,known_detail,known_list,known_field};
@@ -220,6 +221,8 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
        event.id==history_paragraph || event.id==history_footer)) return Status::ok;
     if(event.id==history_input) {
         handled=true;
+        if(windows_build::is_3891() && constructing!=Construction::history)
+            windows_message_log::begin_wait(event);
         // FE2B0 has now constructed its complete native kind-100 footer.
         // The borrowed FE2B0 still owns its aligned D4Ch local frame and
         // saved EDI/ESI/EBX. Its real FEE19 epilogue restores those registers,

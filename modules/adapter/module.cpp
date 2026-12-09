@@ -42,6 +42,12 @@
 #include <string>
 #include <string_view>
 #include <vector>
+#include <condition_variable>
+#include <deque>
+#include <memory>
+#include <mutex>
+#include <thread>
+#include "sdk/message_catalog_key.h"
 
 namespace urwcn::adapter {
 namespace {
@@ -1582,6 +1588,7 @@ bool quest_tag_source(const char*,MessageText&);
 #include "windows_wounds.inc"
 #include "windows_memorial.inc"
 #include "windows_game_tasks.inc"
+#include "windows_message_log_translation.inc"
 #include "windows_message_log.inc"
 #include "windows_handcraft_work.inc"
 #include "windows_creature_view.inc"
@@ -1776,7 +1783,7 @@ Status URWCN_CALL initialize(const HostApi* api) {
     if(!api || api->size<sizeof(HostApi) || api->abi!=kHostAbi) return Status::invalid;
     host=api;
     windows_build::initialize(api->image_base);
-    native_language_redraw::initialize(api,rebuild_native_menu);
+    native_language_redraw::initialize(api,rebuild_native_menu,windows_build::is_3891());
     native_menu_component::initialize(api->image_base);
     native_menu_storage::initialize(api->image_base);
     native_menu_component::configure(api,resolve_display_text,encode_component_original,decode_parser_original,
@@ -1810,6 +1817,10 @@ Status URWCN_CALL initialize(const HostApi* api) {
     if(name_status!=Status::ok) { initialization_failure(L"native name input API",name_status);return name_status; }
     auto encyclopedia_status=initialize_windows_encyclopedia();
     if(encyclopedia_status!=Status::ok) { initialization_failure(L"encyclopedia link catalog",encyclopedia_status);return encyclopedia_status; }
+    if(windows_build::is_3891()) {
+        const auto status=windows_message_log_translation::load_catalog();
+        if(status!=Status::ok) { initialization_failure(L"message log catalog",status);return status; }
+    }
     auto status=abi1_retirement::retire_tracking_hooks(api->image_base,GetModuleHandleW(L"urwcn_loader.dll"),sdl,&retired_routes);
     if(status!=Status::ok) { initialization_failure(L"retired native bridge",status);return status; }
     status=native_targets::initialize(api->image_base,sdl);
@@ -2026,7 +2037,8 @@ Status URWCN_CALL invoke(u32 operation,const void* input,u32 bytes,void* output,
         if(!output || *output_bytes<sizeof(u32)) {
             *output_bytes=sizeof(u32);return Status::insufficient_buffer;
         }
-        *static_cast<u32*>(output)=native_language_redraw::input_return(*static_cast<const u32*>(input))?1u:0u;
+        const auto caller=*static_cast<const u32*>(input);
+        *static_cast<u32*>(output)=native_language_redraw::input_return(caller,windows_message_log::ready())?1u:0u;
         *output_bytes=sizeof(u32);return Status::ok;
     }
     if(operation==kNativeInvalidate) return invalidate();
@@ -2037,6 +2049,7 @@ Status URWCN_CALL invoke(u32 operation,const void* input,u32 bytes,void* output,
         if(operation==kNativeTranslationAvailable) {
             native_name_input::set_translation_available(value);
             translation_available=value;
+            if(!value) windows_message_log_translation::shutdown();
             return Status::ok;
         }
         chinese_enabled=value;intro_chinese=value;
@@ -2047,6 +2060,13 @@ Status URWCN_CALL invoke(u32 operation,const void* input,u32 bytes,void* output,
         if(output_bytes) *output_bytes=0;
         const auto status=initialize_windows_encyclopedia();
         if(status!=Status::ok) return status;
+        const auto modules=*static_cast<const u32*>(input);
+        constexpr auto catalog_mask=1u<<(static_cast<u32>(ModuleId::catalog)-1);
+        constexpr auto adapter_mask=1u<<(static_cast<u32>(ModuleId::adapter)-1);
+        if(windows_build::is_3891() && (modules&catalog_mask) && !(modules&adapter_mask)) {
+            const auto history_status=windows_message_log_translation::load_catalog();
+            if(history_status!=Status::ok) return history_status;
+        }
         return invalidate();
     }
     if(operation!=kNativeDispatch || !input || bytes!=sizeof(NativeEvent) || !output_bytes) return Status::invalid;
@@ -2164,6 +2184,7 @@ Status URWCN_CALL restore_state(const void* input,u32 bytes) {
     return Status::ok;
 }
 void URWCN_CALL shutdown() {
+    windows_message_log_translation::shutdown();
     if(!retired_for_publication) {
         std::vector<abi1_retirement::RouteBinding> originals;
         for(u32 i=0;i<retired_routes.count;++i) originals.push_back({retired_routes.entries[i].id,retired_routes.entries[i].original});

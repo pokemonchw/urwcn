@@ -1,5 +1,17 @@
 # 消息日志页漏译
 
+## 2026-12-09 后台翻译
+
+参照本机 dfcn 的 `src/native_announcement_log_translation_service.inc`，使用常驻翻译线程、按完整原文去重的任务队列以及已完成译文缓存。工作线程复用历史语法和消息词库键规则，对 Catalog 导出的同代词条快照查询。它们只读取已经复制的文本和词条。原生输入等待期间检查当前环形记录的翻译进度。词库换代清理旧结果，Adapter 退役时等待工作线程退出。
+
+`4FEB77` 进入原生菜单等待时提交现有环形记录，队列优先取靠近日志页末端的记录。`4FE320` 固定本次原生构建可用的译文版本，`4FE5F8` 和 `4FE86E` 使用同一版本度量和绘制。第一遍可直接显示原文。当前批次完成且实际有译文变化时，`4D1D69 → 4D2083` 返回原生无按键结果，`4D12B4 → 4D19B3` 经原菜单退出路径回到 `4FEB94 → 4FE320`。原生日志按当前页码和按钮选择重新读入并测量，继续负责换行、分页和显示缓存。词库无译文的记录保留原文，并且不会单独触发重绘。
+
+既有问题仍待整改。`modules/adapter/native_text_edit_language.inc::history` 在备注编辑器的语言切换中借用另一个原生帧重建，影响编辑界面当前页的原生所有权。`modules/adapter/native_targets.cpp::promote/replace_surface` 仍涉及未经确认的高清输出目标和表面放大。
+
+源码修改后，统一队列成功编译 Adapter、Catalog 和 Semantic。请求 `4ad53bf139df4b2fa18bfb7cf9e28e0e`，批次 `a55dd055aa904c1fb3465b68e44470e1`。事务 `0f514e72cc004346aafd103cd04a448b` 正式替换 Adapter、Semantic 和发布清单，旧件归档至 `回收/20261209-184811-0f514e72cc004346aafd103cd04a448b/`。Windows PID 368 返回 `Applied`，模块代数为 Adapter 4、Catalog 3、Semantic 2。编译保留既有警告，未启动或操作游戏、未运行测试，画面与响应时间未作运行验收。[请求结果](../../build/.compile-queue/results/4ad53bf139df4b2fa18bfb7cf9e28e0e.json) · [批次日志](../../build/.compile-queue/batches/a55dd055aa904c1fb3465b68e44470e1.log) · [发布回执](../../build/mingw-x86/stage/0f514e72cc004346aafd103cd04a448b/publication-result.json)
+
+## 原始修订记录
+
 2026-11-11，用户截图 `codex-clipboard-84ecae4d-7545-4d7d-a377-369ef6ac1c0a.png`。对象为 Windows x86《不真实的世界》3.89.1 / Steam Build 26139145；原 PE SHA-256 为 `c6ed73642c1b1cb1f86b818c7586224398c2f0554f6114ced31bc40ff071806d`。下文地址为 RVA，附带指令和调用清单使用 VA，基址 `00400000`。
 
 后续审查补正：下文“实际输出密度”只是当时的实现描述，不证明游戏提供了可供中文字形使用的原生高清目标；`native_targets.cpp::promote/replace_surface` 替换并放大软件表面的现状仍待整改。消息界面相关的 `native_message_flow.cpp::append/snapshot/paint` 保存页面文字与分页状态并重放，以及 `native_parent_cache_language.inc` 管理缓存重建，也不符合当前原生 UI 所有权要求。日志页自身的语言重建与一／二行缓存限制仍须依据当前代码及原生生命周期继续核查，不能因为下文编译或发布回执认定这些问题已解决。具体位置及反编译证据见 `20261111-conversation-all-text.md` 与 `20261203-trade-suggestion-native.md`。

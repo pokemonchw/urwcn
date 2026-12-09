@@ -11,11 +11,12 @@ namespace {
 using namespace urwcn;
 std::map<std::string,std::string> entries;
 std::string repertoire;
+std::string message_entries;
 Status URWCN_CALL initialize(const HostApi* host) {
     if (!host || host->abi!=kHostAbi || host->size!=sizeof(HostApi)) return Status::invalid;
     std::map<std::string,std::string> parsed;
     std::set<std::uint32_t> scalars;
-    std::string line;
+    std::string line,messages;
     for(const auto* file:{L"catalog/zh-CN/main_menu.tsv",L"catalog/zh-CN/hud.tsv",L"catalog/zh-CN/world_hud.tsv",L"catalog/zh-CN/cultures.tsv",L"catalog/zh-CN/messages.tsv"}) {
     std::ifstream stream(std::filesystem::path(host->package_path)/file,std::ios::binary);
     if (!stream) return Status::unavailable;
@@ -28,6 +29,7 @@ Status URWCN_CALL initialize(const HostApi* host) {
         std::vector<std::uint32_t> decoded;
         if(!decode_utf8(value.data(),value.size(),decoded)) return Status::invalid;
         if(!parsed.emplace(key,value).second) return Status::invalid;
+        if(key.starts_with("message.")) {messages+=line;messages+='\n';}
         for(auto c:decoded) scalars.insert(c);
     }
     if(!stream.eof()) return Status::failed;
@@ -36,18 +38,20 @@ Status URWCN_CALL initialize(const HostApi* host) {
     for(auto c:scalars) append_utf8(characters,c);
     entries.swap(parsed);
     repertoire.swap(characters);
+    message_entries.swap(messages);
     return Status::ok;
 }
 Status URWCN_CALL invoke(u32 op,const void* input,u32 bytes,void* output,u32* capacity) {
     if(op==kModuleDependenciesChanged) return input && bytes==sizeof(u32) ? Status::ok : Status::invalid;
     if(op==catalog_op::repertoire) return copy_text(repertoire,output,capacity);
+    if(op==catalog_op::message_entries) return copy_text(message_entries,output,capacity);
     if(op!=catalog_op::lookup || !input || bytes!=sizeof(CatalogRequest)) return Status::invalid;
     const auto& request=*static_cast<const CatalogRequest*>(input);
     if(!request.key) return Status::invalid;
     auto it=entries.find(request.key);
     return it==entries.end() ? Status::unavailable : copy_text(it->second,output,capacity);
 }
-void URWCN_CALL shutdown() { entries.clear();repertoire.clear(); }
+void URWCN_CALL shutdown() { entries.clear();repertoire.clear();message_entries.clear(); }
 const ModuleApi api={sizeof(ModuleApi),kHostAbi,ModuleId::catalog,initialize,invoke,empty_save,empty_restore,shutdown};
 }
 URWCN_EXPORT const urwcn::ModuleDescriptor urwcn_module_descriptor={urwcn::kDescriptorMagic,urwcn::kHostAbi,1,urwcn::kModuleMachine,1};

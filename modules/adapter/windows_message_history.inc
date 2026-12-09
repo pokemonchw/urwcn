@@ -1014,22 +1014,11 @@ bool parse_history_impl(const std::string& input,char kind,Text& output) {
     if(kind=='O') return windows_combat_declarations::lexical(input,'i',output);
     return false;
 }
-native_text_resource::TextSource source(const char* original) {
-    const auto english=message_source_utf8(original);
-    // FED1E formats an authored note as "-- %s" before the native log write.
-    if(english.compare(0,3,"-- ")==0) return native_text_resource::original_text(english.c_str());
+Text source(const std::string& english) {
     ParseSession session;
-    const auto expression=[&](const Text& value) {
-        if(chinese_enabled) {
-            std::string translated;
-            if(message_project_source(value,true,translated)==Status::unavailable)
-                return native_text_resource::original_text(english.c_str());
-        }
-        return windows_inventory::expression(original,value);
-    };
     Text text;
-    if(windows_combat_declarations::parse(english,text)) return expression(text);
-    if(parse_history(english,'h',text)) return expression(text);
+    if(windows_combat_declarations::parse(english,text)) return text;
+    if(parse_history(english,'h',text)) return text;
     // A standalone 48E4F0 location may start with the repeated name from
     // 48E420. F6510 capitalizes the record's first ASCII letter; retain both
     // observed spellings and accept precisely that native transformation.
@@ -1050,18 +1039,13 @@ native_text_resource::TextSource source(const char* original) {
                 text.syntax.push_back("{"+std::string(1,position)+"}");
                 text.children.push_back(values[static_cast<std::size_t>(position-'0')]);
             }
-            return expression(text);
+            return text;
         }
     }
     // 56FE30 also prints the complete 49C7D0/49B040/55EC00 and 48E4F0
     // geographic results directly. Their grammar contains only the native
     // extracted geographic words and structured location formats.
-    if(history_static_conversation(english,'L',text)) return expression(text);
-    if(chinese_enabled) {
-        std::string translated;
-        if(windows_messages::lookup(TextComponent::message_value,english.c_str(),"message.history",translated)==Status::unavailable)
-            return native_text_resource::original_text(english.c_str());
-    }
-    return native_text_resource::from_request({TextComponent::message_value,english.c_str(),"message.history"});
+    if(history_static_conversation(english,'L',text)) return text;
+    return native_message_source::lookup(TextComponent::message_value,english,"message.history");
 }
 }
