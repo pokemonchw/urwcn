@@ -36174,6 +36174,12 @@ message.value.item.646f67207069706520726f6f74	犬管草根
 message.value.item.6472657373	长裙
 message.value.item.656767	蛋
 message.value.item.656c6b20616e746c6572	驼鹿角
+message.value.item.656c6b2046757220626f6f7473	驼鹿毛皮靴
+message.value.item.656c6b2046757220686f6f64	驼鹿毛皮兜帽
+message.value.item.656c6b20467572206d697474656e73	驼鹿毛皮连指手套
+message.value.item.656c6b2066757220626f6f7473	驼鹿毛皮靴
+message.value.item.656c6b2066757220686f6f64	驼鹿毛皮兜帽
+message.value.item.656c6b20667572206d697474656e73	驼鹿毛皮连指手套
 message.value.item.656d62726f696465726564206e6574746c65207368697274	刺绣荨麻布衬衫
 message.value.item.66697265776f6f64	柴火
 message.value.item.66697368206c65617468657220636170	鱼皮帽
@@ -36208,6 +36214,8 @@ message.value.item.68656176792063726f7373626f77	重弩
 message.value.item.68656d70	大麻
 message.value.item.68656d70206c6561766573	大麻叶
 message.value.item.68656d70207365656473	大麻籽
+message.value.item.68656d702074726f7573657273	大麻裤子
+message.value.item.68656d7020756e6465727368697274	大麻贴身衬衣
 message.value.item.68756e74696e6720486f726e	猎号
 message.value.item.68756e74696e6720626f77	猎弓
 message.value.item.68756e74696e6720686f726e	猎号

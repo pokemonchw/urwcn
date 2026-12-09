@@ -141,6 +141,23 @@ bool material(const std::string& source,MessageText& output) {
     }
     return false;
 }
+
+bool garment(const unsigned char* descriptor,const char* original,MessageText& output) {
+    // 442108 copies the textile descriptor selected by 4652A0. 4421A7
+    // writes its +31 material and the original garment name to +9 with
+    // "%s %s", retaining the copied descriptor's naming selector.
+    const auto ingredient=message_source_utf8(reinterpret_cast<const char*>(descriptor+0x31));
+    const auto source=message_source_utf8(original);
+    if(ingredient.empty() || !source.starts_with(ingredient+" ")) return false;
+
+    MessageText material_name;
+    if(!material(ingredient,material_name)) return false;
+    const auto base_name=source.substr(ingredient.size()+1);
+    output=native_message_source::format(lookup("item","%s %s"),
+        {std::move(material_name),lookup("item",base_name)},{"%s","%s"});
+    output.original=source;
+    return true;
+}
 }
 
 Status message_material_source(const char* original,MessageText& output) {
@@ -172,6 +189,9 @@ Status message_crafted_item_source(const unsigned char* descriptor,const char* o
     if(id==0 && descriptor[0]==7 && windows_message_crafted_items::capture(
         message_source_utf8(original),"%s egg",egg_species))
         return message_material_source(original,output);
+    if(descriptor[0]==2 && descriptor[0x93]==0 &&
+       windows_message_crafted_items::garment(descriptor,original,output))
+        return Status::ok;
     // +0x93 is the native naming selector: zero uses the base inventory;
     // one retains the supplied/generated +9 name. Flora selectors >=2 are
     // applied later by 451770 itself, after this same base-name boundary.
