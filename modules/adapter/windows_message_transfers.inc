@@ -42,7 +42,6 @@ const SelectedCopy selected_copies[]={
 };
 void append_hooks(std::vector<HookSpec>& hooks) {
     using native_name_input::instruction;
-    using native_name_input::native_call;
     for(const auto pair:{std::pair<u32,u32>{literal_copy,0x56881},
                          {literal_without_marker,0x568b0}}) {
         auto hook=instruction(pair.first,pair.second,{0x8a,0x81,0,0,0,0});
@@ -167,13 +166,8 @@ void append_hooks(std::vector<HookSpec>& hooks) {
         hooks.push_back(instruction(creature_pronoun_uppercase,0xaf40c,{0x8d,0x94,0x24,0xb8,0x03,0x01,0}));
         hooks.push_back(instruction(creature_heading_source_first,0xaf48b,{0x8b,0xf0,0x0f,0xb6,0x0e}));
         hooks.push_back(instruction(creature_heading_source_second,0xaf694,{0x8b,0xf0,0x0f,0xb6,0x0e}));
-        hooks.push_back(native_call(creature_heading_parser_first,0xaf4a0,0x162300,0));
-        hooks.push_back(native_call(creature_heading_parser_second,0xaf6a9,0x162300,0));
         hooks.push_back(instruction(creature_profile_copy,0xaed1a,{0x8d,0x94,0x24,0xb8,0xff,0,0}));
         hooks.push_back(instruction(creature_profile_uppercase,0xaed4e,{0x8d,0x94,0x24,0xb8,0xff,0,0}));
-        auto title=instruction(creature_panel_title,0xb055b,{0x8d,0xb1,0,0,0,0});
-        const auto description=address(at<char>(0x5d51408));
-        std::memcpy(title.expected+2,&description,4);hooks.push_back(title);
         hooks.push_back(instruction(creature_preview_summary,0x3cbcb,{0x8d,0x95,0x2c,0xff,0xff,0xff}));
     }
 }
@@ -211,34 +205,21 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
         (event.id>=plant_first && event.id<=encounter_lowercase) ||
         event.id==harvested_copy || event.id==crafting_unfinished_copy ||
         event.id==creature_state_list_copy || event.id==creature_looks_uppercase ||
-        (event.id>=creature_wield_source_first && event.id<=hud_place_gloss_copy);
+        (event.id>=creature_wield_source_first && event.id<=hud_place_gloss_copy &&
+         event.id!=creature_heading_parser_first && event.id!=creature_heading_parser_second);
     if(!handled)return Status::ok;
-    if(event.id==creature_heading_parser_first || event.id==creature_heading_parser_second) {
-        if(event.phase==NativePhase::before) {
-            const auto* input=ptr<char>(event.frame->edx);
-            auto source=windows_messages::values.at(address(input)).text;
-            message_bind_source(input,native_message_source::concat({std::move(source)}));
-        }
-        return Status::ok;
-    }
     if(event.phase!=NativePhase::inline_before)return Status::ok;
     if(event.id==hud_place_gloss_copy) {
         const auto* input=ptr<char>(event.frame->eax);
         message_bind_copy(ptr<char>(event.frame->ebp-0x1a8),input,message_source_bound(input));
         return Status::ok;
     }
-    if(event.id==creature_panel_title) {
-        const auto* input=ptr<char>(address(at<char>(0x5d51408))+event.frame->ecx);
-        message_bind_source(input,message_source_lookup("npc",input));
-        return Status::ok;
-    }
     if(event.id==creature_preview_summary) {
         const auto caller=*ptr<const u32>(event.frame->ebp+4)-static_cast<u32>(host->image_base);
-        if(caller==0xb06a8 || caller==0xfcae5) {
+        if(caller==0xfcae5) {
             const auto* input=ptr<char>(event.frame->ecx);
             message_bind_copy(ptr<char>(event.frame->ebp-0xd4),input,
-                message_source_lookup(caller==0xb06a8 ? "creature.profile.ui" :
-                    "encyclopedia.preview.input",input));
+                message_source_lookup("encyclopedia.preview.input",input));
         }
         return Status::ok;
     }

@@ -40,6 +40,7 @@
 #include <map>
 #include <cstdio>
 #include <string>
+#include <string_view>
 #include <vector>
 
 namespace urwcn::adapter {
@@ -114,7 +115,7 @@ enum class Scope : u32 {
     known_map_control_first=0x108,known_map_help=0x10E,wounds_help=0x10F,
     known_map_dialog_control_first=0x110,
     wounds_frame=0x118,hud_condition=0x119,
-    armour_frame=0x11A,armour_button,armour_preview,
+    armour_frame=0x11A,armour_button,armour_preview,creature_preview,creature_list_item,creature_paragraph,
     message_pending=0x200, message_body=0x201
 };
 struct Active {
@@ -1291,9 +1292,11 @@ HookSpec inline_hook(u32 id,u32 site,std::initializer_list<unsigned char> bytes)
 }
 #include "hud_native.inc"
 #include "windows_profile_extras.inc"
+namespace windows_creature_view { Status paragraph_space(const NativeEvent&,DispatchResult&); }
 #include "windows_creation.inc"
 #include "windows_skills_spells.inc"
 namespace windows_armour { Status heading(const NativeEvent&);Status preview_text(const NativeEvent&); }
+namespace windows_creature_view { Status preview_text(const NativeEvent&); }
 #include "windows_encyclopedia.inc"
 #include "native_full_language.inc"
 #include "native_encyclopedia_wait_language.inc"
@@ -1581,6 +1584,7 @@ bool quest_tag_source(const char*,MessageText&);
 #include "windows_game_tasks.inc"
 #include "windows_message_log.inc"
 #include "windows_handcraft_work.inc"
+#include "windows_creature_view.inc"
 
 Status bind_hud_place_gloss(const NativeEvent& e) {
     const auto* original=ptr<char>(e.arguments[1]);
@@ -1646,7 +1650,8 @@ Status dispatch_windows_messages(const NativeEvent& event,DispatchResult& result
             windows_message_audit_copies::dispatch,windows_message_late_sources::dispatch,
             windows_wielded::dispatch,windows_hud_map_text::dispatch,windows_wounds::dispatch,windows_armour::dispatch,
             windows_conversation_text::dispatch,windows_memorial::dispatch,windows_game_tasks::dispatch,
-            windows_message_log::dispatch,windows_combat_help::dispatch,windows_handcraft_work::dispatch}) {
+            windows_message_log::dispatch,windows_combat_help::dispatch,windows_handcraft_work::dispatch,
+            windows_creature_view::dispatch}) {
         const auto status=dispatch(event,result,handled);
         if(handled) return status;
     }
@@ -1688,6 +1693,7 @@ void append_windows_message_hooks(std::vector<HookSpec>& hooks) {
     windows_game_tasks::append_hooks(hooks);
     windows_message_log::append_hooks(hooks);
     windows_handcraft_work::append_hooks(hooks);
+    windows_creature_view::append_hooks(hooks);
 }
 std::vector<unsigned char> save_windows_message_state() {
     std::vector<unsigned char> state;
