@@ -655,9 +655,15 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
     }
     if((event.id==command_debug_title || event.id==command_debug_wait || event.id==command_input) &&
        constructing==Construction::command) result.skip_original=1;
-    if((event.id==command_storage && constructing==Construction::command) ||
-       (event.id==positioned_storage && constructing==Construction::positioned_command))
+    if(event.id==command_storage && constructing==Construction::command)
         native_menu_component::activate(command_menu);
+    if(event.id==positioned_storage) {
+        handled=true;
+        if(constructing!=Construction::positioned_command)
+            return windows_message_menu_return::bind_menu();
+        native_menu_component::activate(command_menu);
+        return Status::ok;
+    }
     if(event.id==command_result && constructing==Construction::command) result.resume_rva=0x1007EC;
     if(event.id==positioned_save && constructing==Construction::positioned_command) result.skip_original=1;
     if(event.id==positioned_counter && constructing==Construction::positioned_command) result.skip_original=1;

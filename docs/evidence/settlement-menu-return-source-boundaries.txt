@@ -47,4 +47,25 @@ No coordinates or translated row snapshots are retained. Labels are in values.me
 Evidence: settlement-menu-return-callers-ghidra.c,
 settlement-hearing-menu-ghidra.c, settlement-menu-return-disassembly.txt,
 settlement-menu-return-callers-disassembly.txt, and root's attachment
-writer audit. No tests, compilation or game execution were performed.
+writer audit. No tests, compilation or game execution were performed in
+the original message-source audit.
+
+2026-12-09 Windows 3.89.1 可见菜单复核
+
+当前磁盘 PE 的 5008F0 仍由 44FF3A、45015A、4502F1 直接调用。
+500A17 经 4CF790 构造 kind 9 菜单。500A3E/500A4B 每轮经 4CF990
+写一条对应的原生空行或选项，500A81/500A90 按原条件追加空行和
+ESC.Cancel。500ACC 处原生标题和行均已写入，随后两次 fwrite 保存
+MENULIST.SAV，500B16 进入 4CFFB0。
+
+旧接入只为 500D86 的回显绑定词条，可见菜单仍显示英文。普通构造
+现于已有 500ACC 钩子将标题、实际选项和 Cancel 的文字源绑定到原生
+Menu。选项沿用原回显记录及真实截断分支，键帽继续使用原行的前缀。
+游戏在 4D01A5 调用原生标题面板、4D031F 调用原生按钮；现有组件
+文字接口借入译文，原生选择框使用同一标签的度量。这次只接入已有的
+文字接口，该菜单的高清输出目标仍待静态确认。
+
+native_parent_cache_language.inc 的 positioned_command / family 仍有
+Mod 主动重入菜单及父页构造的旧路径，会在语言重建时安装已保留的菜单
+记录，属于待整改的缓存生命周期。此路径继续消费已绑定的菜单源，
+只有游戏的普通构造才从当次上层记录绑定文字。

@@ -1314,6 +1314,7 @@ Status bind_chat_lines_menu(native_menu_component::Handle);
 Status bind_chat_line_record(const NativeEvent&);
 void bind_animal_commands_menu(native_menu_component::Handle);
 Status bind_upper_commands_menu(native_menu_component::Handle,const char*);
+namespace windows_message_menu_return { Status bind_menu(); }
 bool upper_commands_painting{};
 void bind_chat_mode_menu(native_menu_component::Handle menu) {
     // 146F80 constructs this native Menu; its accepted records remain English.
@@ -1553,7 +1554,6 @@ bool quest_tag_source(const char*,MessageText&);
 #include "windows_message_helpers.inc"
 #include "windows_message_quests.inc"
 #include "windows_message_menu_echo.inc"
-#include "windows_message_menu_return.inc"
 #include "windows_message_appended.inc"
 #include "windows_message_transfers.inc"
 #include "windows_message_hearing.inc"
@@ -1563,6 +1563,7 @@ bool quest_tag_source(const char*,MessageText&);
 #include "windows_message_audit_copies.inc"
 #include "windows_message_late_sources.inc"
 #include "windows_inventory.inc"
+#include "windows_message_menu_return.inc"
 #include "windows_profile_age.inc"
 #include "windows_text_parse.inc"
 #include "windows_conversation_sources.inc"

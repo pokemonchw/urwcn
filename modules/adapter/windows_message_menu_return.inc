@@ -8,6 +8,43 @@ enum Hook:u32 { echo_format=0xee30,echo_clear,echo_separator,
     echo_strip_marker,echo_copy,item_copy };
 const u32 row_calls[]={0x4fd04,0x4fdb2,0x4fe44,0x4fef2,0x50084,0x50114,0x502a6};
 const u32 clip_sites[]={0x4fd1e,0x4fdce,0x4fe5e,0x4ff0e,0x5009e,0x5012e,0x502bf};
+
+Status visible_caption(const windows_message_menu_echo::Row& row,const char* caption,MessageText& selected) {
+    selected=row.source;
+    if(!row.clipped) return Status::ok;
+    const auto prefix=windows_message_menu_echo::native_visible_prefix(row.native.c_str()+2,std::strlen(caption)-2);
+    const auto status=windows_message_menu_echo::visible_prefix(row.source,prefix.size(),selected);
+    if(status!=Status::ok) return status;
+    selected=native_message_source::concat({std::move(selected),native_message_source::original("..")});
+    return Status::ok;
+}
+
+Status bind_menu() {
+    // 100A4B transfers one upper row per index into CF990. At 100ACC the
+    // native title, option rows and ESC are committed before MENULIST.SAV.
+    native_menu_component::bind_title(TextComponent::message_value,at<char>(0x5F54A38),"menu.return.title");
+    const auto menu=native_menu_component::active();
+    const auto count=*at<const u32>(0x5F54A34);
+    for(u32 index=0;index<count;++index) {
+        const auto* label=at<const char>(0x5F4EF10)+index*native_menu_model::row_stride;
+        if(!*label) continue; // CF990's native separator has no caption.
+        const auto* caption=std::strchr(label,'.')+1;
+        u32 action{};
+        std::memcpy(&action,label+0xC8,sizeof(action));
+        if(action==27) {
+            native_menu_component::bind_row(address(label),TextComponent::message_value,caption,"menu.label",true);
+            continue;
+        }
+        const auto owner=address(at<char>(0x619F988))+index*0x20C;
+        MessageText source;
+        const auto status=visible_caption(windows_message_menu_echo::rows.at(owner),caption,source);
+        if(status!=Status::ok) return status;
+        source=native_message_source::before_separator(std::move(source),'|');
+        native_menu_model::bind_row(menu,index,windows_inventory::expression(caption,source),std::string(label,caption));
+    }
+    return Status::ok;
+}
+
 void append_hooks(std::vector<HookSpec>& hooks) {
     using native_name_input::native_call;using native_name_input::instruction;
     for(u32 i=0;i<std::size(row_calls);++i)hooks.push_back(native_call(row_first+i,row_calls[i],0x10d0,4));
@@ -54,14 +91,9 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
                 {message_source_bound(ptr<char>(event.arguments[2]))},{"%s"});
         } else {
             const auto& row=windows_message_menu_echo::rows.at(address(at<char>(0x619f988))+event.frame->ebx);
-            auto selected=row.source;
-            if(row.clipped) {
-                const std::string caption=ptr<char>(event.arguments[3]);
-                const auto prefix=windows_message_menu_echo::native_visible_prefix(row.native.c_str()+2,caption.size()-2);
-                const auto status=windows_message_menu_echo::visible_prefix(row.source,prefix.size(),selected);
-                if(status!=Status::ok)return status;
-                selected=native_message_source::concat({std::move(selected),native_message_source::original("..")});
-            }
+            MessageText selected;
+            const auto status=visible_caption(row,ptr<char>(event.arguments[3]),selected);
+            if(status!=Status::ok) return status;
             source=windows_message_menu_echo::menu_format(ptr<char>(event.arguments[1]),
                 {message_source_lookup("menu.return.title",ptr<char>(event.arguments[2])),std::move(selected)},{"%s","%s"});
         }
