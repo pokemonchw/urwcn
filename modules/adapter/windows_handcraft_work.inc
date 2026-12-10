@@ -3,8 +3,9 @@
 // Evidence: docs/evidence/20261112-handcraft-business-native.md and
 // docs/evidence/20261204-requirement-window-all-text.md.
 namespace windows_handcraft_work {
-enum Hook:u32 { text_first=0x18D00,words=0x18D20,paragraph };
+enum Hook:u32 { text_first=0x18D00,words=0x18D20,paragraph,requirement_title_copy };
 enum class Source { ui,activity,work_title,effort,duration,requirement,marker };
+constexpr u32 requirement_title_rva=0x14FBC60;
 struct TextCall {u32 site,target;Source source;};
 constexpr TextCall texts[]{
     {0x88FC8,0x116270,Source::work_title},
@@ -29,6 +30,10 @@ void append_hooks(std::vector<HookSpec>& hooks) {
             texts[i].target==0x116270 ? 5 : texts[i].target==0x114680 ? 1 : 3));
     hooks.push_back(call(words,0x64797,0x162300,0));
     hooks.push_back(call(paragraph,0x647B1,0x10EB40,4));
+    auto copy=native_name_input::instruction(requirement_title_copy,0x6B9C7,{0xb9,0,0,0,0});
+    const auto destination=address(at<char>(requirement_title_rva));
+    std::memcpy(copy.expected+1,&destination,sizeof(destination));
+    hooks.push_back(copy);
 }
 MessageText duration(const char* native) {
     // 893A3..894CB constructs only numbers, native separators, hour/hours,
@@ -56,25 +61,23 @@ MessageText activity(const char* original) {
             {message_source_lookup("handcraft.work.item",original+std::strlen(repair))},{"%s"});
     return message_source_lookup("handcraft.work.activity",original);
 }
-MessageText requirement_activity(const NativeEvent& e,const char* original) {
-    const auto base=static_cast<u32>(host->image_base);
-    const auto caller=*ptr<const u32>(e.frame->ebp+4)-base;
-    if(caller==0x6B9E9 || caller==0x6BA0A) {
-        // Both collection redraws are inside 46B760. 56740C passes the
-        // already-bound "light a %s" in its own EBP-70h; borrow that source
-        // while 464730 paints its uppercase display copy.
-        const auto collection_frame=*ptr<const u32>(e.frame->ebp);
-        if(*ptr<const u32>(collection_frame+4)==base+0x167411) {
-            const auto light_frame=*ptr<const u32>(collection_frame);
-            return message_source_bound(ptr<const char>(light_frame-0x70));
-        }
-    }
+MessageText requirement_activity(const char* original) {
+    // 464730 uppercases the collection title before drawing it. Formatted
+    // titles such as the recipe with portions retain the native operands.
+    auto title=message_source_bound(at<char>(requirement_title_rva));
+    if(title.kind==native_message_source::Kind::format) return title;
     return activity(original);
 }
 Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
     const bool text=e.id>=text_first && e.id<text_first+std::size(texts);
-    handled=windows_build::is_3891() && (text || e.id==words || e.id==paragraph);
+    handled=windows_build::is_3891() && (text || e.id==words || e.id==paragraph || e.id==requirement_title_copy);
     if(!handled) return Status::ok;
+    if(e.id==requirement_title_copy) {
+        // 46B9C7..46B9DB copies EDI's complete title into the native owner.
+        const auto* input=ptr<const char>(e.frame->edi);
+        message_bind_copy(at<char>(requirement_title_rva),input,message_source_bound(input));
+        return Status::ok;
+    }
     if(e.phase==NativePhase::after) {
         if(e.id!=words) native_component_binding::end_native_owner();
         return Status::ok;
@@ -98,7 +101,7 @@ Status dispatch(const NativeEvent& e,DispatchResult&,bool& handled) {
         source=native_message_source::format(message_source_lookup("handcraft.work.format","%s ..."),
             {activity(heading.c_str())},{"%s"});break;
     }
-    case Source::activity:source=requirement_activity(e,original);break;
+    case Source::activity:source=requirement_activity(original);break;
     case Source::effort:source=message_source_lookup("handcraft.work.effort",original);break;
     case Source::duration:source=duration(original);break;
     case Source::requirement:source=message_source_bound(original);break;

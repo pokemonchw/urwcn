@@ -20,7 +20,7 @@ enum Hook : u32 { quality_begin=0xe400,quality_end,quality_low_begin,quality_low
     track_begin=0xe4b0,track_human,track_npc,track_subject_end,track_append,track_finish,
     craft_menu_name_first=0xe4c0,craft_menu_name_last=0xe4c2,
     craft_cure_template=0xe4d0,craft_clean_template,craft_tanning_template,
-    craft_selected_row=0xe4e0,
+    craft_selected_row=0xe4e0,craft_shift_row,
     food_material_copy=0xe500,crafted_material_copy,food_first_material,crafted_first_material,
     food_mixed,crafted_mixed,food_name_suffix,crafted_name_suffix,food_beverage,food_direct,food_default,
     crafted_result_copy,crafted_descriptor_copy };
@@ -119,6 +119,7 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(instruction(craft_clean_template,0x11e981,{0x8d,0xb4,0x24,0x34,0x03,0,0}));
     hooks.push_back(instruction(craft_tanning_template,0x11f826,{0x8d,0xbc,0x24,0x68,0x07,0,0}));
     hooks.push_back(instruction(craft_selected_row,0x64719,{0xb9,0x91,0,0,0}));
+    hooks.push_back(instruction(craft_shift_row,0x646ad,{0xb9,0x91,0,0,0}));
     hooks.push_back(instruction(food_material_copy,0x3697a,{0x8d,0x95,0xc0,0xfe,0xff,0xff}));
     hooks.push_back(instruction(crafted_material_copy,0x6d503,{0x8d,0x95,0xc0,0xfe,0xff,0xff}));
     hooks.push_back(instruction(food_first_material,0x369b1,{0x8a,0x84,0x0d,0xc0,0xfe,0xff,0xff}));
@@ -186,7 +187,8 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         (event.id>=craft_begin && event.id<=craft_restore_row) ||
         (event.id>=track_begin && event.id<=track_finish) ||
         (event.id>=craft_menu_name_first && event.id<=craft_menu_name_last) ||
-        (event.id>=craft_cure_template && event.id<=craft_tanning_template) || event.id==craft_selected_row ||
+        (event.id>=craft_cure_template && event.id<=craft_tanning_template) ||
+        event.id==craft_selected_row || event.id==craft_shift_row ||
         (event.id>=food_material_copy && event.id<=crafted_descriptor_copy);
     if(!handled) return Status::ok;
     if(event.id>=food_material_copy) {
@@ -230,10 +232,11 @@ Status dispatch(const NativeEvent& event,DispatchResult& result,bool& handled) {
         }
         return Status::ok;
     }
-    if(event.id==craft_selected_row) {
+    if(event.id==craft_selected_row || event.id==craft_shift_row) {
         if(event.phase==NativePhase::after) return Status::ok;
-        // 4646F0 has already found its actual free row. Its sole copy uses
-        // ESI for the descriptor scratch and EDI for that selected record.
+        // 464719 copies the prepared record into the free row. At 4646AD,
+        // 464690 shifts each existing record back one row before prepending
+        // a requirement. Both copies use ESI for input and EDI for output.
         for(const auto field:{0u,0x64u}) {
             const auto* input=ptr<char>(event.frame->esi+field);
             message_bind_copy(ptr<char>(event.frame->edi+field),input,message_source_bound(input));
