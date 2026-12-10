@@ -1653,6 +1653,7 @@ bool quest_tag_source(const char*,MessageText&);
 #include "windows_conversation_text.inc"
 #include "windows_wielded.inc"
 #include "windows_hud_map_text.inc"
+#include "windows_quest_journal.inc"
 #include "windows_armour.inc"
 #include "windows_wounds.inc"
 #include "windows_memorial.inc"
@@ -1725,7 +1726,8 @@ Status dispatch_windows_messages(const NativeEvent& event,DispatchResult& result
             windows_message_hearing::dispatch,windows_message_weather::dispatch,
             windows_message_debug_sources::dispatch,windows_message_combat_body::dispatch,
             windows_message_audit_copies::dispatch,windows_message_late_sources::dispatch,
-            windows_wielded::dispatch,windows_hud_map_text::dispatch,windows_wounds::dispatch,windows_armour::dispatch,
+            windows_wielded::dispatch,windows_hud_map_text::dispatch,windows_quest_journal::dispatch,
+            windows_wounds::dispatch,windows_armour::dispatch,
             windows_conversation_text::dispatch,windows_memorial::dispatch,windows_game_tasks::dispatch,
             windows_message_log::dispatch,windows_combat_help::dispatch,windows_handcraft_work::dispatch,
             windows_creature_view::dispatch,windows_herblore::dispatch}) {
@@ -1764,6 +1766,7 @@ void append_windows_message_hooks(std::vector<HookSpec>& hooks) {
     windows_inventory::append_hooks(hooks);
     windows_wielded::append_hooks(hooks);
     windows_hud_map_text::append_hooks(hooks);
+    windows_quest_journal::append_hooks(hooks);
     windows_wounds::append_hooks(hooks);
     windows_armour::append_hooks(hooks);
     windows_memorial::append_hooks(hooks);

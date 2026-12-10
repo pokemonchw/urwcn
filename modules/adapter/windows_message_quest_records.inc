@@ -35,44 +35,60 @@ Text title_format(const char* key,const char* pattern,std::vector<Text> argument
     return native_message_source::format(message_source_template(key,pattern),
         std::move(arguments),std::vector<std::string>(count,"%s"));
 }
-Status bind_record(const char* record) {
+Status title_source(const char* record,Text& source) {
     const auto type=*reinterpret_cast<const unsigned short*>(record+4);
     const auto* title=record+31;
     const std::string english=title;
     switch(type) {
     case 3: // 547780: selected 43A070 descriptor's base item name, +9.
-        message_bind_source(title,message_source_value("item",title));return Status::ok;
+        source=message_source_value("item",title);break;
     case 5: { // 54DCD0 admits native generated names as well as stock items.
         Text item;
         const auto status=message_material_source(english.substr(13).c_str(),item);
         if(status!=Status::ok)return status;
-        message_bind_source(title,title_format("format.005be030","Adventurer's %s",
-            {std::move(item)}));return Status::ok;
+        source=title_format("format.005be030","Adventurer's %s",{std::move(item)});
+        break;
     }
     case 35: { // Keep the source captured by the native fresh-title construction.
         const auto captured=windows_messages::values.find(address(title));
-        if(captured!=windows_messages::values.end() && captured->second.source==english)return Status::ok;
+        if(captured!=windows_messages::values.end() && captured->second.source==english) {
+            source=captured->second.text;
+            break;
+        }
         // Successful read hooks erase the previous record before this path.
         // 542D30 excludes player-owned animals; 543340 naming requires ownership.
-        message_bind_source(title,title_format("format.005c9460","%s in the forest cover",
-            {message_source_value("npc",english.substr(0,english.size()-20).c_str())}));return Status::ok;
+        source=title_format("format.005c9460","%s in the forest cover",
+            {message_source_value("npc",english.substr(0,english.size()-20).c_str())});
+        break;
     }
     case 37: { // 54D542: two entries from the 14-slot 58E3C4 culture table.
         const auto separator=english.find(" to ",5);
-        message_bind_source(title,title_format("format.005bd700","From %s to %s",{
+        source=title_format("format.005bd700","From %s to %s",{
             message_source_value("quest.culture",english.substr(5,separator-5).c_str()),
-            message_source_value("quest.culture",english.substr(separator+4).c_str())}));return Status::ok;
+            message_source_value("quest.culture",english.substr(separator+4).c_str())});
+        break;
     }
     case 38: // 55086F: the NPC record's class at +8, never its proper name.
-        message_bind_source(title,title_format("format.005c1a0c","Disoriented %s",
-            {message_source_value("npc",english.substr(12).c_str())}));return Status::ok;
+        source=title_format("format.005c1a0c","Disoriented %s",
+            {message_source_value("npc",english.substr(12).c_str())});
+        break;
     case 40: // 54A055: exactly "nice knives" or "quality arrows".
-        message_bind_source(title,title_format("format.005b8250","Need for %s",
-            {message_source_lookup("quest.need",english.substr(9).c_str())}));return Status::ok;
+        source=title_format("format.005b8250","Need for %s",
+            {message_source_lookup("quest.need",english.substr(9).c_str())});
+        break;
     case 10:case 15:case 20:case 30:case 50:case 51:case 52:case 70:case 71:case 72:
-        message_bind_source(title,message_source_lookup("quest.title",title));return Status::ok;
+        source=message_source_lookup("quest.title",title);break;
+    default:
+        source=native_message_source::unavailable(message_source_utf8(title));break;
     }
     return Status::ok;
+}
+Status bind_record(const char* record) {
+    Text source;
+    const auto status=title_source(record,source);
+    if(status==Status::ok && source.kind!=native_message_source::Kind::unavailable)
+        message_bind_source(record+31,std::move(source));
+    return status;
 }
 void append_hooks(std::vector<HookSpec>& hooks) {
     using native_name_input::native_call;
