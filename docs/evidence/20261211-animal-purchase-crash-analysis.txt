@@ -1,0 +1,129 @@
+2026-12-11 村中购买动物闪退：静态反编译分析
+
+后续用户已要求修复；本文件保留分析当时的源码和正式包身份及交付状态。
+修复实现及新的编译／发布状态见 20261211-animal-purchase-fix.md。
+
+结论
+
+已确认购买动物名单的汉化 inline 钩子覆盖了原生循环回跳目标。
+modules/adapter/windows_conversation_text.inc:137 的 animal_list_item
+（ID 18848h）覆盖 VA 005423D3..005423D7，原生 005423DA 的 JNE
+却仍跳往 005423D5，即新 E9 rel32 补丁的第 3 个字节。
+只要执行到这段代码且动物名称首字节非零，第一次回跳就进入跳转位移中间，
+偏离原指令流。这是确定的控制流缺陷，足以解释“选择购买动物立即闪退”。
+
+源码和本地正式 Adapter DLL 均有该缺陷。没有玩家文件、异常地址或转储，
+不能确认玩家包身份，也不能给出其最终 EIP、异常类型或宣称唯一现场原因。
+跳转位移取决于运行中分配的 thunk 地址，因此不能虚构回跳后执行的具体指令。
+
+范围与对象
+
+本次只做磁盘文件静态分析；没有启动游戏、注入进程、模拟输入、运行产物、
+运行测试、创建测试用例或断言。没有修改业务源码、编译或发布正式文件。
+用户已说明反馈来自玩家且无法取得更多信息，本次结论不依赖进一步复现。
+
+原 PE：/home/lulika/.local/share/Steam/steamapps/common/UnRealWorld/urw.exe
+Windows x86《不真实的世界》3.89.1，首选映像基址 00400000h。
+SHA-256：c6ed73642c1b1cb1f86b818c7586224398c2f0554f6114ced31bc40ff071806d
+正式 package/modules/urwcn_adapter.dll SHA-256：
+345e52818ee311e8a9adf8dad36cfcbaad7e24d8300de935263ba1e476860607
+正式 package/urwcn_loader.dll SHA-256：
+7342e826539dc75f1254c4c266442a0f231c832adef526592a3b89ce3729d07d
+两份正式 DLL 的哈希均与本地 package/release.json 一致。
+下文原生地址为 VA，源码 HookSpec 使用 RVA；DLL 地址为各自首选映像地址。
+
+购买动作至缺陷的原生链
+
+1. 00546200 的 Chat mode 菜单在条件允许时加入 B.Buy an animal，
+   0054702B -> 004CF990 保存原动作值 42h。00547083 后的原跳表将
+   B 分派到 005470E1，设置 0A613AB8=3，再由 005470EB 调用 00541F70。
+   00546F0A -> 00542D30 已在此前构造动物候选。
+2. 00541F70 在 mode=3、trade-state=0 时进入动物交易分支；
+   005422B5 绘制原生侧栏，原生继续判断村落所有权、可出售候选及交易条件。
+   拒绝出售等分支不经过本次损坏的名单循环，不能泛称每次按 B 都必崩。
+3. 正常出售分支在 0054237B 显示 What kind of animals you need?，
+   0054238E 清空 EBP-470h 的原生名单；遍历五个 100 字节动物名称记录，
+   005423A3 依原候选表决定是否列入。
+4. 对本次列入的动物，005423BA 构造原 #索引 动作，
+   005423CB -> 00534C70(label=ESI, command=栈参数) 写入原聊天选项；
+   EAX 返回原选项记录索引。005423D0 清理这一个栈参数。
+5. 紧接着原生要计算动物名称长度并复制到名单：
+
+   005423D3  8B D6       mov edx,esi
+   005423D5  8A 02       mov al,[edx]
+   005423D7  42          inc edx
+   005423D8  84 C0       test al,al
+   005423DA  75 F9       jne 005423D5
+
+   005423D3..005423D7 正是 animal_list_item 声明的五字节覆盖区。
+   第一轮从 trampoline 执行这三条原指令后回到 005423D8；
+   名称非空则 JNE 被采用，随后直接进入原地址 005423D5 的补丁位移字节。
+6. 后续正常路径应由 0054243C 连接名单、0054244E 格式化出售回复，
+   再构造可选行。选中动物才会到 0053EE0A 的目标复制及交易句；
+   完成交易后的动物交付在 00536DAC。当前确定缺陷发生在名单构造，早于这些步骤。
+
+驻留桥与正式二进制证据
+
+src/loader/hook_host.cpp:147..149 把覆盖字节拷到 thunk+16，末尾跳回
+site+byte_count；:154..162 将原址写为 E9 rel32（其余覆盖区才填 NOP）。
+这段实现不会搬迁原址 005423DA 的循环分支，也不会改写其目标。
+windows_conversation_text.inc:583 的 dispatch 没有使用 DispatchResult，
+:1265..1283 的动物逐项处理仅登记语义，没有显式接管该循环后继。
+因此不能以“覆盖了完整指令”或“trampoline 会重放”为由认定控制流正确。
+
+正式 Adapter 的 append_hooks（首选 VA 668CC7A0）中：
+668CDEE8 从 66ABE668 读取 expected 的前四字节，668CDEFC 读取第五字节；
+从磁盘 PE 的对应节读取到 8B D6 8A 02 42。
+668CDF41 写 kind=1，668CDF4C 写 id=18848h，
+668CDF57 写 site_rva=1423D3h，668CDF62 写 byte_count=5。
+正式 Loader 的 install_hooks（644462A6）在 644467D5 为 inline 选择 E9。
+这不是仅依据当前源码推断旧产物是否带有补丁；已直接核对本地正式二进制。
+没有将 DLL 装入任何游戏进程。
+
+整改边界（本次未实现）
+
+应恢复原循环完整入口，改在循环外的已确认调用边界登记当次动物和选项来源。
+具体候选为 005423CB -> 00534C70 的 after 阶段：ESI 仍是动物名称，
+EAX 是真实选项索引，EBP 仍可定位 EBP-470h 名单。00534C70 的完整反编译
+和逐指令读取未见按调用者返回地址分派；同文件已有 order_option、
+order_request_option 使用该函数的 call 钩子。后续实现须限定 after 阶段，
+保留原调用、参数清理、名单复制、循环、动作值及缓存生命周期。
+不能只关闭中文投影、加空值保护或捕获异常来掩盖原址控制流已经损坏的问题。
+
+运行中交接另有明确限制：hook_host.cpp:122..126 对同一 Hook ID 比较完整
+HookSpec，改变旧 ID 的站点或类型会被拒绝；新增 ID 也不会自动恢复旧 inline。
+abi1_hook_retirement.h 当前只登记四个历史 inline 站点，没有 1423D3。
+所以不能声称“只换 Adapter 后就能直接迁移现有钩子”；若后续需要原位修复，
+必须在已授权的发布事务边界实现并静态确认旧钩子退役。本次没有操作运行中进程。
+
+同时记录的待整改项
+
+- windows_conversation_text.inc:161 的 robbery_item 覆盖 0041C8CF..0041C8D3，
+  0041C8D6 却跳回 0041C8D1，同样落在补丁 +2。属于另一个名单的同型缺陷，
+  待整改；不把它当作本次购买动物的另一条执行路径。
+- native_conversation_language.inc:6..13、:135..139 保留双方整段对话句子及
+  trade_sources，:152..180 再遍历这些快照调用原生显示函数重建。
+  影响：Mod 仍拥有独立完整对话内容和重建生命周期，未完成用户要求的原生 UI
+  所有权整改。状态：既存、待整改；本次没有扩展它，也没有把它认定为本次根因。
+- 20261203-trade-suggestion-native.md 原“可出售动物清单与原选项”段记录了
+  5423D3 接入和编译／发布，但漏查了 5423DA -> 5423D5 的入边。
+  影响：历史交付记录不能视为该钩子控制流正确的证明。已在原文入口补充勘误，
+  对应业务源码及正式文件仍待整改。
+
+证据保存
+
+docs/evidence/20261211-animal-purchase-list.asm
+  从当前原 PE 逐指令提取的购买动物名单分支。
+docs/evidence/20261211-animal-purchase-hook-ingress.tsv
+  原 PE 完整反汇编中，选定 11 个动物交易钩子及 robbery_item 的直接入边；
+  两条分支目标落在覆盖区非起始字节。范围不含其他钩子或间接跳转的完备证明。
+build/analysis/animal-purchase-20261211/
+  本轮重新反编译的九个原生函数、operand-calls.tsv、分段原生反汇编、
+  published-adapter-hooks.asm、published-loader-install-hooks.asm、identities.json、
+  console.log 和 ghidra.log。
+  使用现有 inventory3891 工程，以 -readOnly -noanalysis 执行已有
+  docs/evidence/conversation_Operands.java；日志确认九个函数均已提取，
+  丢弃只读工程改动，命令退出码 0。反编译对变参省略的操作数以原汇编为准。
+
+本次交付状态：分析与文档勘误完成；业务源码未改；未编译产物；未发布正式文件；
+未启动游戏或运行测试。以上文件为静态证据，不是运行验收记录。

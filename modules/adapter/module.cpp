@@ -1899,6 +1899,10 @@ Status URWCN_CALL initialize(const HostApi* api) {
     }
     auto status=abi1_retirement::retire_tracking_hooks(api->image_base,GetModuleHandleW(L"urwcn_loader.dll"),sdl,&retired_routes);
     if(status!=Status::ok) { initialization_failure(L"retired native bridge",status);return status; }
+    if(windows_build::is_3891()) {
+        status=abi1_retirement::retire_animal_list_hook(api->image_base,GetModuleHandleW(L"urwcn_loader.dll"));
+        if(status!=Status::ok) { initialization_failure(L"retired animal list hook",status);return status; }
+    }
     status=native_targets::initialize(api->image_base,sdl);
     if(status!=Status::ok) { initialization_failure(L"native target API",status);return status; }
     status=native_targets::install();

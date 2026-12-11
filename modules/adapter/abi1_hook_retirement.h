@@ -164,6 +164,26 @@ inline Status retire_tracking_hooks(std::uintptr_t native_image,HMODULE resident
     return Status::ok;
 }
 
+// Windows 3.89.1's published animal-list hook covers its loop's return target.
+// The current resident (SHA-256 7342e826...29d07d) has inline bridge RVA 61A1h.
+// Restore this entry before installing the new CALL observer; ID 18848h stays
+// retired. No cached function pointer or serialized route names this inline.
+inline Status retire_animal_list_hook(std::uintptr_t native_image,HMODULE resident_loader) {
+    const auto image_base=static_cast<u32>(native_image);
+    const auto loader_base=static_cast<u32>(reinterpret_cast<std::uintptr_t>(resident_loader));
+    detail::Removal entry{};
+    entry.spec={0x18848,HookKind::inline_code,0x1423D3,0,0,5,{0x8B,0xD6,0x8A,0x02,0x42}};
+    entry.original=image_base;
+    std::array<std::uint8_t,5> installed{};
+    if(!detail::read(image_base+entry.spec.site_rva,installed.data(),installed.size())) return Status::invalid;
+    if(std::memcmp(installed.data(),entry.spec.expected,installed.size())==0) return Status::ok;
+    if(installed[0]!=0xE9) return Status::invalid;
+    entry.thunk=detail::jump_target(image_base+entry.spec.site_rva,installed.data());
+    if(!detail::published_thunk(entry,loader_base+0x61A1,image_base)) return Status::invalid;
+    return detail::write_code(image_base+entry.spec.site_rva,entry.spec.expected,entry.spec.byte_count)
+        ? Status::ok : Status::failed;
+}
+
 // Call only at the same recorded main-thread transaction boundary. A binding
 // applies to its recognized resident alias; IDs with no old alias need no write.
 // Before unloading a target's business DLL, explicitly bind each affected route

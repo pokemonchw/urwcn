@@ -27,7 +27,7 @@ enum : u32 {trade_enter=0x18830,trade_clear,trade_item,trade_worn,trade_append,t
 enum : u32 {refusal_clear=0x18838,refusal_singular,refusal_plural,refusal_format};
 enum : u32 {target_item_first=0x1883C,target_item_second,target_item_third,target_item_fourth,
     target_append,target_clear,target_debt,target_animal,animal_record,animal_clear,animal_sentence,
-    animal_list_clear,animal_list_item,animal_list_append,animal_list_join,animal_list_format,
+    animal_list_clear,retired_animal_list_item,animal_list_append,animal_list_join,animal_list_format,
     animal_options_clear,animal_delivery};
 enum : u32 {return_start=0x1884E,return_item_format,return_item_append,return_more_append,return_finish};
 enum : u32 {debt_start=0x18853,debt_item_format,debt_item_append,debt_more_append,debt_finish};
@@ -67,6 +67,7 @@ enum : u32 {order_start_duration=0x188B6,order_duration_plural,order_duration_si
 constexpr u32 companion_activity_sentence=0x188B9;
 enum : u32 {companion_remaining_sentence=0x188BA,companion_escort_sentence};
 enum : u32 {companion_prepared_sentence=0x188BC,companion_agreed_sentence,companion_leaving_sentence};
+constexpr u32 animal_option=0x188BF;
 constexpr u32 sidebar_sites[]{0x134842,0x1348A6,0x1348D4,0x134923,
     0x134956,0x1349BB,0x134A65,0x134AAD};
 void append_hooks(std::vector<HookSpec>& hooks) {
@@ -134,7 +135,9 @@ void append_hooks(std::vector<HookSpec>& hooks) {
     hooks.push_back(call(animal_clear,0x142D6F,0x18AE60,3));
     hooks.push_back(call(animal_sentence,0x13EE38,0x10D0,3));
     hooks.push_back(call(animal_list_clear,0x14238E,0x18AE60,3));
-    hooks.push_back(inline_hook(animal_list_item,0x1423D3,{0x8B,0xD6,0x8A,0x02,0x42}));
+    // 5423DA loops to 5423D5: keep that whole string scan at its native address.
+    // Observe the returned option index before the caller's argument cleanup.
+    hooks.push_back(call(animal_option,0x1423CB,0x134C70,1));
     auto comma=inline_hook(animal_list_append,0x14240C,{0x66,0xA1,0,0,0,0});
     const auto separator=address(at<void>(0x19149C));
     std::memcpy(comma.expected+2,&separator,4);hooks.push_back(comma);
@@ -581,7 +584,7 @@ MessageText list_sentence(const std::vector<MessageText>& items,bool debt,bool i
         {native_message_source::concat(std::move(list))},{"{0}"});
 }
 Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
-    handled=event.id==title_format || event.id==smith_skill_quality || (event.id>=companion_activity_sentence && event.id<=companion_leaving_sentence) || (event.id>=skill_weapon_first && event.id<=skill_craft_same) || event.id==terrain_village_culture || (event.id>=person_far && event.id<=person_period) || event.id==reward_action || event.id==delivery_question || event.id==same_blacksmith_skilled || event.id==same_blacksmith_named || event.id==same_sage_named || event.id==order_progress_time || event.id==order_ready_time || event.id==self_introduction || event.id==gift_item_copy || event.id==gift_player_sentence || event.id==crime_rumor_format || event.id==crime_rumor_name_copy || event.id==terrain_direction || event.id==terrain_distance_copy || event.id==terrain_distance_sentence || event.id==missing_companion_sentence || event.id==water_source_sentence || event.id==companion_debt_clear || event.id==companion_debt_sentence ||
+    handled=event.id==title_format || event.id==animal_option || event.id==smith_skill_quality || (event.id>=companion_activity_sentence && event.id<=companion_leaving_sentence) || (event.id>=skill_weapon_first && event.id<=skill_craft_same) || event.id==terrain_village_culture || (event.id>=person_far && event.id<=person_period) || event.id==reward_action || event.id==delivery_question || event.id==same_blacksmith_skilled || event.id==same_blacksmith_named || event.id==same_sage_named || event.id==order_progress_time || event.id==order_ready_time || event.id==self_introduction || event.id==gift_item_copy || event.id==gift_player_sentence || event.id==crime_rumor_format || event.id==crime_rumor_name_copy || event.id==terrain_direction || event.id==terrain_distance_copy || event.id==terrain_distance_sentence || event.id==missing_companion_sentence || event.id==water_source_sentence || event.id==companion_debt_clear || event.id==companion_debt_sentence ||
         (event.id>=chat_resource_copy_first && event.id<=chat_resource_copy_third) || (event.id>=sidebar_first && event.id<=sidebar_item_index_end) ||
         (event.id>=greeting_copy_first && event.id<=greeting_speech_second) ||
         (event.id>=order_item_copy && event.id<=order_option) ||
@@ -595,7 +598,7 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
         event.id==native_list_word_selection ||
         (event.id>=trade_enter && event.id<=trade_item_copy) ||
         (event.id>=refusal_clear && event.id<=refusal_format) ||
-        (event.id>=target_item_first && event.id<=animal_delivery) ||
+        (event.id>=target_item_first && event.id<=animal_delivery && event.id!=retired_animal_list_item) ||
         (event.id>=return_start && event.id<=return_finish) ||
         (event.id>=debt_start && event.id<=debt_finish) ||
         (event.id>=demand_clear && event.id<=demand_format) ||
@@ -1262,11 +1265,9 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
         for(u32 i=0;i<10;++i) windows_messages::values.erase(address(at<char>(0xA21289C+i*0x19C)));
         return Status::ok;
     }
-    if(event.id>=animal_list_clear && event.id<=animal_list_format) {
-        auto* buffer=ptr<char>(event.frame->ebp-0x470);
-        if(event.id==animal_list_clear && event.phase==NativePhase::after)
-            message_bind_source(buffer,native_message_source::concat({}));
-        else if(event.id==animal_list_item) {
+    if(event.id==animal_option) {
+        if(event.phase==NativePhase::after) {
+            auto* buffer=ptr<char>(event.frame->ebp-0x470);
             auto list=message_source_bound(buffer);
             const auto* original=ptr<const char>(event.frame->esi);
             auto animal=message_source_bound(original);
@@ -1281,7 +1282,14 @@ Status dispatch(const NativeEvent& event,DispatchResult&,bool& handled) {
             else list=native_message_source::concat({std::move(list),std::move(animal)});
             const auto expected=std::string(buffer)+original;
             message_bind_copy(buffer,expected.c_str(),std::move(list));
-        } else if(event.id==animal_list_append) {
+        }
+        return Status::ok;
+    }
+    if(event.id>=animal_list_clear && event.id<=animal_list_format) {
+        auto* buffer=ptr<char>(event.frame->ebp-0x470);
+        if(event.id==animal_list_clear && event.phase==NativePhase::after)
+            message_bind_source(buffer,native_message_source::concat({}));
+        else if(event.id==animal_list_append) {
             auto list=message_source_bound(buffer);
             auto separator=native_message_source::original(", ");
             if(list.kind==native_message_source::Kind::concat) list.children.push_back(std::move(separator));

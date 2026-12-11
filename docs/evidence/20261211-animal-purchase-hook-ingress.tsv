@@ -1,0 +1,3 @@
+hook	site_va	end_va_exclusive	source_va	target_va	entry_offset	instruction
+robbery_item	0041c8cf	0041c8d4	0041c8d6	0041c8d1	2	jne    0x41c8d1
+animal_list_item	005423d3	005423d8	005423da	005423d5	2	jne    0x5423d5
