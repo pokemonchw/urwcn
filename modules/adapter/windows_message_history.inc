@@ -646,6 +646,7 @@ const Lexeme history_words[]{
     {"few days old","track.age","few days old",'a'},
     {"old","track.age","old",'a'},
     {"unknown","track.subject","unknown",'b'},
+    {"human","track-subject","human",'b'},
     {"tracks","track.motion","tracks",'e'},
     {"running tracks","track.motion","running tracks",'e'},
     {"limping tracks","track.motion","limping tracks",'e'},

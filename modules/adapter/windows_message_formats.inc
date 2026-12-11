@@ -685,7 +685,8 @@ const Entry entries[]{
     {0x167b28,0x1d9974,"format.005d9974",{{2,"%s",Kind::bound,nullptr},{3,"%s",Kind::bound,nullptr},{4,"%s",Kind::bound,nullptr}}},
     {0x167b4a,0x1d99b0,"format.005d99b0",{{2,"%s",Kind::literal,"format.005d9990"}}},
     {0x167b94,0x1d99b0,"format.005d99b0",{{2,"%s",Kind::literal,"format.005d99b4"}}},
-    {0x167bda,0x1d99dc,"format.005d99dc",{{2,"%s",Kind::domain,"direction"}}},
+    // 567BC6 reads the full direction from 58E710 (e.g. "south-east").
+    {0x167bda,0x1d99dc,"format.005d99dc",{{2,"%s",Kind::domain,"geography.direction"}}},
     {0x167c54,0x1d99e8,"format.005d99e8",{{2,"%d",Kind::signed32,nullptr}}},
     {0x167c89,0x1aad8c,"format.005aad8c",{{2,"%s",Kind::bound,nullptr}}},
     {0x167ccc,0x1d99fc,"format.005d99fc",{{2,"%d",Kind::signed32,nullptr}}},

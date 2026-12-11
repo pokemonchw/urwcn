@@ -1,0 +1,46 @@
+prototype_slot	record_category	native_description	lowercase_track_operand	npc_translation
+600	2	Hare	hare	野兔
+601	18	Fox	fox	狐狸
+602	20	Glutton	glutton	狼獾
+603	18	Arctic fox	arctic fox	北极狐
+604	13	Squirrel	squirrel	松鼠
+605	4	Bear	bear	熊
+608	12	Lynx	lynx	猞猁
+609	7	cow	cow	母牛
+609	8	bull	bull	公牛
+611	3	Wolf	wolf	狼
+612	23	Ermine	ermine	白鼬
+613	5	Wild boar	wild boar	野公猪
+614	5	Wild sow	wild sow	野母猪
+615	5	pig	pig	猪
+616	9	sheep	sheep	绵羊
+618	15	Dog	dog	狗
+619	10	reindeer	reindeer	驯鹿
+620	10	Forest reindeer	forest reindeer	森林驯鹿
+621	17	Horse	horse	马
+622	11	Snake	snake	蛇
+623	19	Beaver	beaver	河狸
+624	22	Badger	badger	獾
+625	23	Weasel	weasel	伶鼬
+626	23	Pine-marten	pine-marten	松貂
+627	23	Polecat	polecat	艾鼬
+628	21	Black grouse	black grouse	黑琴鸡
+629	21	Swan	swan	天鹅
+630	21	Mallard	mallard	绿头鸭
+631	21	Tufted duck	tufted duck	凤头潜鸭
+632	21	Capercaillie	capercaillie	松鸡
+633	21	Hazel grouse	hazel grouse	花尾榛鸡
+634	21	Raven	raven	渡鸦
+635	21	Willow grouse	willow grouse	柳雷鸟
+636	21	Goldeneye	goldeneye	鹊鸭
+637	21	Goshawk	goshawk	苍鹰
+638	21	Eagle owl	eagle owl	雕鸮
+639	21	Kuikka	kuikka	潜鸟
+650	24	Grey seal	grey seal	灰海豹
+651	24	Ringed seal	ringed seal	环斑海豹
+660	10	elk	elk	驼鹿
+700	50	Beautiful maid	beautiful maid	美丽的少女
+701	50	Long-bearded old man	long-bearded old man	留着长胡子的老人
+701	50	Man with long black hair	man with long black hair	留着黑色长发的男子
+702	50	Long grey bearded old man	long grey bearded old man	留着灰色长胡子的老人
+702	50	Old man with long grey beard	old man with long grey beard	留着灰色长胡子的老人

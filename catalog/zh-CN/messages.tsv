@@ -564,7 +564,7 @@ message.format.005d9688	你的
 message.format.005d9690	点燃%s
 message.format.005d9714	你抚摸着%s。
 message.format.005d98cc	!%s没有特殊用法。
-message.format.005d9974	你在这里发现了%s%s%s
+message.format.005d9974	你在这里发现%s的%s%s
 message.format.005d9990	数量众多且混杂
 message.format.005d99b0	，%s
 message.format.005d99b4	混有其他模糊不清的足迹
@@ -34423,6 +34423,7 @@ message.value.handcraft.work.activity.5448524f5720414e204954454d2f53484f4f542041
 message.value.handcraft.work.activity.54494d424552	木料
 message.value.handcraft.work.activity.544f4f4c53	工具
 message.value.handcraft.work.activity.544f524348	火把
+message.value.handcraft.work.activity.545241434b494e47	追踪
 message.value.handcraft.work.activity.5452414445204954454d53	交易物品
 message.value.handcraft.work.activity.5452414e53504f5254	搬运
 message.value.handcraft.work.activity.5452415020504954	陷坑
