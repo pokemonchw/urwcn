@@ -7,6 +7,12 @@ quest.journal	Completed %s	%s完成
 quest.journal	[DEBUG_INFO] sotu: %d	[调试信息] 人物编号：%d
 quest.journal	[DEBUG_INFO: Assigned %d curday: %d]	[调试信息：接取日 %d，当前日 %d]
 quest.journal	[DEBUG_INFO: No: %d Assigned: %d Completed %d curday: %d]	[调试信息：编号 %d，接取日 %d，完成日 %d，当前日 %d]
+quest.journal	Back to quest list	返回任务列表
+quest.journal	Exit	退出
+quest.journal	Map locations	在地图上查看地点
+quest.journal	Next page	下一页
+quest.journal	Previous page	上一页
+quest.journal	These are the quests you are currently involved in. Select a quest from the list to view it in detail.	这里列出你当前参与的任务。选择一个任务即可查看详情。
 treasure	in a cave	在一处洞穴内
 treasure	on a cliff	在一处峭壁上
 treasure	hidden somewhere around there	藏在那附近的某处

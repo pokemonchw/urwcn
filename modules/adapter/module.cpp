@@ -122,6 +122,7 @@ enum class Scope : u32 {
     known_map_dialog_control_first=0x110,
     wounds_frame=0x118,hud_condition=0x119,
     armour_frame=0x11A,armour_button,armour_preview,creature_preview,creature_list_item,cjk_paragraph,herblore_effect,
+    quest_journal_help,
     message_pending=0x200, message_body=0x201
 };
 struct Active {
@@ -1372,6 +1373,7 @@ HookSpec inline_hook(u32 id,u32 site,std::initializer_list<unsigned char> bytes)
 #include "windows_skills_spells.inc"
 namespace windows_armour { Status heading(const NativeEvent&);Status preview_text(const NativeEvent&); }
 namespace windows_creature_view { Status preview_text(const NativeEvent&); }
+namespace windows_quest_journal { Status help_record(const NativeEvent&); }
 #include "windows_encyclopedia.inc"
 #include "native_full_language.inc"
 #include "native_encyclopedia_wait_language.inc"

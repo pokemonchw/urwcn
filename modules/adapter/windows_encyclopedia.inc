@@ -571,6 +571,7 @@ Status dispatch_windows_encyclopedia(const NativeEvent& e,DispatchResult& result
     case we_help_scope:windows_encyclopedia_help=true;windows_encyclopedia_help_record=0;return Status::ok;
     case we_wounds_help:begin(e,Scope::wounds_help);return Status::ok;
     case we_help_append:
+        if(in(Scope::quest_journal_help)) return windows_quest_journal::help_record(e);
         if(!windows_skill_help_sources.empty()) return windows_skill_help_record(e);
         if(windows_encyclopedia_help)return windows_culture_paragraph(e,"ui.help_"+std::to_string(++windows_encyclopedia_help_record));
         // These are actual file-record identities, not rendered line slots.
