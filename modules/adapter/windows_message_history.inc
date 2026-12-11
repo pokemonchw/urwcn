@@ -198,7 +198,14 @@ const Form history_forms[]{
     // the substitution is the same quality/count list produced by 440B20.
     {"You obtained {0} which can be now processed further, or cured for preservation.","u",'h',"0","message.history.form"},
     {"You finish the tanning process and obtained {0}.","u",'h',"0","message.history.form"},
+    // 561E90 strips the final comma and changes the penultimate comma to
+    // " and" when there are at least two quality groups. Only the last
+    // group is followed by the item name.
     {"{0}, {1}","uu",'u',"01","message.history.form"},
+    {"{0} and {1}","uu",'u',"01","message.history.form"},
+    {"{0} {1} {2}","q-i",'u',"012","message.history.craft-result"},
+    {"{0} {1}","q-",'u',"01","message.history.craft-result"},
+    {"{0} {1}","qi",'u',"01","message.history.craft-result"},
     {"{0}","i",'u',"0","message.history.form"},
     // 41BEE0/44CB93 use the original item and 4199B0 completion time.
     {"The {0} will be ready {1}. You may not pick it up yet.","iT",'h',"01","message.history.form"},

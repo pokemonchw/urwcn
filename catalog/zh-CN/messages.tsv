@@ -36200,10 +36200,10 @@ message.value.item.646f672070697065206c6561766573	犬管草叶
 message.value.item.646f67207069706520726f6f74	犬管草根
 message.value.item.6472657373	长裙
 message.value.item.656767	蛋
-message.value.item.656c6b20616e746c6572	驼鹿角
 message.value.item.656c6b2046757220626f6f7473	驼鹿毛皮靴
 message.value.item.656c6b2046757220686f6f64	驼鹿毛皮兜帽
 message.value.item.656c6b20467572206d697474656e73	驼鹿毛皮连指手套
+message.value.item.656c6b20616e746c6572	驼鹿角
 message.value.item.656c6b2066757220626f6f7473	驼鹿毛皮靴
 message.value.item.656c6b2066757220686f6f64	驼鹿毛皮兜帽
 message.value.item.656c6b20667572206d697474656e73	驼鹿毛皮连指手套
@@ -100616,6 +100616,8 @@ message.value.message.history.combat.join.7b307d207b317d2e	{0}，{1}。
 message.value.message.history.combat.join.7b307d2e	{0}。
 message.value.message.history.combat.join.7b307d2e207b317d207b327d	{0}。{1}，{2}
 message.value.message.history.combat.join.7b307d2e207b317d207b327d207b337d	{0}。{1}，{2}{3}
+message.value.message.history.craft-result.7b307d207b317d	{0}个{1}
+message.value.message.history.craft-result.7b307d207b317d207b327d	{0}个{1}{2}
 message.value.message.history.diagnostic.2020536f63517565737443726561746f72202d2d20446f5175657374466f724e50433a207b307d20287b317d29	  聚落任务生成器，为非玩家角色生成任务：{0}（{1}）
 message.value.message.history.diagnostic.20217b307d2063616e2064616d61676521	 {0}能造成损坏！
 message.value.message.history.diagnostic.20237b307d20284163743a7b317d29204a6161647974613a207b327d	 #{0}（活动：{1}）冻结：{2}

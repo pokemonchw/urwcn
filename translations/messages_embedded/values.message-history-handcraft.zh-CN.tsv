@@ -5,6 +5,8 @@ message.history.form	You see {0} there.	你看到那里有{0}。
 message.history.form	You pick up the {0}.	你捡起了{0}。
 message.history.form	Nggggh! {0} is too heavy for you to lift.	唔——！{0}太重了，你搬不动。
 message.history.form	You can make {0} {1} from one {2}.	用一份{2}可以制作{0}份{1}。
+message.history.craft-result	{0} {1}	{0}个{1}
+message.history.craft-result	{0} {1} {2}	{0}个{1}{2}
 message.history.form	{0} wielded as a primary weapon.	你将{0}作为主手武器握在手中。
 message.history.form	{0} wielded as a secondary weapon.	你将{0}作为副手武器握在手中。
 message.history.form	{0} wields {1}.	{0}拿起了{1}。

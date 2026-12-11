@@ -29,7 +29,8 @@ void observe_chain_value(u32 site,u32,const char*,const MessageText& text) {
         else if(site==0xae81b) call.text=text;
         else if(site==0xaeaff || site==0xaeb85) call.text=join_text(call.text,text);
     }
-    if(call.kind==Kind::craft && call.input=="list" && site==0x40f87) call.text=join_text(call.text,text," ");
+    if(call.kind==Kind::craft && call.input=="list" && site==0x40f87)
+        call.text=pattern("craft","%s %s",{call.text,text});
     if(call.kind==Kind::flora && site==0x3665) call.detail=join_text(call.detail,text);
 }
 void capture_copy(const Site& site,const NativeEvent& event,const MessageText& text) {
@@ -95,7 +96,7 @@ void selected_part(Pending& call,u32 site,const char* original) {
             text.children[2].original.pop_back();text.original.pop_back();
         // The remaining recovered producers append commas through these formats.
         } else if(site==0x40e5a)
-            text=native_message_source::format(message_source_lookup("list","%u %s"),
+            text=native_message_source::format(message_source_lookup("count","%u %s"),
                 {text.children[1],text.children[2]},{"%u","%s"});
         else text=text.children[1];
     }
@@ -107,15 +108,18 @@ void selected_part(Pending& call,u32 site,const char* original) {
 void normalize_parts(Pending& call,u32 threshold) {
     std::size_t count=0,last=0,previous=0;
     for(std::size_t i=0;i<call.parts.size();++i) if(call.parts[i].comma) {previous=last;last=i;++count;}
+    const bool craft=call.kind==Kind::craft;
     std::vector<MessageText> parts;
     for(std::size_t i=0;i<call.parts.size();++i) {
-        if(i) parts.push_back(native_message_source::original(" "));
+        if(i && !craft) parts.push_back(native_message_source::original(" "));
         parts.push_back(call.parts[i].text);
-        if(call.parts[i].comma && i!=last)
-            parts.push_back(list_separator(count>=threshold && i==previous ? " and":","));
+        if(call.parts[i].comma && i!=last) {
+            const bool last_join=count>=threshold && i==previous;
+            parts.push_back(list_separator(last_join ? (craft ? " and ":" and") : (craft ? ", ":",")));
+        }
     }
     call.text=native_message_source::concat(std::move(parts));call.parts.clear();
-    call.input=call.kind==Kind::craft ? "list":"normalized";
+    call.input=craft ? "list":"normalized";
 }
 void append_chain_hooks(std::vector<HookSpec>& hooks) {
     using native_name_input::instruction;using native_name_input::native_call;

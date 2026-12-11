@@ -1,0 +1,18 @@
+file	line	recipe	menu_translation	authored_product_name_format
+cookery_glossary.txt	5	Flatbread	薄饼	—
+cookery_glossary.txt	16	Porridge	粥	—
+cookery_glossary.txt	20	Oven porridge	烤粥	—
+cookery_glossary.txt	24	Seed porridge	籽粥	—
+cookery_glossary.txt	28	Berry porridge	浆果粥	%s porridge
+cookery_glossary.txt	38	Meat soup	肉汤	—
+cookery_glossary.txt	45	Meat stew	炖肉	—
+cookery_glossary.txt	53	Dried meat soup	肉干汤	dried %s soup
+cookery_glossary.txt	60	Smoked meat soup	熏肉汤	smoked %s soup
+cookery_glossary.txt	71	Fish soup	鱼汤	%s soup
+cookery_glossary.txt	78	Dried fish soup	鱼干汤	%s soup
+cookery_glossary.txt	86	Smoked fish soup	熏鱼汤	%s soup
+cookery_glossary.txt	97	Pea soup	豌豆汤	—
+cookery_glossary.txt	103	Green soup	青菜汤	%s soup
+cookery_glossary.txt	109	Vegetable soup	蔬菜汤	%s soup
+cookery_glossary.txt	115	Mushroom soup	蘑菇汤	%s soup
+cookery_glossary.txt	121	Vegetable stew	炖蔬菜	%s stew
